@@ -15,7 +15,32 @@ def validate(gate, inputs, motors, aslan, legacy, special, history_hash):
     for w in windows:
         m,a,l,s=(r['windows'][w] for r in reports[1:]); eligible=inputs['window_minimum_sample'][w]
         if not 0<=eligible<=n or m['fixtures']!=n or l['fixtures']!=n or m['unavailable'].get('DATA',0)!=n-eligible: raise ValueError('Fixture coverage mismatch')
-        if any(not 0<=v<=eligible for v in m['engine_outputs'].values()) or not 0<=m['radar_outputs']<=eligible: raise ValueError('Motor counts mismatch')
+        shared = atlas = tempo = radar = 0
+        for ident in gate.fixtures:
+            x = gate.get(ident, int(w))
+            f = x['fixture']
+            rows = x['history']
+            common = len(rows) >= 30 and all(
+                sum(t in (r['ev'], r['dep']) for r in rows) >= 5
+                for t in (f['ev'], f['dep'])
+            )
+            venue = len(rows) >= 20 and sum(
+                r['ev'] == f['ev'] for r in rows
+            ) >= 5 and sum(
+                r['dep'] == f['dep'] for r in rows
+            ) >= 5
+            shared += common
+            atlas += venue
+            tempo += len(rows) >= 30
+            radar += common and venue
+        if shared != eligible:
+            raise ValueError('Shared eligibility mismatch')
+        for name, count in m['engine_outputs'].items():
+            limit = {'ATLAS X': atlas, 'TEMPO X': tempo}.get(name, shared)
+            if type(count) is not int or not 0 <= count <= limit:
+            raise ValueError('Motor counts mismatch: ' + name)
+        if type(m['radar_outputs']) is not int or not 0 <= m['radar_outputs'] <= radar:
+            raise ValueError('Radar counts mismatch')
         if l['engine_outputs'].get('V18 GOL MODELI',0)!=eligible or any(not 0<=v<=n for v in l['engine_outputs'].values()): raise ValueError('Legacy counts mismatch')
         ids=[r['id'] for r in a['rows']]
         if len(ids)!=n or set(ids)!=set(gate.fixtures) or Counter(r['status'] for r in a['rows'])!=a['counts']: raise ValueError('Aslan coverage mismatch')
