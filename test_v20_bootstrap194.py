@@ -36,15 +36,30 @@ class Bootstrap194Tests(unittest.TestCase):
         (self.root/NAME).symlink_to(self.root/'absent')
         with self.assertRaises(ValueError):initial_review194(self.root,self.now)
 
-@unittest.skipUnless(shutil.which('bash'), 'Bash workflow prerequisite check')
-class BootstrapWorkflow194Tests(unittest.TestCase):
-    def test_explicit_first_install_inputs(self):
+class BootstrapWorkflow202Tests(unittest.TestCase):
+    def test_no_manual_inputs(self):
+        import yaml
         path=Path(__file__).resolve().parent/'.github/workflows/v20-offline.yml'
-        section=path.read_text().split('- name: Validate current execution prerequisites',1)[1].split('      - run: python v20_security.py',1)[0]
-        body=section.split('        run: |\n',1)[1]
-        script='\n'.join(line[10:] for line in body.splitlines() if line.strip())
-        base={**os.environ,'CURRENT':'true','BRANCH':'true','BOOTSTRAP':'true','HADES_FEED':'true','PRIOR':'','RESTORE_CURRENT':'false','FIXTURES':'false','HISTORY':'false','BINDING':'false','EXPANDED':'false','OWNER_REVIEW':'','DAILY_FEED':'false','OWNER_FEED':'false'}
-        for edits,ok in (({},True),({'FIXTURES':'true'},False),({'HISTORY':'true'},False),({'EXPANDED':'true'},False),({'HADES_FEED':'false'},False),({'BOOTSTRAP':'false'},True)):
-            with self.subTest(edits=edits):
-                result=subprocess.run(['bash','-e','-c',script],env={**base,**edits},capture_output=True,text=True)
-                self.assertEqual(result.returncode==0,ok,result.stderr)
+        doc=yaml.load(path.read_text(),Loader=yaml.BaseLoader)
+        self.assertEqual(doc['on'],{'workflow_dispatch':''})
+        self.assertNotIn('inputs.',path.read_text())
+        self.assertEqual(set(doc['jobs']),{'test','persist-state','prepare-readonly-pages','deploy-readonly-pages'})
+
+    def test_first_install_and_restore(self):
+        from v20_auto_install import select_mode
+        self.assertEqual(select_mode(None,[{'artifacts':[]}]),'bootstrap')
+        self.assertEqual(select_mode('a'*40,[]),'restore')
+        for pages in ([],None,[{'artifacts':[{'name':'v20-durable-state','expired':True}]}]):
+            with self.assertRaises(ValueError):
+                select_mode(None,pages)
+        with self.assertRaises(ValueError):
+            select_mode('bad',[])
+
+    def test_branch_and_bootstrap_paths(self):
+        s=(Path(__file__).resolve().parent/'.github/workflows/v20-offline.yml').read_text()
+        self.assertIn('python v20_auto_install.py',s)
+        self.assertIn('[[ "$parent" == "$STATE_PARENT" ]]',s)
+        self.assertIn('--previous-state "$RUNNER_TEMP/v20-branch-state.json"',s)
+        self.assertIn('--bootstrap-hades194 --state-out',s)
+        self.assertIn('--expected-parent "$STATE_PARENT"',s)
+        self.assertIn('--bootstrap',s)
