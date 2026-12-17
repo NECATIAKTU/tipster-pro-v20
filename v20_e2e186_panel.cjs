@@ -21,7 +21,7 @@ for(const r of Object.values(d.locks)){
  assert.equal(g,index.find('offline',suffix,r.kickoff),'Provider and research entries did not join by exact identity');
  const rec=g.records.filter(x=>x.source==='V20 • kilitli seçim'&&x.motor===r.engine);
  assert.equal(rec.length,1);assert.equal(rec[0].state,expected);
- assert.ok(g.records.some(x=>x.source.startsWith('V20 araştırma')&&x.motor===r.engine),'Calculated motor missing from match detail');
+ assert.ok(g.records.some(x=>x.source==='V20 eski araştırma arşivi'&&x.motor===r.engine),'Calculated motor missing from match detail: '+r.engine+' / '+r.id);
  assert.equal(R.perfRows(d.locks,d.results,r.engine,0,now,d.bindings).find(x=>x.id===r.id).state,expected);
  assert.equal(rows.filter(x=>x.motor===r.engine&&x.state===state&&x.matchKey===g.key).length,1);
 }
