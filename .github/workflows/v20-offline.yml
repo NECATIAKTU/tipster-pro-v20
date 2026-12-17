@@ -140,7 +140,7 @@ jobs:
             echo 'State branch already exists; restore instead.' >&2
             exit 1
           fi
-          prior_count=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/actions/artifacts?name=v20-durable-state&per_page=100" --jq '[.[].artifacts[] | select(.name == "v20-durable-state")] | length')
+          prior_count=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/actions/artifacts?name=v20-durable-state&per_page=100" | jq -e '[.[].artifacts[] | select(.name == "v20-durable-state")] | length')
           if [[ "$prior_count" != 0 ]]; then
             echo 'Prior durable artifact exists; restore it instead of bootstrapping.' >&2
             exit 1
