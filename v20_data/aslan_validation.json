@@ -1,0 +1,143 @@
+{
+  "production": false,
+  "live_verified": false,
+  "calibration_applied": false,
+  "method": "chronological replay; only strictly earlier kickoff; fixed parameters; retrospective, not live performance",
+  "windows": {
+    "90": {
+      "matches": 227,
+      "eligible": 12,
+      "picks": 0,
+      "wins": 0,
+      "exact_scores": 0,
+      "lines": {
+        "1.5": {
+          "n": 12,
+          "observed_rate": 0.9166666666666666,
+          "mean_probability": 0.790774935028392,
+          "brier": 0.09397110448885693
+        },
+        "2.5": {
+          "n": 12,
+          "observed_rate": 0.5,
+          "mean_probability": 0.5643637963189979,
+          "brier": 0.2678346252183375
+        },
+        "3.5": {
+          "n": 12,
+          "observed_rate": 0.3333333333333333,
+          "mean_probability": 0.3429464293586813,
+          "brier": 0.22555674069202145
+        },
+        "4.5": {
+          "n": 12,
+          "observed_rate": 0.25,
+          "mean_probability": 0.17933046159261798,
+          "brier": 0.1803995843169177
+        },
+        "5.5": {
+          "n": 12,
+          "observed_rate": 0.08333333333333333,
+          "mean_probability": 0.08186014354809162,
+          "brier": 0.06510619516407591
+        },
+        "6.5": {
+          "n": 12,
+          "observed_rate": 0.0,
+          "mean_probability": 0.03308526767827017,
+          "brier": 0.0012982135535413552
+        }
+      }
+    },
+    "150": {
+      "matches": 227,
+      "eligible": 33,
+      "picks": 1,
+      "wins": 1,
+      "exact_scores": 2,
+      "lines": {
+        "1.5": {
+          "n": 33,
+          "observed_rate": 0.9393939393939394,
+          "mean_probability": 0.7906770586207529,
+          "brier": 0.08268306055977007
+        },
+        "2.5": {
+          "n": 33,
+          "observed_rate": 0.6363636363636364,
+          "mean_probability": 0.5649749004505585,
+          "brier": 0.2435970574370562
+        },
+        "3.5": {
+          "n": 33,
+          "observed_rate": 0.3939393939393939,
+          "mean_probability": 0.34423240070692374,
+          "brier": 0.2377354545916582
+        },
+        "4.5": {
+          "n": 33,
+          "observed_rate": 0.12121212121212122,
+          "mean_probability": 0.18073900780413082,
+          "brier": 0.10465360870719213
+        },
+        "5.5": {
+          "n": 33,
+          "observed_rate": 0.06060606060606061,
+          "mean_probability": 0.08293382395907678,
+          "brier": 0.052193300669174894
+        },
+        "6.5": {
+          "n": 33,
+          "observed_rate": 0.030303030303030304,
+          "mean_probability": 0.03371671099090319,
+          "brier": 0.028731184304006716
+        }
+      }
+    },
+    "180": {
+      "matches": 227,
+      "eligible": 33,
+      "picks": 1,
+      "wins": 1,
+      "exact_scores": 2,
+      "lines": {
+        "1.5": {
+          "n": 33,
+          "observed_rate": 0.9393939393939394,
+          "mean_probability": 0.7906770586207529,
+          "brier": 0.08268306055977007
+        },
+        "2.5": {
+          "n": 33,
+          "observed_rate": 0.6363636363636364,
+          "mean_probability": 0.5649749004505585,
+          "brier": 0.2435970574370562
+        },
+        "3.5": {
+          "n": 33,
+          "observed_rate": 0.3939393939393939,
+          "mean_probability": 0.34423240070692374,
+          "brier": 0.2377354545916582
+        },
+        "4.5": {
+          "n": 33,
+          "observed_rate": 0.12121212121212122,
+          "mean_probability": 0.18073900780413082,
+          "brier": 0.10465360870719213
+        },
+        "5.5": {
+          "n": 33,
+          "observed_rate": 0.06060606060606061,
+          "mean_probability": 0.08293382395907678,
+          "brier": 0.052193300669174894
+        },
+        "6.5": {
+          "n": 33,
+          "observed_rate": 0.030303030303030304,
+          "mean_probability": 0.03371671099090319,
+          "brier": 0.028731184304006716
+        }
+      }
+    }
+  }
+}

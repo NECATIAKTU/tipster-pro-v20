@@ -1,0 +1,2683 @@
+{
+  "stage": 188,
+  "mode": "real_read_only_daily_sample",
+  "checked_at": "2026-12-16T20:07:22.030554+00:00",
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "scope": [
+    "ita.1",
+    "ita.2",
+    "bel.1",
+    "swe.1",
+    "ind.1",
+    "fra.1",
+    "fra.2",
+    "ned.1",
+    "ned.2",
+    "sco.1",
+    "sco.2",
+    "sco.3",
+    "aus.1",
+    "aus.w.1",
+    "bra.1",
+    "arg.1",
+    "arg.2",
+    "arg.3",
+    "crc.1",
+    "bol.1",
+    "uru.1"
+  ],
+  "max_summaries_per_league": 2,
+  "routes": [
+    {
+      "league": "ita.1",
+      "owner": "MATRIX X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "DATA",
+          "event_count": 3,
+          "scheduled": 3,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 3
+          }
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "DATA",
+          "event_count": 5,
+          "scheduled": 5,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 5
+          }
+        },
+        {
+          "day": "2026-12-13",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 4,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 4,
+          "status_counts": {
+            "STATUS_FULL_TIME": 4
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 8,
+      "final_count": 0,
+      "identity_attempts": 2,
+      "identity_confirmed": 0,
+      "identity_checks": [
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        },
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        }
+      ],
+      "packaged_history_count": 138
+    },
+    {
+      "league": "ita.2",
+      "owner": "MATRIX X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "DATA",
+          "event_count": 7,
+          "scheduled": 7,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 7
+          }
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "DATA",
+          "event_count": 2,
+          "scheduled": 2,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 2
+          }
+        },
+        {
+          "day": "2026-12-13",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 5,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 5,
+          "status_counts": {
+            "STATUS_FULL_TIME": 5
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 9,
+      "final_count": 0,
+      "identity_attempts": 2,
+      "identity_confirmed": 0,
+      "identity_checks": [
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        },
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        }
+      ],
+      "packaged_history_count": 160
+    },
+    {
+      "league": "bel.1",
+      "owner": "MATRIX X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "DATA",
+          "event_count": 4,
+          "scheduled": 4,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 4
+          }
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "DATA",
+          "event_count": 4,
+          "scheduled": 4,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 4
+          }
+        },
+        {
+          "day": "2026-12-13",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 4,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 4,
+          "status_counts": {
+            "STATUS_FULL_TIME": 4
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 8,
+      "final_count": 0,
+      "identity_attempts": 2,
+      "identity_confirmed": 0,
+      "identity_checks": [
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        },
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        }
+      ],
+      "packaged_history_count": 102
+    },
+    {
+      "league": "swe.1",
+      "owner": "MATRIX X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-11-29",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 8,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 8,
+          "status_counts": {
+            "STATUS_FULL_TIME": 8
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 0,
+      "final_count": 0,
+      "identity_attempts": 0,
+      "identity_confirmed": 0,
+      "identity_checks": [],
+      "packaged_history_count": 98
+    },
+    {
+      "league": "ind.1",
+      "owner": "MATRIX X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "DATA",
+          "event_count": 2,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_FULL_TIME": 2
+          }
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "DATA",
+          "event_count": 2,
+          "scheduled": 2,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 2
+          }
+        },
+        {
+          "day": "2026-12-13",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 2,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 2,
+          "status_counts": {
+            "STATUS_FULL_TIME": 2
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 2,
+      "final_count": 0,
+      "identity_attempts": 2,
+      "identity_confirmed": 0,
+      "identity_checks": [
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        },
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        }
+      ],
+      "packaged_history_count": 33
+    },
+    {
+      "league": "fra.1",
+      "owner": "ZEUS X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-13",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 3,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 3,
+          "status_counts": {
+            "STATUS_FULL_TIME": 3
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 0,
+      "final_count": 0,
+      "identity_attempts": 0,
+      "identity_confirmed": 0,
+      "identity_checks": [],
+      "packaged_history_count": 117
+    },
+    {
+      "league": "fra.2",
+      "owner": "ZEUS X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-12",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 3,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 3,
+          "status_counts": {
+            "STATUS_FULL_TIME": 3
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 0,
+      "final_count": 0,
+      "identity_attempts": 0,
+      "identity_confirmed": 0,
+      "identity_checks": [],
+      "packaged_history_count": 108
+    },
+    {
+      "league": "ned.1",
+      "owner": "ZEUS X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "DATA",
+          "event_count": 3,
+          "scheduled": 3,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 3
+          }
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "DATA",
+          "event_count": 5,
+          "scheduled": 5,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 5
+          }
+        },
+        {
+          "day": "2026-12-13",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 5,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 5,
+          "status_counts": {
+            "STATUS_FULL_TIME": 5
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 8,
+      "final_count": 0,
+      "identity_attempts": 2,
+      "identity_confirmed": 0,
+      "identity_checks": [
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        },
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        }
+      ],
+      "packaged_history_count": 118
+    },
+    {
+      "league": "ned.2",
+      "owner": "ZEUS X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "DATA",
+          "event_count": 2,
+          "scheduled": 2,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 2
+          }
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-11",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 10,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 10,
+          "status_counts": {
+            "STATUS_FULL_TIME": 10
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 2,
+      "final_count": 0,
+      "identity_attempts": 2,
+      "identity_confirmed": 0,
+      "identity_checks": [
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        },
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        }
+      ],
+      "packaged_history_count": 158
+    },
+    {
+      "league": "sco.1",
+      "owner": "ZEUS X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "DATA",
+          "event_count": 4,
+          "scheduled": 4,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 4
+          }
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "DATA",
+          "event_count": 2,
+          "scheduled": 2,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 2
+          }
+        },
+        {
+          "day": "2026-12-13",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 1,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 1,
+          "status_counts": {
+            "STATUS_FULL_TIME": 1
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 6,
+      "final_count": 0,
+      "identity_attempts": 2,
+      "identity_confirmed": 0,
+      "identity_checks": [
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        },
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        }
+      ],
+      "packaged_history_count": 92
+    },
+    {
+      "league": "sco.2",
+      "owner": "ZEUS X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "DATA",
+          "event_count": 4,
+          "scheduled": 4,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 4
+          }
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-12",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 4,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 4,
+          "status_counts": {
+            "STATUS_FULL_TIME": 4
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 4,
+      "final_count": 0,
+      "identity_attempts": 2,
+      "identity_confirmed": 0,
+      "identity_checks": [
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        },
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        }
+      ],
+      "packaged_history_count": 73
+    },
+    {
+      "league": "sco.3",
+      "owner": "ZEUS X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        }
+      ],
+      "sampled_days": 3,
+      "successful_days": 3,
+      "scheduled_count": 0,
+      "final_count": 0,
+      "identity_attempts": 0,
+      "identity_confirmed": 0,
+      "identity_checks": [],
+      "packaged_history_count": 0
+    },
+    {
+      "league": "aus.1",
+      "owner": "ZEUS X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "DATA",
+          "event_count": 2,
+          "scheduled": 2,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 2
+          }
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "DATA",
+          "event_count": 1,
+          "scheduled": 1,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 1
+          }
+        },
+        {
+          "day": "2026-12-12",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 2,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 3,
+          "status_counts": {
+            "STATUS_FULL_TIME": 2
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 3,
+      "final_count": 0,
+      "identity_attempts": 2,
+      "identity_confirmed": 0,
+      "identity_checks": [
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        },
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        }
+      ],
+      "packaged_history_count": 26
+    },
+    {
+      "league": "aus.w.1",
+      "owner": "ZEUS X",
+      "status": "PARTIAL_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "FAILED",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {},
+          "error_kind": "INVALID_RESPONSE",
+          "error": "Daily event date mismatch"
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "DATA",
+          "event_count": 1,
+          "scheduled": 1,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 1
+          }
+        },
+        {
+          "day": "2026-12-13",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 1,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 1,
+          "status_counts": {
+            "STATUS_FULL_TIME": 1
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 3,
+      "scheduled_count": 1,
+      "final_count": 0,
+      "identity_attempts": 1,
+      "identity_confirmed": 0,
+      "identity_checks": [
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        }
+      ],
+      "packaged_history_count": 3
+    },
+    {
+      "league": "bra.1",
+      "owner": "ATHENA X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-03",
+          "role": "archive_sample",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 10,
+          "status_counts": {}
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 0,
+      "final_count": 0,
+      "identity_attempts": 0,
+      "identity_confirmed": 0,
+      "identity_checks": [],
+      "packaged_history_count": 145
+    },
+    {
+      "league": "arg.1",
+      "owner": "ATHENA X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-07",
+          "role": "archive_sample",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 1,
+          "status_counts": {}
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 0,
+      "final_count": 0,
+      "identity_attempts": 0,
+      "identity_confirmed": 0,
+      "identity_checks": [],
+      "packaged_history_count": 163
+    },
+    {
+      "league": "arg.2",
+      "owner": "ATHENA X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "DATA",
+          "event_count": 1,
+          "scheduled": 1,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 1
+          }
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-13",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 1,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 1,
+          "status_counts": {
+            "STATUS_FULL_TIME": 1
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 1,
+      "final_count": 0,
+      "identity_attempts": 1,
+      "identity_confirmed": 0,
+      "identity_checks": [
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        }
+      ],
+      "packaged_history_count": 37
+    },
+    {
+      "league": "arg.3",
+      "owner": "ATHENA X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "DATA",
+          "event_count": 1,
+          "scheduled": 1,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {
+            "STATUS_SCHEDULED": 1
+          }
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-13",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 1,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 1,
+          "status_counts": {
+            "STATUS_FULL_TIME": 1
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 1,
+      "final_count": 0,
+      "identity_attempts": 1,
+      "identity_confirmed": 0,
+      "identity_checks": [
+        {
+          "status": "REJECTED",
+          "error_kind": "INVALID_RESPONSE",
+          "error": "event/league mismatch"
+        }
+      ],
+      "packaged_history_count": 11
+    },
+    {
+      "league": "crc.1",
+      "owner": "ATHENA X",
+      "status": "PARTIAL_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "FAILED",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {},
+          "error_kind": "INVALID_RESPONSE",
+          "error": "Daily event date mismatch"
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "FAILED",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {},
+          "error_kind": "INVALID_RESPONSE",
+          "error": "Daily event date mismatch"
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-11",
+          "role": "archive_sample",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 1,
+          "status_counts": {}
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 2,
+      "scheduled_count": 0,
+      "final_count": 0,
+      "identity_attempts": 0,
+      "identity_confirmed": 0,
+      "identity_checks": [],
+      "packaged_history_count": 15
+    },
+    {
+      "league": "bol.1",
+      "owner": "ATHENA X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-13",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 2,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 2,
+          "status_counts": {
+            "STATUS_FULL_TIME": 2
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 0,
+      "final_count": 0,
+      "identity_attempts": 0,
+      "identity_confirmed": 0,
+      "identity_checks": [],
+      "packaged_history_count": 55
+    },
+    {
+      "league": "uru.1",
+      "owner": "ATHENA X",
+      "status": "COMPLETE_SAMPLE",
+      "days": [
+        {
+          "day": "2026-12-16",
+          "role": "today",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-19",
+          "role": "next_saturday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-20",
+          "role": "next_sunday",
+          "status": "EMPTY",
+          "event_count": 0,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 0,
+          "status_counts": {}
+        },
+        {
+          "day": "2026-12-06",
+          "role": "archive_sample",
+          "status": "DATA",
+          "event_count": 1,
+          "scheduled": 0,
+          "final": 0,
+          "archived_exact": 0,
+          "archived_score_conflict": 0,
+          "archived_time_conflict": 0,
+          "archived_not_found": 1,
+          "status_counts": {
+            "STATUS_FULL_TIME": 1
+          }
+        }
+      ],
+      "sampled_days": 4,
+      "successful_days": 4,
+      "scheduled_count": 0,
+      "final_count": 0,
+      "identity_attempts": 0,
+      "identity_confirmed": 0,
+      "identity_checks": [],
+      "packaged_history_count": 26
+    }
+  ],
+  "note": "Sampled daily dates only; not a complete seven-day window. Source event IDs and scores are never stored or promoted; independently confirmed summaries are identity evidence only.",
+  "post_repair_recheck": {
+    "checked_at": "2026-12-16T20:09:30.240787+00:00",
+    "schema": "exact_singular_or_list",
+    "production": false,
+    "publication_blocked": true,
+    "routes": [
+      {
+        "league": "ita.1",
+        "prior_attempts": 2,
+        "prior_confirmed": 0,
+        "fresh_days": [
+          {
+            "day": "2026-12-19",
+            "status": "DATA",
+            "scheduled": 3
+          }
+        ],
+        "attempts": 2,
+        "confirmed": 2,
+        "checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          },
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "ita.2",
+        "prior_attempts": 2,
+        "prior_confirmed": 0,
+        "fresh_days": [
+          {
+            "day": "2026-12-19",
+            "status": "DATA",
+            "scheduled": 7
+          }
+        ],
+        "attempts": 2,
+        "confirmed": 2,
+        "checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          },
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "bel.1",
+        "prior_attempts": 2,
+        "prior_confirmed": 0,
+        "fresh_days": [
+          {
+            "day": "2026-12-19",
+            "status": "DATA",
+            "scheduled": 4
+          }
+        ],
+        "attempts": 2,
+        "confirmed": 2,
+        "checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          },
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "swe.1",
+        "prior_attempts": 0,
+        "prior_confirmed": 0,
+        "fresh_days": [],
+        "attempts": 0,
+        "confirmed": 0,
+        "checks": []
+      },
+      {
+        "league": "ind.1",
+        "prior_attempts": 2,
+        "prior_confirmed": 0,
+        "fresh_days": [
+          {
+            "day": "2026-12-20",
+            "status": "DATA",
+            "scheduled": 2
+          }
+        ],
+        "attempts": 2,
+        "confirmed": 2,
+        "checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          },
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "fra.1",
+        "prior_attempts": 0,
+        "prior_confirmed": 0,
+        "fresh_days": [],
+        "attempts": 0,
+        "confirmed": 0,
+        "checks": []
+      },
+      {
+        "league": "fra.2",
+        "prior_attempts": 0,
+        "prior_confirmed": 0,
+        "fresh_days": [],
+        "attempts": 0,
+        "confirmed": 0,
+        "checks": []
+      },
+      {
+        "league": "ned.1",
+        "prior_attempts": 2,
+        "prior_confirmed": 0,
+        "fresh_days": [
+          {
+            "day": "2026-12-19",
+            "status": "DATA",
+            "scheduled": 3
+          }
+        ],
+        "attempts": 2,
+        "confirmed": 2,
+        "checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          },
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "ned.2",
+        "prior_attempts": 2,
+        "prior_confirmed": 0,
+        "fresh_days": [
+          {
+            "day": "2026-12-19",
+            "status": "DATA",
+            "scheduled": 2
+          }
+        ],
+        "attempts": 2,
+        "confirmed": 2,
+        "checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          },
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "sco.1",
+        "prior_attempts": 2,
+        "prior_confirmed": 0,
+        "fresh_days": [
+          {
+            "day": "2026-12-19",
+            "status": "DATA",
+            "scheduled": 4
+          }
+        ],
+        "attempts": 2,
+        "confirmed": 2,
+        "checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          },
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "sco.2",
+        "prior_attempts": 2,
+        "prior_confirmed": 0,
+        "fresh_days": [
+          {
+            "day": "2026-12-19",
+            "status": "DATA",
+            "scheduled": 4
+          }
+        ],
+        "attempts": 2,
+        "confirmed": 2,
+        "checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          },
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "sco.3",
+        "prior_attempts": 0,
+        "prior_confirmed": 0,
+        "fresh_days": [],
+        "attempts": 0,
+        "confirmed": 0,
+        "checks": []
+      },
+      {
+        "league": "aus.1",
+        "prior_attempts": 2,
+        "prior_confirmed": 0,
+        "fresh_days": [
+          {
+            "day": "2026-12-19",
+            "status": "DATA",
+            "scheduled": 2
+          }
+        ],
+        "attempts": 2,
+        "confirmed": 2,
+        "checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          },
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "aus.w.1",
+        "prior_attempts": 1,
+        "prior_confirmed": 0,
+        "fresh_days": [
+          {
+            "day": "2026-12-20",
+            "status": "DATA",
+            "scheduled": 1
+          }
+        ],
+        "attempts": 1,
+        "confirmed": 1,
+        "checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "bra.1",
+        "prior_attempts": 0,
+        "prior_confirmed": 0,
+        "fresh_days": [],
+        "attempts": 0,
+        "confirmed": 0,
+        "checks": []
+      },
+      {
+        "league": "arg.1",
+        "prior_attempts": 0,
+        "prior_confirmed": 0,
+        "fresh_days": [],
+        "attempts": 0,
+        "confirmed": 0,
+        "checks": []
+      },
+      {
+        "league": "arg.2",
+        "prior_attempts": 1,
+        "prior_confirmed": 0,
+        "fresh_days": [
+          {
+            "day": "2026-12-19",
+            "status": "DATA",
+            "scheduled": 1
+          }
+        ],
+        "attempts": 1,
+        "confirmed": 1,
+        "checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "arg.3",
+        "prior_attempts": 1,
+        "prior_confirmed": 0,
+        "fresh_days": [
+          {
+            "day": "2026-12-19",
+            "status": "DATA",
+            "scheduled": 1
+          }
+        ],
+        "attempts": 1,
+        "confirmed": 1,
+        "checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "crc.1",
+        "prior_attempts": 0,
+        "prior_confirmed": 0,
+        "fresh_days": [],
+        "attempts": 0,
+        "confirmed": 0,
+        "checks": []
+      },
+      {
+        "league": "bol.1",
+        "prior_attempts": 0,
+        "prior_confirmed": 0,
+        "fresh_days": [],
+        "attempts": 0,
+        "confirmed": 0,
+        "checks": []
+      },
+      {
+        "league": "uru.1",
+        "prior_attempts": 0,
+        "prior_confirmed": 0,
+        "fresh_days": [],
+        "attempts": 0,
+        "confirmed": 0,
+        "checks": []
+      }
+    ]
+  },
+  "calendar_status_recheck": {
+    "checked_at": "2026-12-16T20:11:28.553893+00:00",
+    "provider_calendar": "America/New_York",
+    "actual_kickoff_timezone": "UTC",
+    "production": false,
+    "publication_blocked": true,
+    "routes": [
+      {
+        "league": "ita.1",
+        "days": [
+          {
+            "day": "2026-12-13",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 4,
+            "scheduled": 0,
+            "final": 4,
+            "archived_exact": 4,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 4
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "ita.2",
+        "days": [
+          {
+            "day": "2026-12-13",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 5,
+            "scheduled": 0,
+            "final": 5,
+            "archived_exact": 5,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 5
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "bel.1",
+        "days": [
+          {
+            "day": "2026-12-13",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 4,
+            "scheduled": 0,
+            "final": 4,
+            "archived_exact": 4,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 4
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "swe.1",
+        "days": [
+          {
+            "day": "2026-11-29",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 8,
+            "scheduled": 0,
+            "final": 8,
+            "archived_exact": 8,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 8
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "ind.1",
+        "days": [
+          {
+            "day": "2026-12-13",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 2,
+            "scheduled": 0,
+            "final": 2,
+            "archived_exact": 2,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 2
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "fra.1",
+        "days": [
+          {
+            "day": "2026-12-13",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 3,
+            "scheduled": 0,
+            "final": 3,
+            "archived_exact": 3,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 3
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "fra.2",
+        "days": [
+          {
+            "day": "2026-12-12",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 3,
+            "scheduled": 0,
+            "final": 3,
+            "archived_exact": 3,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 3
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "ned.1",
+        "days": [
+          {
+            "day": "2026-12-13",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 5,
+            "scheduled": 0,
+            "final": 5,
+            "archived_exact": 5,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 5
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "ned.2",
+        "days": [
+          {
+            "day": "2026-12-11",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 10,
+            "scheduled": 0,
+            "final": 10,
+            "archived_exact": 10,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 10
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "sco.1",
+        "days": [
+          {
+            "day": "2026-12-13",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 1,
+            "scheduled": 0,
+            "final": 1,
+            "archived_exact": 1,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 1
+            }
+          }
+        ],
+        "history_attempts": 1,
+        "history_confirmed": 1,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "sco.2",
+        "days": [
+          {
+            "day": "2026-12-12",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 4,
+            "scheduled": 0,
+            "final": 4,
+            "archived_exact": 4,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 4
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "sco.3",
+        "days": [],
+        "history_attempts": 0,
+        "history_confirmed": 0,
+        "history_checks": [],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "aus.1",
+        "days": [
+          {
+            "day": "2026-12-12",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 2,
+            "scheduled": 0,
+            "final": 2,
+            "archived_exact": 2,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 2
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "aus.w.1",
+        "days": [
+          {
+            "day": "2026-12-19",
+            "role": "next_saturday",
+            "status": "DATA",
+            "event_count": 4,
+            "scheduled": 4,
+            "final": 0,
+            "archived_exact": 0,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_SCHEDULED": 4
+            }
+          },
+          {
+            "day": "2026-12-13",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 1,
+            "scheduled": 0,
+            "final": 1,
+            "archived_exact": 1,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 1
+            }
+          }
+        ],
+        "history_attempts": 1,
+        "history_confirmed": 1,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 2,
+        "fixture_confirmed": 2,
+        "fixture_checks": [
+          {
+            "status": "IDENTITY_CONFIRMED"
+          },
+          {
+            "status": "IDENTITY_CONFIRMED"
+          }
+        ]
+      },
+      {
+        "league": "bra.1",
+        "days": [
+          {
+            "day": "2026-12-02",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 10,
+            "scheduled": 0,
+            "final": 10,
+            "archived_exact": 10,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 10
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 1,
+        "history_checks": [
+          {
+            "status": "REJECTED",
+            "error_kind": "INVALID_RESPONSE",
+            "error": "team mismatch"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "arg.1",
+        "days": [
+          {
+            "day": "2026-12-06",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 2,
+            "scheduled": 0,
+            "final": 2,
+            "archived_exact": 1,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 1,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 2
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "arg.2",
+        "days": [
+          {
+            "day": "2026-12-13",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 1,
+            "scheduled": 0,
+            "final": 1,
+            "archived_exact": 1,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 1
+            }
+          }
+        ],
+        "history_attempts": 1,
+        "history_confirmed": 1,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "arg.3",
+        "days": [
+          {
+            "day": "2026-12-13",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 1,
+            "scheduled": 0,
+            "final": 1,
+            "archived_exact": 1,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 1
+            }
+          }
+        ],
+        "history_attempts": 1,
+        "history_confirmed": 1,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "crc.1",
+        "days": [
+          {
+            "day": "2026-12-16",
+            "role": "today",
+            "status": "DATA",
+            "event_count": 1,
+            "scheduled": 0,
+            "final": 0,
+            "archived_exact": 0,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_POSTPONED": 1
+            }
+          },
+          {
+            "day": "2026-12-19",
+            "role": "next_saturday",
+            "status": "DATA",
+            "event_count": 1,
+            "scheduled": 0,
+            "final": 0,
+            "archived_exact": 0,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_POSTPONED": 1
+            }
+          },
+          {
+            "day": "2026-12-10",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 1,
+            "scheduled": 0,
+            "final": 1,
+            "archived_exact": 1,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 1
+            }
+          }
+        ],
+        "history_attempts": 1,
+        "history_confirmed": 1,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "bol.1",
+        "days": [
+          {
+            "day": "2026-12-13",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 2,
+            "scheduled": 0,
+            "final": 2,
+            "archived_exact": 2,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 2
+            }
+          }
+        ],
+        "history_attempts": 2,
+        "history_confirmed": 2,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          },
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      },
+      {
+        "league": "uru.1",
+        "days": [
+          {
+            "day": "2026-12-06",
+            "role": "archive_sample",
+            "status": "DATA",
+            "event_count": 1,
+            "scheduled": 0,
+            "final": 1,
+            "archived_exact": 1,
+            "archived_score_conflict": 0,
+            "archived_time_conflict": 0,
+            "archived_not_found": 0,
+            "status_counts": {
+              "STATUS_FULL_TIME": 1
+            }
+          }
+        ],
+        "history_attempts": 1,
+        "history_confirmed": 1,
+        "history_checks": [
+          {
+            "status": "RESULT_CONFIRMED"
+          }
+        ],
+        "fixture_attempts": 0,
+        "fixture_confirmed": 0,
+        "fixture_checks": []
+      }
+    ]
+  }
+}

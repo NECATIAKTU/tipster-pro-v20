@@ -1,0 +1,1 @@
+Research only. 126 venue fallback; 127 caller-verified alternate pairs only, no live acquisition; 128 weight sensitivity, no fitted optimization; 129 league mean; 130 team profiles; 131 attack pressure; 132 defensive xGA; 133 continuity; 134 historical xG exceedance; 135 offline xG suite: 201 tests passed. No production changes or real-data validation.

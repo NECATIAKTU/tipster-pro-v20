@@ -1,0 +1,2 @@
+# Stage 6 rollback
+Persistent rollback covers the declared JSON output contracts of the offline acceptance runner. Failed or interrupted runs invalidate the receipt and restore previous outputs before another run. It does not cover arbitrary legacy writers or live production. 440 main + 8 Mersin + 13 V19 tests passed. Full chain timed out at 11/16; actual interrupted-run recovery executed. No live source approval.

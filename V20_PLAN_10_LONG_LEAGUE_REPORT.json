@@ -1,0 +1,1019 @@
+{
+  "research_only": true,
+  "production": false,
+  "targets": 5084,
+  "before": {
+    "coverage": 3760,
+    "reasons": {
+      "league_history": 1114,
+      "team_history": 210
+    },
+    "metrics": {
+      "development_all_venue": {
+        "1.5": {
+          "n": 158,
+          "brier": 0.13373413242331741,
+          "qualified": 93,
+          "correct": 79
+        },
+        "2.5": {
+          "n": 158,
+          "brier": 0.24662963372027716,
+          "qualified": 10,
+          "correct": 7
+        },
+        "3.5": {
+          "n": 158,
+          "brier": 0.21163091883032373,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 158,
+          "brier": 0.1145449575428267,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 158,
+          "brier": 0.04306809627336494,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 158,
+          "brier": 0.01866230418751415,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "development_strict": {
+        "1.5": {
+          "n": 427,
+          "brier": 0.1585425147920168,
+          "qualified": 312,
+          "correct": 250
+        },
+        "2.5": {
+          "n": 427,
+          "brier": 0.24873612280920138,
+          "qualified": 22,
+          "correct": 12
+        },
+        "3.5": {
+          "n": 427,
+          "brier": 0.22011715133904594,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 427,
+          "brier": 0.13513187508536248,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 427,
+          "brier": 0.06525722523142571,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 427,
+          "brier": 0.02711033745007794,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "development_extended_both": {
+        "1.5": {
+          "n": 69,
+          "brier": 0.17934098622025207,
+          "qualified": 44,
+          "correct": 33
+        },
+        "2.5": {
+          "n": 69,
+          "brier": 0.2597358748666261,
+          "qualified": 1,
+          "correct": 0
+        },
+        "3.5": {
+          "n": 69,
+          "brier": 0.2819385985794253,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 69,
+          "brier": 0.17290312382871517,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 69,
+          "brier": 0.10748907489480712,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 69,
+          "brier": 0.04231191442496775,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "development_extended_league": {
+        "1.5": {
+          "n": 2,
+          "brier": 0.04492366753963988,
+          "qualified": 1,
+          "correct": 1
+        },
+        "2.5": {
+          "n": 2,
+          "brier": 0.18988994946385296,
+          "qualified": 0,
+          "correct": 0
+        },
+        "3.5": {
+          "n": 2,
+          "brier": 0.4272714906201276,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 2,
+          "brier": 0.037517545223074586,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 2,
+          "brier": 0.008526872438626541,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 2,
+          "brier": 0.0015373644034449496,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_strict": {
+        "1.5": {
+          "n": 1276,
+          "brier": 0.16154140859230554,
+          "qualified": 939,
+          "correct": 758
+        },
+        "2.5": {
+          "n": 1276,
+          "brier": 0.24056041757879504,
+          "qualified": 197,
+          "correct": 136
+        },
+        "3.5": {
+          "n": 1276,
+          "brier": 0.22569776692513388,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 1276,
+          "brier": 0.14713140026195684,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 1276,
+          "brier": 0.07332462620708506,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 1276,
+          "brier": 0.03280468756610623,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_all_venue": {
+        "1.5": {
+          "n": 1796,
+          "brier": 0.17171513932603205,
+          "qualified": 1179,
+          "correct": 937
+        },
+        "2.5": {
+          "n": 1796,
+          "brier": 0.2489619123565558,
+          "qualified": 393,
+          "correct": 241
+        },
+        "3.5": {
+          "n": 1796,
+          "brier": 0.22197941611284772,
+          "qualified": 5,
+          "correct": 2
+        },
+        "4.5": {
+          "n": 1796,
+          "brier": 0.14585252745207797,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 1796,
+          "brier": 0.07693346726588525,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 1796,
+          "brier": 0.03440239948898527,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_extended_both": {
+        "1.5": {
+          "n": 8,
+          "brier": 0.20105796571378085,
+          "qualified": 5,
+          "correct": 3
+        },
+        "2.5": {
+          "n": 8,
+          "brier": 0.25405445627236856,
+          "qualified": 0,
+          "correct": 0
+        },
+        "3.5": {
+          "n": 8,
+          "brier": 0.15495803556392995,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 8,
+          "brier": 0.11906436196115601,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 8,
+          "brier": 0.004333012015923943,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 8,
+          "brier": 0.0006307304077960331,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_extended_team": {
+        "1.5": {
+          "n": 3,
+          "brier": 0.038408927360501936,
+          "qualified": 3,
+          "correct": 3
+        },
+        "2.5": {
+          "n": 3,
+          "brier": 0.18384221599287678,
+          "qualified": 1,
+          "correct": 1
+        },
+        "3.5": {
+          "n": 3,
+          "brier": 0.23273563065212666,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 3,
+          "brier": 0.04217531775380263,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 3,
+          "brier": 0.009807847748555332,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 3,
+          "brier": 0.0018092728973724715,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_extended_league": {
+        "1.5": {
+          "n": 21,
+          "brier": 0.18093273944328583,
+          "qualified": 10,
+          "correct": 8
+        },
+        "2.5": {
+          "n": 21,
+          "brier": 0.2458666827478545,
+          "qualified": 0,
+          "correct": 0
+        },
+        "3.5": {
+          "n": 21,
+          "brier": 0.18213003573876338,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 21,
+          "brier": 0.09165613840255094,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 21,
+          "brier": 0.046520824195671065,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 21,
+          "brier": 0.04653998537097817,
+          "qualified": 0,
+          "correct": 0
+        }
+      }
+    }
+  },
+  "after": {
+    "coverage": 3760,
+    "reasons": {
+      "league_history": 1114,
+      "team_history": 210
+    },
+    "metrics": {
+      "development_all_venue": {
+        "1.5": {
+          "n": 158,
+          "brier": 0.13373413242331741,
+          "qualified": 93,
+          "correct": 79
+        },
+        "2.5": {
+          "n": 158,
+          "brier": 0.24662963372027716,
+          "qualified": 10,
+          "correct": 7
+        },
+        "3.5": {
+          "n": 158,
+          "brier": 0.21163091883032373,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 158,
+          "brier": 0.1145449575428267,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 158,
+          "brier": 0.04306809627336494,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 158,
+          "brier": 0.01866230418751415,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "development_strict": {
+        "1.5": {
+          "n": 427,
+          "brier": 0.1585425147920168,
+          "qualified": 312,
+          "correct": 250
+        },
+        "2.5": {
+          "n": 427,
+          "brier": 0.24873612280920138,
+          "qualified": 22,
+          "correct": 12
+        },
+        "3.5": {
+          "n": 427,
+          "brier": 0.22011715133904594,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 427,
+          "brier": 0.13513187508536248,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 427,
+          "brier": 0.06525722523142571,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 427,
+          "brier": 0.02711033745007794,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "development_extended_both": {
+        "1.5": {
+          "n": 69,
+          "brier": 0.17908042497883145,
+          "qualified": 40,
+          "correct": 29
+        },
+        "2.5": {
+          "n": 69,
+          "brier": 0.2583412365995763,
+          "qualified": 1,
+          "correct": 0
+        },
+        "3.5": {
+          "n": 69,
+          "brier": 0.28162610584248104,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 69,
+          "brier": 0.17291989021928028,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 69,
+          "brier": 0.10738528014136217,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 69,
+          "brier": 0.04225867729712267,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "development_extended_league": {
+        "1.5": {
+          "n": 2,
+          "brier": 0.05243490906289301,
+          "qualified": 1,
+          "correct": 1
+        },
+        "2.5": {
+          "n": 2,
+          "brier": 0.21123592099353028,
+          "qualified": 0,
+          "correct": 0
+        },
+        "3.5": {
+          "n": 2,
+          "brier": 0.45747712613102504,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 2,
+          "brier": 0.03143601728519409,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 2,
+          "brier": 0.006791373769210032,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 2,
+          "brier": 0.0011622588762983692,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_strict": {
+        "1.5": {
+          "n": 1276,
+          "brier": 0.16154140859230554,
+          "qualified": 939,
+          "correct": 758
+        },
+        "2.5": {
+          "n": 1276,
+          "brier": 0.24056041757879504,
+          "qualified": 197,
+          "correct": 136
+        },
+        "3.5": {
+          "n": 1276,
+          "brier": 0.22569776692513388,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 1276,
+          "brier": 0.14713140026195684,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 1276,
+          "brier": 0.07332462620708506,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 1276,
+          "brier": 0.03280468756610623,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_all_venue": {
+        "1.5": {
+          "n": 1796,
+          "brier": 0.17171513932603205,
+          "qualified": 1179,
+          "correct": 937
+        },
+        "2.5": {
+          "n": 1796,
+          "brier": 0.2489619123565558,
+          "qualified": 393,
+          "correct": 241
+        },
+        "3.5": {
+          "n": 1796,
+          "brier": 0.22197941611284772,
+          "qualified": 5,
+          "correct": 2
+        },
+        "4.5": {
+          "n": 1796,
+          "brier": 0.14585252745207797,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 1796,
+          "brier": 0.07693346726588525,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 1796,
+          "brier": 0.03440239948898527,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_extended_both": {
+        "1.5": {
+          "n": 8,
+          "brier": 0.20034927746836018,
+          "qualified": 5,
+          "correct": 3
+        },
+        "2.5": {
+          "n": 8,
+          "brier": 0.26031423987060653,
+          "qualified": 0,
+          "correct": 0
+        },
+        "3.5": {
+          "n": 8,
+          "brier": 0.15599354037974114,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 8,
+          "brier": 0.1186209299416026,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 8,
+          "brier": 0.004617445379217892,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 8,
+          "brier": 0.0006809476601020256,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_extended_team": {
+        "1.5": {
+          "n": 3,
+          "brier": 0.038408927360501936,
+          "qualified": 3,
+          "correct": 3
+        },
+        "2.5": {
+          "n": 3,
+          "brier": 0.18384221599287678,
+          "qualified": 1,
+          "correct": 1
+        },
+        "3.5": {
+          "n": 3,
+          "brier": 0.23273563065212666,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 3,
+          "brier": 0.04217531775380263,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 3,
+          "brier": 0.009807847748555332,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 3,
+          "brier": 0.0018092728973724715,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_extended_league": {
+        "1.5": {
+          "n": 21,
+          "brier": 0.18289017034687519,
+          "qualified": 11,
+          "correct": 9
+        },
+        "2.5": {
+          "n": 21,
+          "brier": 0.24424059310284107,
+          "qualified": 0,
+          "correct": 0
+        },
+        "3.5": {
+          "n": 21,
+          "brier": 0.18235615066063543,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 21,
+          "brier": 0.09230165899456677,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 21,
+          "brier": 0.04702567608625709,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 21,
+          "brier": 0.04674070028909737,
+          "qualified": 0,
+          "correct": 0
+        }
+      }
+    }
+  },
+  "gained": 0,
+  "lost": 0,
+  "remaining": 1324,
+  "gained_leagues": {},
+  "remaining_by_league": {
+    "cze.1": {
+      "total": 33,
+      "league_history": 32,
+      "team_history": 1,
+      "zero_league_history": 1
+    },
+    "hun.1": {
+      "total": 30,
+      "league_history": 30,
+      "team_history": 0,
+      "zero_league_history": 2
+    },
+    "cro.1": {
+      "total": 30,
+      "league_history": 30,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "ger.3": {
+      "total": 30,
+      "league_history": 30,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "ger.2": {
+      "total": 20,
+      "league_history": 0,
+      "team_history": 20,
+      "zero_league_history": 0
+    },
+    "eng.2": {
+      "total": 19,
+      "league_history": 0,
+      "team_history": 19,
+      "zero_league_history": 0
+    },
+    "eng.1": {
+      "total": 14,
+      "league_history": 0,
+      "team_history": 14,
+      "zero_league_history": 0
+    },
+    "eng.5": {
+      "total": 36,
+      "league_history": 36,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "esp.1": {
+      "total": 18,
+      "league_history": 12,
+      "team_history": 6,
+      "zero_league_history": 0
+    },
+    "arg.1": {
+      "total": 45,
+      "league_history": 30,
+      "team_history": 15,
+      "zero_league_history": 1
+    },
+    "aut.1": {
+      "total": 30,
+      "league_history": 30,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "bel.1": {
+      "total": 30,
+      "league_history": 30,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "den.1": {
+      "total": 31,
+      "league_history": 31,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "esp.2": {
+      "total": 24,
+      "league_history": 0,
+      "team_history": 24,
+      "zero_league_history": 0
+    },
+    "fra.1": {
+      "total": 25,
+      "league_history": 24,
+      "team_history": 1,
+      "zero_league_history": 0
+    },
+    "fra.2": {
+      "total": 26,
+      "league_history": 0,
+      "team_history": 26,
+      "zero_league_history": 0
+    },
+    "ger.1": {
+      "total": 33,
+      "league_history": 33,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "ita.1": {
+      "total": 20,
+      "league_history": 20,
+      "team_history": 0,
+      "zero_league_history": 0
+    },
+    "ita.2": {
+      "total": 23,
+      "league_history": 0,
+      "team_history": 23,
+      "zero_league_history": 0
+    },
+    "ned.1": {
+      "total": 11,
+      "league_history": 9,
+      "team_history": 2,
+      "zero_league_history": 0
+    },
+    "ned.2": {
+      "total": 32,
+      "league_history": 30,
+      "team_history": 2,
+      "zero_league_history": 7
+    },
+    "por.1": {
+      "total": 14,
+      "league_history": 7,
+      "team_history": 7,
+      "zero_league_history": 0
+    },
+    "sco.2": {
+      "total": 32,
+      "league_history": 32,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "tur.1": {
+      "total": 32,
+      "league_history": 32,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "eng.3": {
+      "total": 18,
+      "league_history": 0,
+      "team_history": 18,
+      "zero_league_history": 0
+    },
+    "eng.4": {
+      "total": 17,
+      "league_history": 0,
+      "team_history": 17,
+      "zero_league_history": 0
+    },
+    "gre.1": {
+      "total": 31,
+      "league_history": 31,
+      "team_history": 0,
+      "zero_league_history": 2
+    },
+    "sco.1": {
+      "total": 3,
+      "league_history": 0,
+      "team_history": 3,
+      "zero_league_history": 0
+    },
+    "swe.1": {
+      "total": 34,
+      "league_history": 34,
+      "team_history": 0,
+      "zero_league_history": 3
+    },
+    "nor.1": {
+      "total": 32,
+      "league_history": 32,
+      "team_history": 0,
+      "zero_league_history": 8
+    },
+    "arg.2": {
+      "total": 31,
+      "league_history": 30,
+      "team_history": 1,
+      "zero_league_history": 13
+    },
+    "aus.1": {
+      "total": 26,
+      "league_history": 26,
+      "team_history": 0,
+      "zero_league_history": 3
+    },
+    "bol.1": {
+      "total": 30,
+      "league_history": 30,
+      "team_history": 0,
+      "zero_league_history": 2
+    },
+    "chi.1": {
+      "total": 30,
+      "league_history": 30,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "col.1": {
+      "total": 32,
+      "league_history": 31,
+      "team_history": 1,
+      "zero_league_history": 1
+    },
+    "ecu.1": {
+      "total": 32,
+      "league_history": 32,
+      "team_history": 0,
+      "zero_league_history": 3
+    },
+    "ind.1": {
+      "total": 30,
+      "league_history": 30,
+      "team_history": 0,
+      "zero_league_history": 2
+    },
+    "jpn.1": {
+      "total": 30,
+      "league_history": 30,
+      "team_history": 0,
+      "zero_league_history": 6
+    },
+    "ksa.1": {
+      "total": 31,
+      "league_history": 31,
+      "team_history": 0,
+      "zero_league_history": 3
+    },
+    "mex.1": {
+      "total": 31,
+      "league_history": 31,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "par.1": {
+      "total": 30,
+      "league_history": 30,
+      "team_history": 0,
+      "zero_league_history": 3
+    },
+    "per.1": {
+      "total": 30,
+      "league_history": 30,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "rsa.1": {
+      "total": 22,
+      "league_history": 22,
+      "team_history": 0,
+      "zero_league_history": 7
+    },
+    "uru.1": {
+      "total": 26,
+      "league_history": 26,
+      "team_history": 0,
+      "zero_league_history": 3
+    },
+    "usa.1": {
+      "total": 40,
+      "league_history": 30,
+      "team_history": 10,
+      "zero_league_history": 8
+    },
+    "ven.1": {
+      "total": 19,
+      "league_history": 19,
+      "team_history": 0,
+      "zero_league_history": 2
+    },
+    "crc.1": {
+      "total": 15,
+      "league_history": 15,
+      "team_history": 0,
+      "zero_league_history": 2
+    },
+    "gua.1": {
+      "total": 29,
+      "league_history": 29,
+      "team_history": 0,
+      "zero_league_history": 1
+    },
+    "hon.1": {
+      "total": 23,
+      "league_history": 23,
+      "team_history": 0,
+      "zero_league_history": 2
+    },
+    "arg.3": {
+      "total": 11,
+      "league_history": 11,
+      "team_history": 0,
+      "zero_league_history": 4
+    },
+    "aus.w.1": {
+      "total": 3,
+      "league_history": 3,
+      "team_history": 0,
+      "zero_league_history": 1
+    }
+  }
+}

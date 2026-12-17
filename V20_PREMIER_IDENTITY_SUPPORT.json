@@ -1,0 +1,26 @@
+{
+  "research_only": true,
+  "production": false,
+  "before": {
+    "research_only": true,
+    "matched": 836,
+    "coverage": {
+      "90": 119,
+      "150": 441,
+      "180": 551,
+      "365": 674
+    }
+  },
+  "after": {
+    "research_only": true,
+    "matched": 836,
+    "coverage": {
+      "90": 212,
+      "150": 585,
+      "180": 724,
+      "365": 836
+    }
+  },
+  "merged": 35,
+  "conflicts": []
+}

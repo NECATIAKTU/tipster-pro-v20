@@ -1,0 +1,287 @@
+name: OLYMPUS LAB
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: olympus-lab
+  cancel-in-progress: false
+
+jobs:
+  olympus:
+    name: OLYMPUS LAB System
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Python syntax control
+        run: python -m compileall -q olympus_lab
+
+      - name: OLYMPUS live fixture collection
+        env:
+          TIPSTER_FIKSTUR_GUN: '7'
+          TIPSTER_UEFA: '0'
+        run: python fikstur_yeni.py
+
+      - name: OLYMPUS historical data collection
+        run: |
+          python dvm_entegrasyon.py --shared "$RUNNER_TEMP/olympus_history.json"
+
+      - name: OLYMPUS xG data collection
+        run: |
+          python derin_veri_xg_v2.py
+
+      - name: OLYMPUS system integration test
+        run: |
+          python -m olympus_lab.system_test
+
+      - name: Generate OLYMPUS pilot predictions
+        run: |
+          python -m olympus_lab.runner --write --backtest --optimize
+
+      - name: OLYMPUS 12 engine mathematical tournament
+        if: ${{ false }}
+        run: |
+          python - <<'PY'
+          import json
+
+          from olympus_lab.data_loader import load_data
+          from olympus_lab.engine_tournament import run_tournament
+          from olympus_lab.runner import save_report
+
+          data = load_data()
+
+          result = run_tournament(
+              data["history"]
+          )
+
+          save_report(
+              "engine_tournament.json",
+              result
+          )
+
+          print(
+              "Tournament status:",
+              result.get("status")
+          )
+
+          print(
+              "Tested matches:",
+              result.get("tested_matches", 0)
+          )
+
+          print(
+              "Complete matches:",
+              result.get("complete_matches", 0)
+          )
+
+          print(
+              "Tournament errors:",
+              result.get("error_count", 0)
+          )
+
+          for engine, report in result.get(
+              "engines", {}
+          ).items():
+              print(
+                  engine,
+                  json.dumps(
+                      report["validation"]["comparison"],
+                      ensure_ascii=False
+                  )
+              )
+
+          if not result.get("complete_matches"):
+              print(
+                  "::warning::No complete tournament matches"
+              )
+
+          if result.get("error_count", 0):
+              print(
+                  "::warning::Tournament contains candidate errors"
+              )
+
+          if result.get("automatic_promotion"):
+              raise RuntimeError(
+                  "Unauthorized engine promotion"
+              )
+          PY
+
+      - name: Verify generated reports
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("olympus_lab/reports")
+
+          required = [
+              "summary.json",
+              "health.json",
+              "performance.json",
+              "performance_center.json",
+              "mythology_league.json",
+              "calibration.json",
+              "error_lab.json",
+              "top_lists.json",
+              "top_archive.json",
+              "score_center.json",
+              "arena.json",
+              "math_dna.json",
+              "deep_audit.json",
+              "decision_engine.json",
+              "learning.json",
+              "consistency.json",
+              "independence.json",
+              "champions.json",
+              "backtest.json",
+              "decision_backtest.json",
+              "optimization.json",
+              
+          ]
+
+          reports = {}
+
+          for name in required:
+              path = root / name
+
+              if not path.is_file():
+                  raise RuntimeError(
+                      f"Missing report: {name}"
+                  )
+
+              with path.open(
+                  encoding="utf-8"
+              ) as file:
+                  reports[name] = json.load(file)
+
+          health = reports["health.json"]
+
+          if health.get("status") in (
+              "CRITICAL", "NOT_READY"
+          ):
+              raise RuntimeError(
+                  "OLYMPUS health failure"
+              )
+
+          if health.get("failed_matches", 0):
+              raise RuntimeError(
+                  "Failed matches detected"
+              )
+
+          if health.get("partial_matches", 0):
+              raise RuntimeError(
+                  "Incomplete engine predictions"
+              )
+
+          if health.get("consistency_errors", 0):
+              raise RuntimeError(
+                  "Mathematical consistency failure"
+              )
+
+          decision = reports["decision_backtest.json"]
+
+          print(
+              "Decision tested matches:",
+              decision.get("tested_matches", 0)
+          )
+
+          print(
+              "Decision common matches:",
+              decision.get("common_matches", 0)
+          )
+
+          print(
+              "Decision error count:",
+              decision.get("error_count", 0)
+          )
+
+          if not decision.get("tested_matches"):
+              print(
+                  "::warning::Insufficient decision history"
+              )
+
+          if decision.get("error_count", 0):
+              print(
+                  "::warning::Decision backtest contains errors"
+              )
+
+          optimization = reports["optimization.json"]
+
+          if optimization.get("automatic_promotion"):
+              raise RuntimeError(
+                  "Unauthorized model promotion"
+              )
+
+          print(
+              "Baseline reused:",
+              optimization.get("baseline_reused", False)
+          )
+
+          
+          print("OLYMPUS reports verified")
+          PY
+
+      - name: OLYMPUS file size control
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          limit = 90000000
+          oversized = []
+
+          for folder in ("archive", "state", "reports"):
+              root = Path("olympus_lab") / folder
+
+              for path in root.rglob("*"):
+                  if path.is_file():
+                      size = path.stat().st_size
+
+                      if size > limit:
+                          oversized.append(str(path))
+                          print(
+                              f"ERROR: {path}: {size} bytes"
+                          )
+
+          if oversized:
+              raise SystemExit(
+                  "Oversized OLYMPUS files"
+              )
+
+          print("PASS: OLYMPUS file sizes verified")
+          PY
+
+      - name: Save OLYMPUS data only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for folder in archive state reports; do
+            if [ -d "olympus_lab/$folder" ]; then
+              git add -- "olympus_lab/$folder"
+            fi
+          done
+
+          if git diff --cached --quiet; then
+            echo "No OLYMPUS changes"
+            exit 0
+          fi
+
+          git diff --cached --name-only
+
+          git commit -m "Update OLYMPUS LAB pilot reports"
+
+          git push

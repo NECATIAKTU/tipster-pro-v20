@@ -1,0 +1,49 @@
+{
+  "research_only": true,
+  "production_gate": false,
+  "experimental_method_counts": {
+    "LEGACY": {
+      "1.5": 6383,
+      "2.5": 1,
+      "3.5": 0,
+      "4.5": 0,
+      "5.5": 0,
+      "6.5": 0
+    },
+    "STANDARDIZED": {
+      "1.5": 1512,
+      "2.5": 52,
+      "3.5": 933,
+      "4.5": 1454,
+      "5.5": 1912,
+      "6.5": 521
+    },
+    "BALANCED": {
+      "1.5": 2938,
+      "2.5": 409,
+      "3.5": 354,
+      "4.5": 1008,
+      "5.5": 655,
+      "6.5": 1020
+    },
+    "INFORMATION": {
+      "1.5": 1591,
+      "2.5": 57,
+      "3.5": 931,
+      "4.5": 1459,
+      "5.5": 1886,
+      "6.5": 460
+    }
+  },
+  "raw_list_entries": {
+    "BEKLIYOR": 832,
+    "DOGRU": 100,
+    "YANLIS": 18
+  },
+  "unique_engine_match_line": {
+    "BEKLIYOR": 238,
+    "DOGRU": 30,
+    "YANLIS": 7
+  },
+  "invalid_entries": 0
+}

@@ -1,0 +1,421 @@
+{
+  "production": false,
+  "live_verified": false,
+  "as_of": "2026-12-14T13:52:21.958879+00:00",
+  "history_count": 5280,
+  "sources": {
+    "DVM": {
+      "counts": {
+        "raw": 12899,
+        "accepted_rows": 1090,
+        "date_only": 11809
+      },
+      "latest_match": "2026-11-29T18:30:00+00:00",
+      "source_updated": "2026-12-01T14:48:29.935723+00:00",
+      "age_hours": 311.06,
+      "freshness": "STALE",
+      "live_verified": false
+    },
+    "MERSIN": {
+      "counts": {
+        "raw": 4243,
+        "accepted_rows": 4223,
+        "excluded_or_conflict": 20
+      },
+      "latest_match": "2026-12-14T00:00:00+00:00",
+      "source_updated": "2026-12-14T03:53:45.355898+00:00",
+      "age_hours": 9.98,
+      "freshness": "RECENT_LOCAL_TIMESTAMP",
+      "live_verified": false
+    },
+    "V18_ESPN": {
+      "counts": {
+        "raw": 1215,
+        "accepted_rows": 1195,
+        "excluded_or_conflict": 20
+      },
+      "latest_match": "2026-12-14T00:00:00+00:00",
+      "source_updated": null,
+      "age_hours": null,
+      "freshness": "UNKNOWN",
+      "live_verified": false
+    }
+  },
+  "multi_input_matches": 1214,
+  "same_day_variants": [
+    {
+      "league": "arg.1",
+      "date": "2026-11-29",
+      "home": "instituto (córdoba)",
+      "away": "river plate",
+      "variants": [
+        [
+          "2026-11-29T01:00:00+00:00",
+          0,
+          1
+        ],
+        [
+          "2026-11-29T20:00:00+00:00",
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "league": "arg.1",
+      "date": "2026-12-06",
+      "home": "river plate",
+      "away": "independiente",
+      "variants": [
+        [
+          "2026-12-06T20:00:00+00:00",
+          6,
+          1
+        ],
+        [
+          "2026-12-06T22:00:00+00:00",
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "league": "arg.2",
+      "date": "2026-12-02",
+      "home": "colón (santa fe)",
+      "away": "tristán suárez",
+      "variants": [
+        [
+          "2026-12-02T20:00:00+00:00",
+          1,
+          0
+        ],
+        [
+          "2026-12-02T23:00:00+00:00",
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "league": "arg.2",
+      "date": "2026-12-02",
+      "home": "deportivo madryn",
+      "away": "atlanta",
+      "variants": [
+        [
+          "2026-12-02T20:00:00+00:00",
+          2,
+          1
+        ],
+        [
+          "2026-12-02T23:00:00+00:00",
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "league": "arg.2",
+      "date": "2026-12-06",
+      "home": "atlanta",
+      "away": "deportivo madryn",
+      "variants": [
+        [
+          "2026-12-06T20:00:00+00:00",
+          1,
+          1
+        ],
+        [
+          "2026-12-06T22:00:00+00:00",
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "league": "aus.1",
+      "date": "2026-12-13",
+      "home": "western sydney wanderers fc",
+      "away": "wellington phoenix",
+      "variants": [
+        [
+          "2026-12-13T06:00:00+00:00",
+          1,
+          6
+        ],
+        [
+          "2026-12-13T08:00:00+00:00",
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "league": "chi.1",
+      "date": "2026-12-05",
+      "home": "deportes limache",
+      "away": "deportes concepcion",
+      "variants": [
+        [
+          "2026-12-05T21:00:00+00:00",
+          1,
+          0
+        ],
+        [
+          "2026-12-05T23:30:00+00:00",
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "league": "chi.1",
+      "date": "2026-12-05",
+      "home": "huachipato",
+      "away": "ñublense",
+      "variants": [
+        [
+          "2026-12-05T21:00:00+00:00",
+          1,
+          1
+        ],
+        [
+          "2026-12-05T23:30:00+00:00",
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "league": "chi.1",
+      "date": "2026-12-05",
+      "home": "palestino",
+      "away": "everton cd",
+      "variants": [
+        [
+          "2026-12-05T21:00:00+00:00",
+          0,
+          3
+        ],
+        [
+          "2026-12-05T23:30:00+00:00",
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "league": "chi.1",
+      "date": "2026-12-06",
+      "home": "universidad de concepción",
+      "away": "universidad católica",
+      "variants": [
+        [
+          "2026-12-06T15:00:00+00:00",
+          0,
+          3
+        ],
+        [
+          "2026-12-06T21:00:00+00:00",
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "league": "col.1",
+      "date": "2026-12-06",
+      "home": "independiente medellín",
+      "away": "atlético nacional",
+      "variants": [
+        [
+          "2026-12-06T20:00:00+00:00",
+          2,
+          0
+        ],
+        [
+          "2026-12-06T23:30:00+00:00",
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "league": "ecu.1",
+      "date": "2026-12-06",
+      "home": "barcelona sc",
+      "away": "macará",
+      "variants": [
+        [
+          "2026-12-06T20:00:00+00:00",
+          2,
+          1
+        ],
+        [
+          "2026-12-06T21:30:00+00:00",
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "league": "ecu.1",
+      "date": "2026-12-06",
+      "home": "deportivo cuenca",
+      "away": "delfín",
+      "variants": [
+        [
+          "2026-12-06T19:00:00+00:00",
+          1,
+          0
+        ],
+        [
+          "2026-12-06T20:00:00+00:00",
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "league": "ecu.1",
+      "date": "2026-12-06",
+      "home": "técnico universitario",
+      "away": "orense",
+      "variants": [
+        [
+          "2026-12-06T19:00:00+00:00",
+          1,
+          0
+        ],
+        [
+          "2026-12-06T20:00:00+00:00",
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "league": "eng.1",
+      "date": "2026-12-05",
+      "home": "man united",
+      "away": "coventry city",
+      "variants": [
+        [
+          "2026-12-05T15:00:00+00:00",
+          3,
+          1
+        ],
+        [
+          "2026-12-05T16:35:00+00:00",
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "league": "ksa.1",
+      "date": "2026-12-12",
+      "home": "al nassr",
+      "away": "al shabab",
+      "variants": [
+        [
+          "2026-12-12T16:00:00+00:00",
+          2,
+          1
+        ],
+        [
+          "2026-12-12T17:30:00+00:00",
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "league": "nor.1",
+      "date": "2026-11-22",
+      "home": "kfum oslo",
+      "away": "sk brann",
+      "variants": [
+        [
+          "2026-11-22T16:00:00+00:00",
+          3,
+          4
+        ],
+        [
+          "2026-11-22T18:00:00+00:00",
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "league": "usa.1",
+      "date": "2026-11-24",
+      "home": "st. louis city sc",
+      "away": "lafc",
+      "variants": [
+        [
+          "2026-11-24T01:00:00+00:00",
+          3,
+          2
+        ],
+        [
+          "2026-11-24T01:15:00+00:00",
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "league": "usa.1",
+      "date": "2026-12-03",
+      "home": "st. louis city sc",
+      "away": "lafc",
+      "variants": [
+        [
+          "2026-12-03T01:00:00+00:00",
+          1,
+          0
+        ],
+        [
+          "2026-12-03T01:30:00+00:00",
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "league": "ven.1",
+      "date": "2026-12-12",
+      "home": "carabobo",
+      "away": "deportivo táchira",
+      "variants": [
+        [
+          "2026-12-12T20:00:00+00:00",
+          1,
+          1
+        ],
+        [
+          "2026-12-12T21:30:00+00:00",
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "same_day_variant_count": 20,
+  "note": "Multiple archives do not establish independent provider confirmation; same-day variants require review, not automatic merge.",
+  "input_sha256": {
+    "DVM": "7df34b2bfe6cefd10c0d467312c4836b7ce734663fd20c1cc92046f36716e4b3",
+    "MERSIN": "4bb1dba1c18d9a7a96b7cb2256c760365a9f32d9930b1d32ab0f18a307c8342e",
+    "V18_ESPN": "c2f9ffdfe3758ca7a375f7a43417cf8f7eaedb729c6965cd59a157198ee826ec"
+  },
+  "history_sha256": "5bfe8c312b5dacf42dc30eb6aedbf3dc3e980c69fd330d4f50a6546e432f9c27",
+  "provider_policy": {
+    "OpenFootball": "LIVE_UNVERIFIED",
+    "OpenLigaDB": "LIVE_UNVERIFIED",
+    "ESPN": "LIVE_UNVERIFIED",
+    "Football-Data": "DOWNLOAD_DISABLED_EXISTING_POLICY"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "production": false,
+  "live_verified": false,
+  "as_of": "2026-12-14T13:52:21.958879+00:00",
+  "windows": {
+    "90": {
+      "fixtures": 836,
+      "engine_outputs": {
+        "ZEUS X": 119,
+        "ATHENA X": 119,
+        "APOLLO X": 119,
+        "ODIN X": 119,
+        "HADES X": 119,
+        "CHAOS X": 119,
+        "PUSULA X": 119,
+        "TEMPO X": 119,
+        "MATRIX X": 119,
+        "MERSIN": 119,
+        "ATLAS X": 20
+      },
+      "unavailable": {
+        "DATA": 717,
+        "ATLAS X": 99
+      },
+      "radar_outputs": 20
+    },
+    "150": {
+      "fixtures": 836,
+      "engine_outputs": {
+        "ZEUS X": 441,
+        "ATHENA X": 441,
+        "APOLLO X": 441,
+        "ODIN X": 441,
+        "HADES X": 441,
+        "CHAOS X": 441,
+        "PUSULA X": 441,
+        "TEMPO X": 441,
+        "MATRIX X": 441,
+        "MERSIN": 441,
+        "ATLAS X": 226
+      },
+      "unavailable": {
+        "ATLAS X": 215,
+        "DATA": 395
+      },
+      "radar_outputs": 226
+    },
+    "180": {
+      "fixtures": 836,
+      "engine_outputs": {
+        "ZEUS X": 551,
+        "ATHENA X": 551,
+        "APOLLO X": 551,
+        "ODIN X": 551,
+        "HADES X": 551,
+        "CHAOS X": 551,
+        "PUSULA X": 551,
+        "TEMPO X": 551,
+        "MATRIX X": 551,
+        "MERSIN": 551,
+        "ATLAS X": 352
+      },
+      "unavailable": {
+        "ATLAS X": 199,
+        "DATA": 285
+      },
+      "radar_outputs": 352
+    }
+  },
+  "separate_offline_report": "aslan_stage6.json",
+  "not_connected": [
+    "Legacy production runners",
+    "V18 main engines",
+    "V19 engines"
+  ]
+}

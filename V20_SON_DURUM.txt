@@ -1,0 +1,1 @@
+URETIM KAPALI. Bu dosya yerel onarım/test paketidir. V18 deposuna yüklemeyin. 27 maddenin tamamı üretim onayı almadı. V20_27_KABUL.md dosyasını okuyun. Yeni index.html geçmiş veri denetim panelidir; canlı tahmin değildir.

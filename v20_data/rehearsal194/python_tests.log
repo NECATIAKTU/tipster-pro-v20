@@ -1,0 +1,79 @@
+To /tmp/tmpex2w_ai8/remote.git
+ * [new branch]      c124ad3532f6610caab63ffc0fe005cfed33336b -> v20-data-state
+From /tmp/tmpex2w_ai8/remote
+ * branch            v20-data-state -> FETCH_HEAD
+From /tmp/tmpex2w_ai8/remote
+ * branch            v20-data-state -> FETCH_HEAD
+----------------------------------------------------------------------
+Ran 1805 tests in 12.162s
+
+OK
+Afrika katalog testi başarılı
+Amerika alt lig katalog testi başarılı
+Amerika lig katalog testleri başarılı
+OK 47 alt lig adayi
+Avustralya katalog testi geçti: 25
+ASLAN SONUC RAPORU
+Toplam: 1
+Dogru: 0
+Yanlis: 0
+Bekleyen: 0
+Basari: None
+ASLAN SONUC RAPORU
+Toplam: 1
+Dogru: 0
+Yanlis: 0
+Bekleyen: 0
+Basari: None
+DVM: ESPN owns ger.3, skipped
+DVM BANK CHECK: {'banka_eslesen': 0, 'banka_celiski': 0}
+DVM: ger.3 fixtures 1 history 12
+ESPN: taranan_lig_gun=0 sorgu_hatasi=0 bulunan=0
+DVM result source unavailable: ger.3|dvm-ol-99 offline
+DVM 16 LIG: {"eng.1": {"gecmis_adayi": 1, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "eng.2": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "eng.3": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "eng.4": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "esp.1": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "esp.2": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "fin.1": {"gecmis_adayi": 0, "durum": "KAYNAK_ESLESTIRMESI_BEKLIYOR"}, "fra.1": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "fra.2": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "ger.1": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "ger.2": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "ger.3": {"gecmis_adayi": 0, "durum": "BAGIMSIZ_OPENLIGADB_KOPRUSU"}, "ita.1": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "ita.2": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "ned.1": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "por.1": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}, "rou.1": {"gecmis_adayi": 0, "durum": "KAYNAK_ESLESTIRMESI_BEKLIYOR"}, "sco.1": {"gecmis_adayi": 0, "durum": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU"}}
+DVM 16 LIG: {"eng.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "eng.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "eng.3": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "eng.4": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "esp.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "esp.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "fin.1": {"gecmis_adayi": 0, "durum": "KAYNAK_ESLESTIRMESI_BEKLIYOR"}, "fra.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "fra.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ger.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ger.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ger.3": {"gecmis_adayi": 0, "durum": "BAGIMSIZ_OPENLIGADB_KOPRUSU"}, "ita.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ita.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ned.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "por.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "rou.1": {"gecmis_adayi": 0, "durum": "KAYNAK_ESLESTIRMESI_BEKLIYOR"}, "sco.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}}
+DVM 16 LIG: {"eng.1": {"gecmis_adayi": 0, "durum": "GUNCEL_GECMIS_VAR"}, "eng.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "eng.3": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "eng.4": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "esp.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "esp.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "fin.1": {"gecmis_adayi": 0, "durum": "KAYNAK_ESLESTIRMESI_BEKLIYOR"}, "fra.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "fra.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ger.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ger.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ger.3": {"gecmis_adayi": 0, "durum": "BAGIMSIZ_OPENLIGADB_KOPRUSU"}, "ita.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ita.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ned.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "por.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "rou.1": {"gecmis_adayi": 0, "durum": "KAYNAK_ESLESTIRMESI_BEKLIYOR"}, "sco.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}}
+DVM 16 LIG: {"eng.1": {"gecmis_adayi": 3, "durum": "GUNCEL_GECMIS_VAR"}, "eng.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "eng.3": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "eng.4": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "esp.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "esp.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "fin.1": {"gecmis_adayi": 0, "durum": "KAYNAK_ESLESTIRMESI_BEKLIYOR"}, "fra.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "fra.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ger.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ger.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ger.3": {"gecmis_adayi": 0, "durum": "BAGIMSIZ_OPENLIGADB_KOPRUSU"}, "ita.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ita.2": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "ned.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "por.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}, "rou.1": {"gecmis_adayi": 0, "durum": "KAYNAK_ESLESTIRMESI_BEKLIYOR"}, "sco.1": {"gecmis_adayi": 0, "durum": "KAYNAK_HATASI: offline"}}
+UYARI: API skor celiskisi: eng.1|7
+ESPN: taranan_lig_gun=3 sorgu_hatasi=0 bulunan=0
+ARSIV: toplam=1 yeni=1 guncellenen=0 atlanan=1
+ARSIV: toplam=1 yeni=0 guncellenen=0 atlanan=1
+ESPN: taranan_lig_gun=3 sorgu_hatasi=0 bulunan=1
+DOGRULANAN: 1 BEKLEYEN: 1
+DOGRU: 1 YANLIS: 0 BASARI: 100.0
+ARSIV: toplam=1 yeni=1 guncellenen=0 atlanan=0
+ESPN: taranan_lig_gun=0 sorgu_hatasi=0 bulunan=0
+DOGRULANAN: 1 BEKLEYEN: 0
+DOGRU: 1 YANLIS: 0 BASARI: 100.0
+ESPN: taranan_lig_gun=3 sorgu_hatasi=0 bulunan=1
+DOGRULANAN: 1 BEKLEYEN: 0
+DOGRU: 0 YANLIS: 0 BASARI: None
+ESPN: taranan_lig_gun=0 sorgu_hatasi=0 bulunan=0
+ESPN: taranan_lig_gun=3 sorgu_hatasi=0 bulunan=1
+DOGRULANAN: 1 BEKLEYEN: 0
+DOGRU: 1 YANLIS: 0 BASARI: 100.0
+ESPN: taranan_lig_gun=0 sorgu_hatasi=0 bulunan=0
+DOGRULANAN: 1 BEKLEYEN: 0
+DOGRU: 1 YANLIS: 0 BASARI: 100.0
+ARSIV: toplam=0 yeni=0 guncellenen=0 atlanan=3
+ESPN: taranan_lig_gun=0 sorgu_hatasi=0 bulunan=0
+DOGRULANAN: 0 BEKLEYEN: 0
+DOGRU: 0 YANLIS: 0 BASARI: None
+ESPN: taranan_lig_gun=3 sorgu_hatasi=0 bulunan=2
+DOGRULANAN: 2 BEKLEYEN: 0
+DOGRU: 0 YANLIS: 1 BASARI: 0.0
+MERSIN LAB V15 PANEL AKTARIM
+TOPLAM FIKSTUR: 2
+AKTIF MAC: 1
+YETERSIZ VERI: 1
+DOSYA: panel.json
+MERSIN LAB V15 PANEL AKTARIM
+TOPLAM FIKSTUR: 1
+AKTIF MAC: 1
+YETERSIZ VERI: 0
+DOSYA: panel.json
+MERSIN LAB V15 PANEL AKTARIM
+TOPLAM FIKSTUR: 1
+AKTIF MAC: 1
+YETERSIZ VERI: 0
+DOSYA: panel.json

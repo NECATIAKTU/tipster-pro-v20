@@ -1,0 +1,327 @@
+{
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "checked_at": "2026-12-17T00:59:18.881043+00:00",
+  "league": "slv.1",
+  "owner": "HADES X",
+  "window_count": 8,
+  "successful_windows": 8,
+  "covered_days": 48,
+  "windows": [
+    {
+      "first": "2026-12-11",
+      "last": "2026-12-16",
+      "status": "OK",
+      "mode": "daily_fallback",
+      "range_error": "HTTP Error 400: Bad Request",
+      "event_count": 2,
+      "candidate_count": 2
+    },
+    {
+      "first": "2026-12-05",
+      "last": "2026-12-10",
+      "status": "OK",
+      "mode": "daily_fallback",
+      "range_error": "HTTP Error 400: Bad Request",
+      "event_count": 2,
+      "candidate_count": 2
+    },
+    {
+      "first": "2026-11-29",
+      "last": "2026-12-04",
+      "status": "OK",
+      "mode": "daily_fallback",
+      "range_error": "HTTP Error 400: Bad Request",
+      "event_count": 0,
+      "candidate_count": 0
+    },
+    {
+      "first": "2026-11-23",
+      "last": "2026-11-28",
+      "status": "OK",
+      "mode": "daily_fallback",
+      "range_error": "HTTP Error 400: Bad Request",
+      "event_count": 4,
+      "candidate_count": 4
+    },
+    {
+      "first": "2026-11-17",
+      "last": "2026-11-22",
+      "status": "OK",
+      "mode": "daily_fallback",
+      "range_error": "HTTP Error 400: Bad Request",
+      "event_count": 6,
+      "candidate_count": 6
+    },
+    {
+      "first": "2026-11-11",
+      "last": "2026-11-16",
+      "status": "OK",
+      "mode": "daily_fallback",
+      "range_error": "HTTP Error 400: Bad Request",
+      "event_count": 9,
+      "candidate_count": 9
+    },
+    {
+      "first": "2026-11-05",
+      "last": "2026-11-10",
+      "status": "OK",
+      "mode": "daily_fallback",
+      "range_error": "HTTP Error 400: Bad Request",
+      "event_count": 8,
+      "candidate_count": 8
+    },
+    {
+      "first": "2026-10-30",
+      "last": "2026-11-04",
+      "status": "OK",
+      "mode": "daily_fallback",
+      "range_error": "HTTP Error 400: Bad Request",
+      "event_count": 8,
+      "candidate_count": 8
+    }
+  ],
+  "candidate_count": 39,
+  "verified_count": 39,
+  "held": [],
+  "known": 0,
+  "depth": {
+    "league": 39,
+    "target_team_counts": {
+      "7229": 9,
+      "131295": 9
+    }
+  },
+  "evidence": [
+    {
+      "event_id": "401937655",
+      "scoreboard_sha256": "f96a8a34bf8f010d9147b1142335a88baf130364f57f1a57d1d1a7479566b8c5",
+      "summary_sha256": "b6d75d08c171df4c5fedbca7fa4747ef661bbb157ebaba26ba1529ce33c3de41"
+    },
+    {
+      "event_id": "401937654",
+      "scoreboard_sha256": "f96a8a34bf8f010d9147b1142335a88baf130364f57f1a57d1d1a7479566b8c5",
+      "summary_sha256": "ea144acc2e49a667216662a200c0117cea6062839f6615b1116bef45a7f6fcfd"
+    },
+    {
+      "event_id": "401937656",
+      "scoreboard_sha256": "691b7b8baf62b110c47ce5bb6c8eb1f33a27d3cab8fc8bae52a11fc3d56a0dbf",
+      "summary_sha256": "d37f235737808b141c350e99d59aed815a3c3a6179a4aba51d049c01f25dadfc"
+    },
+    {
+      "event_id": "401937657",
+      "scoreboard_sha256": "691b7b8baf62b110c47ce5bb6c8eb1f33a27d3cab8fc8bae52a11fc3d56a0dbf",
+      "summary_sha256": "ca72b3a8e408122835618143e338e25291b0ba9fd9095039fea6c7aae9b95da6"
+    },
+    {
+      "event_id": "401936456",
+      "scoreboard_sha256": "98ad4ed4ab827a6fb22abf12d41d41f5f3b630f35f9a445a358b9b70c259a285",
+      "summary_sha256": "ffbbb293ce155d1c2e1e9c2b56270a6a67941a96c39626fe2a27a530191b0630"
+    },
+    {
+      "event_id": "401936455",
+      "scoreboard_sha256": "98ad4ed4ab827a6fb22abf12d41d41f5f3b630f35f9a445a358b9b70c259a285",
+      "summary_sha256": "b36e5351ed063ff10ae17e9e498c166b7c1e14e7f433c5a06362bd5db50ca34e"
+    },
+    {
+      "event_id": "401936436",
+      "scoreboard_sha256": "4b30e3d7b96ad7ad1378869b7bebe7abc05377107af08c4328aa7261b6995850",
+      "summary_sha256": "4693e055b74fe19b771995b93420782d890d416dec11e26d729681f4d99f1c03"
+    },
+    {
+      "event_id": "401936437",
+      "scoreboard_sha256": "4b30e3d7b96ad7ad1378869b7bebe7abc05377107af08c4328aa7261b6995850",
+      "summary_sha256": "1fde59d6d3e22cc4e4d1fe99526ab9e2f3305ccff79e55255c1e69bc958df83f"
+    },
+    {
+      "event_id": "401899692",
+      "scoreboard_sha256": "29f598028c8cce14995d16813b9cce8b6d764f87e99249db443c6c16991b4d27",
+      "summary_sha256": "e759338bed04e862eca82fb40b5e4ec0c813b9dabffd7efaccb6c56b75525d47"
+    },
+    {
+      "event_id": "401899766",
+      "scoreboard_sha256": "29f598028c8cce14995d16813b9cce8b6d764f87e99249db443c6c16991b4d27",
+      "summary_sha256": "cfbb677082ab0eb1647954b828d9aa635c3f786d1deb711871f81bbb32259731"
+    },
+    {
+      "event_id": "401899693",
+      "scoreboard_sha256": "29f598028c8cce14995d16813b9cce8b6d764f87e99249db443c6c16991b4d27",
+      "summary_sha256": "4de62cbd286ada31b47ff72fd451badf7b30d4aac27e393c17386339c43ec183"
+    },
+    {
+      "event_id": "401899278",
+      "scoreboard_sha256": "29f598028c8cce14995d16813b9cce8b6d764f87e99249db443c6c16991b4d27",
+      "summary_sha256": "f972b39bfc0ab3b8a99d7aec7df83fa03ff1c7dff6b0ed010bbc4369a8f0acef"
+    },
+    {
+      "event_id": "401899660",
+      "scoreboard_sha256": "29f598028c8cce14995d16813b9cce8b6d764f87e99249db443c6c16991b4d27",
+      "summary_sha256": "a45b7b7f3a06bd0d698ae2a3267973ceb810922880a1ecbcdb2d8ca6750f8c3d"
+    },
+    {
+      "event_id": "401899767",
+      "scoreboard_sha256": "7da538f422048c939116ecc09d539fc457dcd11aa2ae0e4ae0039512f67831b2",
+      "summary_sha256": "d12ae74c4f35062ae8f14b6fb3a43035bf0ba2f36f77310625542c0a013e8656"
+    },
+    {
+      "event_id": "401899280",
+      "scoreboard_sha256": "b2f038fa4d5b7ab75fee8ddd4fff0a84514bf03bc6bec1da01f7e5c931ae4d96",
+      "summary_sha256": "b3282d8e9b3a7e075f13fc3172a0cd0e820705225e601b458ccd9cabb41b8ee2"
+    },
+    {
+      "event_id": "401899662",
+      "scoreboard_sha256": "b2f038fa4d5b7ab75fee8ddd4fff0a84514bf03bc6bec1da01f7e5c931ae4d96",
+      "summary_sha256": "3a482a5401d3a8ad6e306609bc5198c7a03812974cb8a825a113f3d752cfbd5d"
+    },
+    {
+      "event_id": "401899695",
+      "scoreboard_sha256": "6927836831a23df58a66191e9f3ab6bacb0e2aa5893b36ec4700fa4946fa1f04",
+      "summary_sha256": "b7e7e705c1b16805b33dab5439a55489561e4f8ae28e7fafcc9f5aa56ef2623e"
+    },
+    {
+      "event_id": "401899770",
+      "scoreboard_sha256": "6927836831a23df58a66191e9f3ab6bacb0e2aa5893b36ec4700fa4946fa1f04",
+      "summary_sha256": "ef533bdf32ab954c102f9c5df2b72b3712fdfc7af65df013ec9aed9ed2e7aaf4"
+    },
+    {
+      "event_id": "401899661",
+      "scoreboard_sha256": "5a885fcf82442a8c270049006ac591169eb5d9566ca6b5df1d5e80a389773cd3",
+      "summary_sha256": "774ef3ce5ceaeb765a6bb062f62d367dab391ce6b292bfb5e4c82f40bec8e502"
+    },
+    {
+      "event_id": "401899279",
+      "scoreboard_sha256": "5a885fcf82442a8c270049006ac591169eb5d9566ca6b5df1d5e80a389773cd3",
+      "summary_sha256": "a96b7d3d2a8a500d47cbdb83470fd6cd3af66b8dcbf25899c327ec8bf10fc75c"
+    },
+    {
+      "event_id": "401899735",
+      "scoreboard_sha256": "5a885fcf82442a8c270049006ac591169eb5d9566ca6b5df1d5e80a389773cd3",
+      "summary_sha256": "4bbc4d014a896733e17404822ed87cd7bce002247d3e68ac8d9dd8a90c48e6fc"
+    },
+    {
+      "event_id": "401899769",
+      "scoreboard_sha256": "3d1945b222786c22cd1bcd1fe24afafddcd6cf114fe818876ff8d5213886d9c0",
+      "summary_sha256": "cb81025f926fc3283c6ba50572e30da8f860c9d5d0ef3da5a1d9da21bf1e79b1"
+    },
+    {
+      "event_id": "401899768",
+      "scoreboard_sha256": "3d1945b222786c22cd1bcd1fe24afafddcd6cf114fe818876ff8d5213886d9c0",
+      "summary_sha256": "fa82b8a15f9041c3c1558baf4711bdc987669e1faf7c4d140a79222ed89c6587"
+    },
+    {
+      "event_id": "401899772",
+      "scoreboard_sha256": "e866783318e7d267c7c64ce68cfc4194659f38344023baeb4117591d152cbdde",
+      "summary_sha256": "c63fa6de52118ed71aa6f03c93ed08bbb468312cca25d632c67a1a10cb0d88b9"
+    },
+    {
+      "event_id": "401899698",
+      "scoreboard_sha256": "f1cf44da506313c007f798082c9c6e314199dce6583c1f14d0e72b227b3e3168",
+      "summary_sha256": "1bee37382a510c4aff631501e5baf18a9bcb5fe375642c19942f08d7940ceec9"
+    },
+    {
+      "event_id": "401899282",
+      "scoreboard_sha256": "f1cf44da506313c007f798082c9c6e314199dce6583c1f14d0e72b227b3e3168",
+      "summary_sha256": "dba7fc003e13b006b99a61cc0e9614b93065478361a09744263bee601ef35cf3"
+    },
+    {
+      "event_id": "401899281",
+      "scoreboard_sha256": "f1cf44da506313c007f798082c9c6e314199dce6583c1f14d0e72b227b3e3168",
+      "summary_sha256": "7a0958b1bfbe37d95dbb8e7b902600dca29d231a4e266e6ed59658d758d52e49"
+    },
+    {
+      "event_id": "401899771",
+      "scoreboard_sha256": "27db83319dc70088a663387989aabbf41f97e2e6e4f9b7b15ca5ac1c0cffa260",
+      "summary_sha256": "739917c6d4a62b8285e29cd9fe49f96f8bd17043a12af711fd0a13c280ac80ad"
+    },
+    {
+      "event_id": "401899724",
+      "scoreboard_sha256": "27db83319dc70088a663387989aabbf41f97e2e6e4f9b7b15ca5ac1c0cffa260",
+      "summary_sha256": "d395be2b6f6ae7982d6d975d50094a49d3dfb4628769c325e9e32ad6fef31545"
+    },
+    {
+      "event_id": "401899697",
+      "scoreboard_sha256": "d4c4e4683b3aa54be1d01867ca42b67040081b752def06c6440eb3a94833db23",
+      "summary_sha256": "6d502643a018523057630448e9d1f47adf8cd4ded1d1aba3b331a11d69e68f1f"
+    },
+    {
+      "event_id": "401899696",
+      "scoreboard_sha256": "d4c4e4683b3aa54be1d01867ca42b67040081b752def06c6440eb3a94833db23",
+      "summary_sha256": "6acd04a78ebba1d8d30cf078ee05c7363d202ef0dda1873376bd03a82f85309d"
+    },
+    {
+      "event_id": "401899714",
+      "scoreboard_sha256": "b1cdaeb290bc6e74abedb81a8213351591eb594e081d3b730e0daf67668f324b",
+      "summary_sha256": "1ca7e252ac6fd348d9b9aa2d6a077a42d1a3fe7475bc2058dfece9c1a68180a3"
+    },
+    {
+      "event_id": "401899774",
+      "scoreboard_sha256": "b830417491c2150b8788947c2b84edc2db4ff4cd7315be50455f6a0bc0e61d57",
+      "summary_sha256": "645e24f3eea5e48b9b5adc47029cf5cdf4a35932fb584b0a8543b5e7f2370eb7"
+    },
+    {
+      "event_id": "401899700",
+      "scoreboard_sha256": "b830417491c2150b8788947c2b84edc2db4ff4cd7315be50455f6a0bc0e61d57",
+      "summary_sha256": "56e3faa0803da1c90c123883a71950ca57578102457e259ab66ca52b5b5a1cab"
+    },
+    {
+      "event_id": "401899773",
+      "scoreboard_sha256": "a60ebd3b9c2310dfc3e6141e4dad90d2666a89c68733058eb5cf3a11eb2deae5",
+      "summary_sha256": "9ff00982a46afc9f5bacdc7497b392a25f8db10caa4140d7ee92911eaa6c63c6"
+    },
+    {
+      "event_id": "401899725",
+      "scoreboard_sha256": "a60ebd3b9c2310dfc3e6141e4dad90d2666a89c68733058eb5cf3a11eb2deae5",
+      "summary_sha256": "ce79e182d217a71d07f39f6ffa87806098f2174072596ae4357cfe9aa6e3c272"
+    },
+    {
+      "event_id": "401899699",
+      "scoreboard_sha256": "a60ebd3b9c2310dfc3e6141e4dad90d2666a89c68733058eb5cf3a11eb2deae5",
+      "summary_sha256": "6d931408f8d7ed80691276ff44c5ce1a4e5f5fb06f4ccd93370c93cb04596f24"
+    },
+    {
+      "event_id": "401899679",
+      "scoreboard_sha256": "2f978ecee28279abbc59aee1307b50340bac3d5c08c237d9a47e6c0300d130f2",
+      "summary_sha256": "a3fbf3cc2dbc0b8403ba40a757437d4ae41d2f0fadf34cd02977b45666d4be6c"
+    },
+    {
+      "event_id": "401899670",
+      "scoreboard_sha256": "2f978ecee28279abbc59aee1307b50340bac3d5c08c237d9a47e6c0300d130f2",
+      "summary_sha256": "0fb6efd85f80031f4518388619f4f10b24181d4417a9fa785d7e20e29efcb13f"
+    }
+  ],
+  "review_sha256": "2eef40ee3ab2cd318794bd622e3df8550bc62fa6aa64b3b9b491013f550e61bc",
+  "old_effective_sha256": "244f08265731d4f603514266bbc5335f14b377e2f00c9962baf4837e9f330d6d",
+  "history_sha256": "789ff72a4d59b0e6674f9c41d49f164ab078a32ed9be7eac4fb7627bc46c7c57",
+  "history_before": 5295,
+  "history_after": 5334,
+  "fixture": {
+    "league": "slv.1",
+    "event_id": "401943428",
+    "home": "CD FAS",
+    "away": "Internacional Santa Tecla",
+    "home_team_id": "7229",
+    "away_team_id": "131295",
+    "kickoff": "2026-12-20T01:30:00+00:00",
+    "publish": false,
+    "history_count": 0,
+    "status": "NO_HISTORY",
+    "summary_verified": true,
+    "history_status": "OWNER_OUTPUT",
+    "calculation": {
+      "status": "OWNER_OUTPUT",
+      "history_count": 39,
+      "home_count": 9,
+      "away_count": 9,
+      "owner_output": true,
+      "main_outputs": [
+        "HADES X"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "4b2070ac5f0c273973cd9a18c108041ffac6b61fe3531c9532633f025e4bc88f",
+      "outside_owner_outputs": 0
+    },
+    "source_summary_reconfirmed": true
+  }
+}

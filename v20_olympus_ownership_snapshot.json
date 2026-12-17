@@ -1,0 +1,50 @@
+{
+  "research_only": true,
+  "production_gate": false,
+  "rows": 1221,
+  "errors": {},
+  "engines": {
+    "ZEUS X": {
+      "outside_publication_scope": 1167,
+      "eligible_matches": 54,
+      "valid_vectors": 54,
+      "pre_match_vectors": 54,
+      "unsettled": 54
+    },
+    "ATHENA X": {
+      "outside_publication_scope": 1218,
+      "eligible_matches": 3,
+      "valid_vectors": 3,
+      "pre_match_vectors": 3,
+      "unsettled": 3
+    },
+    "APOLLO X": {
+      "outside_publication_scope": 1208,
+      "eligible_matches": 13,
+      "valid_vectors": 13,
+      "pre_match_vectors": 13,
+      "unsettled": 13
+    },
+    "ODIN X": {
+      "outside_publication_scope": 1218,
+      "eligible_matches": 3,
+      "valid_vectors": 3,
+      "pre_match_vectors": 3,
+      "unsettled": 3
+    },
+    "HADES X": {
+      "outside_publication_scope": 1219,
+      "eligible_matches": 2,
+      "valid_vectors": 2,
+      "pre_match_vectors": 2,
+      "unsettled": 2
+    },
+    "CHAOS X": {
+      "eligible_matches": 1221,
+      "valid_vectors": 1221,
+      "pre_match_vectors": 1221,
+      "unsettled": 1209,
+      "completed_unverified": 12
+    }
+  }
+}

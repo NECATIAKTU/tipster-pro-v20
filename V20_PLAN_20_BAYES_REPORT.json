@@ -1,0 +1,202 @@
+{
+  "research_only": true,
+  "production": false,
+  "reused_evaluation_period": true,
+  "selected_strength": 10,
+  "combined_history": 9556,
+  "coverage": 3760,
+  "development": {
+    "3": {
+      "1.5": {
+        "n": 656,
+        "brier": 0.15266237624637133,
+        "qualified": 490,
+        "correct": 398
+      },
+      "2.5": {
+        "n": 656,
+        "brier": 0.2477413136280006,
+        "qualified": 32,
+        "correct": 17
+      },
+      "3.5": {
+        "n": 656,
+        "brier": 0.2248098776722555,
+        "qualified": 0,
+        "correct": 0
+      },
+      "4.5": {
+        "n": 656,
+        "brier": 0.13398138802653636,
+        "qualified": 0,
+        "correct": 0
+      },
+      "5.5": {
+        "n": 656,
+        "brier": 0.06394745021612995,
+        "qualified": 0,
+        "correct": 0
+      },
+      "6.5": {
+        "n": 656,
+        "brier": 0.026439958644383543,
+        "qualified": 0,
+        "correct": 0
+      }
+    },
+    "5": {
+      "1.5": {
+        "n": 656,
+        "brier": 0.15225378184945026,
+        "qualified": 511,
+        "correct": 413
+      },
+      "2.5": {
+        "n": 656,
+        "brier": 0.24706406426700953,
+        "qualified": 24,
+        "correct": 12
+      },
+      "3.5": {
+        "n": 656,
+        "brier": 0.22456274619550537,
+        "qualified": 0,
+        "correct": 0
+      },
+      "4.5": {
+        "n": 656,
+        "brier": 0.13360088884044904,
+        "qualified": 0,
+        "correct": 0
+      },
+      "5.5": {
+        "n": 656,
+        "brier": 0.06371654059214123,
+        "qualified": 0,
+        "correct": 0
+      },
+      "6.5": {
+        "n": 656,
+        "brier": 0.026340032415494336,
+        "qualified": 0,
+        "correct": 0
+      }
+    },
+    "10": {
+      "1.5": {
+        "n": 656,
+        "brier": 0.15204325800306304,
+        "qualified": 530,
+        "correct": 430
+      },
+      "2.5": {
+        "n": 656,
+        "brier": 0.24675101105825778,
+        "qualified": 15,
+        "correct": 10
+      },
+      "3.5": {
+        "n": 656,
+        "brier": 0.2245639323580654,
+        "qualified": 0,
+        "correct": 0
+      },
+      "4.5": {
+        "n": 656,
+        "brier": 0.13340494660071614,
+        "qualified": 0,
+        "correct": 0
+      },
+      "5.5": {
+        "n": 656,
+        "brier": 0.06355712773384027,
+        "qualified": 0,
+        "correct": 0
+      },
+      "6.5": {
+        "n": 656,
+        "brier": 0.02625993791132363,
+        "qualified": 0,
+        "correct": 0
+      }
+    }
+  },
+  "evaluation": {
+    "5": {
+      "1.5": {
+        "n": 3104,
+        "brier": 0.16655207194605037,
+        "qualified": 2356,
+        "correct": 1891
+      },
+      "2.5": {
+        "n": 3104,
+        "brier": 0.24365902754664825,
+        "qualified": 555,
+        "correct": 364
+      },
+      "3.5": {
+        "n": 3104,
+        "brier": 0.22148869869052132,
+        "qualified": 2,
+        "correct": 1
+      },
+      "4.5": {
+        "n": 3104,
+        "brier": 0.14437004444480214,
+        "qualified": 0,
+        "correct": 0
+      },
+      "5.5": {
+        "n": 3104,
+        "brier": 0.07456177894930391,
+        "qualified": 0,
+        "correct": 0
+      },
+      "6.5": {
+        "n": 3104,
+        "brier": 0.033488638206798746,
+        "qualified": 0,
+        "correct": 0
+      }
+    },
+    "10": {
+      "1.5": {
+        "n": 3104,
+        "brier": 0.16645529416183139,
+        "qualified": 2468,
+        "correct": 1972
+      },
+      "2.5": {
+        "n": 3104,
+        "brier": 0.24344532753760922,
+        "qualified": 535,
+        "correct": 350
+      },
+      "3.5": {
+        "n": 3104,
+        "brier": 0.2215170790645045,
+        "qualified": 1,
+        "correct": 1
+      },
+      "4.5": {
+        "n": 3104,
+        "brier": 0.1441898180937612,
+        "qualified": 0,
+        "correct": 0
+      },
+      "5.5": {
+        "n": 3104,
+        "brier": 0.07454730581112141,
+        "qualified": 0,
+        "correct": 0
+      },
+      "6.5": {
+        "n": 3104,
+        "brier": 0.033443339109922324,
+        "qualified": 0,
+        "correct": 0
+      }
+    }
+  }
+}

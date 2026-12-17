@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-14T13:58:15.893272+00:00",
+  "production": false,
+  "live_verified": false,
+  "publication_blocked": true,
+  "leagues": [
+    {
+      "league": "eng.1",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "fixtures": []
+    }
+  ]
+}

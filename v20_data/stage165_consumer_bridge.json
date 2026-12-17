@@ -1,0 +1,31 @@
+{
+  "cutoff": "2026-12-14",
+  "window": 180,
+  "production": false,
+  "motors": {
+    "PUSULA X": {
+      "fixtures": 266,
+      "before_calculated": 266,
+      "after_calculated": 266,
+      "more_history": 0,
+      "less_history": 230,
+      "input_only": 0
+    },
+    "ATLAS X": {},
+    "TEMPO X": {
+      "fixtures": 570,
+      "before_calculated": 570,
+      "after_calculated": 570,
+      "more_history": 0,
+      "less_history": 0,
+      "input_only": 0
+    },
+    "MATRIX X": {},
+    "ASLAN": {},
+    "ZEUS X": {},
+    "ATHENA X": {},
+    "APOLLO X": {},
+    "ODIN X": {},
+    "HADES X": {}
+  }
+}

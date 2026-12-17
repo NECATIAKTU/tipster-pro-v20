@@ -1,0 +1,1848 @@
+{
+  "cutoff": "2026-12-15",
+  "hub_count": 9674,
+  "method": "league, date, normalized home and away, score; no fuzzy acceptance",
+  "production": false,
+  "records": [
+    {
+      "id": "gre.1|401896807",
+      "owner": "ASLAN",
+      "date": "2026-11-28",
+      "home": "Iraklis",
+      "away": "Panetolikos",
+      "score": "3-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-11-28",
+          "home": "iraklis",
+          "away": "panetolikos",
+          "home_goals": 3,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896723",
+      "owner": "ASLAN",
+      "date": "2026-11-28",
+      "home": "Volos NFC",
+      "away": "Asteras Tripoli",
+      "score": "0-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-11-28",
+          "home": "volos nfc",
+          "away": "asteras tripoli",
+          "home_goals": 0,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896808",
+      "owner": "ASLAN",
+      "date": "2026-11-28",
+      "home": "Kifisia",
+      "away": "Kalamata",
+      "score": "2-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-11-28",
+          "home": "kifisia",
+          "away": "kalamata",
+          "home_goals": 2,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896719",
+      "owner": "ASLAN",
+      "date": "2026-11-29",
+      "home": "Atromitos",
+      "away": "Panathinaikos",
+      "score": "0-4",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-11-29",
+          "home": "atromitos",
+          "away": "panathinaikos",
+          "home_goals": 0,
+          "away_goals": 4,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896722",
+      "owner": "ASLAN",
+      "date": "2026-11-29",
+      "home": "OFI Crete",
+      "away": "Levadiakos",
+      "score": "1-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-11-29",
+          "home": "ofi crete",
+          "away": "levadiakos",
+          "home_goals": 1,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896720",
+      "owner": "ASLAN",
+      "date": "2026-11-29",
+      "home": "Aris",
+      "away": "Olympiacos",
+      "score": "0-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-11-29",
+          "home": "aris",
+          "away": "olympiacos",
+          "home_goals": 0,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896721",
+      "owner": "ASLAN",
+      "date": "2026-11-29",
+      "home": "AEK Athens",
+      "away": "PAOK",
+      "score": "3-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-11-29",
+          "home": "aek athens",
+          "away": "paok",
+          "home_goals": 3,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877537",
+      "owner": "APOLLO X",
+      "date": "2026-11-28",
+      "home": "Kyoto Sanga",
+      "away": "Cerezo Osaka",
+      "score": "4-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-11-28",
+          "home": "kyoto sanga",
+          "away": "cerezo osaka",
+          "home_goals": 4,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877539",
+      "owner": "APOLLO X",
+      "date": "2026-11-28",
+      "home": "Shimizu S-Pulse",
+      "away": "Urawa Red Diamonds",
+      "score": "1-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-11-28",
+          "home": "shimizu s-pulse",
+          "away": "urawa red diamonds",
+          "home_goals": 1,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877542",
+      "owner": "APOLLO X",
+      "date": "2026-11-28",
+      "home": "Kashima Antlers",
+      "away": "Fagiano Okayama",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-11-28",
+          "home": "kashima antlers",
+          "away": "fagiano okayama",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877516",
+      "owner": "APOLLO X",
+      "date": "2026-11-28",
+      "home": "Vissel Kobe",
+      "away": "JEF United Ichihara-Chiba",
+      "score": "3-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-11-28",
+          "home": "vissel kobe",
+          "away": "jef united ichihara-chiba",
+          "home_goals": 3,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877525",
+      "owner": "APOLLO X",
+      "date": "2026-11-28",
+      "home": "Kashiwa Reysol",
+      "away": "Sanfrecce Hiroshima",
+      "score": "3-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-11-28",
+          "home": "kashiwa reysol",
+          "away": "sanfrecce hiroshima",
+          "home_goals": 3,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877541",
+      "owner": "APOLLO X",
+      "date": "2026-11-29",
+      "home": "Mito Hollyhock",
+      "away": "V-Varen Nagasaki",
+      "score": "1-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-11-29",
+          "home": "mito hollyhock",
+          "away": "v-varen nagasaki",
+          "home_goals": 1,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877523",
+      "owner": "APOLLO X",
+      "date": "2026-11-29",
+      "home": "Yokohama F. Marinos",
+      "away": "FC Tokyo",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-11-29",
+          "home": "yokohama f. marinos",
+          "away": "fc tokyo",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877540",
+      "owner": "APOLLO X",
+      "date": "2026-11-29",
+      "home": "Kawasaki Frontale",
+      "away": "Gamba Osaka",
+      "score": "1-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-11-29",
+          "home": "kawasaki frontale",
+          "away": "gamba osaka",
+          "home_goals": 1,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877538",
+      "owner": "APOLLO X",
+      "date": "2026-11-29",
+      "home": "Nagoya Grampus",
+      "away": "Avispa Fukuoka",
+      "score": "1-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-11-29",
+          "home": "nagoya grampus",
+          "away": "avispa fukuoka",
+          "home_goals": 1,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877524",
+      "owner": "APOLLO X",
+      "date": "2026-11-29",
+      "home": "Machida Zelvia",
+      "away": "Tokyo Verdy 1969",
+      "score": "4-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-11-29",
+          "home": "machida zelvia",
+          "away": "tokyo verdy 1969",
+          "home_goals": 4,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "rsa.1|401902005",
+      "owner": "ASLAN",
+      "date": "2026-11-28",
+      "home": "Chippa United",
+      "away": "Kaizer Chiefs",
+      "score": "1-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "rsa.1",
+          "match_date": "2026-11-28",
+          "home": "chippa united",
+          "away": "kaizer chiefs",
+          "home_goals": 1,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "rsa.1|401902003",
+      "owner": "ASLAN",
+      "date": "2026-11-28",
+      "home": "Kruger United",
+      "away": "Mamelodi Sundowns",
+      "score": "1-5",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "rsa.1",
+          "match_date": "2026-11-28",
+          "home": "kruger united",
+          "away": "mamelodi sundowns",
+          "home_goals": 1,
+          "away_goals": 5,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "rsa.1|401902002",
+      "owner": "ASLAN",
+      "date": "2026-11-29",
+      "home": "Marumo Gallants",
+      "away": "Richards Bay FC",
+      "score": "0-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "rsa.1",
+          "match_date": "2026-11-29",
+          "home": "marumo gallants",
+          "away": "richards bay fc",
+          "home_goals": 0,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "rsa.1|401902001",
+      "owner": "ASLAN",
+      "date": "2026-11-29",
+      "home": "Sekhukhune United FC",
+      "away": "Siwelele",
+      "score": "0-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "rsa.1",
+          "match_date": "2026-11-29",
+          "home": "sekhukhune united fc",
+          "away": "siwelele",
+          "home_goals": 0,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888241",
+      "owner": "ASLAN",
+      "date": "2026-11-27",
+      "home": "Alanyaspor",
+      "away": "Konyaspor",
+      "score": "1-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-11-27",
+          "home": "alanyaspor",
+          "away": "konyaspor",
+          "home_goals": 1,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888240",
+      "owner": "ASLAN",
+      "date": "2026-11-27",
+      "home": "Caykur Rizespor",
+      "away": "Kasimpasa",
+      "score": "3-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-11-27",
+          "home": "caykur rizespor",
+          "away": "kasimpasa",
+          "home_goals": 3,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888236",
+      "owner": "ASLAN",
+      "date": "2026-11-28",
+      "home": "Samsunspor",
+      "away": "Genclerbirligi",
+      "score": "3-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-11-28",
+          "home": "samsunspor",
+          "away": "genclerbirligi",
+          "home_goals": 3,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888368",
+      "owner": "ASLAN",
+      "date": "2026-11-28",
+      "home": "Gaziantep FK",
+      "away": "Amed SFK",
+      "score": "1-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-11-28",
+          "home": "gaziantep fk",
+          "away": "amed sfk",
+          "home_goals": 1,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888367",
+      "owner": "ASLAN",
+      "date": "2026-11-29",
+      "home": "Çorum FK",
+      "away": "Kocaelispor",
+      "score": "0-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-11-29",
+          "home": "çorum fk",
+          "away": "kocaelispor",
+          "home_goals": 0,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888242",
+      "owner": "ASLAN",
+      "date": "2026-11-29",
+      "home": "Eyupspor",
+      "away": "Istanbul Basaksehir",
+      "score": "1-5",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-11-29",
+          "home": "eyupspor",
+          "away": "istanbul basaksehir",
+          "home_goals": 1,
+          "away_goals": 5,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888238",
+      "owner": "ASLAN",
+      "date": "2026-11-29",
+      "home": "Fenerbahce",
+      "away": "Erzurum BB",
+      "score": "3-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-11-29",
+          "home": "fenerbahce",
+          "away": "erzurum bb",
+          "home_goals": 3,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888239",
+      "owner": "ASLAN",
+      "date": "2026-11-30",
+      "home": "Goztepe",
+      "away": "Trabzonspor",
+      "score": "0-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-11-30",
+          "home": "goztepe",
+          "away": "trabzonspor",
+          "home_goals": 0,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888237",
+      "owner": "ASLAN",
+      "date": "2026-11-30",
+      "home": "Besiktas",
+      "away": "Galatasaray",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-11-30",
+          "home": "besiktas",
+          "away": "galatasaray",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877522",
+      "owner": "APOLLO X",
+      "date": "2026-12-04",
+      "home": "FC Tokyo",
+      "away": "Kawasaki Frontale",
+      "score": "1-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-04",
+          "home": "fc tokyo",
+          "away": "kawasaki frontale",
+          "home_goals": 1,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877514",
+      "owner": "APOLLO X",
+      "date": "2026-12-05",
+      "home": "JEF United Ichihara-Chiba",
+      "away": "Kashima Antlers",
+      "score": "3-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-05",
+          "home": "jef united ichihara-chiba",
+          "away": "kashima antlers",
+          "home_goals": 3,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877513",
+      "owner": "APOLLO X",
+      "date": "2026-12-05",
+      "home": "Tokyo Verdy 1969",
+      "away": "Kyoto Sanga",
+      "score": "1-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-05",
+          "home": "tokyo verdy 1969",
+          "away": "kyoto sanga",
+          "home_goals": 1,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877515",
+      "owner": "APOLLO X",
+      "date": "2026-12-05",
+      "home": "Urawa Red Diamonds",
+      "away": "Nagoya Grampus",
+      "score": "0-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-05",
+          "home": "urawa red diamonds",
+          "away": "nagoya grampus",
+          "home_goals": 0,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877520",
+      "owner": "APOLLO X",
+      "date": "2026-12-05",
+      "home": "Cerezo Osaka",
+      "away": "Mito Hollyhock",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-05",
+          "home": "cerezo osaka",
+          "away": "mito hollyhock",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877509",
+      "owner": "APOLLO X",
+      "date": "2026-12-05",
+      "home": "V-Varen Nagasaki",
+      "away": "Shimizu S-Pulse",
+      "score": "2-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-05",
+          "home": "v-varen nagasaki",
+          "away": "shimizu s-pulse",
+          "home_goals": 2,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "rsa.1|401902000",
+      "owner": "ASLAN",
+      "date": "2026-12-04",
+      "home": "Marumo Gallants",
+      "away": "Chippa United",
+      "score": "1-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "rsa.1",
+          "match_date": "2026-12-04",
+          "home": "marumo gallants",
+          "away": "chippa united",
+          "home_goals": 1,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888231",
+      "owner": "ASLAN",
+      "date": "2026-12-04",
+      "home": "Galatasaray",
+      "away": "Caykur Rizespor",
+      "score": "3-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-04",
+          "home": "galatasaray",
+          "away": "caykur rizespor",
+          "home_goals": 3,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "rsa.1|401901999",
+      "owner": "ASLAN",
+      "date": "2026-12-05",
+      "home": "Golden Arrows",
+      "away": "Kruger United",
+      "score": "3-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "rsa.1",
+          "match_date": "2026-12-05",
+          "home": "golden arrows",
+          "away": "kruger united",
+          "home_goals": 3,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "rsa.1|401901995",
+      "owner": "ASLAN",
+      "date": "2026-12-05",
+      "home": "Milford FC",
+      "away": "Kaizer Chiefs",
+      "score": "1-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "rsa.1",
+          "match_date": "2026-12-05",
+          "home": "milford fc",
+          "away": "kaizer chiefs",
+          "home_goals": 1,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888232",
+      "owner": "ASLAN",
+      "date": "2026-12-05",
+      "home": "Konyaspor",
+      "away": "Gaziantep FK",
+      "score": "2-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-05",
+          "home": "konyaspor",
+          "away": "gaziantep fk",
+          "home_goals": 2,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888365",
+      "owner": "ASLAN",
+      "date": "2026-12-05",
+      "home": "Amed SFK",
+      "away": "Alanyaspor",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-05",
+          "home": "amed sfk",
+          "away": "alanyaspor",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "rsa.1|401901997",
+      "owner": "ASLAN",
+      "date": "2026-12-05",
+      "home": "Mamelodi Sundowns",
+      "away": "Polokwane City FC",
+      "score": "3-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "rsa.1",
+          "match_date": "2026-12-05",
+          "home": "mamelodi sundowns",
+          "away": "polokwane city fc",
+          "home_goals": 3,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "rsa.1|401901996",
+      "owner": "ASLAN",
+      "date": "2026-12-05",
+      "home": "Sekhukhune United FC",
+      "away": "AmaZulu",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "rsa.1",
+          "match_date": "2026-12-05",
+          "home": "sekhukhune united fc",
+          "away": "amazulu",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888234",
+      "owner": "ASLAN",
+      "date": "2026-12-05",
+      "home": "Istanbul Basaksehir",
+      "away": "Fenerbahce",
+      "score": "2-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-05",
+          "home": "istanbul basaksehir",
+          "away": "fenerbahce",
+          "home_goals": 2,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896806",
+      "owner": "ASLAN",
+      "date": "2026-12-06",
+      "home": "Kalamata",
+      "away": "Levadiakos",
+      "score": "3-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-12-06",
+          "home": "kalamata",
+          "away": "levadiakos",
+          "home_goals": 3,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896718",
+      "owner": "ASLAN",
+      "date": "2026-12-06",
+      "home": "Asteras Tripoli",
+      "away": "Kifisia",
+      "score": "1-4",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-12-06",
+          "home": "asteras tripoli",
+          "away": "kifisia",
+          "home_goals": 1,
+          "away_goals": 4,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896716",
+      "owner": "ASLAN",
+      "date": "2026-12-06",
+      "home": "Panathinaikos",
+      "away": "Aris",
+      "score": "2-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-12-06",
+          "home": "panathinaikos",
+          "away": "aris",
+          "home_goals": 2,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877510",
+      "owner": "APOLLO X",
+      "date": "2026-12-06",
+      "home": "Sanfrecce Hiroshima",
+      "away": "Vissel Kobe",
+      "score": "0-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-06",
+          "home": "sanfrecce hiroshima",
+          "away": "vissel kobe",
+          "home_goals": 0,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877511",
+      "owner": "APOLLO X",
+      "date": "2026-12-06",
+      "home": "Gamba Osaka",
+      "away": "Yokohama F. Marinos",
+      "score": "0-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-06",
+          "home": "gamba osaka",
+          "away": "yokohama f. marinos",
+          "home_goals": 0,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877521",
+      "owner": "APOLLO X",
+      "date": "2026-12-06",
+      "home": "Kashiwa Reysol",
+      "away": "Avispa Fukuoka",
+      "score": "1-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-06",
+          "home": "kashiwa reysol",
+          "away": "avispa fukuoka",
+          "home_goals": 1,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877512",
+      "owner": "APOLLO X",
+      "date": "2026-12-06",
+      "home": "Machida Zelvia",
+      "away": "Fagiano Okayama",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-06",
+          "home": "machida zelvia",
+          "away": "fagiano okayama",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "rsa.1|401901993",
+      "owner": "ASLAN",
+      "date": "2026-12-06",
+      "home": "TS Galaxy FC",
+      "away": "Richards Bay FC",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "rsa.1",
+          "match_date": "2026-12-06",
+          "home": "ts galaxy fc",
+          "away": "richards bay fc",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888229",
+      "owner": "ASLAN",
+      "date": "2026-12-06",
+      "home": "Erzurum BB",
+      "away": "Kocaelispor",
+      "score": "2-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-06",
+          "home": "erzurum bb",
+          "away": "kocaelispor",
+          "home_goals": 2,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888230",
+      "owner": "ASLAN",
+      "date": "2026-12-06",
+      "home": "Besiktas",
+      "away": "Samsunspor",
+      "score": "6-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-06",
+          "home": "besiktas",
+          "away": "samsunspor",
+          "home_goals": 6,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888233",
+      "owner": "ASLAN",
+      "date": "2026-12-06",
+      "home": "Genclerbirligi",
+      "away": "Eyupspor",
+      "score": "0-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-06",
+          "home": "genclerbirligi",
+          "away": "eyupspor",
+          "home_goals": 0,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896805",
+      "owner": "ASLAN",
+      "date": "2026-12-06",
+      "home": "OFI Crete",
+      "away": "Iraklis",
+      "score": "2-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-12-06",
+          "home": "ofi crete",
+          "away": "iraklis",
+          "home_goals": 2,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896714",
+      "owner": "ASLAN",
+      "date": "2026-12-06",
+      "home": "PAOK",
+      "away": "Volos NFC",
+      "score": "2-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-12-06",
+          "home": "paok",
+          "away": "volos nfc",
+          "home_goals": 2,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888366",
+      "owner": "ASLAN",
+      "date": "2026-12-06",
+      "home": "Trabzonspor",
+      "away": "Çorum FK",
+      "score": "3-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-06",
+          "home": "trabzonspor",
+          "away": "çorum fk",
+          "home_goals": 3,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "par.1|401888551",
+      "owner": "APOLLO X",
+      "date": "2026-12-02",
+      "home": "Deportivo Recoleta",
+      "away": "Sportivo Luqueño",
+      "score": "1-3",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "par.1",
+          "match_date": "2026-12-02",
+          "home": "deportivo recoleta",
+          "away": "sportivo luqueño",
+          "home_goals": 1,
+          "away_goals": 3,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "par.1|401888642",
+      "owner": "APOLLO X",
+      "date": "2026-12-03",
+      "home": "Rubio Ñú",
+      "away": "Cerro Porteño",
+      "score": "2-3",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "par.1",
+          "match_date": "2026-12-03",
+          "home": "rubio ñú",
+          "away": "cerro porteño",
+          "home_goals": 2,
+          "away_goals": 3,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "par.1|401888552",
+      "owner": "APOLLO X",
+      "date": "2026-12-04",
+      "home": "Club Olimpia",
+      "away": "Sportivo San Lorenzo",
+      "score": "3-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "par.1",
+          "match_date": "2026-12-04",
+          "home": "club olimpia",
+          "away": "sportivo san lorenzo",
+          "home_goals": 3,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "par.1|401888550",
+      "owner": "APOLLO X",
+      "date": "2026-12-04",
+      "home": "Guaraní",
+      "away": "Sportivo Trinidense",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "par.1",
+          "match_date": "2026-12-04",
+          "home": "guaraní",
+          "away": "sportivo trinidense",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "par.1|401888554",
+      "owner": "APOLLO X",
+      "date": "2026-12-05",
+      "home": "2 de Mayo",
+      "away": "Nacional Asunción",
+      "score": "1-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "par.1",
+          "match_date": "2026-12-05",
+          "home": "2 de mayo",
+          "away": "nacional asunción",
+          "home_goals": 1,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "par.1|401888553",
+      "owner": "APOLLO X",
+      "date": "2026-12-05",
+      "home": "Sportivo Ameliano",
+      "away": "Libertad",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "par.1",
+          "match_date": "2026-12-05",
+          "home": "sportivo ameliano",
+          "away": "libertad",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896715",
+      "owner": "ASLAN",
+      "date": "2026-12-07",
+      "home": "Panetolikos",
+      "away": "Atromitos",
+      "score": "2-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-12-07",
+          "home": "panetolikos",
+          "away": "atromitos",
+          "home_goals": 2,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888235",
+      "owner": "ASLAN",
+      "date": "2026-12-07",
+      "home": "Kasimpasa",
+      "away": "Goztepe",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-07",
+          "home": "kasimpasa",
+          "away": "goztepe",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888364",
+      "owner": "ASLAN",
+      "date": "2026-12-11",
+      "home": "Çorum FK",
+      "away": "Amed SFK",
+      "score": "0-4",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-11",
+          "home": "çorum fk",
+          "away": "amed sfk",
+          "home_goals": 0,
+          "away_goals": 4,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877495",
+      "owner": "APOLLO X",
+      "date": "2026-12-12",
+      "home": "Cerezo Osaka",
+      "away": "Machida Zelvia",
+      "score": "1-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-12",
+          "home": "cerezo osaka",
+          "away": "machida zelvia",
+          "home_goals": 1,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877519",
+      "owner": "APOLLO X",
+      "date": "2026-12-12",
+      "home": "Shimizu S-Pulse",
+      "away": "Vissel Kobe",
+      "score": "3-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-12",
+          "home": "shimizu s-pulse",
+          "away": "vissel kobe",
+          "home_goals": 3,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877496",
+      "owner": "APOLLO X",
+      "date": "2026-12-12",
+      "home": "Gamba Osaka",
+      "away": "Tokyo Verdy 1969",
+      "score": "1-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-12",
+          "home": "gamba osaka",
+          "away": "tokyo verdy 1969",
+          "home_goals": 1,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888221",
+      "owner": "ASLAN",
+      "date": "2026-12-12",
+      "home": "Erzurum BB",
+      "away": "Kasimpasa",
+      "score": "0-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-12",
+          "home": "erzurum bb",
+          "away": "kasimpasa",
+          "home_goals": 0,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888226",
+      "owner": "ASLAN",
+      "date": "2026-12-12",
+      "home": "Alanyaspor",
+      "away": "Samsunspor",
+      "score": "1-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-12",
+          "home": "alanyaspor",
+          "away": "samsunspor",
+          "home_goals": 1,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896804",
+      "owner": "ASLAN",
+      "date": "2026-12-12",
+      "home": "Kalamata",
+      "away": "Panetolikos",
+      "score": "2-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-12-12",
+          "home": "kalamata",
+          "away": "panetolikos",
+          "home_goals": 2,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896803",
+      "owner": "ASLAN",
+      "date": "2026-12-12",
+      "home": "Iraklis",
+      "away": "Aris",
+      "score": "1-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-12-12",
+          "home": "iraklis",
+          "away": "aris",
+          "home_goals": 1,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896710",
+      "owner": "ASLAN",
+      "date": "2026-12-12",
+      "home": "Levadiakos",
+      "away": "Asteras Tripoli",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-12-12",
+          "home": "levadiakos",
+          "away": "asteras tripoli",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888227",
+      "owner": "ASLAN",
+      "date": "2026-12-12",
+      "home": "Eyupspor",
+      "away": "Galatasaray",
+      "score": "0-4",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-12",
+          "home": "eyupspor",
+          "away": "galatasaray",
+          "home_goals": 0,
+          "away_goals": 4,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877507",
+      "owner": "APOLLO X",
+      "date": "2026-12-13",
+      "home": "Yokohama F. Marinos",
+      "away": "V-Varen Nagasaki",
+      "score": "1-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-13",
+          "home": "yokohama f. marinos",
+          "away": "v-varen nagasaki",
+          "home_goals": 1,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877506",
+      "owner": "APOLLO X",
+      "date": "2026-12-13",
+      "home": "Fagiano Okayama",
+      "away": "Kashiwa Reysol",
+      "score": "0-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-13",
+          "home": "fagiano okayama",
+          "away": "kashiwa reysol",
+          "home_goals": 0,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877517",
+      "owner": "APOLLO X",
+      "date": "2026-12-13",
+      "home": "Kyoto Sanga",
+      "away": "JEF United Ichihara-Chiba",
+      "score": "1-3",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-13",
+          "home": "kyoto sanga",
+          "away": "jef united ichihara-chiba",
+          "home_goals": 1,
+          "away_goals": 3,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877505",
+      "owner": "APOLLO X",
+      "date": "2026-12-13",
+      "home": "Sanfrecce Hiroshima",
+      "away": "Kashima Antlers",
+      "score": "3-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-13",
+          "home": "sanfrecce hiroshima",
+          "away": "kashima antlers",
+          "home_goals": 3,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877504",
+      "owner": "APOLLO X",
+      "date": "2026-12-13",
+      "home": "Avispa Fukuoka",
+      "away": "FC Tokyo",
+      "score": "1-3",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-13",
+          "home": "avispa fukuoka",
+          "away": "fc tokyo",
+          "home_goals": 1,
+          "away_goals": 3,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877518",
+      "owner": "APOLLO X",
+      "date": "2026-12-13",
+      "home": "Nagoya Grampus",
+      "away": "Mito Hollyhock",
+      "score": "1-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-13",
+          "home": "nagoya grampus",
+          "away": "mito hollyhock",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "jpn.1|401877508",
+      "owner": "APOLLO X",
+      "date": "2026-12-13",
+      "home": "Urawa Red Diamonds",
+      "away": "Kawasaki Frontale",
+      "score": "0-3",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "jpn.1",
+          "match_date": "2026-12-13",
+          "home": "urawa red diamonds",
+          "away": "kawasaki frontale",
+          "home_goals": 0,
+          "away_goals": 3,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888222",
+      "owner": "ASLAN",
+      "date": "2026-12-13",
+      "home": "Kocaelispor",
+      "away": "Genclerbirligi",
+      "score": "2-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-13",
+          "home": "kocaelispor",
+          "away": "genclerbirligi",
+          "home_goals": 2,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896712",
+      "owner": "ASLAN",
+      "date": "2026-12-13",
+      "home": "Atromitos",
+      "away": "Olympiacos",
+      "score": "1-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-12-13",
+          "home": "atromitos",
+          "away": "olympiacos",
+          "home_goals": 1,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896713",
+      "owner": "ASLAN",
+      "date": "2026-12-13",
+      "home": "AEK Athens",
+      "away": "Volos NFC",
+      "score": "4-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-12-13",
+          "home": "aek athens",
+          "away": "volos nfc",
+          "home_goals": 4,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gre.1|401896709",
+      "owner": "ASLAN",
+      "date": "2026-12-13",
+      "home": "PAOK",
+      "away": "Panathinaikos",
+      "score": "1-2",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gre.1",
+          "match_date": "2026-12-13",
+          "home": "paok",
+          "away": "panathinaikos",
+          "home_goals": 1,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888225",
+      "owner": "ASLAN",
+      "date": "2026-12-13",
+      "home": "Caykur Rizespor",
+      "away": "Istanbul Basaksehir",
+      "score": "2-0",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-13",
+          "home": "caykur rizespor",
+          "away": "istanbul basaksehir",
+          "home_goals": 2,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888224",
+      "owner": "ASLAN",
+      "date": "2026-12-13",
+      "home": "Goztepe",
+      "away": "Konyaspor",
+      "score": "3-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-13",
+          "home": "goztepe",
+          "away": "konyaspor",
+          "home_goals": 3,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "tur.1|401888223",
+      "owner": "ASLAN",
+      "date": "2026-12-13",
+      "home": "Fenerbahce",
+      "away": "Trabzonspor",
+      "score": "3-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "tur.1",
+          "match_date": "2026-12-13",
+          "home": "fenerbahce",
+          "away": "trabzonspor",
+          "home_goals": 3,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    },
+    {
+      "id": "gua.1|401938816",
+      "owner": "APOLLO X",
+      "date": "2026-12-14",
+      "home": "Antigua GFC",
+      "away": "Xelajú MC",
+      "score": "2-1",
+      "status": "same_score",
+      "matches": [
+        {
+          "league": "gua.1",
+          "match_date": "2026-12-14",
+          "home": "antigua gfc",
+          "away": "xelajú mc",
+          "home_goals": 2,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ]
+    }
+  ]
+}

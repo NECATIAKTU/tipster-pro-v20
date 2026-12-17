@@ -1,0 +1,2 @@
+Lock rehearsal 718 718 0 {'status': 'BLOCKED', 'production': False, 'publication_blocked': True, 'checked_at': '2026-12-17T01:53:44.375563+00:00', 'current_candidate_count': 718, 'receipt_sha256': '6b9ec40b2eded66a7d460eba1fa1386b77657481e05d972f575ff2c774cad7d2', 'reasons': ['LIVE_PRODUCTION_NOT_IMPLEMENTED', 'LIVE_AUTHORIZATION_MISSING']}
+Panel hash 2d24285b836b3cae6d200760c6ad08171450620663787a4e008ca196ae0ba07f

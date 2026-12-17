@@ -1,0 +1,47 @@
+{
+  "production": false,
+  "publication_blocked": true,
+  "locked": false,
+  "rehearsal": true,
+  "as_of": "2026-12-17T01:53:44.375563+00:00",
+  "counts": {
+    "CHAOS X": 145,
+    "MATRIX X": 33,
+    "MERSIN": 145,
+    "V18 GOL MODELI": 145,
+    "V19": 138,
+    "ZEUS X": 32,
+    "APOLLO X": 10,
+    "PUSULA X": 22,
+    "ATLAS X": 10,
+    "TEMPO X": 18,
+    "ASLAN": 17,
+    "ODIN X": 1,
+    "ATHENA X": 1,
+    "HADES X": 1
+  },
+  "skipped": {},
+  "candidate_count": 718,
+  "durable_rehearsal": true,
+  "persisted_in_temporary_workspace": 718,
+  "retry_added": 0,
+  "receipt_sha256": "6b9ec40b2eded66a7d460eba1fa1386b77657481e05d972f575ff2c774cad7d2",
+  "independent_calculation": {
+    "receipt_sha256": "6b9ec40b2eded66a7d460eba1fa1386b77657481e05d972f575ff2c774cad7d2",
+    "calculation_sha256": "f241c90dcde4ce93882d10ece44b18ca1ca36281eb4302838e47add50d97d42d",
+    "production": false,
+    "publication_blocked": true
+  },
+  "release_readiness": {
+    "status": "BLOCKED",
+    "production": false,
+    "publication_blocked": true,
+    "checked_at": "2026-12-17T01:53:44.375563+00:00",
+    "current_candidate_count": 718,
+    "receipt_sha256": "6b9ec40b2eded66a7d460eba1fa1386b77657481e05d972f575ff2c774cad7d2",
+    "reasons": [
+      "LIVE_PRODUCTION_NOT_IMPLEMENTED",
+      "LIVE_AUTHORIZATION_MISSING"
+    ]
+  }
+}

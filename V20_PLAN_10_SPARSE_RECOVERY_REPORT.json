@@ -1,0 +1,339 @@
+{
+  "research_only": true,
+  "production": false,
+  "central_clean": 5084,
+  "combined": 6272,
+  "source_counts": {
+    "open_date_added": 1188
+  },
+  "strict_base": {
+    "coverage": 1421,
+    "reasons": {},
+    "metrics": {
+      "development_strict": {
+        "1.5": {
+          "n": 382,
+          "brier": 0.16304795064995697,
+          "qualified": 285,
+          "correct": 228
+        },
+        "2.5": {
+          "n": 382,
+          "brier": 0.24729918612176396,
+          "qualified": 22,
+          "correct": 12
+        },
+        "3.5": {
+          "n": 382,
+          "brier": 0.21800598614174838,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 382,
+          "brier": 0.13513475048003343,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 382,
+          "brier": 0.06770945303095917,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 382,
+          "brier": 0.030223953319187015,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_strict": {
+        "1.5": {
+          "n": 1039,
+          "brier": 0.1574039157283921,
+          "qualified": 767,
+          "correct": 629
+        },
+        "2.5": {
+          "n": 1039,
+          "brier": 0.24032596928870828,
+          "qualified": 171,
+          "correct": 114
+        },
+        "3.5": {
+          "n": 1039,
+          "brier": 0.22961767468532632,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 1039,
+          "brier": 0.14815405418923489,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 1039,
+          "brier": 0.07465961421247728,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 1039,
+          "brier": 0.030513484219308166,
+          "qualified": 0,
+          "correct": 0
+        }
+      }
+    }
+  },
+  "strict_extended": {
+    "coverage": 1499,
+    "reasons": {},
+    "metrics": {
+      "development_strict": {
+        "1.5": {
+          "n": 382,
+          "brier": 0.16304795064995697,
+          "qualified": 285,
+          "correct": 228
+        },
+        "2.5": {
+          "n": 382,
+          "brier": 0.24729918612176396,
+          "qualified": 22,
+          "correct": 12
+        },
+        "3.5": {
+          "n": 382,
+          "brier": 0.21800598614174838,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 382,
+          "brier": 0.13513475048003343,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 382,
+          "brier": 0.06770945303095917,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 382,
+          "brier": 0.030223953319187015,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_strict": {
+        "1.5": {
+          "n": 1117,
+          "brier": 0.15717995487976805,
+          "qualified": 827,
+          "correct": 677
+        },
+        "2.5": {
+          "n": 1117,
+          "brier": 0.2390078508680521,
+          "qualified": 195,
+          "correct": 135
+        },
+        "3.5": {
+          "n": 1117,
+          "brier": 0.22888100217423188,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 1117,
+          "brier": 0.15018113980814893,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 1117,
+          "brier": 0.07528737836423698,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 1117,
+          "brier": 0.03311661636178717,
+          "qualified": 0,
+          "correct": 0
+        }
+      }
+    }
+  },
+  "relaxed": {
+    "coverage": 3588,
+    "reasons": {
+      "league_history": 1419,
+      "team_history": 77
+    },
+    "metrics": {
+      "development_all_venue": {
+        "1.5": {
+          "n": 155,
+          "brier": 0.13524517129574828,
+          "qualified": 92,
+          "correct": 78
+        },
+        "2.5": {
+          "n": 155,
+          "brier": 0.24958656692769038,
+          "qualified": 12,
+          "correct": 7
+        },
+        "3.5": {
+          "n": 155,
+          "brier": 0.2148281346808167,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 155,
+          "brier": 0.11328344253291342,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 155,
+          "brier": 0.04388782695382842,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 155,
+          "brier": 0.019115114023871567,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "development_strict": {
+        "1.5": {
+          "n": 382,
+          "brier": 0.16304795064995697,
+          "qualified": 285,
+          "correct": 228
+        },
+        "2.5": {
+          "n": 382,
+          "brier": 0.24729918612176396,
+          "qualified": 22,
+          "correct": 12
+        },
+        "3.5": {
+          "n": 382,
+          "brier": 0.21800598614174838,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 382,
+          "brier": 0.13513475048003343,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 382,
+          "brier": 0.06770945303095917,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 382,
+          "brier": 0.030223953319187015,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_all_venue": {
+        "1.5": {
+          "n": 1934,
+          "brier": 0.17363431655153652,
+          "qualified": 1273,
+          "correct": 1006
+        },
+        "2.5": {
+          "n": 1934,
+          "brier": 0.249247453143194,
+          "qualified": 404,
+          "correct": 251
+        },
+        "3.5": {
+          "n": 1934,
+          "brier": 0.22048674124322523,
+          "qualified": 5,
+          "correct": 2
+        },
+        "4.5": {
+          "n": 1934,
+          "brier": 0.14481984135858883,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 1934,
+          "brier": 0.07587345732741156,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 1934,
+          "brier": 0.03448902410979725,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "reused_holdout_strict": {
+        "1.5": {
+          "n": 1117,
+          "brier": 0.15717995487976805,
+          "qualified": 827,
+          "correct": 677
+        },
+        "2.5": {
+          "n": 1117,
+          "brier": 0.2390078508680521,
+          "qualified": 195,
+          "correct": 135
+        },
+        "3.5": {
+          "n": 1117,
+          "brier": 0.22888100217423188,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 1117,
+          "brier": 0.15018113980814893,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 1117,
+          "brier": 0.07528737836423698,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 1117,
+          "brier": 0.03311661636178717,
+          "qualified": 0,
+          "correct": 0
+        }
+      }
+    }
+  },
+  "newly_covered": 2167,
+  "lost": 0,
+  "remaining": 1496,
+  "new_source_coverage": 78,
+  "relaxed_only": 2089
+}

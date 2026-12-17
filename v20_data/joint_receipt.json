@@ -1,0 +1,109 @@
+{
+  "run_id": "b3f2882fe55345d5930c47d22dab0991",
+  "status": "PASSED_OFFLINE",
+  "production": false,
+  "started": "2026-12-14T13:52:21.958879+00:00",
+  "steps": [
+    {
+      "step": "v20_kabul.py",
+      "outputs": {
+        "audit.json": "fbe22cd3403b02545193b0e1d1ecd50b6ab79ce4bffab748c014611e363d2377",
+        "history.json": "5bfe8c312b5dacf42dc30eb6aedbf3dc3e980c69fd330d4f50a6546e432f9c27",
+        "quarantine.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "date_only_reference.json": "7b1181cbf705c67a03e67342e62f54624b3ab97f8ac76a5086f0cc3982292c88",
+        "time_variants_stage6.json": "c1efb80f79c81fbca90af5b82a8c9bbc07f4f6b1aae495ea59a03e8c3c7ae550"
+      }
+    },
+    {
+      "step": "v20_dvm_audit.py",
+      "outputs": {
+        "dvm_stage3.json": "6cad09f564681443fe340a1a75ca237277c126c4007e5aa8b23331489c4b2b5c"
+      }
+    },
+    {
+      "step": "v20_league_registry.py",
+      "outputs": {
+        "league_stage4.json": "12fcdedce9eca77ddc0f541a3934eddb394f22f9fb035051c9ac9bb291b2cb66"
+      }
+    },
+    {
+      "step": "v20_team_registry.py",
+      "outputs": {
+        "team_stage5.json": "54bab22571e4c63cbb743b00217c211a5c62690a18eee84487c04b7c12af0336"
+      }
+    },
+    {
+      "step": "v20_replay.py",
+      "outputs": {
+        "replay.json": "938487caa657e36e2ded66cb53ed05419c5f1f27c55f87eb0e9f7de36056cda0"
+      }
+    },
+    {
+      "step": "v20_source_audit.py",
+      "outputs": {
+        "source_stage6.json": "c7d28fa005a193b072d351a643b4cf8630f1187454ea3dd812db5947e5ffae81"
+      }
+    },
+    {
+      "step": "v20_date_reference.py",
+      "outputs": {
+        "date_reference_stage6.json": "e5641020a655806f0cb52669e85fc1e3318d9ffc066383e169a40b2b7bdcafb8"
+      }
+    },
+    {
+      "step": "v20_reference_gate.py",
+      "outputs": {
+        "reference_gate_stage6.json": "604eee2d704fb679a1b1902e034559bda7af3b8aada73a6a42787f0ea0cd9142"
+      }
+    },
+    {
+      "step": "v20_event_review.py",
+      "outputs": {
+        "event_review_stage6.json": "b25de059cfe8641db6833dd30e29c348e9824690e27e0299e31279191fc20d22"
+      }
+    },
+    {
+      "step": "v20_motor_inputs.py",
+      "outputs": {
+        "motor_inputs_stage6.json": "b9070484eac2bf317bdfe496cf9fa3f15889464d202af621a7ba4605e1c09f71"
+      }
+    },
+    {
+      "step": "v20_motor_execution.py",
+      "outputs": {
+        "motor_execution_stage6.json": "ebc88359487a0e96fe8dcc820ee155c580a4137ec281f51288b73d92618b42a9"
+      }
+    },
+    {
+      "step": "v20_aslan.py",
+      "outputs": {
+        "aslan_stage6.json": "f3b927c20d600514d016465c9d55bd84b5844571983ca77c6835ab91cf61c35d"
+      }
+    },
+    {
+      "step": "v20_aslan_validation.py",
+      "outputs": {
+        "aslan_validation.json": "5106764cfc25a7a7faeb8284ccadb3ff4c6c53bf062ffa8c49bc3218537e9d44"
+      }
+    },
+    {
+      "step": "v20_legacy_adapter.py",
+      "outputs": {
+        "legacy_adapter_stage6.json": "abbfb8bd76a9fa29c7ba27be1f89bb1963595ad2b669cad372db5fce4a54eb3b"
+      }
+    },
+    {
+      "step": "v20_special_adapter.py",
+      "outputs": {
+        "special_adapter_stage6.json": "5dc1f76c38c307932456f2ba13fcec3153b46e9b1685fc7da4a68c301af4675b"
+      }
+    },
+    {
+      "step": "v20_joint_motor_gate.py",
+      "outputs": {
+        "joint_motor_stage6.json": "0c54c6e929ce6d6d30d4ad7eb30ba53f27c2e1bf4945862c53463ba0471de5d9"
+      }
+    }
+  ],
+  "finished": "2026-12-14T13:52:56.876379+00:00"
+}

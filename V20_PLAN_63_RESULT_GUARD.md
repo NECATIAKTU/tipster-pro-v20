@@ -1,0 +1,1 @@
+Stage 63 additional repair: isolate malformed locked records during settlement; preserve input archive. Invalid records without usable identity/time/choice are excluded from settlement output. Local tests only.

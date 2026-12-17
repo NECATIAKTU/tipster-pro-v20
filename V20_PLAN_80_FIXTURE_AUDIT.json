@@ -1,0 +1,72 @@
+{
+  "checked_at": "2026-12-15T18:33:34.259075+00:00",
+  "production": false,
+  "live_verified": false,
+  "publication_blocked": true,
+  "leagues": [
+    {
+      "league": "eng.1",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "fixtures": []
+    },
+    {
+      "league": "eng.2",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "fixtures": []
+    },
+    {
+      "league": "ger.1",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "fixtures": []
+    },
+    {
+      "league": "ger.2",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "fixtures": []
+    },
+    {
+      "league": "ger.3",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "fixtures": []
+    },
+    {
+      "league": "tur.1",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "fixtures": []
+    },
+    {
+      "league": "tur.2",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "fixtures": []
+    },
+    {
+      "league": "gre.1",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "fixtures": []
+    },
+    {
+      "league": "pol.1",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "fixtures": []
+    },
+    {
+      "league": "rsa.1",
+      "status": "FAILED",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+      "fixtures": []
+    }
+  ],
+  "stage": 80,
+  "status": "BLOCKED_FOR_LIVE_VERIFICATION",
+  "local_fixture_tests": "10 passed",
+  "note": "No production activation; retry from authorized manual workflow."
+}

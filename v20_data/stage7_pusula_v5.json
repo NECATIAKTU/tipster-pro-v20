@@ -1,0 +1,226 @@
+{
+  "cutoff": "2026-11-22T12:30:00+00:00",
+  "selected_prior": "10",
+  "development": {
+    "v4": {
+      "n": 2136,
+      "brier": 0.14864257514145146,
+      "lines": [
+        {
+          "line": 1.5,
+          "eligible": 1992,
+          "hits": 1606
+        },
+        {
+          "line": 2.5,
+          "eligible": 471,
+          "hits": 296
+        },
+        {
+          "line": 3.5,
+          "eligible": 12,
+          "hits": 5
+        },
+        {
+          "line": 4.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 5.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 6.5,
+          "eligible": 0,
+          "hits": 0
+        }
+      ]
+    },
+    "2": {
+      "n": 2136,
+      "brier": 0.15125914135218127,
+      "lines": [
+        {
+          "line": 1.5,
+          "eligible": 1892,
+          "hits": 1519
+        },
+        {
+          "line": 2.5,
+          "eligible": 529,
+          "hits": 315
+        },
+        {
+          "line": 3.5,
+          "eligible": 33,
+          "hits": 15
+        },
+        {
+          "line": 4.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 5.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 6.5,
+          "eligible": 0,
+          "hits": 0
+        }
+      ]
+    },
+    "5": {
+      "n": 2136,
+      "brier": 0.14730513080468643,
+      "lines": [
+        {
+          "line": 1.5,
+          "eligible": 2054,
+          "hits": 1649
+        },
+        {
+          "line": 2.5,
+          "eligible": 421,
+          "hits": 265
+        },
+        {
+          "line": 3.5,
+          "eligible": 7,
+          "hits": 1
+        },
+        {
+          "line": 4.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 5.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 6.5,
+          "eligible": 0,
+          "hits": 0
+        }
+      ]
+    },
+    "10": {
+      "n": 2136,
+      "brier": 0.1461373461198,
+      "lines": [
+        {
+          "line": 1.5,
+          "eligible": 2102,
+          "hits": 1684
+        },
+        {
+          "line": 2.5,
+          "eligible": 338,
+          "hits": 211
+        },
+        {
+          "line": 3.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 4.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 5.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 6.5,
+          "eligible": 0,
+          "hits": 0
+        }
+      ]
+    }
+  },
+  "holdout": {
+    "v4": {
+      "n": 921,
+      "brier": 0.14963028305449885,
+      "lines": [
+        {
+          "line": 1.5,
+          "eligible": 851,
+          "hits": 687
+        },
+        {
+          "line": 2.5,
+          "eligible": 226,
+          "hits": 158
+        },
+        {
+          "line": 3.5,
+          "eligible": 13,
+          "hits": 7
+        },
+        {
+          "line": 4.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 5.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 6.5,
+          "eligible": 0,
+          "hits": 0
+        }
+      ]
+    },
+    "10": {
+      "n": 921,
+      "brier": 0.1480058357813275,
+      "lines": [
+        {
+          "line": 1.5,
+          "eligible": 908,
+          "hits": 727
+        },
+        {
+          "line": 2.5,
+          "eligible": 174,
+          "hits": 121
+        },
+        {
+          "line": 3.5,
+          "eligible": 2,
+          "hits": 1
+        },
+        {
+          "line": 4.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 5.5,
+          "eligible": 0,
+          "hits": 0
+        },
+        {
+          "line": 6.5,
+          "eligible": 0,
+          "hits": 0
+        }
+      ]
+    }
+  },
+  "production": false,
+  "reused_archive": true
+}

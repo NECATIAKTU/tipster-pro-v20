@@ -1,0 +1,1 @@
+Release gate now distinguishes eligible and matched fixtures, verifies fixture identity and rejects duplicate eligible IDs. 26 targeted offline tests passed. Live production remains blocked; no motor formulas changed.

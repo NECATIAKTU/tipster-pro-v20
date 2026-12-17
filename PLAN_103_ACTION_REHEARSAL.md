@@ -1,0 +1,1 @@
+Manual current offline execution now always exercises temporary lock rehearsal on all three restore paths. Required separate diagnostic artifact, 30-day retention. No live publication enabled. 31 offline unit tests passed; YAML parsed. GitHub run not executed.

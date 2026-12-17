@@ -1,0 +1,1 @@
+ESPN range request failure: retry daily for all eight calendar dates covering seven-day UTC window. Fail closed on incomplete coverage. Original V18 daily request pattern adapted; no live verification or publication. 22 offline tests passed. No motor or archive changes.

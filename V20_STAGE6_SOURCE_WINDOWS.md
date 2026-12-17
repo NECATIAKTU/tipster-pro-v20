@@ -1,0 +1,1 @@
+Source-specific date-only coverage, globally conflict-gated; source counts non-additive. No production promotion or Football-Data activation. Three new tests; main 453, Mersin 8, V19 13. Full chain externally interrupted at 14/16; rollback executed. Source coverage report regenerated separately for inspection, not an accepted transaction.

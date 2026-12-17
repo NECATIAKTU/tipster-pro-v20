@@ -1,0 +1,10 @@
+{
+  "production": false,
+  "automatic_changes": 0,
+  "bank_rows": 6071,
+  "alias_count": 17,
+  "exact_unique": 48,
+  "adjacent_candidates": [],
+  "two_to_seven_day_candidates": [],
+  "method": "NFKC casefold whitespace and existing league-scoped aliases; score and ordered teams required; no date changes; postponement not inferred"
+}

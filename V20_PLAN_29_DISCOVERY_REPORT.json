@@ -1,0 +1,322 @@
+{
+  "research_only": true,
+  "production": false,
+  "reused_evaluation_period": true,
+  "combined_history": 9556,
+  "evaluation_count": 3104,
+  "cutoff": "2026-09-06",
+  "lines": {
+    "3.5": {
+      "realized": 1048,
+      "buckets": [
+        {
+          "n": 7,
+          "hits": 0,
+          "expected": 0.5323525115849538,
+          "lower": 0.0,
+          "upper": 0.1,
+          "hit_rate": 0.0,
+          "recall": 0.0
+        },
+        {
+          "n": 91,
+          "hits": 18,
+          "expected": 15.992374674193181,
+          "lower": 0.1,
+          "upper": 0.2,
+          "hit_rate": 0.1978021978021978,
+          "recall": 0.01717557251908397
+        },
+        {
+          "n": 902,
+          "hits": 273,
+          "expected": 236.30346580197832,
+          "lower": 0.2,
+          "upper": 0.3,
+          "hit_rate": 0.3026607538802661,
+          "recall": 0.26049618320610685
+        },
+        {
+          "n": 1342,
+          "hits": 432,
+          "expected": 462.4590632692754,
+          "lower": 0.3,
+          "upper": 0.4,
+          "hit_rate": 0.32190760059612517,
+          "recall": 0.4122137404580153
+        },
+        {
+          "n": 538,
+          "hits": 209,
+          "expected": 238.01873527717288,
+          "lower": 0.4,
+          "upper": 0.5,
+          "hit_rate": 0.38847583643122674,
+          "recall": 0.19942748091603055
+        },
+        {
+          "n": 206,
+          "hits": 111,
+          "expected": 111.037034563479,
+          "lower": 0.5,
+          "upper": 0.6,
+          "hit_rate": 0.5388349514563107,
+          "recall": 0.10591603053435114
+        },
+        {
+          "n": 16,
+          "hits": 4,
+          "expected": 9.879141684958162,
+          "lower": 0.6,
+          "upper": 0.65,
+          "hit_rate": 0.25,
+          "recall": 0.003816793893129771
+        },
+        {
+          "n": 2,
+          "hits": 1,
+          "expected": 1.3220831800112562,
+          "lower": 0.65,
+          "upper": 1.0,
+          "hit_rate": 0.5,
+          "recall": 0.0009541984732824427
+        }
+      ],
+      "below_threshold_hits": 1047
+    },
+    "4.5": {
+      "realized": 551,
+      "buckets": [
+        {
+          "n": 241,
+          "hits": 24,
+          "expected": 19.604710361394602,
+          "lower": 0.0,
+          "upper": 0.1,
+          "hit_rate": 0.0995850622406639,
+          "recall": 0.043557168784029036
+        },
+        {
+          "n": 1835,
+          "hits": 283,
+          "expected": 278.00766002392066,
+          "lower": 0.1,
+          "upper": 0.2,
+          "hit_rate": 0.1542234332425068,
+          "recall": 0.5136116152450091
+        },
+        {
+          "n": 773,
+          "hits": 168,
+          "expected": 185.2789594290336,
+          "lower": 0.2,
+          "upper": 0.3,
+          "hit_rate": 0.21733505821474774,
+          "recall": 0.30490018148820325
+        },
+        {
+          "n": 242,
+          "hits": 73,
+          "expected": 81.36698769951617,
+          "lower": 0.3,
+          "upper": 0.4,
+          "hit_rate": 0.30165289256198347,
+          "recall": 0.132486388384755
+        },
+        {
+          "n": 13,
+          "hits": 3,
+          "expected": 5.579438220765165,
+          "lower": 0.4,
+          "upper": 0.5,
+          "hit_rate": 0.23076923076923078,
+          "recall": 0.0054446460980036296
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.5,
+          "upper": 0.6,
+          "hit_rate": null,
+          "recall": 0.0
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.6,
+          "upper": 0.65,
+          "hit_rate": null,
+          "recall": 0.0
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.65,
+          "upper": 1.0,
+          "hit_rate": null,
+          "recall": 0.0
+        }
+      ],
+      "below_threshold_hits": 551
+    },
+    "5.5": {
+      "realized": 257,
+      "buckets": [
+        {
+          "n": 2207,
+          "hits": 135,
+          "expected": 137.4309064271468,
+          "lower": 0.0,
+          "upper": 0.1,
+          "hit_rate": 0.061169007702763935,
+          "recall": 0.5252918287937743
+        },
+        {
+          "n": 818,
+          "hits": 110,
+          "expected": 110.79597974981144,
+          "lower": 0.1,
+          "upper": 0.2,
+          "hit_rate": 0.13447432762836187,
+          "recall": 0.4280155642023346
+        },
+        {
+          "n": 79,
+          "hits": 12,
+          "expected": 17.576100718841108,
+          "lower": 0.2,
+          "upper": 0.3,
+          "hit_rate": 0.1518987341772152,
+          "recall": 0.04669260700389105
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.3,
+          "upper": 0.4,
+          "hit_rate": null,
+          "recall": 0.0
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.4,
+          "upper": 0.5,
+          "hit_rate": null,
+          "recall": 0.0
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.5,
+          "upper": 0.6,
+          "hit_rate": null,
+          "recall": 0.0
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.6,
+          "upper": 0.65,
+          "hit_rate": null,
+          "recall": 0.0
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.65,
+          "upper": 1.0,
+          "hit_rate": null,
+          "recall": 0.0
+        }
+      ],
+      "below_threshold_hits": 257
+    },
+    "6.5": {
+      "realized": 109,
+      "buckets": [
+        {
+          "n": 3018,
+          "hits": 101,
+          "expected": 102.98403208149328,
+          "lower": 0.0,
+          "upper": 0.1,
+          "hit_rate": 0.03346587143803843,
+          "recall": 0.926605504587156
+        },
+        {
+          "n": 86,
+          "hits": 8,
+          "expected": 9.965010229689485,
+          "lower": 0.1,
+          "upper": 0.2,
+          "hit_rate": 0.09302325581395349,
+          "recall": 0.07339449541284404
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.2,
+          "upper": 0.3,
+          "hit_rate": null,
+          "recall": 0.0
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.3,
+          "upper": 0.4,
+          "hit_rate": null,
+          "recall": 0.0
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.4,
+          "upper": 0.5,
+          "hit_rate": null,
+          "recall": 0.0
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.5,
+          "upper": 0.6,
+          "hit_rate": null,
+          "recall": 0.0
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.6,
+          "upper": 0.65,
+          "hit_rate": null,
+          "recall": 0.0
+        },
+        {
+          "n": 0,
+          "hits": 0,
+          "expected": 0.0,
+          "lower": 0.65,
+          "upper": 1.0,
+          "hit_rate": null,
+          "recall": 0.0
+        }
+      ],
+      "below_threshold_hits": 109
+    }
+  }
+}

@@ -1,0 +1,60 @@
+name: V20 - Kalici gunluk kupon arsivi
+on:
+  workflow_dispatch:
+    inputs:
+      persist:
+        description: "Write only the canonical coupon archive; no live publication"
+        type: boolean
+        default: false
+  schedule:
+    - cron: '20 */2 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: v20-daily-coupon-archive-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  archive:
+    if: github.repository == 'necatiaktu/tipster-pro-v20' && (github.event_name == 'workflow_dispatch' || vars.V20_COUPON_ARCHIVE_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_v20_coupon_archive183 test_v20_security
+      - name: Archive already locked coupon selections
+        env:
+          PERSIST: ${{ github.event_name == 'schedule' || inputs.persist == true }}
+        run: |
+          if [[ "$PERSIST" == true ]]; then
+            python v20_coupon_archive183.py --commit
+          else
+            python v20_coupon_archive183.py
+          fi
+      - name: Persist only canonical archive using non-force push
+        if: github.event_name == 'schedule' || inputs.persist == true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          target=v20_data/daily_coupons183.json
+          [[ "$(git diff --name-only)" == "$target" ]] || {
+            [[ -z "$(git diff --name-only)" ]] && exit 0
+            echo 'Unexpected tracked changes; refusing to push.' >&2
+            exit 1
+          }
+          git add -- "$target"
+          [[ "$(git diff --cached --name-only)" == "$target" ]]
+          git config user.name 'V20 coupon archive'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Freeze V20 daily coupon archive'
+          gh auth setup-git
+          git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"

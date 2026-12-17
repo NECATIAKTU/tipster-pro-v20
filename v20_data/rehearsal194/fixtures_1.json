@@ -1,0 +1,2008 @@
+{
+  "checked_at": "2026-12-17T01:42:46.230124+00:00",
+  "production": false,
+  "live_verified": false,
+  "publication_blocked": true,
+  "leagues": [
+    {
+      "league": "eng.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "eng.1",
+          "event_id": "401879203",
+          "home": "Brentford",
+          "away": "Newcastle United",
+          "home_team_id": "337",
+          "away_team_id": "361",
+          "kickoff": "2026-12-19T12:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.1",
+          "event_id": "401878740",
+          "home": "AFC Bournemouth",
+          "away": "Coventry City",
+          "home_team_id": "349",
+          "away_team_id": "388",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.1",
+          "event_id": "401879201",
+          "home": "Leeds United",
+          "away": "Fulham",
+          "home_team_id": "357",
+          "away_team_id": "370",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.1",
+          "event_id": "401879199",
+          "home": "Manchester City",
+          "away": "Hull City",
+          "home_team_id": "382",
+          "away_team_id": "306",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.1",
+          "event_id": "401879200",
+          "home": "Liverpool",
+          "away": "Tottenham Hotspur",
+          "home_team_id": "364",
+          "away_team_id": "367",
+          "kickoff": "2026-12-19T17:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.1",
+          "event_id": "401878739",
+          "home": "Brighton & Hove Albion",
+          "away": "Ipswich Town",
+          "home_team_id": "331",
+          "away_team_id": "373",
+          "kickoff": "2026-12-20T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.1",
+          "event_id": "401879198",
+          "home": "Nottm Forest",
+          "away": "Everton",
+          "home_team_id": "393",
+          "away_team_id": "368",
+          "kickoff": "2026-12-20T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.1",
+          "event_id": "401878738",
+          "home": "Sunderland",
+          "away": "Crystal Palace",
+          "home_team_id": "366",
+          "away_team_id": "384",
+          "kickoff": "2026-12-20T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.1",
+          "event_id": "401879204",
+          "home": "Arsenal",
+          "away": "Man United",
+          "home_team_id": "359",
+          "away_team_id": "360",
+          "kickoff": "2026-12-20T16:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.1",
+          "event_id": "401879202",
+          "home": "Chelsea",
+          "away": "Aston Villa",
+          "home_team_id": "363",
+          "away_team_id": "362",
+          "kickoff": "2026-12-21T20:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "eng.2",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "eng.2",
+          "event_id": "401880078",
+          "home": "West Bromwich Albion",
+          "away": "Sheffield United",
+          "home_team_id": "383",
+          "away_team_id": "398",
+          "kickoff": "2026-12-18T20:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.2",
+          "event_id": "401880088",
+          "home": "Birmingham City",
+          "away": "West Ham United",
+          "home_team_id": "392",
+          "away_team_id": "371",
+          "kickoff": "2026-12-19T12:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.2",
+          "event_id": "401880087",
+          "home": "Bristol City",
+          "away": "Cardiff City",
+          "home_team_id": "333",
+          "away_team_id": "347",
+          "kickoff": "2026-12-19T12:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.2",
+          "event_id": "401880083",
+          "home": "Millwall",
+          "away": "Charlton Athletic",
+          "home_team_id": "391",
+          "away_team_id": "372",
+          "kickoff": "2026-12-19T12:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.2",
+          "event_id": "401880080",
+          "home": "Swansea City",
+          "away": "Preston North End",
+          "home_team_id": "318",
+          "away_team_id": "394",
+          "kickoff": "2026-12-19T12:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.2",
+          "event_id": "401880079",
+          "home": "Watford",
+          "away": "Bolton Wanderers",
+          "home_team_id": "395",
+          "away_team_id": "358",
+          "kickoff": "2026-12-19T12:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.2",
+          "event_id": "401880086",
+          "home": "Burnley",
+          "away": "Stoke City",
+          "home_team_id": "379",
+          "away_team_id": "336",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.2",
+          "event_id": "401880085",
+          "home": "Derby County",
+          "away": "Lincoln City",
+          "home_team_id": "374",
+          "away_team_id": "314",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.2",
+          "event_id": "401880084",
+          "home": "Middlesbrough",
+          "away": "Portsmouth",
+          "home_team_id": "369",
+          "away_team_id": "385",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.2",
+          "event_id": "401880082",
+          "home": "Norwich City",
+          "away": "Wolverhampton Wanderers",
+          "home_team_id": "381",
+          "away_team_id": "380",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.2",
+          "event_id": "401880081",
+          "home": "Southampton",
+          "away": "Blackburn Rovers",
+          "home_team_id": "376",
+          "away_team_id": "365",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "eng.2",
+          "event_id": "401880077",
+          "home": "Wrexham",
+          "away": "Queens Park Rangers",
+          "home_team_id": "352",
+          "away_team_id": "334",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "ger.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "ger.1",
+          "event_id": "401884700",
+          "home": "Bayern Munich",
+          "away": "Werder Bremen",
+          "home_team_id": "132",
+          "away_team_id": "137",
+          "kickoff": "2026-12-18T19:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.1",
+          "event_id": "401884698",
+          "home": "Bayer Leverkusen",
+          "away": "Eintracht Frankfurt",
+          "home_team_id": "131",
+          "away_team_id": "125",
+          "kickoff": "2026-12-19T14:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.1",
+          "event_id": "401884696",
+          "home": "FC Augsburg",
+          "away": "SC Paderborn 07",
+          "home_team_id": "3841",
+          "away_team_id": "3307",
+          "kickoff": "2026-12-19T14:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.1",
+          "event_id": "401884695",
+          "home": "Mainz",
+          "away": "FC Cologne",
+          "home_team_id": "2950",
+          "away_team_id": "122",
+          "kickoff": "2026-12-19T14:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.1",
+          "event_id": "401884692",
+          "home": "SV Elversberg",
+          "away": "Hamburg SV",
+          "home_team_id": "10388",
+          "away_team_id": "127",
+          "kickoff": "2026-12-19T14:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.1",
+          "event_id": "401884699",
+          "home": "RB Leipzig",
+          "away": "Borussia Dortmund",
+          "home_team_id": "11420",
+          "away_team_id": "124",
+          "kickoff": "2026-12-19T17:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.1",
+          "event_id": "401884697",
+          "home": "SC Freiburg",
+          "away": "VfB Stuttgart",
+          "home_team_id": "126",
+          "away_team_id": "134",
+          "kickoff": "2026-12-20T14:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.1",
+          "event_id": "401884694",
+          "home": "Union Berlin",
+          "away": "TSG Hoffenheim",
+          "home_team_id": "598",
+          "away_team_id": "7911",
+          "kickoff": "2026-12-20T16:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.1",
+          "event_id": "401884693",
+          "home": "Schalke 04",
+          "away": "Borussia Mönchengladbach",
+          "home_team_id": "133",
+          "away_team_id": "268",
+          "kickoff": "2026-12-20T18:30:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "ger.2",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "ger.2",
+          "event_id": "401885015",
+          "home": "1. FC Nürnberg",
+          "away": "VfL Osnabrück",
+          "home_team_id": "269",
+          "away_team_id": "7013",
+          "kickoff": "2026-12-18T17:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.2",
+          "event_id": "401885012",
+          "home": "Energie Cottbus",
+          "away": "Holstein Kiel",
+          "home_team_id": "123",
+          "away_team_id": "7884",
+          "kickoff": "2026-12-18T17:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.2",
+          "event_id": "401885013",
+          "home": "Karlsruher SC",
+          "away": "Dynamo Dresden",
+          "home_team_id": "4471",
+          "away_team_id": "7017",
+          "kickoff": "2026-12-19T12:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.2",
+          "event_id": "401885019",
+          "home": "St. Pauli",
+          "away": "Hertha Berlin",
+          "home_team_id": "270",
+          "away_team_id": "129",
+          "kickoff": "2026-12-19T12:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.2",
+          "event_id": "401885020",
+          "home": "VfL Wolfsburg",
+          "away": "Arminia Bielefeld",
+          "home_team_id": "138",
+          "away_team_id": "2506",
+          "kickoff": "2026-12-19T12:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.2",
+          "event_id": "401885014",
+          "home": "VfL Bochum",
+          "away": "1. FC Magdeburg",
+          "home_team_id": "121",
+          "away_team_id": "10382",
+          "kickoff": "2026-12-19T19:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.2",
+          "event_id": "401885018",
+          "home": "1. FC Heidenheim 1846",
+          "away": "TSV Eintracht Braunschweig",
+          "home_team_id": "6418",
+          "away_team_id": "3067",
+          "kickoff": "2026-12-20T12:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.2",
+          "event_id": "401885017",
+          "home": "Hannover 96",
+          "away": "Kaiserslautern",
+          "home_team_id": "2428",
+          "away_team_id": "130",
+          "kickoff": "2026-12-20T12:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ger.2",
+          "event_id": "401885016",
+          "home": "SV Darmstadt 98",
+          "away": "SpVgg Greuther Fürth",
+          "home_team_id": "3812",
+          "away_team_id": "3070",
+          "kickoff": "2026-12-20T12:30:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "ger.3",
+      "status": "FAILED",
+      "error": "HTTP Error 400: Bad Request",
+      "fixtures": []
+    },
+    {
+      "league": "tur.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "tur.1",
+          "event_id": "401888363",
+          "home": "Amed SFK",
+          "away": "Goztepe",
+          "home_team_id": "132335",
+          "away_team_id": "789",
+          "kickoff": "2026-12-18T17:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "tur.1",
+          "event_id": "401888219",
+          "home": "Kasimpasa",
+          "away": "Fenerbahce",
+          "home_team_id": "6870",
+          "away_team_id": "436",
+          "kickoff": "2026-12-18T17:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "tur.1",
+          "event_id": "401888217",
+          "home": "Konyaspor",
+          "away": "Eyupspor",
+          "home_team_id": "7648",
+          "away_team_id": "20729",
+          "kickoff": "2026-12-19T10:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "tur.1",
+          "event_id": "401888218",
+          "home": "Istanbul Basaksehir",
+          "away": "Erzurum BB",
+          "home_team_id": "7914",
+          "away_team_id": "19267",
+          "kickoff": "2026-12-19T13:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "tur.1",
+          "event_id": "401888216",
+          "home": "Galatasaray",
+          "away": "Alanyaspor",
+          "home_team_id": "432",
+          "away_team_id": "9078",
+          "kickoff": "2026-12-19T16:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "tur.1",
+          "event_id": "401888362",
+          "home": "Genclerbirligi",
+          "away": "Çorum FK",
+          "home_team_id": "996",
+          "away_team_id": "132334",
+          "kickoff": "2026-12-20T10:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "tur.1",
+          "event_id": "401888214",
+          "home": "Samsunspor",
+          "away": "Gaziantep FK",
+          "home_team_id": "11429",
+          "away_team_id": "20070",
+          "kickoff": "2026-12-20T13:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "tur.1",
+          "event_id": "401888215",
+          "home": "Besiktas",
+          "away": "Caykur Rizespor",
+          "home_team_id": "1895",
+          "away_team_id": "7656",
+          "kickoff": "2026-12-20T16:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "tur.1",
+          "event_id": "401888220",
+          "home": "Trabzonspor",
+          "away": "Kocaelispor",
+          "home_team_id": "997",
+          "away_team_id": "995",
+          "kickoff": "2026-12-21T17:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "tur.2",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "gre.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "gre.1",
+          "event_id": "401896706",
+          "home": "Volos NFC",
+          "away": "Levadiakos",
+          "home_team_id": "20043",
+          "away_team_id": "5276",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "gre.1",
+          "event_id": "401896708",
+          "home": "Asteras Tripoli",
+          "away": "PAOK",
+          "home_team_id": "8354",
+          "away_team_id": "605",
+          "kickoff": "2026-12-19T17:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "gre.1",
+          "event_id": "401896705",
+          "home": "Kifisia",
+          "away": "Atromitos",
+          "home_team_id": "21969",
+          "away_team_id": "6790",
+          "kickoff": "2026-12-19T18:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "gre.1",
+          "event_id": "401896704",
+          "home": "Olympiacos",
+          "away": "Panetolikos",
+          "home_team_id": "435",
+          "away_team_id": "11431",
+          "kickoff": "2026-12-20T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "gre.1",
+          "event_id": "401896801",
+          "home": "Panathinaikos",
+          "away": "Iraklis",
+          "home_team_id": "443",
+          "away_team_id": "2575",
+          "kickoff": "2026-12-20T15:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "gre.1",
+          "event_id": "401896802",
+          "home": "OFI Crete",
+          "away": "Kalamata",
+          "home_team_id": "1010",
+          "away_team_id": "132429",
+          "kickoff": "2026-12-20T16:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "gre.1",
+          "event_id": "401896707",
+          "home": "Aris",
+          "away": "AEK Athens",
+          "home_team_id": "11553",
+          "away_team_id": "887",
+          "kickoff": "2026-12-20T17:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "gre.1",
+          "event_id": "401896717",
+          "home": "Olympiacos",
+          "away": "AEK Athens",
+          "home_team_id": "435",
+          "away_team_id": "887",
+          "kickoff": "2026-12-23T18:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [
+        {
+          "event_id": "401896749",
+          "reason": "Not scheduled"
+        }
+      ],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "pol.1",
+      "status": "FAILED",
+      "error": "HTTP Error 400: Bad Request",
+      "fixtures": []
+    },
+    {
+      "league": "rsa.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "rsa.1",
+          "event_id": "401901983",
+          "home": "Marumo Gallants",
+          "away": "Kaizer Chiefs",
+          "home_team_id": "13317",
+          "away_team_id": "7081",
+          "kickoff": "2026-12-19T13:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "rsa.1",
+          "event_id": "401901982",
+          "home": "Sekhukhune United FC",
+          "away": "Golden Arrows",
+          "home_team_id": "20814",
+          "away_team_id": "7077",
+          "kickoff": "2026-12-19T13:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "rsa.1",
+          "event_id": "401901981",
+          "home": "AmaZulu",
+          "away": "Kruger United",
+          "home_team_id": "7079",
+          "away_team_id": "22350",
+          "kickoff": "2026-12-19T16:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "rsa.1",
+          "event_id": "401901979",
+          "home": "Richards Bay FC",
+          "away": "Siwelele",
+          "home_team_id": "18825",
+          "away_team_id": "131361",
+          "kickoff": "2026-12-20T13:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "rsa.1",
+          "event_id": "401901984",
+          "home": "Stellenbosch",
+          "away": "Mamelodi Sundowns",
+          "home_team_id": "18615",
+          "away_team_id": "7084",
+          "kickoff": "2026-12-20T13:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "rsa.1",
+          "event_id": "401901978",
+          "home": "TS Galaxy FC",
+          "away": "Milford FC",
+          "home_team_id": "19298",
+          "away_team_id": "21990",
+          "kickoff": "2026-12-20T13:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "rsa.1",
+          "event_id": "401901977",
+          "home": "Durban City",
+          "away": "Chippa United",
+          "home_team_id": "22348",
+          "away_team_id": "11913",
+          "kickoff": "2026-12-20T16:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [
+        {
+          "event_id": "401901986",
+          "reason": "Not scheduled"
+        },
+        {
+          "event_id": "401901985",
+          "reason": "Not scheduled"
+        },
+        {
+          "event_id": "401901980",
+          "reason": "Not scheduled"
+        }
+      ],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "ita.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "ita.1",
+          "event_id": "401875016",
+          "home": "Frosinone",
+          "away": "Lazio",
+          "home_team_id": "4057",
+          "away_team_id": "112",
+          "kickoff": "2026-12-18T17:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.1",
+          "event_id": "401874996",
+          "home": "Lecce",
+          "away": "Internazionale",
+          "home_team_id": "113",
+          "away_team_id": "110",
+          "kickoff": "2026-12-18T19:45:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.1",
+          "event_id": "401874973",
+          "home": "Sassuolo",
+          "away": "Parma",
+          "home_team_id": "3997",
+          "away_team_id": "115",
+          "kickoff": "2026-12-19T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.1",
+          "event_id": "401875044",
+          "home": "AC Milan",
+          "away": "Como",
+          "home_team_id": "103",
+          "away_team_id": "2572",
+          "kickoff": "2026-12-19T17:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.1",
+          "event_id": "401874813",
+          "home": "AS Roma",
+          "away": "Juventus",
+          "home_team_id": "104",
+          "away_team_id": "111",
+          "kickoff": "2026-12-19T19:45:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.1",
+          "event_id": "401874836",
+          "home": "Fiorentina",
+          "away": "Bologna",
+          "home_team_id": "109",
+          "away_team_id": "107",
+          "kickoff": "2026-12-20T11:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.1",
+          "event_id": "401874785",
+          "home": "Torino",
+          "away": "Cagliari",
+          "home_team_id": "239",
+          "away_team_id": "2925",
+          "kickoff": "2026-12-20T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.1",
+          "event_id": "401875118",
+          "home": "Venezia",
+          "away": "Monza",
+          "home_team_id": "17530",
+          "away_team_id": "4007",
+          "kickoff": "2026-12-20T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.1",
+          "event_id": "401875045",
+          "home": "Genoa",
+          "away": "Udinese",
+          "home_team_id": "3263",
+          "away_team_id": "118",
+          "kickoff": "2026-12-20T17:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.1",
+          "event_id": "401874777",
+          "home": "Atalanta",
+          "away": "Napoli",
+          "home_team_id": "105",
+          "away_team_id": "114",
+          "kickoff": "2026-12-20T19:45:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "ita.2",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "ita.2",
+          "event_id": "401899484",
+          "home": "Hellas Verona",
+          "away": "Cremonese",
+          "home_team_id": "119",
+          "away_team_id": "4050",
+          "kickoff": "2026-12-18T19:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.2",
+          "event_id": "401899488",
+          "home": "Benevento",
+          "away": "Pisa",
+          "home_team_id": "4059",
+          "away_team_id": "3956",
+          "kickoff": "2026-12-19T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.2",
+          "event_id": "401899487",
+          "home": "Carrarese",
+          "away": "US Avellino",
+          "home_team_id": "3988",
+          "away_team_id": "4055",
+          "kickoff": "2026-12-19T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.2",
+          "event_id": "401899483",
+          "home": "Juve Stabia",
+          "away": "Mantova",
+          "home_team_id": "3975",
+          "away_team_id": "3991",
+          "kickoff": "2026-12-19T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.2",
+          "event_id": "401899481",
+          "home": "Padova",
+          "away": "Cesena",
+          "home_team_id": "3952",
+          "away_team_id": "3337",
+          "kickoff": "2026-12-19T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.2",
+          "event_id": "401899482",
+          "home": "Vicenza",
+          "away": "Sudtirol",
+          "home_team_id": "120",
+          "away_team_id": "11139",
+          "kickoff": "2026-12-19T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.2",
+          "event_id": "401899485",
+          "home": "Empoli",
+          "away": "Sampdoria",
+          "home_team_id": "2574",
+          "away_team_id": "2734",
+          "kickoff": "2026-12-19T16:15:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.2",
+          "event_id": "401899489",
+          "home": "Ascoli",
+          "away": "Modena",
+          "home_team_id": "3346",
+          "away_team_id": "2573",
+          "kickoff": "2026-12-19T18:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.2",
+          "event_id": "401899486",
+          "home": "Catanzaro",
+          "away": "Arezzo",
+          "home_team_id": "3257",
+          "away_team_id": "3345",
+          "kickoff": "2026-12-20T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ita.2",
+          "event_id": "401899480",
+          "home": "Palermo",
+          "away": "Virtus Entella",
+          "home_team_id": "2923",
+          "away_team_id": "11137",
+          "kickoff": "2026-12-20T16:15:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "bel.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "bel.1",
+          "event_id": "401878914",
+          "home": "Antwerp",
+          "away": "OH Leuven",
+          "home_team_id": "17544",
+          "away_team_id": "5579",
+          "kickoff": "2026-12-18T19:45:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "bel.1",
+          "event_id": "401878915",
+          "home": "Waasland-Beveren",
+          "away": "KV Mechelen",
+          "home_team_id": "13450",
+          "away_team_id": "7879",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "bel.1",
+          "event_id": "401878913",
+          "home": "Cercle Brugge KSV",
+          "away": "Zulte-Waregem",
+          "home_team_id": "3610",
+          "away_team_id": "4691",
+          "kickoff": "2026-12-19T17:15:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "bel.1",
+          "event_id": "401878911",
+          "home": "Lommel SK",
+          "away": "RAAL La Louvière",
+          "home_team_id": "22269",
+          "away_team_id": "131235",
+          "kickoff": "2026-12-19T19:45:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "bel.1",
+          "event_id": "401878912",
+          "home": "Royal Charleroi SC",
+          "away": "Racing Genk",
+          "home_team_id": "3616",
+          "away_team_id": "938",
+          "kickoff": "2026-12-19T19:45:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "bel.1",
+          "event_id": "401878910",
+          "home": "Standard Liege",
+          "away": "Anderlecht",
+          "home_team_id": "559",
+          "away_team_id": "441",
+          "kickoff": "2026-12-20T12:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "bel.1",
+          "event_id": "401878909",
+          "home": "Sint-Truidense",
+          "away": "KV Kortrijk",
+          "home_team_id": "936",
+          "away_team_id": "5786",
+          "kickoff": "2026-12-20T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "bel.1",
+          "event_id": "401878908",
+          "home": "Union St.-Gilloise",
+          "away": "Club Brugge",
+          "home_team_id": "5807",
+          "away_team_id": "570",
+          "kickoff": "2026-12-20T17:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "bel.1",
+          "event_id": "401878907",
+          "home": "KVC Westerlo",
+          "away": "KAA Gent",
+          "home_team_id": "606",
+          "away_team_id": "3611",
+          "kickoff": "2026-12-20T18:15:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "swe.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "ind.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "ind.1",
+          "event_id": "401925385",
+          "home": "Mumbai City FC",
+          "away": "Mohun Bagan Super Giant",
+          "home_team_id": "18002",
+          "away_team_id": "20774",
+          "kickoff": "2026-12-17T11:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ind.1",
+          "event_id": "401925384",
+          "home": "Bengaluru FC",
+          "away": "East Bengal FC",
+          "home_team_id": "18851",
+          "away_team_id": "8897",
+          "kickoff": "2026-12-17T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ind.1",
+          "event_id": "401925383",
+          "home": "Sporting Club Delhi",
+          "away": "Churchill Brothers",
+          "home_team_id": "131703",
+          "away_team_id": "8896",
+          "kickoff": "2026-12-20T11:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ind.1",
+          "event_id": "401925382",
+          "home": "Odisha FC",
+          "away": "Kerala Blasters FC",
+          "home_team_id": "17998",
+          "away_team_id": "17997",
+          "kickoff": "2026-12-20T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ind.1",
+          "event_id": "401925381",
+          "home": "Mumbai City FC",
+          "away": "Inter Kashi",
+          "home_team_id": "18002",
+          "away_team_id": "22069",
+          "kickoff": "2026-12-21T14:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ind.1",
+          "event_id": "401925379",
+          "home": "Bengaluru FC",
+          "away": "Punjab FC",
+          "home_team_id": "18851",
+          "away_team_id": "18894",
+          "kickoff": "2026-12-22T11:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ind.1",
+          "event_id": "401925378",
+          "home": "FC GOA",
+          "away": "Mohun Bagan Super Giant",
+          "home_team_id": "18003",
+          "away_team_id": "20774",
+          "kickoff": "2026-12-22T14:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [
+        {
+          "event_id": "401925387",
+          "reason": "Not scheduled"
+        },
+        {
+          "event_id": "401925386",
+          "reason": "Not scheduled"
+        }
+      ],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "fra.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "fra.2",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "ned.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "ned.1",
+          "event_id": "401875503",
+          "home": "Telstar",
+          "away": "Willem II",
+          "home_team_id": "3735",
+          "away_team_id": "156",
+          "kickoff": "2026-12-18T19:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.1",
+          "event_id": "401875511",
+          "home": "Excelsior",
+          "away": "AZ Alkmaar",
+          "home_team_id": "2566",
+          "away_team_id": "140",
+          "kickoff": "2026-12-19T15:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.1",
+          "event_id": "401875508",
+          "home": "Fortuna Sittard",
+          "away": "Sparta Rotterdam",
+          "home_team_id": "143",
+          "away_team_id": "151",
+          "kickoff": "2026-12-19T17:45:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.1",
+          "event_id": "401875510",
+          "home": "FC Utrecht",
+          "away": "Heerenveen",
+          "home_team_id": "153",
+          "away_team_id": "146",
+          "kickoff": "2026-12-19T20:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.1",
+          "event_id": "401875506",
+          "home": "NEC Nijmegen",
+          "away": "ADO Den Haag",
+          "home_team_id": "147",
+          "away_team_id": "2726",
+          "kickoff": "2026-12-20T11:15:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.1",
+          "event_id": "401875509",
+          "home": "Feyenoord Rotterdam",
+          "away": "FC Twente",
+          "home_team_id": "142",
+          "away_team_id": "152",
+          "kickoff": "2026-12-20T13:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.1",
+          "event_id": "401875504",
+          "home": "SC Cambuur",
+          "away": "FC Groningen",
+          "home_team_id": "3736",
+          "away_team_id": "145",
+          "kickoff": "2026-12-20T13:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.1",
+          "event_id": "401875507",
+          "home": "Go Ahead Eagles",
+          "away": "Ajax Amsterdam",
+          "home_team_id": "3706",
+          "away_team_id": "139",
+          "kickoff": "2026-12-20T15:45:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.1",
+          "event_id": "401875505",
+          "home": "PSV Eindhoven",
+          "away": "PEC Zwolle",
+          "home_team_id": "148",
+          "away_team_id": "2565",
+          "kickoff": "2026-12-20T19:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "ned.2",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "ned.2",
+          "event_id": "401875480",
+          "home": "De Graafschap",
+          "away": "Heracles Almelo",
+          "home_team_id": "144",
+          "away_team_id": "3708",
+          "kickoff": "2026-12-18T19:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.2",
+          "event_id": "401875479",
+          "home": "FC Dordrecht",
+          "away": "FC Den Bosch",
+          "home_team_id": "4426",
+          "away_team_id": "271",
+          "kickoff": "2026-12-18T19:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.2",
+          "event_id": "401876073",
+          "home": "FC Volendam",
+          "away": "FC Emmen",
+          "home_team_id": "2727",
+          "away_team_id": "3707",
+          "kickoff": "2026-12-18T19:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.2",
+          "event_id": "401875478",
+          "home": "Helmond Sport",
+          "away": "Jong AZ",
+          "home_team_id": "3775",
+          "away_team_id": "18748",
+          "kickoff": "2026-12-18T19:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.2",
+          "event_id": "401876078",
+          "home": "Jong PSV",
+          "away": "FC Eindhoven",
+          "home_team_id": "9983",
+          "away_team_id": "3732",
+          "kickoff": "2026-12-18T19:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.2",
+          "event_id": "401876074",
+          "home": "MVV Maastricht",
+          "away": "TOP Oss",
+          "home_team_id": "3730",
+          "away_team_id": "3728",
+          "kickoff": "2026-12-18T19:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.2",
+          "event_id": "401876075",
+          "home": "NAC Breda",
+          "away": "Roda JC Kerkrade",
+          "home_team_id": "141",
+          "away_team_id": "149",
+          "kickoff": "2026-12-18T19:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.2",
+          "event_id": "401876076",
+          "home": "RKC Waalwijk",
+          "away": "Jong Ajax",
+          "home_team_id": "155",
+          "away_team_id": "10597",
+          "kickoff": "2026-12-18T19:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.2",
+          "event_id": "401876077",
+          "home": "VVV-Venlo",
+          "away": "Jong FC Utrecht",
+          "home_team_id": "3731",
+          "away_team_id": "18278",
+          "kickoff": "2026-12-19T15:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "ned.2",
+          "event_id": "401875481",
+          "home": "Almere City",
+          "away": "Vitesse",
+          "home_team_id": "5291",
+          "away_team_id": "154",
+          "kickoff": "2026-12-19T19:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "sco.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "sco.1",
+          "event_id": "401878307",
+          "home": "Dundee United",
+          "away": "Kilmarnock",
+          "home_team_id": "264",
+          "away_team_id": "260",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "sco.1",
+          "event_id": "401878306",
+          "home": "Hibernian",
+          "away": "St Johnstone",
+          "home_team_id": "258",
+          "away_team_id": "267",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "sco.1",
+          "event_id": "401878305",
+          "home": "Motherwell",
+          "away": "Dundee",
+          "home_team_id": "266",
+          "away_team_id": "261",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "sco.1",
+          "event_id": "401878303",
+          "home": "St Mirren",
+          "away": "Falkirk",
+          "home_team_id": "250",
+          "away_team_id": "254",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "sco.1",
+          "event_id": "401878308",
+          "home": "Aberdeen",
+          "away": "Celtic",
+          "home_team_id": "263",
+          "away_team_id": "256",
+          "kickoff": "2026-12-20T12:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "sco.1",
+          "event_id": "401878304",
+          "home": "Rangers",
+          "away": "Heart of Midlothian",
+          "home_team_id": "257",
+          "away_team_id": "262",
+          "kickoff": "2026-12-20T14:30:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "sco.2",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "sco.2",
+          "event_id": "401878503",
+          "home": "Queen's Park",
+          "away": "Raith Rovers",
+          "home_team_id": "422",
+          "away_team_id": "249",
+          "kickoff": "2026-12-18T19:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "sco.2",
+          "event_id": "401878506",
+          "home": "Greenock Morton",
+          "away": "Arbroath",
+          "home_team_id": "411",
+          "away_team_id": "252",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "sco.2",
+          "event_id": "401878505",
+          "home": "Livingston",
+          "away": "Dunfermline Athletic",
+          "home_team_id": "259",
+          "away_team_id": "265",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "sco.2",
+          "event_id": "401878504",
+          "home": "Partick Thistle",
+          "away": "Ayr United",
+          "home_team_id": "247",
+          "away_team_id": "248",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "sco.2",
+          "event_id": "401878502",
+          "home": "Stenhousemuir",
+          "away": "Inverness Caledonian Thistle",
+          "home_team_id": "405",
+          "away_team_id": "253",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "sco.2",
+          "event_id": "401878501",
+          "home": "Arbroath",
+          "away": "Inverness Caledonian Thistle",
+          "home_team_id": "252",
+          "away_team_id": "253",
+          "kickoff": "2026-12-23T19:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "sco.2",
+          "event_id": "401878500",
+          "home": "Ayr United",
+          "away": "Greenock Morton",
+          "home_team_id": "248",
+          "away_team_id": "411",
+          "kickoff": "2026-12-23T19:45:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "sco.3",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "aus.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "aus.1",
+          "event_id": "401892122",
+          "home": "Sydney FC",
+          "away": "Perth Glory FC",
+          "home_team_id": "5327",
+          "away_team_id": "5322",
+          "kickoff": "2026-12-18T08:40:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "aus.1",
+          "event_id": "401892121",
+          "home": "Wellington Phoenix",
+          "away": "Auckland FC",
+          "home_team_id": "8352",
+          "away_team_id": "22344",
+          "kickoff": "2026-12-19T04:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "aus.1",
+          "event_id": "401892120",
+          "home": "Brisbane Roar FC",
+          "away": "Western Sydney Wanderers FC",
+          "home_team_id": "5326",
+          "away_team_id": "13696",
+          "kickoff": "2026-12-19T06:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "aus.1",
+          "event_id": "401892119",
+          "home": "Melbourne City FC",
+          "away": "Melbourne Victory",
+          "home_team_id": "11143",
+          "away_team_id": "5328",
+          "kickoff": "2026-12-19T08:40:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "aus.1",
+          "event_id": "401892118",
+          "home": "Adelaide United FC",
+          "away": "Newcastle Jets",
+          "home_team_id": "5321",
+          "away_team_id": "5323",
+          "kickoff": "2026-12-20T08:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "aus.1",
+          "event_id": "401892117",
+          "home": "Macarthur FC",
+          "away": "Central Coast Mariners FC",
+          "home_team_id": "19340",
+          "away_team_id": "5325",
+          "kickoff": "2026-12-21T08:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "aus.w.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "aus.w.1",
+          "event_id": "401913220",
+          "home": "Melbourne City",
+          "away": "Melbourne Victory ",
+          "home_team_id": "20280",
+          "away_team_id": "20284",
+          "kickoff": "2026-12-19T05:55:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "aus.w.1",
+          "event_id": "401913219",
+          "home": "Canberra United ",
+          "away": "Newcastle Jets ",
+          "home_team_id": "20288",
+          "away_team_id": "20287",
+          "kickoff": "2026-12-19T06:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "aus.w.1",
+          "event_id": "401913218",
+          "home": "Perth Glory",
+          "away": "Western Sydney ",
+          "home_team_id": "20282",
+          "away_team_id": "20283",
+          "kickoff": "2026-12-19T09:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "aus.w.1",
+          "event_id": "401913217",
+          "home": "Wellington Phoenix",
+          "away": "Brisbane Roar",
+          "home_team_id": "21133",
+          "away_team_id": "20281",
+          "kickoff": "2026-12-20T02:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "aus.w.1",
+          "event_id": "401913216",
+          "home": "Sydney FC ",
+          "away": "Central Coast Mariners",
+          "home_team_id": "20285",
+          "away_team_id": "21991",
+          "kickoff": "2026-12-20T06:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "bra.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "arg.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "arg.2",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "arg.2",
+          "event_id": "401938815",
+          "home": "Deportivo Madryn",
+          "away": "Colón (Santa Fe)",
+          "home_team_id": "18260",
+          "away_team_id": "7",
+          "kickoff": "2026-12-19T20:30:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "arg.3",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "arg.3",
+          "event_id": "401940160",
+          "home": "Arsenal Sarandi",
+          "away": "Camioneros",
+          "home_team_id": "2635",
+          "away_team_id": "18662",
+          "kickoff": "2026-12-19T21:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "crc.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [],
+      "rejected": [
+        {
+          "event_id": "401915250",
+          "reason": "Not scheduled"
+        },
+        {
+          "event_id": "401915248",
+          "reason": "Not scheduled"
+        }
+      ],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "bol.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "uru.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "esp.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "esp.1",
+          "event_id": "401882758",
+          "home": "Sevilla",
+          "away": "Racing Santander",
+          "home_team_id": "243",
+          "away_team_id": "87",
+          "kickoff": "2026-12-19T13:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "esp.1",
+          "event_id": "401882757",
+          "home": "Valencia",
+          "away": "Espanyol",
+          "home_team_id": "94",
+          "away_team_id": "88",
+          "kickoff": "2026-12-19T15:15:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "esp.1",
+          "event_id": "401882760",
+          "home": "Osasuna",
+          "away": "Villarreal",
+          "home_team_id": "97",
+          "away_team_id": "102",
+          "kickoff": "2026-12-19T17:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "esp.1",
+          "event_id": "401882762",
+          "home": "Barcelona",
+          "away": "Real Sociedad",
+          "home_team_id": "83",
+          "away_team_id": "89",
+          "kickoff": "2026-12-19T20:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "esp.1",
+          "event_id": "401882759",
+          "home": "Rayo Vallecano",
+          "away": "Málaga",
+          "home_team_id": "101",
+          "away_team_id": "99",
+          "kickoff": "2026-12-20T13:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "esp.1",
+          "event_id": "401882764",
+          "home": "Celta Vigo",
+          "away": "Atlético Madrid",
+          "home_team_id": "85",
+          "away_team_id": "1068",
+          "kickoff": "2026-12-20T15:15:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "esp.1",
+          "event_id": "401882766",
+          "home": "Alavés",
+          "away": "Elche",
+          "home_team_id": "96",
+          "away_team_id": "3751",
+          "kickoff": "2026-12-20T17:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "esp.1",
+          "event_id": "401882761",
+          "home": "Getafe",
+          "away": "Levante",
+          "home_team_id": "2922",
+          "away_team_id": "1538",
+          "kickoff": "2026-12-20T17:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "esp.1",
+          "event_id": "401882763",
+          "home": "Deportivo",
+          "away": "Real Madrid",
+          "home_team_id": "90",
+          "away_team_id": "86",
+          "kickoff": "2026-12-20T20:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "esp.1",
+          "event_id": "401882765",
+          "home": "Athletic Club",
+          "away": "Real Betis",
+          "home_team_id": "93",
+          "away_team_id": "244",
+          "kickoff": "2026-12-21T20:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "jpn.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "jpn.1",
+          "event_id": "401877501",
+          "home": "JEF United Ichihara-Chiba",
+          "away": "Cerezo Osaka",
+          "home_team_id": "7111",
+          "away_team_id": "7109",
+          "kickoff": "2026-12-19T04:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "jpn.1",
+          "event_id": "401877498",
+          "home": "Kyoto Sanga",
+          "away": "Fagiano Okayama",
+          "home_team_id": "21361",
+          "away_team_id": "22522",
+          "kickoff": "2026-12-19T04:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "jpn.1",
+          "event_id": "401877502",
+          "home": "Mito Hollyhock",
+          "away": "FC Tokyo",
+          "home_team_id": "131701",
+          "away_team_id": "3384",
+          "kickoff": "2026-12-19T05:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "jpn.1",
+          "event_id": "401877499",
+          "home": "Nagoya Grampus",
+          "away": "Sanfrecce Hiroshima",
+          "home_team_id": "7108",
+          "away_team_id": "7114",
+          "kickoff": "2026-12-19T05:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "jpn.1",
+          "event_id": "401877492",
+          "home": "Avispa Fukuoka",
+          "away": "Shimizu S-Pulse",
+          "home_team_id": "7107",
+          "away_team_id": "7104",
+          "kickoff": "2026-12-19T05:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "jpn.1",
+          "event_id": "401877497",
+          "home": "V-Varen Nagasaki",
+          "away": "Urawa Red Diamonds",
+          "home_team_id": "19001",
+          "away_team_id": "3385",
+          "kickoff": "2026-12-19T05:30:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "jpn.1",
+          "event_id": "401877503",
+          "home": "Kashima Antlers",
+          "away": "Tokyo Verdy 1969",
+          "home_team_id": "7115",
+          "away_team_id": "3393",
+          "kickoff": "2026-12-19T06:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "jpn.1",
+          "event_id": "401877493",
+          "home": "Vissel Kobe",
+          "away": "Yokohama F. Marinos",
+          "home_team_id": "7477",
+          "away_team_id": "7116",
+          "kickoff": "2026-12-19T06:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "jpn.1",
+          "event_id": "401877494",
+          "home": "Gamba Osaka",
+          "away": "Machida Zelvia",
+          "home_team_id": "7102",
+          "away_team_id": "22167",
+          "kickoff": "2026-12-19T07:00:00+00:00",
+          "publish": false
+        },
+        {
+          "league": "jpn.1",
+          "event_id": "401877500",
+          "home": "Kawasaki Frontale",
+          "away": "Kashiwa Reysol",
+          "home_team_id": "7112",
+          "away_team_id": "7476",
+          "kickoff": "2026-12-19T07:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [
+        {
+          "event_id": "401877526",
+          "reason": "Not scheduled"
+        },
+        {
+          "event_id": "401877544",
+          "reason": "Not scheduled"
+        }
+      ],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "mex.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "col.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [],
+      "rejected": [
+        {
+          "event_id": "401940757",
+          "reason": "Not scheduled"
+        }
+      ],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "usa.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "usa.1",
+          "event_id": "401938809",
+          "home": "Vancouver Whitecaps",
+          "away": "New England Revolution",
+          "home_team_id": "9727",
+          "away_team_id": "189",
+          "kickoff": "2026-12-19T02:00:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    },
+    {
+      "league": "slv.1",
+      "status": "REVIEW_REQUIRED",
+      "fixtures": [
+        {
+          "league": "slv.1",
+          "event_id": "401943428",
+          "home": "CD FAS",
+          "away": "Internacional Santa Tecla",
+          "home_team_id": "7229",
+          "away_team_id": "131295",
+          "kickoff": "2026-12-20T01:30:00+00:00",
+          "publish": false
+        }
+      ],
+      "rejected": [],
+      "request_mode": "daily_fallback"
+    }
+  ]
+}

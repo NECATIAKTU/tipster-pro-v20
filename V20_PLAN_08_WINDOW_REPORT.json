@@ -1,0 +1,108 @@
+{
+  "research_only": true,
+  "total": 13275,
+  "common": 4441,
+  "coverage": {
+    "90": 4441,
+    "150": 7309,
+    "180": 7454
+  },
+  "windows": {
+    "90": {
+      "1.5": {
+        "brier": 0.1919915184401621,
+        "qualified": 1480,
+        "correct": 1168
+      },
+      "2.5": {
+        "brier": 0.24675866409269842,
+        "qualified": 180,
+        "correct": 122
+      },
+      "3.5": {
+        "brier": 0.2008007634742871,
+        "qualified": 1,
+        "correct": 1
+      },
+      "4.5": {
+        "brier": 0.1182408741047496,
+        "qualified": 0,
+        "correct": 0
+      },
+      "5.5": {
+        "brier": 0.050415497056216896,
+        "qualified": 0,
+        "correct": 0
+      },
+      "6.5": {
+        "brier": 0.020087994580714807,
+        "qualified": 0,
+        "correct": 0
+      }
+    },
+    "150": {
+      "1.5": {
+        "brier": 0.1916588529226493,
+        "qualified": 1418,
+        "correct": 1134
+      },
+      "2.5": {
+        "brier": 0.2467125615904281,
+        "qualified": 163,
+        "correct": 112
+      },
+      "3.5": {
+        "brier": 0.20080064698757455,
+        "qualified": 0,
+        "correct": 0
+      },
+      "4.5": {
+        "brier": 0.1184010619403609,
+        "qualified": 0,
+        "correct": 0
+      },
+      "5.5": {
+        "brier": 0.05038985333837428,
+        "qualified": 0,
+        "correct": 0
+      },
+      "6.5": {
+        "brier": 0.020086754431053705,
+        "qualified": 0,
+        "correct": 0
+      }
+    },
+    "180": {
+      "1.5": {
+        "brier": 0.19094232867063599,
+        "qualified": 1447,
+        "correct": 1154
+      },
+      "2.5": {
+        "brier": 0.24605929953874364,
+        "qualified": 159,
+        "correct": 109
+      },
+      "3.5": {
+        "brier": 0.20058053370249432,
+        "qualified": 0,
+        "correct": 0
+      },
+      "4.5": {
+        "brier": 0.11830241824766821,
+        "qualified": 0,
+        "correct": 0
+      },
+      "5.5": {
+        "brier": 0.050412869035477335,
+        "qualified": 0,
+        "correct": 0
+      },
+      "6.5": {
+        "brier": 0.020091004239783574,
+        "qualified": 0,
+        "correct": 0
+      }
+    }
+  }
+}

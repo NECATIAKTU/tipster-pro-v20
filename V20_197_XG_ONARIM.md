@@ -1,0 +1,1 @@
+197 ara onarım: Geçersiz fikstür nesneleri xG araştırma akışını durdurmaz; hata kaydedilir, tahmin üretilmez. Sonraki geçerli fikstür işlenir. Üretim kilitleri ve motor matematikleri değişmedi. Gerçek kaynak ve yayın doğrulaması bekliyor.

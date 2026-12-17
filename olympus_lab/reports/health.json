@@ -1,0 +1,796 @@
+{
+  "system": "OLYMPUS LAB",
+  "version": "OLYMPUS-1.0",
+  "timestamp": "2026-12-13T14:21:53.462030+00:00",
+  "engines": {
+    "ZEUS X": {
+      "success": 1064,
+      "errors": 0,
+      "degraded": 0
+    },
+    "ATHENA X": {
+      "success": 1064,
+      "errors": 0,
+      "degraded": 0
+    },
+    "APOLLO X": {
+      "success": 1064,
+      "errors": 0,
+      "degraded": 0
+    },
+    "ODIN X": {
+      "success": 1064,
+      "errors": 0,
+      "degraded": 0
+    },
+    "HADES X": {
+      "success": 1064,
+      "errors": 0,
+      "degraded": 0
+    },
+    "CHAOS X": {
+      "success": 1064,
+      "errors": 0,
+      "degraded": 0
+    }
+  },
+  "checks": [
+    {
+      "name": "HISTORY",
+      "status": "OK",
+      "detail": 11567
+    },
+    {
+      "name": "FIXTURES",
+      "status": "OK",
+      "detail": 1064
+    },
+    {
+      "name": "LEAGUES",
+      "status": "OK",
+      "detail": 53
+    },
+    {
+      "name": "LEAGUE_ger.1",
+      "status": "OK",
+      "detail": {
+        "history": 114,
+        "fixtures": 199
+      }
+    },
+    {
+      "name": "LEAGUE_eng.1",
+      "status": "OK",
+      "detail": {
+        "history": 45,
+        "fixtures": 241
+      }
+    },
+    {
+      "name": "LEAGUE_eng.2",
+      "status": "OK",
+      "detail": {
+        "history": 88,
+        "fixtures": 48
+      }
+    },
+    {
+      "name": "LEAGUE_esp.1",
+      "status": "OK",
+      "detail": {
+        "history": 64,
+        "fixtures": 9
+      }
+    },
+    {
+      "name": "LEAGUE_fra.1",
+      "status": "OK",
+      "detail": {
+        "history": 41,
+        "fixtures": 2
+      }
+    },
+    {
+      "name": "LEAGUE_ita.1",
+      "status": "OK",
+      "detail": {
+        "history": 50,
+        "fixtures": 12
+      }
+    },
+    {
+      "name": "LEAGUE_ned.1",
+      "status": "OK",
+      "detail": {
+        "history": 62,
+        "fixtures": 9
+      }
+    },
+    {
+      "name": "LEAGUE_por.1",
+      "status": "OK",
+      "detail": {
+        "history": 58,
+        "fixtures": 7
+      }
+    },
+    {
+      "name": "LEAGUE_ger.2",
+      "status": "OK",
+      "detail": {
+        "history": 132,
+        "fixtures": 175
+      }
+    },
+    {
+      "name": "LEAGUE_eng.3",
+      "status": "OK",
+      "detail": {
+        "history": 261,
+        "fixtures": 15
+      }
+    },
+    {
+      "name": "LEAGUE_eng.4",
+      "status": "OK",
+      "detail": {
+        "history": 261,
+        "fixtures": 13
+      }
+    },
+    {
+      "name": "LEAGUE_sco.1",
+      "status": "OK",
+      "detail": {
+        "history": 58,
+        "fixtures": 6
+      }
+    },
+    {
+      "name": "LEAGUE_esp.2",
+      "status": "OK",
+      "detail": {
+        "history": 115,
+        "fixtures": 11
+      }
+    },
+    {
+      "name": "LEAGUE_ita.2",
+      "status": "OK",
+      "detail": {
+        "history": 283,
+        "fixtures": 11
+      }
+    },
+    {
+      "name": "LEAGUE_fra.2",
+      "status": "OK",
+      "detail": {
+        "history": 107,
+        "fixtures": 1
+      }
+    },
+    {
+      "name": "LEAGUE_ger.3",
+      "status": "OK",
+      "detail": {
+        "history": 150,
+        "fixtures": 212
+      }
+    },
+    {
+      "name": "LEAGUE_eng.5",
+      "status": "OK",
+      "detail": {
+        "history": 219,
+        "fixtures": 12
+      }
+    },
+    {
+      "name": "LEAGUE_aut.1",
+      "status": "OK",
+      "detail": {
+        "history": 72,
+        "fixtures": 1
+      }
+    },
+    {
+      "name": "LEAGUE_sco.2",
+      "status": "OK",
+      "detail": {
+        "history": 73,
+        "fixtures": 6
+      }
+    },
+    {
+      "name": "LEAGUE_tur.1",
+      "status": "OK",
+      "detail": {
+        "history": 112,
+        "fixtures": 9
+      }
+    },
+    {
+      "name": "LEAGUE_bel.1",
+      "status": "OK",
+      "detail": {
+        "history": 98,
+        "fixtures": 9
+      }
+    },
+    {
+      "name": "LEAGUE_gre.1",
+      "status": "OK",
+      "detail": {
+        "history": 86,
+        "fixtures": 8
+      }
+    },
+    {
+      "name": "LEAGUE_nor.1",
+      "status": "OK",
+      "detail": {
+        "history": 96,
+        "fixtures": 8
+      }
+    },
+    {
+      "name": "LEAGUE_aus.1",
+      "status": "OK",
+      "detail": {
+        "history": 26,
+        "fixtures": 6
+      }
+    },
+    {
+      "name": "LEAGUE_jpn.1",
+      "status": "OK",
+      "detail": {
+        "history": 60,
+        "fixtures": 12
+      }
+    },
+    {
+      "name": "LEAGUE_rsa.1",
+      "status": "OK",
+      "detail": {
+        "history": 22,
+        "fixtures": 13
+      }
+    },
+    {
+      "name": "LEAGUE_usa.1",
+      "status": "OK",
+      "detail": {
+        "history": 54,
+        "fixtures": 1
+      }
+    },
+    {
+      "name": "LEAGUE_col.1",
+      "status": "OK",
+      "detail": {
+        "history": 53,
+        "fixtures": 2
+      }
+    },
+    {
+      "name": "LEAGUE_mex.1",
+      "status": "OK",
+      "detail": {
+        "history": 38,
+        "fixtures": 1
+      }
+    },
+    {
+      "name": "LEAGUE_crc.1",
+      "status": "OK",
+      "detail": {
+        "history": 15,
+        "fixtures": 1
+      }
+    },
+    {
+      "name": "LEAGUE_gua.1",
+      "status": "OK",
+      "detail": {
+        "history": 27,
+        "fixtures": 1
+      }
+    },
+    {
+      "name": "LEAGUE_hon.1",
+      "status": "OK",
+      "detail": {
+        "history": 21,
+        "fixtures": 1
+      }
+    },
+    {
+      "name": "LEAGUE_arg.3",
+      "status": "OK",
+      "detail": {
+        "history": 10,
+        "fixtures": 2
+      }
+    }
+  ],
+  "status": "PILOT_OK",
+  "production_ready": false,
+  "data": {
+    "history_count": 11567,
+    "fixture_count": 1064,
+    "league_count": 53,
+    "leagues": {
+      "cze.1": {
+        "history": 252,
+        "fixtures": 0
+      },
+      "cro.1": {
+        "history": 161,
+        "fixtures": 0
+      },
+      "hun.1": {
+        "history": 178,
+        "fixtures": 0
+      },
+      "ger.1": {
+        "history": 114,
+        "fixtures": 199
+      },
+      "eng.1": {
+        "history": 45,
+        "fixtures": 241
+      },
+      "rou.1": {
+        "history": 4310,
+        "fixtures": 0
+      },
+      "fin.1": {
+        "history": 2723,
+        "fixtures": 0
+      },
+      "eng.2": {
+        "history": 88,
+        "fixtures": 48
+      },
+      "esp.1": {
+        "history": 64,
+        "fixtures": 9
+      },
+      "fra.1": {
+        "history": 41,
+        "fixtures": 2
+      },
+      "ita.1": {
+        "history": 50,
+        "fixtures": 12
+      },
+      "ned.1": {
+        "history": 62,
+        "fixtures": 9
+      },
+      "por.1": {
+        "history": 58,
+        "fixtures": 7
+      },
+      "ger.2": {
+        "history": 132,
+        "fixtures": 175
+      },
+      "eng.3": {
+        "history": 261,
+        "fixtures": 15
+      },
+      "eng.4": {
+        "history": 261,
+        "fixtures": 13
+      },
+      "sco.1": {
+        "history": 58,
+        "fixtures": 6
+      },
+      "esp.2": {
+        "history": 115,
+        "fixtures": 11
+      },
+      "ita.2": {
+        "history": 283,
+        "fixtures": 11
+      },
+      "fra.2": {
+        "history": 107,
+        "fixtures": 1
+      },
+      "ger.3": {
+        "history": 150,
+        "fixtures": 212
+      },
+      "eng.5": {
+        "history": 219,
+        "fixtures": 12
+      },
+      "den.1": {
+        "history": 74,
+        "fixtures": 0
+      },
+      "aut.1": {
+        "history": 72,
+        "fixtures": 1
+      },
+      "ned.2": {
+        "history": 158,
+        "fixtures": 0
+      },
+      "sco.2": {
+        "history": 73,
+        "fixtures": 6
+      },
+      "tur.1": {
+        "history": 112,
+        "fixtures": 9
+      },
+      "bel.1": {
+        "history": 98,
+        "fixtures": 9
+      },
+      "arg.1": {
+        "history": 159,
+        "fixtures": 0
+      },
+      "swe.1": {
+        "history": 98,
+        "fixtures": 0
+      },
+      "gre.1": {
+        "history": 86,
+        "fixtures": 8
+      },
+      "bra.1": {
+        "history": 145,
+        "fixtures": 0
+      },
+      "nor.1": {
+        "history": 96,
+        "fixtures": 8
+      },
+      "aus.1": {
+        "history": 26,
+        "fixtures": 6
+      },
+      "jpn.1": {
+        "history": 60,
+        "fixtures": 12
+      },
+      "ind.1": {
+        "history": 31,
+        "fixtures": 0
+      },
+      "uru.1": {
+        "history": 26,
+        "fixtures": 0
+      },
+      "ksa.1": {
+        "history": 32,
+        "fixtures": 0
+      },
+      "rsa.1": {
+        "history": 22,
+        "fixtures": 13
+      },
+      "ecu.1": {
+        "history": 38,
+        "fixtures": 0
+      },
+      "usa.1": {
+        "history": 54,
+        "fixtures": 1
+      },
+      "arg.2": {
+        "history": 37,
+        "fixtures": 0
+      },
+      "bol.1": {
+        "history": 52,
+        "fixtures": 0
+      },
+      "par.1": {
+        "history": 34,
+        "fixtures": 0
+      },
+      "per.1": {
+        "history": 31,
+        "fixtures": 0
+      },
+      "chi.1": {
+        "history": 38,
+        "fixtures": 0
+      },
+      "ven.1": {
+        "history": 19,
+        "fixtures": 0
+      },
+      "col.1": {
+        "history": 53,
+        "fixtures": 2
+      },
+      "mex.1": {
+        "history": 38,
+        "fixtures": 1
+      },
+      "crc.1": {
+        "history": 15,
+        "fixtures": 1
+      },
+      "gua.1": {
+        "history": 27,
+        "fixtures": 1
+      },
+      "hon.1": {
+        "history": 21,
+        "fixtures": 1
+      },
+      "arg.3": {
+        "history": 10,
+        "fixtures": 2
+      }
+    },
+    "rejected": {
+      "PASSIVE_LEAGUE": 3416,
+      "INVALID_FIXTURE": 117
+    },
+    "bank_updated": "2026-12-01T14:48:29.935723+00:00",
+    "live_bridge": {
+      "version": "1.0.0",
+      "source": "gelecek_maclar.json",
+      "status": "AVAILABLE",
+      "accepted": 230,
+      "rejected": 0,
+      "leagues": {
+        "ger.1": 9,
+        "bel.1": 9,
+        "gre.1": 8,
+        "sco.1": 6,
+        "esp.1": 9,
+        "esp.2": 11,
+        "por.1": 7,
+        "ned.1": 9,
+        "aut.1": 1,
+        "nor.1": 8,
+        "tur.1": 9,
+        "fra.1": 2,
+        "ita.2": 11,
+        "eng.1": 11,
+        "crc.1": 1,
+        "ita.1": 12,
+        "arg.3": 2,
+        "hon.1": 1,
+        "col.1": 2,
+        "gua.1": 1,
+        "mex.1": 1,
+        "fra.2": 1,
+        "aus.1": 6,
+        "rsa.1": 13,
+        "eng.3": 15,
+        "eng.4": 13,
+        "eng.5": 12,
+        "sco.2": 6,
+        "jpn.1": 12,
+        "ger.2": 9,
+        "eng.2": 12,
+        "usa.1": 1
+      },
+      "generated_at": "2026-12-13T14:20:35.425014+00:00",
+      "source_errors": 16,
+      "read_only": true,
+      "conflicts": 0
+    },
+    "fixture_merge": {
+      "existing": 841,
+      "incoming": 230,
+      "added": 223,
+      "total": 1064,
+      "rejected": {
+        "DUPLICATE": 7
+      },
+      "league_count": 33,
+      "leagues": {
+        "ger.1": 199,
+        "bel.1": 9,
+        "gre.1": 8,
+        "sco.1": 6,
+        "esp.1": 9,
+        "esp.2": 11,
+        "ger.3": 212,
+        "por.1": 7,
+        "ned.1": 9,
+        "aut.1": 1,
+        "nor.1": 8,
+        "tur.1": 9,
+        "fra.1": 2,
+        "ita.2": 11,
+        "eng.1": 241,
+        "crc.1": 1,
+        "ita.1": 12,
+        "arg.3": 2,
+        "hon.1": 1,
+        "col.1": 2,
+        "gua.1": 1,
+        "mex.1": 1,
+        "fra.2": 1,
+        "aus.1": 6,
+        "rsa.1": 13,
+        "eng.3": 15,
+        "eng.4": 13,
+        "eng.5": 12,
+        "sco.2": 6,
+        "jpn.1": 12,
+        "ger.2": 175,
+        "eng.2": 48,
+        "usa.1": 1
+      }
+    },
+    "history_bridge": {
+      "version": "1.0.0",
+      "status": "UPDATED",
+      "existing": 9483,
+      "incoming": 1454,
+      "added": 30,
+      "total": 9513,
+      "rejected": {
+        "DUPLICATE": 774,
+        "VERIFICATION_ONLY": 26
+      },
+      "leagues": {
+        "ger.1": 15,
+        "ger.2": 15
+      },
+      "source_statuses": {
+        "eng.1": "GUNCEL_GECMIS_VAR",
+        "eng.2": "GUNCEL_GECMIS_VAR",
+        "eng.3": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU",
+        "eng.4": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU",
+        "esp.1": "GUNCEL_GECMIS_VAR",
+        "esp.2": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU",
+        "fin.1": "KAYNAK_ESLESTIRMESI_BEKLIYOR",
+        "fra.1": "GUNCEL_GECMIS_VAR",
+        "fra.2": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU",
+        "ger.1": "GUNCEL_GECMIS_VAR",
+        "ger.2": "GUNCEL_GECMIS_VAR",
+        "ita.1": "GUNCEL_GECMIS_VAR",
+        "ita.2": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU",
+        "ned.1": "GUNCEL_GECMIS_VAR",
+        "por.1": "GUNCEL_GECMIS_VAR",
+        "rou.1": "KAYNAK_ESLESTIRMESI_BEKLIYOR",
+        "sco.1": "GUNCEL_DVM_DOSYASI_YOK_404; ESPN_AKISI_KORUNDU",
+        "ger.3": "BAGIMSIZ_OPENLIGADB_KOPRUSU"
+      },
+      "read_only": true
+    },
+    "mersin_history_bridge": {
+      "status": "UPDATED",
+      "added": 2054,
+      "leagues": {
+        "eng.5": 219,
+        "den.1": 74,
+        "aut.1": 72,
+        "ned.2": 158,
+        "sco.2": 73,
+        "tur.1": 112,
+        "bel.1": 98,
+        "arg.1": 159,
+        "swe.1": 98,
+        "gre.1": 86,
+        "bra.1": 145,
+        "nor.1": 96,
+        "aus.1": 26,
+        "jpn.1": 60,
+        "ind.1": 31,
+        "uru.1": 26,
+        "ksa.1": 32,
+        "rsa.1": 22,
+        "ecu.1": 38,
+        "usa.1": 54,
+        "arg.2": 37,
+        "bol.1": 52,
+        "par.1": 34,
+        "per.1": 31,
+        "chi.1": 38,
+        "ven.1": 19,
+        "col.1": 53,
+        "mex.1": 38,
+        "crc.1": 15,
+        "gua.1": 27,
+        "hon.1": 21,
+        "arg.3": 10
+      },
+      "rejected": 2105
+    },
+    "read_only": true
+  },
+  "deep_data": {
+    "status": "PARTIAL_COVERAGE",
+    "coverage": {
+      "matches": 1064,
+      "xg_available": 114,
+      "xg_used": 114,
+      "xg_missing": 950,
+      "xg_stale": 0,
+      "xg_low_sample": 8,
+      "deep_fields": {
+        "goalkeeper": 0,
+        "injuries": 0,
+        "striker": 0,
+        "motivation": 0
+      },
+      "xg_coverage": 10.71,
+      "xg_usage_rate": 10.71,
+      "average_effective_weight": 0.12727,
+      "average_data_age_days": 41.96,
+      "average_sample": 9.21,
+      "deep_field_coverage": {
+        "goalkeeper": 0.0,
+        "injuries": 0.0,
+        "striker": 0.0,
+        "motivation": 0.0
+      }
+    },
+    "engines": {
+      "ZEUS X": {
+        "predictions": 1064,
+        "xg_used": 0,
+        "xg_not_used": 1064,
+        "usage_rate": 0.0,
+        "average_effective_weight": null,
+        "xg_connected": false
+      },
+      "ATHENA X": {
+        "predictions": 1064,
+        "xg_used": 114,
+        "xg_not_used": 950,
+        "usage_rate": 10.71,
+        "average_effective_weight": 0.12727,
+        "xg_connected": true
+      },
+      "APOLLO X": {
+        "predictions": 1064,
+        "xg_used": 0,
+        "xg_not_used": 1064,
+        "usage_rate": 0.0,
+        "average_effective_weight": null,
+        "xg_connected": false
+      },
+      "ODIN X": {
+        "predictions": 1064,
+        "xg_used": 0,
+        "xg_not_used": 1064,
+        "usage_rate": 0.0,
+        "average_effective_weight": null,
+        "xg_connected": false
+      },
+      "HADES X": {
+        "predictions": 1064,
+        "xg_used": 0,
+        "xg_not_used": 1064,
+        "usage_rate": 0.0,
+        "average_effective_weight": null,
+        "xg_connected": false
+      },
+      "CHAOS X": {
+        "predictions": 1064,
+        "xg_used": 0,
+        "xg_not_used": 1064,
+        "usage_rate": 0.0,
+        "average_effective_weight": null,
+        "xg_connected": false
+      }
+    }
+  },
+  "total_matches": 1064,
+  "complete_matches": 1064,
+  "partial_matches": 0,
+  "failed_matches": 0,
+  "match_errors": [],
+  "consistency_errors": 0,
+  "dry_run": false
+}

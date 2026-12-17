@@ -1,0 +1,28 @@
+name: V20 StatsBomb Research 127-128
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch selected public research dataset
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/statsbomb/open-data.git /tmp/statsbomb
+          git -C /tmp/statsbomb sparse-checkout set data/matches/11 data/events
+          git -C /tmp/statsbomb rev-parse HEAD > statsbomb-revision.txt
+      - name: Evaluate historical weights
+        run: python v20_statsbomb_research.py /tmp/statsbomb/data > statsbomb-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: statsbomb-research
+          path: |
+            statsbomb-report.json
+            statsbomb-revision.txt
+          retention-days: 7

@@ -1,0 +1,32 @@
+{
+  "run_id": "b3f2882fe55345d5930c47d22dab0991",
+  "checked_at": "2026-12-14T13:55:48.975217+00:00",
+  "fixture_count": 836,
+  "motor_counts": {
+    "ZEUS X": 551,
+    "ATHENA X": 551,
+    "APOLLO X": 551,
+    "ODIN X": 551,
+    "HADES X": 551,
+    "CHAOS X": 551,
+    "PUSULA X": 551,
+    "TEMPO X": 551,
+    "MATRIX X": 551,
+    "MERSIN": 551,
+    "V18 GOL MODELI": 551,
+    "V19": 494,
+    "ATLAS X": 352
+  },
+  "production": false,
+  "publication_blocked": true,
+  "status": "BLOCKED",
+  "reasons": [
+    "OFFLINE_SNAPSHOT_NOT_AUTHORIZED",
+    "LIVE_PRODUCTION_NOT_IMPLEMENTED",
+    "STALE_FIXTURE_SOURCE",
+    "FIXTURES_NOT_LIVE_VERIFIED",
+    "PROVIDERS_NOT_LIVE_VERIFIED"
+  ],
+  "snapshot_sha256": "080bd3ccad80630b9b2ae43ce06d5f29ed8dfa108092c4e08f1c4aa6870eeda4",
+  "output_sha256": "6901a2d7d18a0c36ac03c77e4cb7b9878747dc62653105a527abeafa3bac4382"
+}

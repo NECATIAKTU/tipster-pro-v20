@@ -1,0 +1,2 @@
+# Aşama 6: bağımsız geçmiş sonuç doğrulaması
+İnceleme bankasındaki tamamlanmış sonuçlar ESPN summary üzerinden yeniden kontrol edilir. Kaynak maç kimliği, lig, takım, skor ve kesin UTC saati uyuşmalı. Karantina ve aynı gün çakışmaları engellenir. Çıktı ayrı verified_history_candidate.json dosyasıdır; ana history.json değiştirilmez. Kaynak bağlantısı ve gerçek üretim henüz doğrulanmadı. Action koşulu: history_staging, fixture_staging ve event_probe. Testler sahte kaynak yanıtları kullanır. Football-Data kilidi korunur.

@@ -1,0 +1,13 @@
+{
+  "production": false,
+  "live_verified": false,
+  "as_of": "2026-12-14T13:52:21.958879+00:00",
+  "matched": 836,
+  "window_minimum_sample": {
+    "90": 119,
+    "150": 441,
+    "180": 551
+  },
+  "history_sha256": "5bfe8c312b5dacf42dc30eb6aedbf3dc3e980c69fd330d4f50a6546e432f9c27",
+  "note": "Offline input adapter only; legacy production runners not connected."
+}

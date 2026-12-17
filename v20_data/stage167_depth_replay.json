@@ -1,0 +1,4304 @@
+{
+  "production": false,
+  "publish": false,
+  "counts": {
+    "365": {
+      "INSUFFICIENT": 153
+    },
+    "540": {
+      "INSUFFICIENT": 153
+    },
+    "730": {
+      "INSUFFICIENT": 153
+    },
+    "1095": {
+      "INSUFFICIENT": 153
+    }
+  },
+  "details": [
+    {
+      "motor": "ATHENA X",
+      "league": "arg.2",
+      "date": "2026-11-22",
+      "home": "gimnasia y esgrima (jujuy)",
+      "away": "deportivo madryn",
+      "history180": 27,
+      "history365": 27,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 27
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 27
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 27
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 27
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.2",
+      "date": "2026-11-23",
+      "home": "gimnasia y tiro (salta)",
+      "away": "tristán suárez",
+      "history180": 28,
+      "history365": 28,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.2",
+      "date": "2026-11-27",
+      "home": "atlanta",
+      "away": "ciudad de bolívar",
+      "history180": 29,
+      "history365": 29,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.2",
+      "date": "2026-11-28",
+      "home": "deportivo madryn",
+      "away": "gimnasia y esgrima (jujuy)",
+      "history180": 30,
+      "history365": 30,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.2",
+      "date": "2026-11-28",
+      "home": "deportivo morón",
+      "away": "colón (santa fe)",
+      "history180": 30,
+      "history365": 30,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.2",
+      "date": "2026-11-28",
+      "home": "tristán suárez",
+      "away": "gimnasia y tiro (salta)",
+      "history180": 30,
+      "history365": 30,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.2",
+      "date": "2026-12-06",
+      "home": "tristán suárez",
+      "away": "colón (santa fe)",
+      "history180": 33,
+      "history365": 33,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 33
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 33
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 33
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 33
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.2",
+      "date": "2026-12-12",
+      "home": "colón (santa fe)",
+      "away": "deportivo madryn",
+      "history180": 35,
+      "history365": 35,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 35
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 35
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 35
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 35
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.2",
+      "date": "2026-12-13",
+      "home": "colón (santa fe)",
+      "away": "deportivo madryn",
+      "history180": 36,
+      "history365": 36,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 36
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 36
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 36
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 36
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.3",
+      "date": "2026-11-14",
+      "home": "deportivo armenio",
+      "away": "sportivo italiano",
+      "history180": 0,
+      "history365": 0,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.3",
+      "date": "2026-11-14",
+      "home": "real pilar",
+      "away": "talleres de remedios",
+      "history180": 0,
+      "history365": 0,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.3",
+      "date": "2026-11-14",
+      "home": "villa dálmine",
+      "away": "camioneros",
+      "history180": 0,
+      "history365": 0,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.3",
+      "date": "2026-11-21",
+      "home": "arsenal sarandi",
+      "away": "comunicaciones",
+      "history180": 4,
+      "history365": 4,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 4
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 4
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 4
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 4
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.3",
+      "date": "2026-11-21",
+      "home": "camioneros",
+      "away": "villa dálmine",
+      "history180": 4,
+      "history365": 4,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 4
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 4
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 4
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 4
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.3",
+      "date": "2026-11-21",
+      "home": "sportivo italiano",
+      "away": "deportivo armenio",
+      "history180": 4,
+      "history365": 4,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 4
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 4
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 4
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 4
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.3",
+      "date": "2026-11-29",
+      "home": "camioneros",
+      "away": "talleres de remedios",
+      "history180": 7,
+      "history365": 7,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 7
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 7
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 7
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 7
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.3",
+      "date": "2026-11-29",
+      "home": "deportivo armenio",
+      "away": "arsenal sarandi",
+      "history180": 7,
+      "history365": 7,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 7
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 7
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 7
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 7
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.3",
+      "date": "2026-12-05",
+      "home": "talleres de remedios",
+      "away": "camioneros",
+      "history180": 9,
+      "history365": 9,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.3",
+      "date": "2026-12-13",
+      "home": "camioneros",
+      "away": "arsenal sarandi",
+      "history180": 10,
+      "history365": 10,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 10
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 10
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 10
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 10
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.1",
+      "date": "2026-11-27",
+      "home": "macarthur fc",
+      "away": "melbourne city fc",
+      "history180": 16,
+      "history365": 16,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.1",
+      "date": "2026-11-28",
+      "home": "central coast mariners fc",
+      "away": "auckland fc",
+      "history180": 17,
+      "history365": 17,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.1",
+      "date": "2026-12-05",
+      "home": "western sydney wanderers fc",
+      "away": "perth glory fc",
+      "history180": 18,
+      "history365": 18,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 18
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 18
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 18
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 18
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.1",
+      "date": "2026-12-06",
+      "home": "sydney fc",
+      "away": "melbourne victory",
+      "history180": 19,
+      "history365": 19,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.1",
+      "date": "2026-12-06",
+      "home": "wellington phoenix",
+      "away": "adelaide united fc",
+      "history180": 19,
+      "history365": 19,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.1",
+      "date": "2026-12-11",
+      "home": "adelaide united fc",
+      "away": "macarthur fc",
+      "history180": 21,
+      "history365": 21,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.1",
+      "date": "2026-12-11",
+      "home": "perth glory fc",
+      "away": "melbourne city fc",
+      "history180": 21,
+      "history365": 21,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.1",
+      "date": "2026-12-12",
+      "home": "auckland fc",
+      "away": "sydney fc",
+      "history180": 23,
+      "history365": 23,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.1",
+      "date": "2026-12-12",
+      "home": "central coast mariners fc",
+      "away": "brisbane roar fc",
+      "history180": 23,
+      "history365": 23,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.1",
+      "date": "2026-12-12",
+      "home": "melbourne victory",
+      "away": "newcastle jets",
+      "history180": 23,
+      "history365": 23,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.w.1",
+      "date": "2026-12-11",
+      "home": "adelaide united",
+      "away": "sydney fc",
+      "history180": 0,
+      "history365": 0,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 0
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.w.1",
+      "date": "2026-12-12",
+      "home": "canberra united",
+      "away": "wellington phoenix",
+      "history180": 1,
+      "history365": 1,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 1
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 1
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 1
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 1
+        }
+      }
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "aus.w.1",
+      "date": "2026-12-13",
+      "home": "central coast mariners",
+      "away": "brisbane roar",
+      "history180": 2,
+      "history365": 2,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 2
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 2
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 2
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 2
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bol.1",
+      "date": "2026-12-07",
+      "home": "independiente petrolero",
+      "away": "the strongest",
+      "history180": 44,
+      "history365": 44,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 44
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 44
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 44
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 44
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "chi.1",
+      "date": "2026-11-29",
+      "home": "deportes concepcion",
+      "away": "universidad de chile",
+      "history180": 24,
+      "history365": 24,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "chi.1",
+      "date": "2026-11-29",
+      "home": "everton cd",
+      "away": "o'higgins",
+      "history180": 24,
+      "history365": 24,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "chi.1",
+      "date": "2026-11-29",
+      "home": "universidad católica",
+      "away": "huachipato",
+      "history180": 24,
+      "history365": 24,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "chi.1",
+      "date": "2026-11-29",
+      "home": "unión la calera",
+      "away": "universidad de concepción",
+      "history180": 24,
+      "history365": 24,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "chi.1",
+      "date": "2026-11-29",
+      "home": "ñublense",
+      "away": "cobresal",
+      "history180": 24,
+      "history365": 24,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "chi.1",
+      "date": "2026-12-05",
+      "home": "la serena",
+      "away": "audax italiano",
+      "history180": 30,
+      "history365": 30,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "chi.1",
+      "date": "2026-12-06",
+      "home": "cobresal",
+      "away": "colo colo",
+      "history180": 31,
+      "history365": 31,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "chi.1",
+      "date": "2026-12-06",
+      "home": "o'higgins",
+      "away": "coquimbo unido",
+      "history180": 31,
+      "history365": 31,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "chi.1",
+      "date": "2026-12-06",
+      "home": "universidad de chile",
+      "away": "unión la calera",
+      "history180": 31,
+      "history365": 31,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "crc.1",
+      "date": "2026-11-22",
+      "home": "inter de san carlos",
+      "away": "sporting san josé",
+      "history180": 5,
+      "history365": 5,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 5
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 5
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 5
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 5
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "crc.1",
+      "date": "2026-11-22",
+      "home": "pérez zeledón",
+      "away": "saprissa",
+      "history180": 5,
+      "history365": 5,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 5
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 5
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 5
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 5
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "crc.1",
+      "date": "2026-11-24",
+      "home": "alajuelense",
+      "away": "cartaginés",
+      "history180": 7,
+      "history365": 7,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 7
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 7
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 7
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 7
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "crc.1",
+      "date": "2026-11-28",
+      "home": "herediano",
+      "away": "escorpiones belén",
+      "history180": 8,
+      "history365": 8,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 8
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 8
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 8
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 8
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "crc.1",
+      "date": "2026-11-29",
+      "home": "ad san carlos",
+      "away": "alajuelense",
+      "history180": 9,
+      "history365": 9,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "crc.1",
+      "date": "2026-11-29",
+      "home": "cartaginés",
+      "away": "pérez zeledón",
+      "history180": 9,
+      "history365": 9,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "crc.1",
+      "date": "2026-11-29",
+      "home": "saprissa",
+      "away": "inter de san carlos",
+      "history180": 9,
+      "history365": 9,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "crc.1",
+      "date": "2026-11-29",
+      "home": "sporting san josé",
+      "away": "puntarenas fc",
+      "history180": 9,
+      "history365": 9,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "crc.1",
+      "date": "2026-12-10",
+      "home": "alajuelense",
+      "away": "saprissa",
+      "history180": 13,
+      "history365": 13,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 13
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 13
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 13
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 13
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "crc.1",
+      "date": "2026-12-11",
+      "home": "sporting san josé",
+      "away": "cartaginés",
+      "history180": 14,
+      "history365": 14,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 14
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 14
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 14
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 14
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "ecu.1",
+      "date": "2026-12-05",
+      "home": "manta f.c.",
+      "away": "mushuc runa",
+      "history180": 29,
+      "history365": 29,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "ecu.1",
+      "date": "2026-12-11",
+      "home": "mushuc runa",
+      "away": "deportivo cuenca",
+      "history180": 35,
+      "history365": 35,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 35
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 35
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 35
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 35
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "ecu.1",
+      "date": "2026-12-12",
+      "home": "delfín",
+      "away": "técnico universitario",
+      "history180": 36,
+      "history365": 36,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 36
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 36
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 36
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 36
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "ecu.1",
+      "date": "2026-12-12",
+      "home": "orense",
+      "away": "manta f.c.",
+      "history180": 36,
+      "history365": 36,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 36
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 36
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 36
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 36
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "ecu.1",
+      "date": "2026-12-13",
+      "home": "macará",
+      "away": "aucas",
+      "history180": 38,
+      "history365": 38,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 38
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 38
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 38
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 38
+        }
+      }
+    },
+    {
+      "motor": "ASLAN",
+      "league": "gre.1",
+      "date": "2026-12-12",
+      "home": "levadiakos",
+      "away": "asteras tripoli",
+      "history180": 83,
+      "history365": 83,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 83
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 83
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 83
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 83
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "gua.1",
+      "date": "2026-11-28",
+      "home": "comunicaciones",
+      "away": "xelajú mc",
+      "history180": 15,
+      "history365": 15,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "gua.1",
+      "date": "2026-11-28",
+      "home": "deportivo san pedro",
+      "away": "cd guastatoya",
+      "history180": 15,
+      "history365": 15,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "gua.1",
+      "date": "2026-11-28",
+      "home": "suchitepequez",
+      "away": "municipal",
+      "history180": 15,
+      "history365": 15,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "gua.1",
+      "date": "2026-12-03",
+      "home": "cd guastatoya",
+      "away": "xelajú mc",
+      "history180": 21,
+      "history365": 21,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "gua.1",
+      "date": "2026-12-03",
+      "home": "deportivo san pedro",
+      "away": "deportivo mixco",
+      "history180": 21,
+      "history365": 21,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "gua.1",
+      "date": "2026-12-05",
+      "home": "xelajú mc",
+      "away": "cd guastatoya",
+      "history180": 23,
+      "history365": 23,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "gua.1",
+      "date": "2026-12-06",
+      "home": "deportivo mixco",
+      "away": "deportivo san pedro",
+      "history180": 24,
+      "history365": 24,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "gua.1",
+      "date": "2026-12-09",
+      "home": "deportivo mixco",
+      "away": "municipal",
+      "history180": 25,
+      "history365": 25,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "gua.1",
+      "date": "2026-12-10",
+      "home": "xelajú mc",
+      "away": "antigua gfc",
+      "history180": 26,
+      "history365": 26,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "gua.1",
+      "date": "2026-12-13",
+      "home": "municipal",
+      "away": "deportivo mixco",
+      "history180": 27,
+      "history365": 27,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 27
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 27
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 27
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 27
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "hon.1",
+      "date": "2026-11-29",
+      "home": "upnfm",
+      "away": "juticalpa fc",
+      "history180": 9,
+      "history365": 9,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 9
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "hon.1",
+      "date": "2026-11-30",
+      "home": "ca independiente siguatepeque",
+      "away": "platense",
+      "history180": 14,
+      "history365": 14,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 14
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 14
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 14
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 14
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "hon.1",
+      "date": "2026-12-03",
+      "home": "upnfm",
+      "away": "fc motagua",
+      "history180": 15,
+      "history365": 15,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "hon.1",
+      "date": "2026-12-04",
+      "home": "cd estrella roja",
+      "away": "real españa",
+      "history180": 16,
+      "history365": 16,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "hon.1",
+      "date": "2026-12-06",
+      "home": "fc motagua",
+      "away": "upnfm",
+      "history180": 17,
+      "history365": 17,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "hon.1",
+      "date": "2026-12-06",
+      "home": "real españa",
+      "away": "cd estrella roja",
+      "history180": 17,
+      "history365": 17,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "hon.1",
+      "date": "2026-12-10",
+      "home": "real españa",
+      "away": "club deportivo olimpia",
+      "history180": 19,
+      "history365": 19,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "hon.1",
+      "date": "2026-12-11",
+      "home": "fc motagua",
+      "away": "club deportivo marathón",
+      "history180": 20,
+      "history365": 20,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 20
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 20
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 20
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 20
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "hon.1",
+      "date": "2026-12-13",
+      "home": "club deportivo marathón",
+      "away": "fc motagua",
+      "history180": 21,
+      "history365": 21,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "hon.1",
+      "date": "2026-12-13",
+      "home": "club deportivo olimpia",
+      "away": "real españa",
+      "history180": 21,
+      "history365": 21,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        }
+      }
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "ind.1",
+      "date": "2026-12-05",
+      "home": "inter kashi",
+      "away": "mohun bagan super giant",
+      "history180": 22,
+      "history365": 22,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        }
+      }
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "ind.1",
+      "date": "2026-12-06",
+      "home": "kerala blasters fc",
+      "away": "churchill brothers",
+      "history180": 24,
+      "history365": 24,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        }
+      }
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "ind.1",
+      "date": "2026-12-06",
+      "home": "northeast united fc",
+      "away": "chennaiyin fc",
+      "history180": 24,
+      "history365": 24,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        }
+      }
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "ind.1",
+      "date": "2026-12-09",
+      "home": "mohun bagan super giant",
+      "away": "bengaluru fc",
+      "history180": 26,
+      "history365": 26,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        }
+      }
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "ind.1",
+      "date": "2026-12-09",
+      "home": "odisha fc",
+      "away": "fc goa",
+      "history180": 26,
+      "history365": 26,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        }
+      }
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "ind.1",
+      "date": "2026-12-10",
+      "home": "chennaiyin fc",
+      "away": "churchill brothers",
+      "history180": 28,
+      "history365": 28,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        }
+      }
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "ind.1",
+      "date": "2026-12-10",
+      "home": "kerala blasters fc",
+      "away": "sporting club delhi",
+      "history180": 28,
+      "history365": 28,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        }
+      }
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "ksa.1",
+      "date": "2026-12-05",
+      "home": "al riyadh",
+      "away": "al hazem",
+      "history180": 20,
+      "history365": 20,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 20
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 20
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 20
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 20
+        }
+      }
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "ksa.1",
+      "date": "2026-12-07",
+      "home": "abha",
+      "away": "al kholood",
+      "history180": 22,
+      "history365": 22,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        }
+      }
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "ksa.1",
+      "date": "2026-12-10",
+      "home": "abha",
+      "away": "al riyadh",
+      "history180": 23,
+      "history365": 23,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        }
+      }
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "ksa.1",
+      "date": "2026-12-10",
+      "home": "al diriyah",
+      "away": "al fayha",
+      "history180": 23,
+      "history365": 23,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        }
+      }
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "ksa.1",
+      "date": "2026-12-10",
+      "home": "al faisaly",
+      "away": "al khaleej",
+      "history180": 23,
+      "history365": 23,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 23
+        }
+      }
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "ksa.1",
+      "date": "2026-12-11",
+      "home": "al ittihad",
+      "away": "al ahli",
+      "history180": 26,
+      "history365": 26,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        }
+      }
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "ksa.1",
+      "date": "2026-12-11",
+      "home": "al kholood",
+      "away": "al hilal",
+      "history180": 26,
+      "history365": 26,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        }
+      }
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "ksa.1",
+      "date": "2026-12-11",
+      "home": "al qadsiah",
+      "away": "al fateh",
+      "history180": 26,
+      "history365": 26,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        }
+      }
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "ksa.1",
+      "date": "2026-12-12",
+      "home": "al ettifaq",
+      "away": "al hazem",
+      "history180": 29,
+      "history365": 29,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        }
+      }
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "ksa.1",
+      "date": "2026-12-12",
+      "home": "neom sc",
+      "away": "al taawoun",
+      "history180": 29,
+      "history365": 29,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "mex.1",
+      "date": "2026-11-30",
+      "home": "guadalajara",
+      "away": "pachuca",
+      "history180": 31,
+      "history365": 31,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 31
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "par.1",
+      "date": "2026-11-28",
+      "home": "sportivo trinidense",
+      "away": "deportivo recoleta",
+      "history180": 24,
+      "history365": 24,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "par.1",
+      "date": "2026-11-29",
+      "home": "cerro porteño",
+      "away": "guaraní",
+      "history180": 25,
+      "history365": 25,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "par.1",
+      "date": "2026-11-29",
+      "home": "libertad",
+      "away": "2 de mayo",
+      "history180": 25,
+      "history365": 25,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "par.1",
+      "date": "2026-11-29",
+      "home": "sportivo san lorenzo",
+      "away": "sportivo ameliano",
+      "history180": 25,
+      "history365": 25,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "par.1",
+      "date": "2026-12-02",
+      "home": "deportivo recoleta",
+      "away": "sportivo luqueño",
+      "history180": 28,
+      "history365": 28,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "par.1",
+      "date": "2026-12-03",
+      "home": "rubio ñú",
+      "away": "cerro porteño",
+      "history180": 29,
+      "history365": 29,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "par.1",
+      "date": "2026-12-04",
+      "home": "guaraní",
+      "away": "sportivo trinidense",
+      "history180": 30,
+      "history365": 30,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        }
+      }
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "par.1",
+      "date": "2026-12-05",
+      "home": "2 de mayo",
+      "away": "nacional asunción",
+      "history180": 32,
+      "history365": 32,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 32
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 32
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 32
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 32
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "per.1",
+      "date": "2026-11-16",
+      "home": "cusco fc",
+      "away": "adt",
+      "history180": 21,
+      "history365": 21,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "per.1",
+      "date": "2026-11-16",
+      "home": "deportivo moquegua",
+      "away": "atlético grau",
+      "history180": 21,
+      "history365": 21,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "per.1",
+      "date": "2026-11-16",
+      "home": "utc",
+      "away": "los chankas",
+      "history180": 21,
+      "history365": 21,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "per.1",
+      "date": "2026-11-18",
+      "home": "alianza atlético",
+      "away": "melgar",
+      "history180": 24,
+      "history365": 24,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "per.1",
+      "date": "2026-11-21",
+      "home": "alianza lima",
+      "away": "fc cajamarca",
+      "history180": 25,
+      "history365": 25,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "per.1",
+      "date": "2026-11-22",
+      "home": "sport huancayo",
+      "away": "universitario",
+      "history180": 26,
+      "history365": 26,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "per.1",
+      "date": "2026-11-22",
+      "home": "sporting cristal",
+      "away": "cienciano del cusco",
+      "history180": 26,
+      "history365": 26,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 26
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "per.1",
+      "date": "2026-11-29",
+      "home": "sport huancayo",
+      "away": "universitario",
+      "history180": 28,
+      "history365": 28,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 28
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "per.1",
+      "date": "2026-12-05",
+      "home": "universitario",
+      "away": "sport huancayo",
+      "history180": 29,
+      "history365": 29,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 29
+        }
+      }
+    },
+    {
+      "motor": "HADES X",
+      "league": "per.1",
+      "date": "2026-12-08",
+      "home": "universitario",
+      "away": "alianza lima",
+      "history180": 30,
+      "history365": 30,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 30
+        }
+      }
+    },
+    {
+      "motor": "ASLAN",
+      "league": "rsa.1",
+      "date": "2026-11-29",
+      "home": "marumo gallants",
+      "away": "richards bay fc",
+      "history180": 12,
+      "history365": 12,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 12
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 12
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 12
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 12
+        }
+      }
+    },
+    {
+      "motor": "ASLAN",
+      "league": "rsa.1",
+      "date": "2026-11-29",
+      "home": "sekhukhune united fc",
+      "away": "siwelele",
+      "history180": 12,
+      "history365": 12,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 12
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 12
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 12
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 12
+        }
+      }
+    },
+    {
+      "motor": "ASLAN",
+      "league": "rsa.1",
+      "date": "2026-12-04",
+      "home": "marumo gallants",
+      "away": "chippa united",
+      "history180": 14,
+      "history365": 14,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 14
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 14
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 14
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 14
+        }
+      }
+    },
+    {
+      "motor": "ASLAN",
+      "league": "rsa.1",
+      "date": "2026-12-05",
+      "home": "golden arrows",
+      "away": "kruger united",
+      "history180": 15,
+      "history365": 15,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        }
+      }
+    },
+    {
+      "motor": "ASLAN",
+      "league": "rsa.1",
+      "date": "2026-12-05",
+      "home": "mamelodi sundowns",
+      "away": "polokwane city fc",
+      "history180": 15,
+      "history365": 15,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        }
+      }
+    },
+    {
+      "motor": "ASLAN",
+      "league": "rsa.1",
+      "date": "2026-12-05",
+      "home": "milford fc",
+      "away": "kaizer chiefs",
+      "history180": 15,
+      "history365": 15,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        }
+      }
+    },
+    {
+      "motor": "ASLAN",
+      "league": "rsa.1",
+      "date": "2026-12-05",
+      "home": "sekhukhune united fc",
+      "away": "amazulu",
+      "history180": 15,
+      "history365": 15,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        }
+      }
+    },
+    {
+      "motor": "ASLAN",
+      "league": "rsa.1",
+      "date": "2026-12-06",
+      "home": "ts galaxy fc",
+      "away": "richards bay fc",
+      "history180": 19,
+      "history365": 19,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        }
+      }
+    },
+    {
+      "motor": "ASLAN",
+      "league": "rsa.1",
+      "date": "2026-12-08",
+      "home": "siwelele",
+      "away": "durban city",
+      "history180": 20,
+      "history365": 20,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 20
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 20
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 20
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 20
+        }
+      }
+    },
+    {
+      "motor": "ASLAN",
+      "league": "rsa.1",
+      "date": "2026-12-09",
+      "home": "amazulu",
+      "away": "milford fc",
+      "history180": 21,
+      "history365": 21,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 21
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "uru.1",
+      "date": "2026-11-19",
+      "home": "boston river",
+      "away": "deportivo maldonado",
+      "history180": 16,
+      "history365": 16,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "uru.1",
+      "date": "2026-11-19",
+      "home": "peñarol",
+      "away": "cerro largo",
+      "history180": 16,
+      "history365": 16,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "uru.1",
+      "date": "2026-11-19",
+      "home": "progreso",
+      "away": "montevideo city torque",
+      "history180": 16,
+      "history365": 16,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "uru.1",
+      "date": "2026-11-20",
+      "home": "cerro",
+      "away": "nacional",
+      "history180": 19,
+      "history365": 19,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "uru.1",
+      "date": "2026-11-20",
+      "home": "liverpool",
+      "away": "montevideo wanderers",
+      "history180": 19,
+      "history365": 19,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "uru.1",
+      "date": "2026-11-20",
+      "home": "racing (montevideo)",
+      "away": "central español fútbol club",
+      "history180": 19,
+      "history365": 19,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 19
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "uru.1",
+      "date": "2026-11-23",
+      "home": "albion fc",
+      "away": "danubio",
+      "history180": 22,
+      "history365": 22,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "uru.1",
+      "date": "2026-11-23",
+      "home": "juventud",
+      "away": "defensor sporting",
+      "history180": 22,
+      "history365": 22,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 22
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "uru.1",
+      "date": "2026-12-03",
+      "home": "liverpool",
+      "away": "peñarol",
+      "history180": 24,
+      "history365": 24,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 24
+        }
+      }
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "uru.1",
+      "date": "2026-12-06",
+      "home": "peñarol",
+      "away": "liverpool",
+      "history180": 25,
+      "history365": 25,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 25
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "usa.1",
+      "date": "2026-11-29",
+      "home": "lafc",
+      "away": "st. louis city sc",
+      "history180": 45,
+      "history365": 45,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 45
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 45
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 45
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 45
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "usa.1",
+      "date": "2026-11-29",
+      "home": "portland timbers",
+      "away": "fc dallas",
+      "history180": 45,
+      "history365": 45,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 45
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 45
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 45
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 45
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "usa.1",
+      "date": "2026-12-03",
+      "home": "new england revolution",
+      "away": "philadelphia union",
+      "history180": 47,
+      "history365": 47,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 47
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 47
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 47
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 47
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "usa.1",
+      "date": "2026-12-03",
+      "home": "san jose earthquakes",
+      "away": "houston dynamo fc",
+      "history180": 47,
+      "history365": 47,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 47
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 47
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 47
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 47
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "usa.1",
+      "date": "2026-12-06",
+      "home": "charlotte fc",
+      "away": "fc cincinnati",
+      "history180": 49,
+      "history365": 49,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "usa.1",
+      "date": "2026-12-06",
+      "home": "fc dallas",
+      "away": "st. louis city sc",
+      "history180": 49,
+      "history365": 49,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "usa.1",
+      "date": "2026-12-06",
+      "home": "new england revolution",
+      "away": "columbus crew",
+      "history180": 49,
+      "history365": 49,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "usa.1",
+      "date": "2026-12-06",
+      "home": "vancouver whitecaps",
+      "away": "san jose earthquakes",
+      "history180": 49,
+      "history365": 49,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 49
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "usa.1",
+      "date": "2026-12-13",
+      "home": "vancouver whitecaps",
+      "away": "st. louis city sc",
+      "history180": 54,
+      "history365": 54,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 54
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 54
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 54
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 54
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "ven.1",
+      "date": "2026-11-07",
+      "home": "monagas sc",
+      "away": "deportivo táchira",
+      "history180": 8,
+      "history365": 8,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 8
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 8
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 8
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 8
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "ven.1",
+      "date": "2026-11-08",
+      "home": "deportivo la guaira",
+      "away": "carabobo",
+      "history180": 10,
+      "history365": 10,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 10
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 10
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 10
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 10
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "ven.1",
+      "date": "2026-11-08",
+      "home": "portuguesa",
+      "away": "metropolitanos",
+      "history180": 10,
+      "history365": 10,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 10
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 10
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 10
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 10
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "ven.1",
+      "date": "2026-11-12",
+      "home": "academia puerto cabello",
+      "away": "monagas sc",
+      "history180": 12,
+      "history365": 12,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 12
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 12
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 12
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 12
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "ven.1",
+      "date": "2026-11-21",
+      "home": "carabobo",
+      "away": "portuguesa",
+      "history180": 13,
+      "history365": 13,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 13
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 13
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 13
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 13
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "ven.1",
+      "date": "2026-11-21",
+      "home": "deportivo táchira",
+      "away": "caracas fc",
+      "history180": 13,
+      "history365": 13,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 13
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 13
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 13
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 13
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "ven.1",
+      "date": "2026-11-22",
+      "home": "metropolitanos",
+      "away": "deportivo la guaira",
+      "history180": 15,
+      "history365": 15,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 15
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "ven.1",
+      "date": "2026-11-29",
+      "home": "deportivo táchira",
+      "away": "carabobo",
+      "history180": 16,
+      "history365": 16,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 16
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "ven.1",
+      "date": "2026-12-05",
+      "home": "deportivo táchira",
+      "away": "carabobo",
+      "history180": 17,
+      "history365": 17,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 17
+        }
+      }
+    },
+    {
+      "motor": "ODIN X",
+      "league": "ven.1",
+      "date": "2026-12-06",
+      "home": "deportivo táchira",
+      "away": "carabobo",
+      "history180": 18,
+      "history365": 18,
+      "status365": "INSUFFICIENT",
+      "windows": {
+        "365": {
+          "status": "INSUFFICIENT",
+          "history": 18
+        },
+        "540": {
+          "status": "INSUFFICIENT",
+          "history": 18
+        },
+        "730": {
+          "status": "INSUFFICIENT",
+          "history": 18
+        },
+        "1095": {
+          "status": "INSUFFICIENT",
+          "history": 18
+        }
+      }
+    }
+  ]
+}

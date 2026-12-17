@@ -1,0 +1,1624 @@
+{
+  "production": false,
+  "live_verified": false,
+  "new_matches": 0,
+  "rows": [
+    {
+      "motor": "PUSULA X",
+      "league": "cze.1",
+      "status": "stale",
+      "main_mapping": true,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py",
+        "v20_recovery_scope.py"
+      ],
+      "local_bank_raw_count": 252,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "cze.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "cze.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "cze.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "eng.6",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "eng.7",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "eng.8",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "fin.1",
+      "status": "stale",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py",
+        "v20_recovery_scope.py"
+      ],
+      "local_bank_raw_count": 2723,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "fin.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "fin.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "fin.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "fin.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "irl.1",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "fikstur_yeni.py",
+        "espn_gecmis_v3.py",
+        "espn_gecmis_veri.py",
+        "lig_kaynak_dogrulama.py",
+        "v20_recovery_scope.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "irl.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "nor.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": true,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py",
+        "v20_europe_source_scope.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "nor.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "nor.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "PUSULA X",
+      "league": "nor.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "cro.1",
+      "status": "stale",
+      "main_mapping": true,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py",
+        "v20_recovery_scope.py"
+      ],
+      "local_bank_raw_count": 161,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "cro.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "cro.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "cro.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "esp.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "esp.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "esp.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "por.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": true,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py",
+        "v20_europe_source_scope.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "por.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "por.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "por.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "rou.1",
+      "status": "stale",
+      "main_mapping": false,
+      "alternative_candidate": true,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py",
+        "v20_recovery_scope.py",
+        "v20_europe_source_scope.py"
+      ],
+      "local_bank_raw_count": 4310,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "rou.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "rou.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "rou.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "sui.1",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "fikstur_yeni.py",
+        "espn_gecmis_v3.py",
+        "espn_gecmis_veri.py",
+        "lig_kaynak_dogrulama.py",
+        "v20_recovery_scope.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "sui.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "sui.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "sui.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATLAS X",
+      "league": "sui.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "aut.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "aut.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "aut.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "den.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "den.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "den.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "den.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "ger.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "ger.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "hun.1",
+      "status": "stale",
+      "main_mapping": true,
+      "alternative_candidate": true,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py",
+        "v20_recovery_scope.py",
+        "v20_europe_source_scope.py"
+      ],
+      "local_bank_raw_count": 178,
+      "live_verified": false
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "hun.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "TEMPO X",
+      "league": "hun.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "bel.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "bel.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "bel.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "bel.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "ita.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "ita.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "ita.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "swe.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "swe.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "swe.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "MATRIX X",
+      "league": "swe.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ASLAN",
+      "league": "gre.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ASLAN",
+      "league": "gre.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ASLAN",
+      "league": "pol.1",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": true,
+      "existing_code_paths": [
+        "fikstur_yeni.py",
+        "lig_kaynak_dogrulama.py",
+        "v20_recovery_scope.py",
+        "v20_europe_source_scope.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ASLAN",
+      "league": "pol.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": true,
+      "existing_code_paths": [
+        "fikstur_yeni.py",
+        "lig_kaynak_dogrulama.py",
+        "v20_europe_source_scope.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ASLAN",
+      "league": "pol.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ASLAN",
+      "league": "pol.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ASLAN",
+      "league": "pol.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ASLAN",
+      "league": "tur.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "fikstur_yeni.py",
+        "espn_gecmis_v3.py",
+        "espn_gecmis_veri.py",
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ASLAN",
+      "league": "tur.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ASLAN",
+      "league": "tur.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ASLAN",
+      "league": "tur.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "fra.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "fra.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "fra.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "ned.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "ned.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "ned.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "sco.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "fikstur_yeni.py",
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "sco.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ZEUS X",
+      "league": "sco.5",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "arg.tfa",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bol.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.acreano",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.alagoano",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.amapaense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.amazonense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.baiano",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.brasiliense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.capixaba",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.carioca",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.catarinense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.cearense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.gaucho",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.goiano",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.maranhense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.matogrossense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.mineiro",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.paraense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.paraibano",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.paranaense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.paulista",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.pernambucano",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.piauiense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.potiguar",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.rondoniense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.roraimense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.sergipano",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.sulmatogrossense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "bra.camp.tocantinense",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ATHENA X",
+      "league": "uru.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "chn.1",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "fikstur_yeni.py",
+        "espn_gecmis_v3.py",
+        "espn_gecmis_veri.py",
+        "v20_recovery_scope.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "APOLLO X",
+      "league": "par.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ODIN X",
+      "league": "can.1",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py",
+        "v20_recovery_scope.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ODIN X",
+      "league": "can.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ODIN X",
+      "league": "mex.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ODIN X",
+      "league": "mex.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ODIN X",
+      "league": "usa.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ODIN X",
+      "league": "usa.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ODIN X",
+      "league": "usa.4",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "ODIN X",
+      "league": "ven.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "HADES X",
+      "league": "chi.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "HADES X",
+      "league": "chi.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "HADES X",
+      "league": "col.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "HADES X",
+      "league": "ecu.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "HADES X",
+      "league": "per.2",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "HADES X",
+      "league": "per.3",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "lig_kaynak_dogrulama.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    },
+    {
+      "motor": "HADES X",
+      "league": "slv.1",
+      "status": "missing",
+      "main_mapping": false,
+      "alternative_candidate": false,
+      "existing_code_paths": [
+        "fikstur_yeni.py",
+        "lig_kaynak_dogrulama.py",
+        "v20_recovery_scope.py"
+      ],
+      "local_bank_raw_count": 0,
+      "live_verified": false
+    }
+  ],
+  "note": "Existing source code paths are candidates, not provider verification. Raw bank counts are not validated history."
+}

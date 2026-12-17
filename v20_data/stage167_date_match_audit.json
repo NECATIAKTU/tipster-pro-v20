@@ -1,0 +1,9 @@
+{
+  "history": 5280,
+  "bank_rows": 6071,
+  "exact_matches": 25,
+  "adjacent_day_candidates": [],
+  "production": false,
+  "automatic_date_changes": 0,
+  "method": "Exact league, team names and score; adjacent dates are candidates only; repeated fixtures and aliases not resolved."
+}

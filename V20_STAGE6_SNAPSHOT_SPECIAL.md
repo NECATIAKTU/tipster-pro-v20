@@ -1,0 +1,1 @@
+Stage 6: snapshot execution now computes TOP ELIT, YILDIZ, FIRSAT, GOL KESIF candidates using verified snapshot inputs and protected legacy calibration archive. Offline only; no publishing or locks. 465 root, 8 Mersin, 13 V19 tests passed. Full chain interrupted; rollback recovered; end-to-end snapshot execution not verified.

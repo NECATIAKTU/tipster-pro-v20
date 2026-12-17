@@ -1,0 +1,46 @@
+{
+  "production": false,
+  "live_verified": false,
+  "as_of": "2026-12-14T13:52:21.958879+00:00",
+  "raw_count": 11809,
+  "sources": {
+    "Football-Data": 10449,
+    "OpenFootball": 1360
+  },
+  "outcomes": {
+    "REFERENCE_ONLY": 11800,
+    "TIMED_SCORE_AGREES": 9
+  },
+  "invalid_count": 0,
+  "reference_only_window_groups": {
+    "150": 499,
+    "180": 525,
+    "90": 144
+  },
+  "review": [],
+  "source_reference_window_groups": {
+    "Football-Data": {
+      "90": 92,
+      "150": 233,
+      "180": 259
+    },
+    "OpenFootball": {
+      "90": 52,
+      "150": 266,
+      "180": 266
+    }
+  },
+  "source_outcome_groups": {
+    "Football-Data": {
+      "REFERENCE_ONLY": 10449
+    },
+    "OpenFootball": {
+      "REFERENCE_ONLY": 1351,
+      "TIMED_SCORE_AGREES": 9
+    }
+  },
+  "source_counts_are_nonadditive": true,
+  "promoted": 0,
+  "football_data_enabled": false,
+  "note": "Reference inventory only; source permission and kickoff not established. No motor inputs changed."
+}

@@ -1,0 +1,43 @@
+REAL archive: {"correct":0,"wrong":0,"pending":0,"labCorrect":2293,"labWrong":662,"labOther":775,"model":11750,"unconfirmed":0,"total":15480,"matchedFixtures":1887} coupon groups: 0
+✔ research outputs not counted as saved history; laboratory statuses isolated (29.259437ms)
+✔ combined filters and market choice do not create model predictions (2.518796ms)
+✔ UTC presets cover inclusive calendar ranges and reject invalid dates (1.949367ms)
+✔ coupon history is whole group; filters never reconstruct or split coupons (2.424139ms)
+✔ unconfirmed archived pick is not credited with the ledger result (1.740021ms)
+✔ duplicate and out-of-period coupons cannot report aggregate success (1.399305ms)
+✔ no fabricated records on empty or missing data (0.617027ms)
+✔ actual stage 181 data preserves lab records and empty verified/coupon ledgers (1013.765127ms)
+✔ archive UI initializes, drills down counts, switches to whole coupons and resets date filters (14.389266ms)
+✔ canonical archive merges with earlier dates without mutating sources (3.052928ms)
+✔ same day conflicting coupon never silently replaces old archive (0.877631ms)
+✔ unknown schema or production flags fail closed, missing canonical supports old releases (0.215725ms)
+✔ current panel uses exact owner and match source; no official or live choice (4.645877ms)
+✔ expired/future data fails closed and already-started matches disappear (1.269204ms)
+✔ wrong motor, duplicate event, changed identity and invalid probabilities rejected (1.540009ms)
+✔ missing current feed cannot silently substitute old archive (0.797326ms)
+✔ actual read-only report renders three owner groups and measured counts (6.755335ms)
+✔ production report rejected (1.444ms)
+Actual match groups: 1906 ambiguous source keys: 0 multi-motor: 1892
+✔ same fixture combines independent sources; no score forecast/choice fabricated (6.25063ms)
+✔ different teams, leagues, time or home/away never merge (1.017349ms)
+✔ ambiguous source identifier cannot resolve to an incorrect match (0.567683ms)
+✔ live records are fresh, separate from prematch, and grouped by fixture (1.077991ms)
+✔ explicit V20 lock joins correct fixture; archived unverified result remains pending (2.450577ms)
+✔ Olympus fractions and Mersin percent units do not mix; invalid values omitted (0.389428ms)
+✔ real ZIP data resolves actual source links and retains only intended record fields (806.11717ms)
+✔ mobile error path clears results and displays source failure, no ReferenceError (8.704266ms)
+✔ motor page searches, changes motor and constructs exact match links (35.620072ms)
+✔ percent page reads same current match and suppresses Olympus percentages (6.017682ms)
+✔ home and prematch display fresh research, not live picks (8.120127ms)
+✔ one match groups both actual current model outputs, without archive research (6.359581ms)
+✔ proved final score accepted, absent or contradictory binding stays pending (3.080725ms)
+✔ stage 185 provider team IDs must agree at final settlement (0.448065ms)
+✔ coupon must agree exactly with official lock, legacy result not credited (0.897936ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1230.693012

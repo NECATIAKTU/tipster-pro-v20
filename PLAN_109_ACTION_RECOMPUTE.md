@@ -1,0 +1,1 @@
+Stage 109: require --verify-calculation on all three manual current execution paths. Updated workflow regression assertion. 46 targeted offline tests passed; YAML parsed. No live Action run; no production authorization changes. Additional recomputation may increase runtime.

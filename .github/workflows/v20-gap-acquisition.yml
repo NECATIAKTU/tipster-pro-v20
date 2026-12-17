@@ -1,0 +1,31 @@
+name: V20 - Manuel eksik lig verisi arastirmasi
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    if: github.repository == 'necatiaktu/tipster-pro-v20'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest test_v20_gap_inventory test_v20_gap_open_json test_v20_archive_goal_recovery test_v20_sparse_goal_recovery
+      - uses: actions/cache@v4
+        with:
+          path: v20_gap_acquisition/raw
+          key: v20-gap-raw-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            v20-gap-raw-v1-
+      - run: python v20_gap_open_json.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v20-gap-acquisition
+          path: |
+            v20_gap_acquisition/report.json
+            v20_gap_acquisition/raw/
+          retention-days: 7

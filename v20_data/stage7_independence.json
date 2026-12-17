@@ -1,0 +1,560 @@
+{
+  "production": false,
+  "run_id": "b3f2882fe55345d5930c47d22dab0991",
+  "as_of": "2026-12-14T13:52:21.958879+00:00",
+  "window": 180,
+  "engines": {
+    "ZEUS X": {
+      "role": "fixture_model",
+      "depends_on": [],
+      "outputs": 551,
+      "leagues": {
+        "eng.1": {
+          "outputs": 30,
+          "unique_vectors": 30,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 435
+        },
+        "eng.2": {
+          "outputs": 36,
+          "unique_vectors": 36,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 630
+        },
+        "ger.1": {
+          "outputs": 160,
+          "unique_vectors": 160,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 12720
+        },
+        "ger.2": {
+          "outputs": 145,
+          "unique_vectors": 145,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 10440
+        },
+        "ger.3": {
+          "outputs": 180,
+          "unique_vectors": 180,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 16110
+        }
+      }
+    },
+    "ATHENA X": {
+      "role": "fixture_model",
+      "depends_on": [],
+      "outputs": 551,
+      "leagues": {
+        "eng.1": {
+          "outputs": 30,
+          "unique_vectors": 30,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 435
+        },
+        "eng.2": {
+          "outputs": 36,
+          "unique_vectors": 36,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 630
+        },
+        "ger.1": {
+          "outputs": 160,
+          "unique_vectors": 160,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 12720
+        },
+        "ger.2": {
+          "outputs": 145,
+          "unique_vectors": 145,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 10440
+        },
+        "ger.3": {
+          "outputs": 180,
+          "unique_vectors": 180,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 16110
+        }
+      }
+    },
+    "APOLLO X": {
+      "role": "fixture_model",
+      "depends_on": [],
+      "outputs": 551,
+      "leagues": {
+        "eng.1": {
+          "outputs": 30,
+          "unique_vectors": 30,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 435
+        },
+        "eng.2": {
+          "outputs": 36,
+          "unique_vectors": 36,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 630
+        },
+        "ger.1": {
+          "outputs": 160,
+          "unique_vectors": 160,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 12720
+        },
+        "ger.2": {
+          "outputs": 145,
+          "unique_vectors": 145,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 10440
+        },
+        "ger.3": {
+          "outputs": 180,
+          "unique_vectors": 178,
+          "largest_identical_group": 2,
+          "identical_pairs": 2,
+          "total_pairs": 16110
+        }
+      }
+    },
+    "ODIN X": {
+      "role": "fixture_model",
+      "depends_on": [],
+      "outputs": 551,
+      "leagues": {
+        "eng.1": {
+          "outputs": 30,
+          "unique_vectors": 30,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 435
+        },
+        "eng.2": {
+          "outputs": 36,
+          "unique_vectors": 36,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 630
+        },
+        "ger.1": {
+          "outputs": 160,
+          "unique_vectors": 159,
+          "largest_identical_group": 2,
+          "identical_pairs": 1,
+          "total_pairs": 12720
+        },
+        "ger.2": {
+          "outputs": 145,
+          "unique_vectors": 145,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 10440
+        },
+        "ger.3": {
+          "outputs": 180,
+          "unique_vectors": 178,
+          "largest_identical_group": 2,
+          "identical_pairs": 2,
+          "total_pairs": 16110
+        }
+      }
+    },
+    "HADES X": {
+      "role": "fixture_model",
+      "depends_on": [],
+      "outputs": 551,
+      "leagues": {
+        "eng.1": {
+          "outputs": 30,
+          "unique_vectors": 29,
+          "largest_identical_group": 2,
+          "identical_pairs": 1,
+          "total_pairs": 435
+        },
+        "eng.2": {
+          "outputs": 36,
+          "unique_vectors": 36,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 630
+        },
+        "ger.1": {
+          "outputs": 160,
+          "unique_vectors": 160,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 12720
+        },
+        "ger.2": {
+          "outputs": 145,
+          "unique_vectors": 145,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 10440
+        },
+        "ger.3": {
+          "outputs": 180,
+          "unique_vectors": 180,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 16110
+        }
+      }
+    },
+    "CHAOS X": {
+      "role": "ensemble",
+      "depends_on": [
+        "ZEUS X",
+        "ATHENA X",
+        "APOLLO X",
+        "ODIN X",
+        "HADES X"
+      ],
+      "outputs": 551,
+      "leagues": {
+        "eng.1": {
+          "outputs": 30,
+          "unique_vectors": 30,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 435
+        },
+        "eng.2": {
+          "outputs": 36,
+          "unique_vectors": 36,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 630
+        },
+        "ger.1": {
+          "outputs": 160,
+          "unique_vectors": 160,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 12720
+        },
+        "ger.2": {
+          "outputs": 145,
+          "unique_vectors": 145,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 10440
+        },
+        "ger.3": {
+          "outputs": 180,
+          "unique_vectors": 180,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 16110
+        }
+      }
+    },
+    "PUSULA X": {
+      "role": "league_baseline",
+      "depends_on": [],
+      "outputs": 551,
+      "leagues": {
+        "eng.1": {
+          "outputs": 30,
+          "unique_vectors": 1,
+          "largest_identical_group": 30,
+          "identical_pairs": 435,
+          "total_pairs": 435
+        },
+        "eng.2": {
+          "outputs": 36,
+          "unique_vectors": 1,
+          "largest_identical_group": 36,
+          "identical_pairs": 630,
+          "total_pairs": 630
+        },
+        "ger.1": {
+          "outputs": 160,
+          "unique_vectors": 9,
+          "largest_identical_group": 81,
+          "identical_pairs": 3699,
+          "total_pairs": 12720
+        },
+        "ger.2": {
+          "outputs": 145,
+          "unique_vectors": 12,
+          "largest_identical_group": 36,
+          "identical_pairs": 1209,
+          "total_pairs": 10440
+        },
+        "ger.3": {
+          "outputs": 180,
+          "unique_vectors": 13,
+          "largest_identical_group": 40,
+          "identical_pairs": 1610,
+          "total_pairs": 16110
+        }
+      }
+    },
+    "TEMPO X": {
+      "role": "league_baseline",
+      "depends_on": [],
+      "outputs": 551,
+      "leagues": {
+        "eng.1": {
+          "outputs": 30,
+          "unique_vectors": 1,
+          "largest_identical_group": 30,
+          "identical_pairs": 435,
+          "total_pairs": 435
+        },
+        "eng.2": {
+          "outputs": 36,
+          "unique_vectors": 1,
+          "largest_identical_group": 36,
+          "identical_pairs": 630,
+          "total_pairs": 630
+        },
+        "ger.1": {
+          "outputs": 160,
+          "unique_vectors": 9,
+          "largest_identical_group": 81,
+          "identical_pairs": 3699,
+          "total_pairs": 12720
+        },
+        "ger.2": {
+          "outputs": 145,
+          "unique_vectors": 12,
+          "largest_identical_group": 36,
+          "identical_pairs": 1209,
+          "total_pairs": 10440
+        },
+        "ger.3": {
+          "outputs": 180,
+          "unique_vectors": 13,
+          "largest_identical_group": 40,
+          "identical_pairs": 1610,
+          "total_pairs": 16110
+        }
+      }
+    },
+    "ATLAS X": {
+      "role": "fixture_model",
+      "depends_on": [],
+      "outputs": 352,
+      "leagues": {
+        "ger.1": {
+          "outputs": 115,
+          "unique_vectors": 114,
+          "largest_identical_group": 2,
+          "identical_pairs": 1,
+          "total_pairs": 6555
+        },
+        "ger.2": {
+          "outputs": 102,
+          "unique_vectors": 102,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 5151
+        },
+        "ger.3": {
+          "outputs": 135,
+          "unique_vectors": 128,
+          "largest_identical_group": 2,
+          "identical_pairs": 7,
+          "total_pairs": 9045
+        }
+      }
+    },
+    "MATRIX X": {
+      "role": "ensemble",
+      "depends_on": [
+        "PUSULA X",
+        "ATLAS X",
+        "TEMPO X"
+      ],
+      "outputs": 551,
+      "leagues": {
+        "eng.1": {
+          "outputs": 30,
+          "unique_vectors": 1,
+          "largest_identical_group": 30,
+          "identical_pairs": 435,
+          "total_pairs": 435
+        },
+        "eng.2": {
+          "outputs": 36,
+          "unique_vectors": 1,
+          "largest_identical_group": 36,
+          "identical_pairs": 630,
+          "total_pairs": 630
+        },
+        "ger.1": {
+          "outputs": 160,
+          "unique_vectors": 122,
+          "largest_identical_group": 12,
+          "identical_pairs": 151,
+          "total_pairs": 12720
+        },
+        "ger.2": {
+          "outputs": 145,
+          "unique_vectors": 111,
+          "largest_identical_group": 10,
+          "identical_pairs": 124,
+          "total_pairs": 10440
+        },
+        "ger.3": {
+          "outputs": 180,
+          "unique_vectors": 133,
+          "largest_identical_group": 20,
+          "identical_pairs": 293,
+          "total_pairs": 16110
+        }
+      }
+    },
+    "MERSIN": {
+      "role": "ensemble",
+      "depends_on": [
+        "PUSULA X",
+        "ATLAS X",
+        "TEMPO X"
+      ],
+      "outputs": 551,
+      "leagues": {
+        "eng.1": {
+          "outputs": 30,
+          "unique_vectors": 1,
+          "largest_identical_group": 30,
+          "identical_pairs": 435,
+          "total_pairs": 435
+        },
+        "eng.2": {
+          "outputs": 36,
+          "unique_vectors": 1,
+          "largest_identical_group": 36,
+          "identical_pairs": 630,
+          "total_pairs": 630
+        },
+        "ger.1": {
+          "outputs": 160,
+          "unique_vectors": 122,
+          "largest_identical_group": 12,
+          "identical_pairs": 151,
+          "total_pairs": 12720
+        },
+        "ger.2": {
+          "outputs": 145,
+          "unique_vectors": 111,
+          "largest_identical_group": 10,
+          "identical_pairs": 124,
+          "total_pairs": 10440
+        },
+        "ger.3": {
+          "outputs": 180,
+          "unique_vectors": 133,
+          "largest_identical_group": 20,
+          "identical_pairs": 293,
+          "total_pairs": 16110
+        }
+      }
+    },
+    "V18 GOL MODELI": {
+      "role": "fixture_model",
+      "depends_on": [],
+      "outputs": 551,
+      "leagues": {
+        "eng.1": {
+          "outputs": 30,
+          "unique_vectors": 28,
+          "largest_identical_group": 2,
+          "identical_pairs": 2,
+          "total_pairs": 435
+        },
+        "eng.2": {
+          "outputs": 36,
+          "unique_vectors": 35,
+          "largest_identical_group": 2,
+          "identical_pairs": 1,
+          "total_pairs": 630
+        },
+        "ger.1": {
+          "outputs": 160,
+          "unique_vectors": 152,
+          "largest_identical_group": 2,
+          "identical_pairs": 8,
+          "total_pairs": 12720
+        },
+        "ger.2": {
+          "outputs": 145,
+          "unique_vectors": 124,
+          "largest_identical_group": 3,
+          "identical_pairs": 23,
+          "total_pairs": 10440
+        },
+        "ger.3": {
+          "outputs": 180,
+          "unique_vectors": 158,
+          "largest_identical_group": 3,
+          "identical_pairs": 25,
+          "total_pairs": 16110
+        }
+      }
+    },
+    "V19": {
+      "role": "fixture_model",
+      "depends_on": [],
+      "outputs": 494,
+      "leagues": {
+        "eng.2": {
+          "outputs": 31,
+          "unique_vectors": 31,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 465
+        },
+        "ger.1": {
+          "outputs": 151,
+          "unique_vectors": 149,
+          "largest_identical_group": 2,
+          "identical_pairs": 2,
+          "total_pairs": 11325
+        },
+        "ger.2": {
+          "outputs": 134,
+          "unique_vectors": 131,
+          "largest_identical_group": 2,
+          "identical_pairs": 3,
+          "total_pairs": 8911
+        },
+        "ger.3": {
+          "outputs": 178,
+          "unique_vectors": 178,
+          "largest_identical_group": 1,
+          "identical_pairs": 0,
+          "total_pairs": 15753
+        }
+      }
+    },
+    "ASLAN": {
+      "role": "fixture_model",
+      "depends_on": [],
+      "outputs": 0,
+      "leagues": {}
+    },
+    "RADAR X": {
+      "role": "deviation_only",
+      "depends_on": [],
+      "outputs": 0,
+      "leagues": {}
+    }
+  },
+  "note": "Repeated vectors may reflect identical input windows; diversity does not prove accuracy. Original models unchanged."
+}

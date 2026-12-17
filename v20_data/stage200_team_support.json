@@ -1,0 +1,525 @@
+{
+  "production": false,
+  "publication_blocked": true,
+  "rows": [
+    {
+      "league": "rsa.1",
+      "event_id": "401901983",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Marumo Gallants",
+          "team_id": "13317",
+          "prior_matches": 2,
+          "historical_names": [
+            "Marumo Gallants"
+          ]
+        },
+        {
+          "team": "Kaizer Chiefs",
+          "team_id": "7081",
+          "prior_matches": 3,
+          "historical_names": [
+            "Kaizer Chiefs"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "rsa.1",
+      "event_id": "401901982",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Sekhukhune United FC",
+          "team_id": "20814",
+          "prior_matches": 3,
+          "historical_names": [
+            "Sekhukhune United FC"
+          ]
+        },
+        {
+          "team": "Golden Arrows",
+          "team_id": "7077",
+          "prior_matches": 3,
+          "historical_names": [
+            "Golden Arrows"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "rsa.1",
+      "event_id": "401901981",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "AmaZulu",
+          "team_id": "7079",
+          "prior_matches": 3,
+          "historical_names": [
+            "AmaZulu"
+          ]
+        },
+        {
+          "team": "Kruger United",
+          "team_id": "22350",
+          "prior_matches": 3,
+          "historical_names": [
+            "Kruger United"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "rsa.1",
+      "event_id": "401901979",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Richards Bay FC",
+          "team_id": "18825",
+          "prior_matches": 3,
+          "historical_names": [
+            "Richards Bay FC"
+          ]
+        },
+        {
+          "team": "Siwelele",
+          "team_id": "131361",
+          "prior_matches": 2,
+          "historical_names": [
+            "Siwelele"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "rsa.1",
+      "event_id": "401901984",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Stellenbosch",
+          "team_id": "18615",
+          "prior_matches": 2,
+          "historical_names": [
+            "Stellenbosch"
+          ]
+        },
+        {
+          "team": "Mamelodi Sundowns",
+          "team_id": "7084",
+          "prior_matches": 3,
+          "historical_names": [
+            "Mamelodi Sundowns"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "rsa.1",
+      "event_id": "401901978",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "TS Galaxy FC",
+          "team_id": "19298",
+          "prior_matches": 3,
+          "historical_names": [
+            "TS Galaxy FC"
+          ]
+        },
+        {
+          "team": "Milford FC",
+          "team_id": "21990",
+          "prior_matches": 3,
+          "historical_names": [
+            "Milford FC"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "rsa.1",
+      "event_id": "401901977",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Durban City",
+          "team_id": "22348",
+          "prior_matches": 3,
+          "historical_names": [
+            "Durban City"
+          ]
+        },
+        {
+          "team": "Chippa United",
+          "team_id": "11913",
+          "prior_matches": 3,
+          "historical_names": [
+            "Chippa United"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "ind.1",
+      "event_id": "401925384",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Bengaluru FC",
+          "team_id": "18851",
+          "prior_matches": 4,
+          "historical_names": [
+            "Bengaluru FC"
+          ]
+        },
+        {
+          "team": "East Bengal FC",
+          "team_id": "8897",
+          "prior_matches": 5,
+          "historical_names": [
+            "East Bengal FC"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "ind.1",
+      "event_id": "401925382",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Odisha FC",
+          "team_id": "17998",
+          "prior_matches": 4,
+          "historical_names": [
+            "Odisha FC"
+          ]
+        },
+        {
+          "team": "Kerala Blasters FC",
+          "team_id": "17997",
+          "prior_matches": 5,
+          "historical_names": [
+            "Kerala Blasters FC"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "ind.1",
+      "event_id": "401925379",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Bengaluru FC",
+          "team_id": "18851",
+          "prior_matches": 4,
+          "historical_names": [
+            "Bengaluru FC"
+          ]
+        },
+        {
+          "team": "Punjab FC",
+          "team_id": "18894",
+          "prior_matches": 5,
+          "historical_names": [
+            "Punjab FC"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "aus.1",
+      "event_id": "401892122",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Sydney FC",
+          "team_id": "5327",
+          "prior_matches": 5,
+          "historical_names": [
+            "Sydney FC"
+          ]
+        },
+        {
+          "team": "Perth Glory FC",
+          "team_id": "5322",
+          "prior_matches": 5,
+          "historical_names": [
+            "Perth Glory FC"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "aus.1",
+      "event_id": "401892121",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Wellington Phoenix",
+          "team_id": "8352",
+          "prior_matches": 4,
+          "historical_names": [
+            "Wellington Phoenix"
+          ]
+        },
+        {
+          "team": "Auckland FC",
+          "team_id": "22344",
+          "prior_matches": 4,
+          "historical_names": [
+            "Auckland FC"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "aus.1",
+      "event_id": "401892120",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Brisbane Roar FC",
+          "team_id": "5326",
+          "prior_matches": 4,
+          "historical_names": [
+            "Brisbane Roar FC"
+          ]
+        },
+        {
+          "team": "Western Sydney Wanderers FC",
+          "team_id": "13696",
+          "prior_matches": 4,
+          "historical_names": [
+            "Western Sydney Wanderers FC"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "aus.1",
+      "event_id": "401892119",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Melbourne City FC",
+          "team_id": "11143",
+          "prior_matches": 4,
+          "historical_names": [
+            "Melbourne City FC"
+          ]
+        },
+        {
+          "team": "Melbourne Victory",
+          "team_id": "5328",
+          "prior_matches": 5,
+          "historical_names": [
+            "Melbourne Victory"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "aus.1",
+      "event_id": "401892118",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Adelaide United FC",
+          "team_id": "5321",
+          "prior_matches": 6,
+          "historical_names": [
+            "Adelaide United FC"
+          ]
+        },
+        {
+          "team": "Newcastle Jets",
+          "team_id": "5323",
+          "prior_matches": 3,
+          "historical_names": [
+            "Newcastle Jets"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "aus.1",
+      "event_id": "401892117",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Macarthur FC",
+          "team_id": "19340",
+          "prior_matches": 5,
+          "historical_names": [
+            "Macarthur FC"
+          ]
+        },
+        {
+          "team": "Central Coast Mariners FC",
+          "team_id": "5325",
+          "prior_matches": 5,
+          "historical_names": [
+            "Central Coast Mariners FC"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "aus.w.1",
+      "event_id": "401913220",
+      "status": "unmatched",
+      "teams": [
+        {
+          "team": "Melbourne City",
+          "team_id": "20280",
+          "prior_matches": 0,
+          "historical_names": []
+        },
+        {
+          "team": "Melbourne Victory ",
+          "team_id": "20284",
+          "prior_matches": 0,
+          "historical_names": []
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "aus.w.1",
+      "event_id": "401913219",
+      "status": "unmatched",
+      "teams": [
+        {
+          "team": "Canberra United ",
+          "team_id": "20288",
+          "prior_matches": 1,
+          "historical_names": [
+            "Canberra United"
+          ]
+        },
+        {
+          "team": "Newcastle Jets ",
+          "team_id": "20287",
+          "prior_matches": 0,
+          "historical_names": []
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "aus.w.1",
+      "event_id": "401913218",
+      "status": "unmatched",
+      "teams": [
+        {
+          "team": "Perth Glory",
+          "team_id": "20282",
+          "prior_matches": 0,
+          "historical_names": []
+        },
+        {
+          "team": "Western Sydney ",
+          "team_id": "20283",
+          "prior_matches": 0,
+          "historical_names": []
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "aus.w.1",
+      "event_id": "401913217",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Wellington Phoenix",
+          "team_id": "21133",
+          "prior_matches": 1,
+          "historical_names": [
+            "Wellington Phoenix"
+          ]
+        },
+        {
+          "team": "Brisbane Roar",
+          "team_id": "20281",
+          "prior_matches": 1,
+          "historical_names": [
+            "Brisbane Roar"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "aus.w.1",
+      "event_id": "401913216",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Sydney FC ",
+          "team_id": "20285",
+          "prior_matches": 1,
+          "historical_names": [
+            "Sydney FC"
+          ]
+        },
+        {
+          "team": "Central Coast Mariners",
+          "team_id": "21991",
+          "prior_matches": 1,
+          "historical_names": [
+            "Central Coast Mariners"
+          ]
+        }
+      ],
+      "publish": false
+    },
+    {
+      "league": "arg.3",
+      "event_id": "401940160",
+      "status": "no_output",
+      "teams": [
+        {
+          "team": "Arsenal Sarandi",
+          "team_id": "2635",
+          "prior_matches": 4,
+          "historical_names": [
+            "Arsenal Sarandi"
+          ]
+        },
+        {
+          "team": "Camioneros",
+          "team_id": "18662",
+          "prior_matches": 5,
+          "historical_names": [
+            "Camioneros"
+          ]
+        }
+      ],
+      "publish": false
+    }
+  ],
+  "history_rows": 5334
+}

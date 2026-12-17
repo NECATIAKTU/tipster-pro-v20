@@ -1,0 +1,342 @@
+{
+  "research_only": true,
+  "positive_residual_cap": 2.5,
+  "selection_metric": "mean Brier 3.5\u20136.5",
+  "reused_evaluation_period": true,
+  "split": "2026-09-06",
+  "window": 180,
+  "total": 5084,
+  "chosen_on_development": "CONTINUITY_BLEND",
+  "phases": {
+    "development": {
+      "BASE": {
+        "1.5": {
+          "n": 382,
+          "brier": 0.16304795064995697,
+          "qualified": 285,
+          "correct": 228
+        },
+        "2.5": {
+          "n": 382,
+          "brier": 0.24729918612176396,
+          "qualified": 22,
+          "correct": 12
+        },
+        "3.5": {
+          "n": 382,
+          "brier": 0.21800598614174838,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 382,
+          "brier": 0.13513475048003343,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 382,
+          "brier": 0.06770945303095917,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 382,
+          "brier": 0.030223953319187015,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "ROBUST_FORM": {
+        "1.5": {
+          "n": 382,
+          "brier": 0.16221878654942037,
+          "qualified": 268,
+          "correct": 216
+        },
+        "2.5": {
+          "n": 382,
+          "brier": 0.24641993549838143,
+          "qualified": 44,
+          "correct": 25
+        },
+        "3.5": {
+          "n": 382,
+          "brier": 0.21669920832734274,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 382,
+          "brier": 0.13639228761790304,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 382,
+          "brier": 0.06795249263801509,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 382,
+          "brier": 0.030185560407225615,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "CONTINUITY": {
+        "1.5": {
+          "n": 382,
+          "brier": 0.16348453861854695,
+          "qualified": 347,
+          "correct": 279
+        },
+        "2.5": {
+          "n": 382,
+          "brier": 0.24807230669251507,
+          "qualified": 13,
+          "correct": 5
+        },
+        "3.5": {
+          "n": 382,
+          "brier": 0.21751866241758389,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 382,
+          "brier": 0.13479261631811806,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 382,
+          "brier": 0.06805628182482265,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 382,
+          "brier": 0.030482147307960585,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "CONTINUITY_BLEND": {
+        "1.5": {
+          "n": 382,
+          "brier": 0.1624203866549584,
+          "qualified": 312,
+          "correct": 252
+        },
+        "2.5": {
+          "n": 382,
+          "brier": 0.2466171483227712,
+          "qualified": 24,
+          "correct": 13
+        },
+        "3.5": {
+          "n": 382,
+          "brier": 0.2165249480872928,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 382,
+          "brier": 0.13520270859406863,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 382,
+          "brier": 0.06781504190448673,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 382,
+          "brier": 0.03026643728329345,
+          "qualified": 0,
+          "correct": 0
+        }
+      }
+    },
+    "holdout": {
+      "BASE": {
+        "1.5": {
+          "n": 1039,
+          "brier": 0.1574039157283921,
+          "qualified": 767,
+          "correct": 629
+        },
+        "2.5": {
+          "n": 1039,
+          "brier": 0.24032596928870828,
+          "qualified": 171,
+          "correct": 114
+        },
+        "3.5": {
+          "n": 1039,
+          "brier": 0.22961767468532632,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 1039,
+          "brier": 0.14815405418923489,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 1039,
+          "brier": 0.07465961421247728,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 1039,
+          "brier": 0.030513484219308166,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "ROBUST_FORM": {
+        "1.5": {
+          "n": 1039,
+          "brier": 0.15721938267905367,
+          "qualified": 688,
+          "correct": 566
+        },
+        "2.5": {
+          "n": 1039,
+          "brier": 0.24026371656387288,
+          "qualified": 172,
+          "correct": 121
+        },
+        "3.5": {
+          "n": 1039,
+          "brier": 0.2288924141801387,
+          "qualified": 3,
+          "correct": 2
+        },
+        "4.5": {
+          "n": 1039,
+          "brier": 0.14793386204506567,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 1039,
+          "brier": 0.07434934827409023,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 1039,
+          "brier": 0.03054816059062878,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "CONTINUITY": {
+        "1.5": {
+          "n": 1039,
+          "brier": 0.15763065556325037,
+          "qualified": 849,
+          "correct": 687
+        },
+        "2.5": {
+          "n": 1039,
+          "brier": 0.2396900195530757,
+          "qualified": 124,
+          "correct": 84
+        },
+        "3.5": {
+          "n": 1039,
+          "brier": 0.22845064893922543,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 1039,
+          "brier": 0.14789101065166607,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 1039,
+          "brier": 0.0750443330115486,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 1039,
+          "brier": 0.030719500560813198,
+          "qualified": 0,
+          "correct": 0
+        }
+      },
+      "CONTINUITY_BLEND": {
+        "1.5": {
+          "n": 1039,
+          "brier": 0.15696202037649373,
+          "qualified": 774,
+          "correct": 628
+        },
+        "2.5": {
+          "n": 1039,
+          "brier": 0.23923330066306775,
+          "qualified": 132,
+          "correct": 95
+        },
+        "3.5": {
+          "n": 1039,
+          "brier": 0.22795375363856057,
+          "qualified": 0,
+          "correct": 0
+        },
+        "4.5": {
+          "n": 1039,
+          "brier": 0.1474146951494932,
+          "qualified": 0,
+          "correct": 0
+        },
+        "5.5": {
+          "n": 1039,
+          "brier": 0.07443682564000753,
+          "qualified": 0,
+          "correct": 0
+        },
+        "6.5": {
+          "n": 1039,
+          "brier": 0.03052762353687447,
+          "qualified": 0,
+          "correct": 0
+        }
+      }
+    }
+  },
+  "coverage": {
+    "development": {
+      "eligible": 382,
+      "league_history": 619,
+      "both_venues": 117,
+      "home_venue": 19,
+      "away_venue": 16
+    },
+    "holdout": {
+      "eligible": 1039,
+      "league_history": 904,
+      "both_venues": 1712,
+      "home_venue": 138,
+      "away_venue": 138
+    }
+  },
+  "prior": "league_mean_poisson",
+  "source": "v20_data/history.json",
+  "raw_rows": 5280,
+  "invalid_rows": 0,
+  "conflicting_keys": 0,
+  "historical_report_not_comparable": true
+}

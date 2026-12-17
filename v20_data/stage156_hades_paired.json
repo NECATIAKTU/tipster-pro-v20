@@ -1,0 +1,64 @@
+{
+  "research_only": true,
+  "production": false,
+  "cutoff": "2026-12-14",
+  "leagues": {
+    "chi.1": {
+      "counts": {
+        "warmup": 34,
+        "paired": 1,
+        "fallback": 0
+      },
+      "metrics": {
+        "v1_2.5_brier": 0.147242,
+        "v1_2.5_correct": 1.0,
+        "v2_2.5_brier": 0.187761,
+        "v2_2.5_correct": 1.0,
+        "v1_3.5_brier": 0.03795,
+        "v1_3.5_correct": 1.0,
+        "v2_3.5_brier": 0.068625,
+        "v2_3.5_correct": 1.0
+      }
+    },
+    "col.1": {
+      "counts": {
+        "warmup": 38,
+        "paired": 18,
+        "fallback": 0
+      },
+      "metrics": {
+        "v1_2.5_brier": 0.236494,
+        "v1_2.5_correct": 0.611111,
+        "v2_2.5_brier": 0.241558,
+        "v2_2.5_correct": 0.611111,
+        "v1_3.5_brier": 0.202225,
+        "v1_3.5_correct": 0.722222,
+        "v2_3.5_brier": 0.206489,
+        "v2_3.5_correct": 0.722222
+      }
+    },
+    "ecu.1": {
+      "counts": {
+        "warmup": 36,
+        "paired": 5,
+        "fallback": 0
+      },
+      "metrics": {
+        "v1_2.5_brier": 0.213019,
+        "v1_2.5_correct": 0.6,
+        "v2_2.5_brier": 0.243306,
+        "v2_2.5_correct": 0.6,
+        "v1_3.5_brier": 0.114326,
+        "v1_3.5_correct": 0.8,
+        "v2_3.5_brier": 0.170062,
+        "v2_3.5_correct": 0.8
+      }
+    },
+    "per.1": {
+      "counts": {
+        "warmup": 31
+      },
+      "metrics": {}
+    }
+  }
+}

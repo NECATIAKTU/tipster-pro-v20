@@ -1,0 +1,57 @@
+{
+  "production": false,
+  "publish": false,
+  "mode": "historical_smoke_test",
+  "motors": {
+    "PUSULA X": {
+      "targets": 80,
+      "CALCULATED": 72,
+      "INSUFFICIENT": 8
+    },
+    "ATLAS X": {
+      "targets": 50,
+      "CALCULATED": 44,
+      "INSUFFICIENT": 6
+    },
+    "TEMPO X": {
+      "targets": 70,
+      "CALCULATED": 60,
+      "INSUFFICIENT": 10
+    },
+    "MATRIX X": {
+      "targets": 50,
+      "CALCULATED": 43,
+      "INSUFFICIENT": 7
+    },
+    "ASLAN": {
+      "targets": 30,
+      "CALCULATED": 19,
+      "INSUFFICIENT": 11
+    },
+    "ZEUS X": {
+      "targets": 73,
+      "INSUFFICIENT": 13,
+      "CALCULATED": 60
+    },
+    "ATHENA X": {
+      "targets": 70,
+      "CALCULATED": 30,
+      "INSUFFICIENT": 40
+    },
+    "APOLLO X": {
+      "targets": 30,
+      "INSUFFICIENT": 18,
+      "CALCULATED": 12
+    },
+    "ODIN X": {
+      "targets": 40,
+      "INSUFFICIENT": 30,
+      "CALCULATED": 10
+    },
+    "HADES X": {
+      "targets": 40,
+      "INSUFFICIENT": 24,
+      "CALCULATED": 16
+    }
+  }
+}

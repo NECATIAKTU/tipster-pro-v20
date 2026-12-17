@@ -1,0 +1,482 @@
+[
+  [
+    {
+      "lig": "arg.1",
+      "ev": "Instituto (Córdoba)",
+      "dep": "River Plate",
+      "tarih": "2026-11-29T01:00:00+00:00",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    },
+    {
+      "lig": "arg.1",
+      "ev": "Instituto (Córdoba)",
+      "dep": "River Plate",
+      "tarih": "2026-11-29T20:00:00+00:00",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "arg.1",
+      "ev": "River Plate",
+      "dep": "Independiente",
+      "tarih": "2026-12-06T20:00:00+00:00",
+      "ev_gol": 6,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    {
+      "lig": "arg.1",
+      "ev": "River Plate",
+      "dep": "Independiente",
+      "tarih": "2026-12-06T22:00:00+00:00",
+      "ev_gol": 6,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "arg.2",
+      "ev": "Colón (Santa Fe)",
+      "dep": "Tristán Suárez",
+      "tarih": "2026-12-02T20:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    {
+      "lig": "arg.2",
+      "ev": "Colón (Santa Fe)",
+      "dep": "Tristán Suárez",
+      "tarih": "2026-12-02T23:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "arg.2",
+      "ev": "Deportivo Madryn",
+      "dep": "Atlanta",
+      "tarih": "2026-12-02T20:00:00+00:00",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    {
+      "lig": "arg.2",
+      "ev": "Deportivo Madryn",
+      "dep": "Atlanta",
+      "tarih": "2026-12-02T23:00:00+00:00",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "arg.2",
+      "ev": "Atlanta",
+      "dep": "Deportivo Madryn",
+      "tarih": "2026-12-06T20:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    {
+      "lig": "arg.2",
+      "ev": "Atlanta",
+      "dep": "Deportivo Madryn",
+      "tarih": "2026-12-06T22:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "aus.1",
+      "ev": "Western Sydney Wanderers FC",
+      "dep": "Wellington Phoenix",
+      "tarih": "2026-12-13T06:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 6,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    {
+      "lig": "aus.1",
+      "ev": "Western Sydney Wanderers FC",
+      "dep": "Wellington Phoenix",
+      "tarih": "2026-12-13T08:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 6,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "chi.1",
+      "ev": "Deportes Limache",
+      "dep": "Deportes Concepcion",
+      "tarih": "2026-12-05T21:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    },
+    {
+      "lig": "chi.1",
+      "ev": "Deportes Limache",
+      "dep": "Deportes Concepcion",
+      "tarih": "2026-12-05T23:30:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "chi.1",
+      "ev": "Huachipato",
+      "dep": "Ñublense",
+      "tarih": "2026-12-05T21:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    },
+    {
+      "lig": "chi.1",
+      "ev": "Huachipato",
+      "dep": "Ñublense",
+      "tarih": "2026-12-05T23:30:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "chi.1",
+      "ev": "Palestino",
+      "dep": "Everton CD",
+      "tarih": "2026-12-05T21:00:00+00:00",
+      "ev_gol": 0,
+      "dep_gol": 3,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    },
+    {
+      "lig": "chi.1",
+      "ev": "Palestino",
+      "dep": "Everton CD",
+      "tarih": "2026-12-05T23:30:00+00:00",
+      "ev_gol": 0,
+      "dep_gol": 3,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "chi.1",
+      "ev": "Universidad de Concepción",
+      "dep": "Universidad Católica",
+      "tarih": "2026-12-06T15:00:00+00:00",
+      "ev_gol": 0,
+      "dep_gol": 3,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    },
+    {
+      "lig": "chi.1",
+      "ev": "Universidad de Concepción",
+      "dep": "Universidad Católica",
+      "tarih": "2026-12-06T21:00:00+00:00",
+      "ev_gol": 0,
+      "dep_gol": 3,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "col.1",
+      "ev": "Independiente Medellín",
+      "dep": "Atlético Nacional",
+      "tarih": "2026-12-06T20:00:00+00:00",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    {
+      "lig": "col.1",
+      "ev": "Independiente Medellín",
+      "dep": "Atlético Nacional",
+      "tarih": "2026-12-06T23:30:00+00:00",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "ecu.1",
+      "ev": "Deportivo Cuenca",
+      "dep": "Delfín",
+      "tarih": "2026-12-06T19:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    },
+    {
+      "lig": "ecu.1",
+      "ev": "Deportivo Cuenca",
+      "dep": "Delfín",
+      "tarih": "2026-12-06T20:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "ecu.1",
+      "ev": "Técnico Universitario",
+      "dep": "Orense",
+      "tarih": "2026-12-06T19:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    },
+    {
+      "lig": "ecu.1",
+      "ev": "Técnico Universitario",
+      "dep": "Orense",
+      "tarih": "2026-12-06T20:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "ecu.1",
+      "ev": "Barcelona SC",
+      "dep": "Macará",
+      "tarih": "2026-12-06T20:00:00+00:00",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    {
+      "lig": "ecu.1",
+      "ev": "Barcelona SC",
+      "dep": "Macará",
+      "tarih": "2026-12-06T21:30:00+00:00",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "eng.1",
+      "ev": "Man United",
+      "dep": "Coventry City",
+      "tarih": "2026-12-05T15:00:00+00:00",
+      "ev_gol": 3,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    {
+      "lig": "eng.1",
+      "ev": "Man United",
+      "dep": "Coventry City",
+      "tarih": "2026-12-05T16:35:00+00:00",
+      "ev_gol": 3,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "ksa.1",
+      "ev": "Al Nassr",
+      "dep": "Al Shabab",
+      "tarih": "2026-12-12T16:00:00+00:00",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    },
+    {
+      "lig": "ksa.1",
+      "ev": "Al Nassr",
+      "dep": "Al Shabab",
+      "tarih": "2026-12-12T17:30:00+00:00",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "nor.1",
+      "ev": "KFUM Oslo",
+      "dep": "SK Brann",
+      "tarih": "2026-11-22T16:00:00+00:00",
+      "ev_gol": 3,
+      "dep_gol": 4,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    {
+      "lig": "nor.1",
+      "ev": "KFUM Oslo",
+      "dep": "SK Brann",
+      "tarih": "2026-11-22T18:00:00+00:00",
+      "ev_gol": 3,
+      "dep_gol": 4,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "usa.1",
+      "ev": "St. Louis CITY SC",
+      "dep": "LAFC",
+      "tarih": "2026-11-24T01:00:00+00:00",
+      "ev_gol": 3,
+      "dep_gol": 2,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    {
+      "lig": "usa.1",
+      "ev": "St. Louis CITY SC",
+      "dep": "LAFC",
+      "tarih": "2026-11-24T01:15:00+00:00",
+      "ev_gol": 3,
+      "dep_gol": 2,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "usa.1",
+      "ev": "St. Louis CITY SC",
+      "dep": "LAFC",
+      "tarih": "2026-12-03T01:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    {
+      "lig": "usa.1",
+      "ev": "St. Louis CITY SC",
+      "dep": "LAFC",
+      "tarih": "2026-12-03T01:30:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    }
+  ],
+  [
+    {
+      "lig": "ven.1",
+      "ev": "Carabobo",
+      "dep": "Deportivo Táchira",
+      "tarih": "2026-12-12T20:00:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    {
+      "lig": "ven.1",
+      "ev": "Carabobo",
+      "dep": "Deportivo Táchira",
+      "tarih": "2026-12-12T21:30:00+00:00",
+      "ev_gol": 1,
+      "dep_gol": 1,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    }
+  ]
+]

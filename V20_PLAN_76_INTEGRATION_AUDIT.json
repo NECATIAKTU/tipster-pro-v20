@@ -1,0 +1,13 @@
+{
+  "stage": 76,
+  "scope": "integration audit",
+  "pytest_passed": 146,
+  "subtests_passed": 95,
+  "full_suite": "timed out; not verified",
+  "syntax": {
+    "python": 583,
+    "json": 426
+  },
+  "live_actions": "not run",
+  "source_files_unchanged": 1127
+}

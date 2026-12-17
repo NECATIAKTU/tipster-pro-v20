@@ -1,0 +1,2 @@
+# Güncel hesaplama kaydı
+Güncel çevrimdışı hesaplama çıktısı, kullanılan dört girdi dosyasıyla birlikte tek atomik JSON dosyasına kaydedilir. SHA-256 kontrolü, girdi/çıktı fikstür kimlikleri, UTC referansı ve geçmiş veri özeti doğrulanır. Bu dosya canlı yayın yetkisi veya ana banka güncellemesi değildir. Çıktı artık schema/inputs/output/sha256 yapısını kullanır; Action mevcut dosyayı artefakt olarak saklar. Canlı bağlantı ve GitHub çalışması doğrulanmadı.

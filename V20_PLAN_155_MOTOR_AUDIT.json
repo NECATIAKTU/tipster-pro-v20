@@ -1,0 +1,31 @@
+{
+  "research_only": true,
+  "promotion_allowed": false,
+  "motors": {
+    "PUSULA X": {
+      "fixtures": 266,
+      "valid": 66,
+      "RISKLI": 66,
+      "no_1_5_fallback": 66,
+      "missing": 200
+    },
+    "ATLAS X": {},
+    "TEMPO X": {
+      "fixtures": 570,
+      "valid": 485,
+      "2.5 UST": 108,
+      "RISKLI": 377,
+      "no_1_5_fallback": 377,
+      "missing": 85
+    },
+    "MATRIX X": {},
+    "ASLAN": {},
+    "ZEUS X": {},
+    "ATHENA X": {},
+    "APOLLO X": {},
+    "ODIN X": {}
+  },
+  "issues": {},
+  "source": "v20_data/offline_motor_outputs_180.json",
+  "as_of": "2026-12-14T13:52:21.958879+00:00"
+}

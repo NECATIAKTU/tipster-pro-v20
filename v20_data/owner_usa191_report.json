@@ -1,0 +1,22 @@
+{
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "checked_at": "2026-12-17T00:48:13.472764+00:00",
+  "league": "usa.1",
+  "start": "2026-12-13T02:00:00+00:00",
+  "days": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+  ],
+  "day_queries": 6,
+  "known": 2,
+  "new_verified": 0,
+  "held": [],
+  "verified_rows": [],
+  "status": "VERIFIED_REVIEW_ONLY"
+}

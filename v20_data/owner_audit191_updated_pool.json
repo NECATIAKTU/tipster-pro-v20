@@ -1,0 +1,296 @@
+{
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "checked_at": "2026-12-17T00:49:53.895166+00:00",
+  "history_count": 5295,
+  "history_sha256": "244f08265731d4f603514266bbc5335f14b377e2f00c9962baf4837e9f330d6d",
+  "previous_fixture_evidence_reused": true,
+  "matched_owner_count": 9,
+  "outputs": {
+    "PUSULA X": 2,
+    "ATLAS X": 2,
+    "TEMPO X": 2,
+    "MATRIX X": 2,
+    "ASLAN": 2,
+    "ZEUS X": 2,
+    "APOLLO X": 2,
+    "ATHENA X": 1,
+    "ODIN X": 1
+  },
+  "outside_owner_outputs": 0,
+  "rows": [
+    {
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "event_id": "401879203",
+      "status": "OWNER_OUTPUT",
+      "history_count": 184,
+      "home_count": 14,
+      "away_count": 14,
+      "owner_output": true,
+      "main_outputs": [
+        "PUSULA X"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "707ca3d7276b6cf8cd5ab60b8759242cc7345018f6e84cc24ad786fd16a98dd5",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "event_id": "401878740",
+      "status": "OWNER_OUTPUT",
+      "history_count": 184,
+      "home_count": 19,
+      "away_count": 13,
+      "owner_output": true,
+      "main_outputs": [
+        "PUSULA X"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "707ca3d7276b6cf8cd5ab60b8759242cc7345018f6e84cc24ad786fd16a98dd5",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "ATLAS X",
+      "league": "esp.1",
+      "event_id": "401882758",
+      "status": "OWNER_OUTPUT",
+      "history_count": 144,
+      "home_count": 14,
+      "away_count": 14,
+      "owner_output": true,
+      "main_outputs": [
+        "ATLAS X"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "ba690818ed2e83d9378b50bf21df8e9d54ab901862264f792000bc2cf5ad696a",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "ATLAS X",
+      "league": "esp.1",
+      "event_id": "401882757",
+      "status": "OWNER_OUTPUT",
+      "history_count": 144,
+      "home_count": 14,
+      "away_count": 14,
+      "owner_output": true,
+      "main_outputs": [
+        "ATLAS X"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "ba690818ed2e83d9378b50bf21df8e9d54ab901862264f792000bc2cf5ad696a",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "event_id": "401884698",
+      "status": "OWNER_OUTPUT",
+      "history_count": 187,
+      "home_count": 13,
+      "away_count": 16,
+      "owner_output": true,
+      "main_outputs": [
+        "TEMPO X"
+      ],
+      "market_eligible": true,
+      "unavailable": {},
+      "input_sha256": "1c57aa70dfd612ba40b5ac1dec8d7b2e9714ced2ef90414289dd4d6a2e3a6b12",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "event_id": "401884696",
+      "status": "OWNER_OUTPUT",
+      "history_count": 187,
+      "home_count": 19,
+      "away_count": 18,
+      "owner_output": true,
+      "main_outputs": [
+        "TEMPO X"
+      ],
+      "market_eligible": true,
+      "unavailable": {},
+      "input_sha256": "1c57aa70dfd612ba40b5ac1dec8d7b2e9714ced2ef90414289dd4d6a2e3a6b12",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "MATRIX X",
+      "league": "ita.1",
+      "event_id": "401874973",
+      "status": "OWNER_OUTPUT",
+      "history_count": 140,
+      "home_count": 14,
+      "away_count": 14,
+      "owner_output": true,
+      "main_outputs": [
+        "MATRIX X"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "2942363004d10eb9d297a07786d81f7bee5f097dbc8890cf51b00dc4897d89d5",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "MATRIX X",
+      "league": "ita.1",
+      "event_id": "401875044",
+      "status": "OWNER_OUTPUT",
+      "history_count": 140,
+      "home_count": 14,
+      "away_count": 14,
+      "owner_output": true,
+      "main_outputs": [
+        "MATRIX X"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "2942363004d10eb9d297a07786d81f7bee5f097dbc8890cf51b00dc4897d89d5",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "ASLAN",
+      "league": "tur.1",
+      "event_id": "401888217",
+      "status": "OWNER_OUTPUT",
+      "history_count": 117,
+      "home_count": 13,
+      "away_count": 13,
+      "owner_output": true,
+      "main_outputs": [
+        "ASLAN"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "471531b41b0ed66344c4640967db4d4da91862ed0d09a41987723599b218eb22",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "ASLAN",
+      "league": "tur.1",
+      "event_id": "401888218",
+      "status": "OWNER_OUTPUT",
+      "history_count": 117,
+      "home_count": 13,
+      "away_count": 13,
+      "owner_output": true,
+      "main_outputs": [
+        "ASLAN"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "471531b41b0ed66344c4640967db4d4da91862ed0d09a41987723599b218eb22",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "ZEUS X",
+      "league": "ned.2",
+      "event_id": "401876077",
+      "status": "OWNER_OUTPUT",
+      "history_count": 160,
+      "home_count": 16,
+      "away_count": 16,
+      "owner_output": true,
+      "main_outputs": [
+        "ZEUS X"
+      ],
+      "market_eligible": true,
+      "unavailable": {},
+      "input_sha256": "755c88ec23e2d2f2896b110347556245d6aafa857997b4ed31411d0a1974dd9e",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "ZEUS X",
+      "league": "ned.2",
+      "event_id": "401875481",
+      "status": "OWNER_OUTPUT",
+      "history_count": 160,
+      "home_count": 16,
+      "away_count": 16,
+      "owner_output": true,
+      "main_outputs": [
+        "ZEUS X"
+      ],
+      "market_eligible": true,
+      "unavailable": {},
+      "input_sha256": "755c88ec23e2d2f2896b110347556245d6aafa857997b4ed31411d0a1974dd9e",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "APOLLO X",
+      "league": "jpn.1",
+      "event_id": "401877502",
+      "status": "OWNER_OUTPUT",
+      "history_count": 69,
+      "home_count": 7,
+      "away_count": 7,
+      "owner_output": true,
+      "main_outputs": [
+        "APOLLO X"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "dd00c96fb00282db3b9037f9045195f2704ad6480ad09bb492728d300bd59b51",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "APOLLO X",
+      "league": "jpn.1",
+      "event_id": "401877499",
+      "status": "OWNER_OUTPUT",
+      "history_count": 69,
+      "home_count": 7,
+      "away_count": 7,
+      "owner_output": true,
+      "main_outputs": [
+        "APOLLO X"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "dd00c96fb00282db3b9037f9045195f2704ad6480ad09bb492728d300bd59b51",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "ATHENA X",
+      "league": "arg.2",
+      "event_id": "401938815",
+      "status": "OWNER_OUTPUT",
+      "history_count": 37,
+      "home_count": 5,
+      "away_count": 8,
+      "owner_output": true,
+      "main_outputs": [
+        "ATHENA X"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "0f19847bc872f792b0561339a7cad980bd77030490cf5cdf49ce9fcfe694f609",
+      "outside_owner_outputs": 0
+    },
+    {
+      "owner": "ODIN X",
+      "league": "usa.1",
+      "event_id": "401938809",
+      "status": "OWNER_OUTPUT",
+      "history_count": 55,
+      "home_count": 6,
+      "away_count": 7,
+      "owner_output": true,
+      "main_outputs": [
+        "ODIN X"
+      ],
+      "market_eligible": false,
+      "unavailable": {},
+      "input_sha256": "d1640ce2a78bc3f0993d50b80ee3f16b065c36c35b7c0d2c976e90b7042d3ac4",
+      "outside_owner_outputs": 0
+    }
+  ]
+}

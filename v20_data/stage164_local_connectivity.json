@@ -1,0 +1,18 @@
+{
+  "github_raw": {
+    "status": "dns_error",
+    "detail": "[Errno -3] Temporary failure in name resolution"
+  },
+  "github_api": {
+    "status": "dns_error",
+    "detail": "[Errno -3] Temporary failure in name resolution"
+  },
+  "espn": {
+    "status": "dns_error",
+    "detail": "[Errno -3] Temporary failure in name resolution"
+  },
+  "football_data": {
+    "status": "dns_error",
+    "detail": "[Errno -3] Temporary failure in name resolution"
+  }
+}

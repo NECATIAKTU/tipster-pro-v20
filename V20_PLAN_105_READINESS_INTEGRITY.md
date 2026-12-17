@@ -1,0 +1,1 @@
+Stage 105: recompute preview at rehearsal time and current time; reject mismatched counts and future rehearsal; flag expired candidates. 39 targeted unittest tests passed. No live authorization or production changes.

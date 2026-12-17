@@ -1,0 +1,5443 @@
+{
+  "research_only": true,
+  "promotion_allowed": false,
+  "motors": {
+    "PUSULA X": {
+      "fixtures": 266,
+      "original_present": 66,
+      "original_missing": 200,
+      "research_support": 200
+    },
+    "ATLAS X": {},
+    "TEMPO X": {
+      "fixtures": 570,
+      "original_present": 485,
+      "original_missing": 85,
+      "research_support": 85
+    },
+    "MATRIX X": {},
+    "ASLAN": {},
+    "ZEUS X": {},
+    "ATHENA X": {},
+    "APOLLO X": {},
+    "ODIN X": {},
+    "HADES X": {}
+  },
+  "rows": [
+    {
+      "id": "eng 1|2026-12-19|chelsea fc|aston villa fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6472479096302479,
+        "3.5": 0.427040748647578,
+        "4.5": 0.24352809606302217,
+        "5.5": 0.1211818707782949,
+        "6.5": 0.053209269477120014
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-19|leeds united fc|fulham fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.546724531202716,
+        "3.5": 0.3233464460009613,
+        "4.5": 0.16315370715219224,
+        "5.5": 0.07124956693470474,
+        "6.5": 0.027310980569847487
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-19|liverpool fc|tottenham hotspur fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5600982107671126,
+        "3.5": 0.33626248291331395,
+        "4.5": 0.17250955791978562,
+        "5.5": 0.07667134406162723,
+        "6.5": 0.029929363544917487
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        3
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-19|manchester city fc|hull city afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5693280329830624,
+        "3.5": 0.3453277154978037,
+        "4.5": 0.1791873464437327,
+        "5.5": 0.08060669249000996,
+        "6.5": 0.03186204065697251
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-19|nottingham forest fc|everton fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.47925109826671686,
+        "3.5": 0.26199184198732617,
+        "4.5": 0.12127459144935404,
+        "5.5": 0.04836135428535571,
+        "6.5": 0.016877769689243483
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-19|sunderland afc|crystal palace fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6315945748077687,
+        "3.5": 0.4098514678645191,
+        "4.5": 0.22937048520811365,
+        "5.5": 0.1118529287901523,
+        "6.5": 0.048086394761742035
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-26|aston villa fc|leeds united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.546724531202716,
+        "3.5": 0.3233464460009613,
+        "4.5": 0.16315370715219224,
+        "5.5": 0.07124956693470474,
+        "6.5": 0.027310980569847487
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-26|everton fc|sunderland afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5332195729617072,
+        "3.5": 0.31056260862984975,
+        "4.5": 0.154077482559277,
+        "5.5": 0.06609426674636165,
+        "6.5": 0.024870720142902814
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-26|fulham fc|brighton hove albion fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6372399493724374,
+        "3.5": 0.41600406222822983,
+        "4.5": 0.23439955520139277,
+        "5.5": 0.115141518367746,
+        "6.5": 0.04987845679206926
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-26|hull city afc|liverpool fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5203393790823193,
+        "3.5": 0.298608641396785,
+        "4.5": 0.1457564639227633,
+        "5.5": 0.06146039057749686,
+        "6.5": 0.02272019455467489
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-26|tottenham hotspur fc|afc bournemouth",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5591658584382894,
+        "3.5": 0.33535366478482287,
+        "4.5": 0.17184514933369488,
+        "5.5": 0.0762827612846283,
+        "6.5": 0.029739976318942762
+      },
+      "league_n": 183,
+      "team_n": [
+        3,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-27|crystal palace fc|arsenal fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5891674532920684,
+        "3.5": 0.3652399561547519,
+        "4.5": 0.19417743113304986,
+        "5.5": 0.0896350668735818,
+        "6.5": 0.03639378407570437
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-27|manchester united fc|nottingham forest fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5332195729617072,
+        "3.5": 0.31056260862984975,
+        "4.5": 0.154077482559277,
+        "5.5": 0.06609426674636165,
+        "6.5": 0.024870720142902814
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-29|everton fc|manchester city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5566311672926714,
+        "3.5": 0.3328893234925584,
+        "4.5": 0.1700481892101081,
+        "5.5": 0.07523450728448677,
+        "6.5": 0.029230394544457416
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-29|hull city afc|leeds united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5068364702592745,
+        "3.5": 0.2863228341758237,
+        "4.5": 0.13737236657239993,
+        "5.5": 0.05688304285227419,
+        "6.5": 0.02063759754215888
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-29|tottenham hotspur fc|brighton hove albion fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6376846557272386,
+        "3.5": 0.4164909497359095,
+        "4.5": 0.234799357427253,
+        "5.5": 0.11540415287491712,
+        "6.5": 0.0500222297262779
+      },
+      "league_n": 183,
+      "team_n": [
+        3,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-30|aston villa fc|liverpool fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.55959297203124,
+        "3.5": 0.33576984065649884,
+        "4.5": 0.17214928803039775,
+        "5.5": 0.07646057140048845,
+        "6.5": 0.029826604664034084
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-30|crystal palace fc|afc bournemouth",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.607917041158085,
+        "3.5": 0.38460671841364613,
+        "4.5": 0.20918159627060884,
+        "5.5": 0.09893510842107789,
+        "6.5": 0.04119780558270758
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-30|fulham fc|arsenal fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.538482744401682,
+        "3.5": 0.31551408043392226,
+        "4.5": 0.15757117452342673,
+        "5.5": 0.06806635861419663,
+        "6.5": 0.025798384074265046
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2026-12-30|newcastle united fc|nottingham forest fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5566311672926714,
+        "3.5": 0.3328893234925584,
+        "4.5": 0.1700481892101081,
+        "5.5": 0.07523450728448677,
+        "6.5": 0.029230394544457416
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-01|leeds united fc|everton fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.4931373286347466,
+        "3.5": 0.2741121517719328,
+        "4.5": 0.12920911088599274,
+        "5.5": 0.052516955002401944,
+        "6.5": 0.018691538951133957
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-02|afc bournemouth|aston villa fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5586599714051224,
+        "3.5": 0.33486107509723306,
+        "4.5": 0.17148541791755245,
+        "5.5": 0.07607259578398207,
+        "6.5": 0.029637655675981867
+      },
+      "league_n": 183,
+      "team_n": [
+        19,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-02|brentford fc|crystal palace fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6107692363292336,
+        "3.5": 0.38760054042613923,
+        "4.5": 0.2115384608744173,
+        "5.5": 0.10041945027792443,
+        "6.5": 0.041976832824553445
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-02|liverpool fc|coventry city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.4995765904947288,
+        "3.5": 0.2798201735664151,
+        "4.5": 0.13300400695326497,
+        "5.5": 0.05453535668941689,
+        "6.5": 0.019586156746208228
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-02|nottingham forest fc|fulham fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5336378410966022,
+        "3.5": 0.3109546810299253,
+        "4.5": 0.1543531205276616,
+        "5.5": 0.0662492917715003,
+        "6.5": 0.024943378127774807
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-02|sunderland afc|hull city afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5463130787246586,
+        "3.5": 0.3229531429097825,
+        "4.5": 0.16287174143080263,
+        "5.5": 0.0710878500861577,
+        "6.5": 0.027233688846239112
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-03|manchester city fc|tottenham hotspur fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6065059894886924,
+        "3.5": 0.38313030698691863,
+        "4.5": 0.20802299686180892,
+        "5.5": 0.09820774852023395,
+        "6.5": 0.04081727959527559
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        3
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-05|everton fc|aston villa fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5336378410966022,
+        "3.5": 0.3109546810299253,
+        "4.5": 0.1543531205276616,
+        "5.5": 0.0662492917715003,
+        "6.5": 0.024943378127774807
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-05|nottingham forest fc|hull city afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.4931373286347466,
+        "3.5": 0.2741121517719328,
+        "4.5": 0.12920911088599274,
+        "5.5": 0.052516955002401944,
+        "6.5": 0.018691538951133957
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-05|sunderland afc|liverpool fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5591885279089979,
+        "3.5": 0.33537574707333995,
+        "4.5": 0.17186128207028828,
+        "5.5": 0.07629219020554157,
+        "6.5": 0.029744568665953208
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-06|crystal palace fc|chelsea fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6893280220130245,
+        "3.5": 0.47533246462281653,
+        "4.5": 0.2851076948613508,
+        "5.5": 0.14983212756601438,
+        "6.5": 0.06966609061044371
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-06|fulham fc|tottenham hotspur fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5851402949656082,
+        "3.5": 0.36115032692895355,
+        "4.5": 0.1910626199087092,
+        "5.5": 0.08773717785258905,
+        "6.5": 0.03543011050124334
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        3
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-06|leeds united fc|manchester city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5693280329830624,
+        "3.5": 0.3453277154978037,
+        "4.5": 0.1791873464437327,
+        "5.5": 0.08060669249000996,
+        "6.5": 0.03186204065697251
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-16|aston villa fc|manchester united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.584263241635488,
+        "3.5": 0.3602629140804178,
+        "4.5": 0.19038919876501292,
+        "5.5": 0.08732835248847437,
+        "6.5": 0.03522328326339719
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-16|coventry city fc|everton fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.47179512683138614,
+        "3.5": 0.2555896837270032,
+        "4.5": 0.11715157945873145,
+        "5.5": 0.04623714386188105,
+        "6.5": 0.01596575047997717
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-16|hull city afc|arsenal fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.49820507432237116,
+        "3.5": 0.27859972293668167,
+        "4.5": 0.13218948851709666,
+        "5.5": 0.054100474355870065,
+        "6.5": 0.01939266541041984
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-16|liverpool fc|crystal palace fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6087820818805596,
+        "3.5": 0.3855133664265139,
+        "4.5": 0.20989428878794913,
+        "5.5": 0.09938329178454386,
+        "6.5": 0.04143267586958266
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-16|manchester city fc|nottingham forest fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5566311672926714,
+        "3.5": 0.3328893234925584,
+        "4.5": 0.1700481892101081,
+        "5.5": 0.07523450728448677,
+        "6.5": 0.029230394544457416
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-16|newcastle united fc|fulham fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6060354281751905,
+        "3.5": 0.38263864019763316,
+        "4.5": 0.20763770768479506,
+        "5.5": 0.09796620646897769,
+        "6.5": 0.04069109176804775
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-16|tottenham hotspur fc|leeds united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5472385383859296,
+        "3.5": 0.3238381194418729,
+        "4.5": 0.16350643974851098,
+        "5.5": 0.07145201071995277,
+        "6.5": 0.02740780435983825
+      },
+      "league_n": 183,
+      "team_n": [
+        3,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-23|crystal palace fc|tottenham hotspur fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6324034565205241,
+        "3.5": 0.41072982101890954,
+        "4.5": 0.2300858287003219,
+        "5.5": 0.11231899770319043,
+        "6.5": 0.04833944365927478
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        3
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-23|everton fc|brentford fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5091230604947681,
+        "3.5": 0.2883857619495417,
+        "4.5": 0.13876822507585407,
+        "5.5": 0.05763863805026026,
+        "6.5": 0.020978441945819215
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-23|fulham fc|aston villa fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5846531894411926,
+        "3.5": 0.36065732484743585,
+        "4.5": 0.19068839237867596,
+        "5.5": 0.08750992323340201,
+        "6.5": 0.03531510768419899
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-23|ipswich town fc|hull city afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5693280329830624,
+        "3.5": 0.3453277154978037,
+        "4.5": 0.1791873464437327,
+        "5.5": 0.08060669249000996,
+        "6.5": 0.03186204065697251
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-23|leeds united fc|chelsea fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6131217620903557,
+        "3.5": 0.39007949779484796,
+        "4.5": 0.2134976007265298,
+        "5.5": 0.10165811067926478,
+        "6.5": 0.04262944965522919
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-23|manchester united fc|liverpool fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5591885279089979,
+        "3.5": 0.33537574707333995,
+        "4.5": 0.17186128207028828,
+        "5.5": 0.07629219020554157,
+        "6.5": 0.029744568665953208
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-23|nottingham forest fc|afc bournemouth",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5058417768785772,
+        "3.5": 0.28542765932161307,
+        "4.5": 0.1367681566322796,
+        "5.5": 0.05655678728883107,
+        "6.5": 0.020490790522400992
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-30|afc bournemouth|fulham fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5586599714051224,
+        "3.5": 0.33486107509723306,
+        "4.5": 0.17148541791755245,
+        "5.5": 0.07607259578398207,
+        "6.5": 0.029637655675981867
+      },
+      "league_n": 183,
+      "team_n": [
+        19,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-30|aston villa fc|ipswich town fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6060354281751905,
+        "3.5": 0.38263864019763316,
+        "4.5": 0.20763770768479506,
+        "5.5": 0.09796620646897769,
+        "6.5": 0.04069109176804775
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-30|chelsea fc|nottingham forest fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6012634154368792,
+        "3.5": 0.37767204249538644,
+        "4.5": 0.20376085348099704,
+        "5.5": 0.09554522327486048,
+        "6.5": 0.03943122486337647
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-30|coventry city fc|leeds united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.4857767757283784,
+        "3.5": 0.2676556221514371,
+        "4.5": 0.12496141241501024,
+        "5.5": 0.050281310431702364,
+        "6.5": 0.01771097674087474
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-30|hull city afc|crystal palace fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5968358830305973,
+        "3.5": 0.37309546542479854,
+        "4.5": 0.20021286132305005,
+        "5.5": 0.09334475006865417,
+        "6.5": 0.038293938457593324
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-30|liverpool fc|everton fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5068364702592745,
+        "3.5": 0.2863228341758237,
+        "4.5": 0.13737236657239993,
+        "5.5": 0.05688304285227419,
+        "6.5": 0.02063759754215888
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-01-30|tottenham hotspur fc|sunderland afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5847506398175446,
+        "3.5": 0.36075592629577846,
+        "4.5": 0.19076321696629872,
+        "5.5": 0.0875553482774909,
+        "6.5": 0.03533808848391162
+      },
+      "league_n": 183,
+      "team_n": [
+        3,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-06|arsenal fc|liverpool fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5118329557050473,
+        "3.5": 0.29083982985046,
+        "4.5": 0.1404350213510348,
+        "5.5": 0.05854430612712791,
+        "6.5": 0.0213885279598105
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-06|brighton hove albion fc|hull city afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6024599907862205,
+        "3.5": 0.37891409145794264,
+        "4.5": 0.20472779177415157,
+        "5.5": 0.09614743458146313,
+        "6.5": 0.03974377372383442
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-06|crystal palace fc|coventry city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5780805974641631,
+        "3.5": 0.3540399917001602,
+        "4.5": 0.1856915683935677,
+        "5.5": 0.08449137199820766,
+        "6.5": 0.033795521742614576
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-06|everton fc|newcastle united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5566311672926714,
+        "3.5": 0.3328893234925584,
+        "4.5": 0.1700481892101081,
+        "5.5": 0.07523450728448677,
+        "6.5": 0.029230394544457416
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-06|fulham fc|manchester city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6060354281751905,
+        "3.5": 0.38263864019763316,
+        "4.5": 0.20763770768479506,
+        "5.5": 0.09796620646897769,
+        "6.5": 0.04069109176804775
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-06|ipswich town fc|tottenham hotspur fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6065059894886924,
+        "3.5": 0.38313030698691863,
+        "4.5": 0.20802299686180892,
+        "5.5": 0.09820774852023395,
+        "6.5": 0.04081727959527559
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        3
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-06|leeds united fc|afc bournemouth",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5193593171136571,
+        "3.5": 0.2977084848008581,
+        "4.5": 0.1451363893230978,
+        "5.5": 0.06111867885269806,
+        "6.5": 0.02256326864600422
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-06|nottingham forest fc|brentford fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5091230604947681,
+        "3.5": 0.2883857619495417,
+        "4.5": 0.13876822507585407,
+        "5.5": 0.05763863805026026,
+        "6.5": 0.020978441945819215
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-06|sunderland afc|aston villa fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.584263241635488,
+        "3.5": 0.3602629140804178,
+        "4.5": 0.19038919876501292,
+        "5.5": 0.08732835248847437,
+        "6.5": 0.03522328326339719
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-10|aston villa fc|afc bournemouth",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5586599714051224,
+        "3.5": 0.33486107509723306,
+        "4.5": 0.17148541791755245,
+        "5.5": 0.07607259578398207,
+        "6.5": 0.029637655675981867
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-10|coventry city fc|liverpool fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.4995765904947288,
+        "3.5": 0.2798201735664151,
+        "4.5": 0.13300400695326497,
+        "5.5": 0.05453535668941689,
+        "6.5": 0.019586156746208228
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-10|crystal palace fc|brentford fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6107692363292336,
+        "3.5": 0.38760054042613923,
+        "4.5": 0.2115384608744173,
+        "5.5": 0.10041945027792443,
+        "6.5": 0.041976832824553445
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-10|everton fc|leeds united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.4931373286347466,
+        "3.5": 0.2741121517719328,
+        "4.5": 0.12920911088599274,
+        "5.5": 0.052516955002401944,
+        "6.5": 0.018691538951133957
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-10|fulham fc|nottingham forest fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5336378410966022,
+        "3.5": 0.3109546810299253,
+        "4.5": 0.1543531205276616,
+        "5.5": 0.0662492917715003,
+        "6.5": 0.024943378127774807
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-10|hull city afc|sunderland afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5463130787246586,
+        "3.5": 0.3229531429097825,
+        "4.5": 0.16287174143080263,
+        "5.5": 0.0710878500861577,
+        "6.5": 0.027233688846239112
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-10|tottenham hotspur fc|manchester city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6065059894886924,
+        "3.5": 0.38313030698691863,
+        "4.5": 0.20802299686180892,
+        "5.5": 0.09820774852023395,
+        "6.5": 0.04081727959527559
+      },
+      "league_n": 183,
+      "team_n": [
+        3,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-20|afc bournemouth|crystal palace fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.607917041158085,
+        "3.5": 0.38460671841364613,
+        "4.5": 0.20918159627060884,
+        "5.5": 0.09893510842107789,
+        "6.5": 0.04119780558270758
+      },
+      "league_n": 183,
+      "team_n": [
+        19,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-20|arsenal fc|fulham fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.538482744401682,
+        "3.5": 0.31551408043392226,
+        "4.5": 0.15757117452342673,
+        "5.5": 0.06806635861419663,
+        "6.5": 0.025798384074265046
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-20|brentford fc|coventry city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5018806045956795,
+        "3.5": 0.28187613518953225,
+        "4.5": 0.13437996939572527,
+        "5.5": 0.05527205315166972,
+        "6.5": 0.019914849238399923
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-20|brighton hove albion fc|tottenham hotspur fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6376846557272386,
+        "3.5": 0.4164909497359095,
+        "4.5": 0.234799357427253,
+        "5.5": 0.11540415287491712,
+        "6.5": 0.0500222297262779
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        3
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-20|chelsea fc|ipswich town fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6663339082468038,
+        "3.5": 0.44855859424585987,
+        "4.5": 0.2617240352395853,
+        "5.5": 0.13349222862107135,
+        "6.5": 0.060150175290992314
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-20|leeds united fc|aston villa fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.546724531202716,
+        "3.5": 0.3233464460009613,
+        "4.5": 0.16315370715219224,
+        "5.5": 0.07124956693470474,
+        "6.5": 0.027310980569847487
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-20|liverpool fc|hull city afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5203393790823193,
+        "3.5": 0.298608641396785,
+        "4.5": 0.1457564639227633,
+        "5.5": 0.06146039057749686,
+        "6.5": 0.02272019455467489
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-20|manchester city fc|newcastle united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6266715069787137,
+        "3.5": 0.4045285367971264,
+        "4.5": 0.2250540114345707,
+        "5.5": 0.10905266247346102,
+        "6.5": 0.046572518779835925
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-20|nottingham forest fc|manchester united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5332195729617072,
+        "3.5": 0.31056260862984975,
+        "4.5": 0.154077482559277,
+        "5.5": 0.06609426674636165,
+        "6.5": 0.024870720142902814
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-20|sunderland afc|everton fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5332195729617072,
+        "3.5": 0.31056260862984975,
+        "4.5": 0.154077482559277,
+        "5.5": 0.06609426674636165,
+        "6.5": 0.024870720142902814
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-27|aston villa fc|chelsea fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6472479096302479,
+        "3.5": 0.427040748647578,
+        "4.5": 0.24352809606302217,
+        "5.5": 0.1211818707782949,
+        "6.5": 0.053209269477120014
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-27|coventry city fc|afc bournemouth",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.49857437243200575,
+        "3.5": 0.27892809489116055,
+        "4.5": 0.132408474494478,
+        "5.5": 0.0542173049411645,
+        "6.5": 0.01944460703921269
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-27|crystal palace fc|sunderland afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6315945748077687,
+        "3.5": 0.4098514678645191,
+        "4.5": 0.22937048520811365,
+        "5.5": 0.1118529287901523,
+        "6.5": 0.048086394761742035
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-27|everton fc|nottingham forest fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.47925109826671686,
+        "3.5": 0.26199184198732617,
+        "4.5": 0.12127459144935404,
+        "5.5": 0.04836135428535571,
+        "6.5": 0.016877769689243483
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-27|fulham fc|leeds united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.546724531202716,
+        "3.5": 0.3233464460009613,
+        "4.5": 0.16315370715219224,
+        "5.5": 0.07124956693470474,
+        "6.5": 0.027310980569847487
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-27|hull city afc|manchester city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5693280329830624,
+        "3.5": 0.3453277154978037,
+        "4.5": 0.1791873464437327,
+        "5.5": 0.08060669249000996,
+        "6.5": 0.03186204065697251
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-27|ipswich town fc|brighton hove albion fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6567156203350768,
+        "3.5": 0.43763668216915075,
+        "4.5": 0.2524222000872064,
+        "5.5": 0.12715445993812302,
+        "6.5": 0.05655159929034492
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-27|manchester united fc|arsenal fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5380669624658991,
+        "3.5": 0.3151215026917834,
+        "4.5": 0.15729317310852275,
+        "5.5": 0.06790886667131446,
+        "6.5": 0.02572403279539337
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-27|newcastle united fc|brentford fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5838730598410085,
+        "3.5": 0.359868495654337,
+        "4.5": 0.19009017296203456,
+        "5.5": 0.08714698888587125,
+        "6.5": 0.03513161682261501
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-02-27|tottenham hotspur fc|liverpool fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5600982107671126,
+        "3.5": 0.33626248291331395,
+        "4.5": 0.17250955791978562,
+        "5.5": 0.07667134406162723,
+        "6.5": 0.029929363544917487
+      },
+      "league_n": 183,
+      "team_n": [
+        3,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-03|afc bournemouth|tottenham hotspur fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5591658584382894,
+        "3.5": 0.33535366478482287,
+        "4.5": 0.17184514933369488,
+        "5.5": 0.0762827612846283,
+        "6.5": 0.029739976318942762
+      },
+      "league_n": 183,
+      "team_n": [
+        19,
+        3
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-03|arsenal fc|crystal palace fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5891674532920684,
+        "3.5": 0.3652399561547519,
+        "4.5": 0.19417743113304986,
+        "5.5": 0.0896350668735818,
+        "6.5": 0.03639378407570437
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-03|brentford fc|ipswich town fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5838730598410085,
+        "3.5": 0.359868495654337,
+        "4.5": 0.19009017296203456,
+        "5.5": 0.08714698888587125,
+        "6.5": 0.03513161682261501
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-03|brighton hove albion fc|fulham fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6372399493724374,
+        "3.5": 0.41600406222822983,
+        "4.5": 0.23439955520139277,
+        "5.5": 0.115141518367746,
+        "6.5": 0.04987845679206926
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-03|chelsea fc|coventry city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.594861456405704,
+        "3.5": 0.3710642871134333,
+        "4.5": 0.19864568926865733,
+        "5.5": 0.09237741795219678,
+        "6.5": 0.037796369128045626
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-03|leeds united fc|hull city afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5068364702592745,
+        "3.5": 0.2863228341758237,
+        "4.5": 0.13737236657239993,
+        "5.5": 0.05688304285227419,
+        "6.5": 0.02063759754215888
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-03|liverpool fc|aston villa fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.55959297203124,
+        "3.5": 0.33576984065649884,
+        "4.5": 0.17214928803039775,
+        "5.5": 0.07646057140048845,
+        "6.5": 0.029826604664034084
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-03|manchester city fc|everton fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5566311672926714,
+        "3.5": 0.3328893234925584,
+        "4.5": 0.1700481892101081,
+        "5.5": 0.07523450728448677,
+        "6.5": 0.029230394544457416
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-03|nottingham forest fc|newcastle united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5566311672926714,
+        "3.5": 0.3328893234925584,
+        "4.5": 0.1700481892101081,
+        "5.5": 0.07523450728448677,
+        "6.5": 0.029230394544457416
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-03|sunderland afc|manchester united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5838730598410085,
+        "3.5": 0.3598684956543369,
+        "4.5": 0.19009017296203445,
+        "5.5": 0.08714698888587125,
+        "6.5": 0.03513161682261501
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-13|afc bournemouth|newcastle united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5808936225062618,
+        "3.5": 0.3568642460249314,
+        "4.5": 0.18781821782311792,
+        "5.5": 0.08577245900473451,
+        "6.5": 0.03443862504055195
+      },
+      "league_n": 183,
+      "team_n": [
+        19,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-13|aston villa fc|hull city afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.546724531202716,
+        "3.5": 0.3233464460009613,
+        "4.5": 0.16315370715219224,
+        "5.5": 0.07124956693470474,
+        "6.5": 0.027310980569847487
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-13|chelsea fc|arsenal fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6056587092699648,
+        "3.5": 0.382245273546,
+        "4.5": 0.2073296451123876,
+        "5.5": 0.09777320068036222,
+        "6.5": 0.04059032426506737
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-13|coventry city fc|manchester city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5497892938805233,
+        "3.5": 0.3262836298107319,
+        "4.5": 0.16526489764241958,
+        "5.5": 0.07246355511896663,
+        "6.5": 0.027892709964373763
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-13|crystal palace fc|fulham fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6319542305269333,
+        "3.5": 0.4102418810143822,
+        "4.5": 0.22968833591194804,
+        "5.5": 0.1120599486047762,
+        "6.5": 0.04819875675059926
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-13|leeds united fc|brighton hove albion fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6024599907862205,
+        "3.5": 0.37891409145794264,
+        "4.5": 0.20472779177415157,
+        "5.5": 0.09614743458146313,
+        "6.5": 0.03974377372383442
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-13|liverpool fc|ipswich town fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5817971445179816,
+        "3.5": 0.3577738857795436,
+        "4.5": 0.18850506711709725,
+        "5.5": 0.08618735909791986,
+        "6.5": 0.03464747982470984
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-13|manchester united fc|everton fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5332195729617072,
+        "3.5": 0.31056260862984975,
+        "4.5": 0.154077482559277,
+        "5.5": 0.06609426674636165,
+        "6.5": 0.024870720142902814
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-13|sunderland afc|brentford fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5613336885638915,
+        "3.5": 0.3374687206278133,
+        "4.5": 0.173392825412368,
+        "5.5": 0.07718876226145377,
+        "6.5": 0.030181949984162904
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-13|tottenham hotspur fc|nottingham forest fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5341603769928264,
+        "3.5": 0.31144483601940365,
+        "4.5": 0.1546979560610101,
+        "5.5": 0.06644337169099357,
+        "6.5": 0.025034404654500242
+      },
+      "league_n": 183,
+      "team_n": [
+        3,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-20|arsenal fc|sunderland afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5380669624658991,
+        "3.5": 0.3151215026917834,
+        "4.5": 0.15729317310852275,
+        "5.5": 0.06790886667131446,
+        "6.5": 0.02572403279539337
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-20|brentford fc|afc bournemouth",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5348931675038318,
+        "3.5": 0.3121328624433447,
+        "4.5": 0.15518245374524575,
+        "5.5": 0.06671631240534603,
+        "6.5": 0.025162538464425177
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-20|brighton hove albion fc|coventry city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5838730598410085,
+        "3.5": 0.3598684956543369,
+        "4.5": 0.19009017296203445,
+        "5.5": 0.08714698888587125,
+        "6.5": 0.03513161682261501
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-20|everton fc|tottenham hotspur fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5341603769928264,
+        "3.5": 0.31144483601940365,
+        "4.5": 0.1546979560610101,
+        "5.5": 0.06644337169099357,
+        "6.5": 0.025034404654500242
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        3
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-20|fulham fc|liverpool fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.55959297203124,
+        "3.5": 0.33576984065649884,
+        "4.5": 0.17214928803039775,
+        "5.5": 0.07646057140048845,
+        "6.5": 0.029826604664034084
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-20|hull city afc|chelsea fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6131217620903557,
+        "3.5": 0.39007949779484796,
+        "4.5": 0.2134976007265298,
+        "5.5": 0.10165811067926478,
+        "6.5": 0.04262944965522919
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-20|ipswich town fc|crystal palace fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6516323113694099,
+        "3.5": 0.431928697952631,
+        "4.5": 0.247615107996369,
+        "5.5": 0.12391573350089002,
+        "6.5": 0.05473320942058113
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-20|manchester city fc|manchester united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6056587092699648,
+        "3.5": 0.382245273546,
+        "4.5": 0.2073296451123876,
+        "5.5": 0.09777320068036222,
+        "6.5": 0.04059032426506737
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-20|newcastle united fc|leeds united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5693280329830624,
+        "3.5": 0.3453277154978037,
+        "4.5": 0.1791873464437327,
+        "5.5": 0.08060669249000996,
+        "6.5": 0.03186204065697251
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-03-20|nottingham forest fc|aston villa fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5336378410966022,
+        "3.5": 0.3109546810299253,
+        "4.5": 0.1543531205276616,
+        "5.5": 0.0662492917715003,
+        "6.5": 0.024943378127774807
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-10|afc bournemouth|manchester city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5808936225062618,
+        "3.5": 0.3568642460249314,
+        "4.5": 0.18781821782311792,
+        "5.5": 0.08577245900473451,
+        "6.5": 0.03443862504055195
+      },
+      "league_n": 183,
+      "team_n": [
+        19,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-10|aston villa fc|brighton hove albion fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6372399493724374,
+        "3.5": 0.41600406222822983,
+        "4.5": 0.23439955520139277,
+        "5.5": 0.115141518367746,
+        "6.5": 0.04987845679206926
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-10|chelsea fc|fulham fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6472479096302479,
+        "3.5": 0.427040748647578,
+        "4.5": 0.24352809606302217,
+        "5.5": 0.1211818707782949,
+        "6.5": 0.053209269477120014
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-10|coventry city fc|arsenal fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.47696515287956487,
+        "3.5": 0.2600211810552231,
+        "4.5": 0.12000044404919818,
+        "5.5": 0.047702305034447945,
+        "6.5": 0.01659369321521409
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-10|crystal palace fc|everton fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5846531894411926,
+        "3.5": 0.36065732484743585,
+        "4.5": 0.19068839237867596,
+        "5.5": 0.08750992323340201,
+        "6.5": 0.03531510768419899
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-10|leeds united fc|nottingham forest fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.4931373286347466,
+        "3.5": 0.2741121517719328,
+        "4.5": 0.12920911088599274,
+        "5.5": 0.052516955002401944,
+        "6.5": 0.018691538951133957
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-10|liverpool fc|newcastle united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5817971445179816,
+        "3.5": 0.3577738857795436,
+        "4.5": 0.18850506711709725,
+        "5.5": 0.08618735909791986,
+        "6.5": 0.03464747982470984
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-10|manchester united fc|hull city afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5463130787246586,
+        "3.5": 0.3229531429097825,
+        "4.5": 0.16287174143080263,
+        "5.5": 0.0710878500861577,
+        "6.5": 0.027233688846239112
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-10|sunderland afc|ipswich town fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6056587092699648,
+        "3.5": 0.382245273546,
+        "4.5": 0.2073296451123876,
+        "5.5": 0.09777320068036222,
+        "6.5": 0.04059032426506737
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-10|tottenham hotspur fc|brentford fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5622406776025707,
+        "3.5": 0.33835565748334273,
+        "4.5": 0.1740433215085445,
+        "5.5": 0.0775704311325216,
+        "6.5": 0.030368565438296802
+      },
+      "league_n": 183,
+      "team_n": [
+        3,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-17|arsenal fc|aston villa fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.538482744401682,
+        "3.5": 0.31551408043392226,
+        "4.5": 0.15757117452342673,
+        "5.5": 0.06806635861419663,
+        "6.5": 0.025798384074265046
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-17|brentford fc|leeds united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5225921098429039,
+        "3.5": 0.30068273880976404,
+        "4.5": 0.1471886870700988,
+        "5.5": 0.06225158392832819,
+        "6.5": 0.023084422897490908
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-17|brighton hove albion fc|chelsea fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6939987417541993,
+        "3.5": 0.48088853594077297,
+        "4.5": 0.29006465014786276,
+        "5.5": 0.1533700972047337,
+        "6.5": 0.07177042076887408
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-17|everton fc|afc bournemouth",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5058417768785772,
+        "3.5": 0.28542765932161307,
+        "4.5": 0.1367681566322796,
+        "5.5": 0.05655678728883107,
+        "6.5": 0.020490790522400992
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-17|fulham fc|sunderland afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.584263241635488,
+        "3.5": 0.3602629140804178,
+        "4.5": 0.19038919876501292,
+        "5.5": 0.08732835248847437,
+        "6.5": 0.03522328326339719
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-17|hull city afc|coventry city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.4857767757283784,
+        "3.5": 0.2676556221514371,
+        "4.5": 0.12496141241501024,
+        "5.5": 0.050281310431702364,
+        "6.5": 0.01771097674087474
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-17|ipswich town fc|manchester united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6056587092699648,
+        "3.5": 0.382245273546,
+        "4.5": 0.2073296451123876,
+        "5.5": 0.09777320068036222,
+        "6.5": 0.04059032426506737
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-17|manchester city fc|crystal palace fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6516323113694099,
+        "3.5": 0.431928697952631,
+        "4.5": 0.247615107996369,
+        "5.5": 0.12391573350089002,
+        "6.5": 0.05473320942058113
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-17|newcastle united fc|tottenham hotspur fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6065059894886924,
+        "3.5": 0.38313030698691863,
+        "4.5": 0.20802299686180892,
+        "5.5": 0.09820774852023395,
+        "6.5": 0.04081727959527559
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        3
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-17|nottingham forest fc|liverpool fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5068364702592745,
+        "3.5": 0.2863228341758237,
+        "4.5": 0.13737236657239993,
+        "5.5": 0.05688304285227419,
+        "6.5": 0.02063759754215888
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-24|afc bournemouth|arsenal fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5108435807377549,
+        "3.5": 0.28994269329399536,
+        "4.5": 0.13982489815938637,
+        "5.5": 0.05821236078354142,
+        "6.5": 0.02123802866571345
+      },
+      "league_n": 183,
+      "team_n": [
+        19,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-24|aston villa fc|coventry city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5265930485572419,
+        "3.5": 0.3043837604464047,
+        "4.5": 0.14975638492258625,
+        "5.5": 0.06367672384394418,
+        "6.5": 0.023743583359642106
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-24|brentford fc|fulham fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.561736935983695,
+        "3.5": 0.3378629049671602,
+        "4.5": 0.17368181913636382,
+        "5.5": 0.07735826138494795,
+        "6.5": 0.030264794787074
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-24|chelsea fc|manchester city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6663339082468038,
+        "3.5": 0.44855859424585987,
+        "4.5": 0.2617240352395853,
+        "5.5": 0.13349222862107135,
+        "6.5": 0.060150175290992314
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-24|everton fc|brighton hove albion fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5903876547572267,
+        "3.5": 0.36648393278834346,
+        "4.5": 0.19512859268378757,
+        "5.5": 0.0902168839398707,
+        "6.5": 0.036690361097276414
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-24|leeds united fc|liverpool fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5203393790823193,
+        "3.5": 0.298608641396785,
+        "4.5": 0.1457564639227633,
+        "5.5": 0.06146039057749686,
+        "6.5": 0.02272019455467489
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-24|manchester united fc|crystal palace fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6315945748077687,
+        "3.5": 0.4098514678645191,
+        "4.5": 0.22937048520811365,
+        "5.5": 0.1118529287901523,
+        "6.5": 0.048086394761742035
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-24|newcastle united fc|ipswich town fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6266715069787137,
+        "3.5": 0.4045285367971264,
+        "4.5": 0.2250540114345707,
+        "5.5": 0.10905266247346102,
+        "6.5": 0.046572518779835925
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-24|nottingham forest fc|sunderland afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5332195729617072,
+        "3.5": 0.31056260862984975,
+        "4.5": 0.154077482559277,
+        "5.5": 0.06609426674636165,
+        "6.5": 0.024870720142902814
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-04-24|tottenham hotspur fc|hull city afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5472385383859296,
+        "3.5": 0.3238381194418729,
+        "4.5": 0.16350643974851098,
+        "5.5": 0.07145201071995277,
+        "6.5": 0.02740780435983825
+      },
+      "league_n": 183,
+      "team_n": [
+        3,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-01|arsenal fc|tottenham hotspur fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5390021690457758,
+        "3.5": 0.31600485969765035,
+        "4.5": 0.15791895976120762,
+        "5.5": 0.0682635219202038,
+        "6.5": 0.025891529131822244
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        3
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-01|brighton hove albion fc|nottingham forest fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5903876547572267,
+        "3.5": 0.36648393278834346,
+        "4.5": 0.19512859268378757,
+        "5.5": 0.0902168839398707,
+        "6.5": 0.036690361097276414
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-01|coventry city fc|manchester united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5261712440085191,
+        "3.5": 0.30399252628006945,
+        "4.5": 0.14948422537888462,
+        "5.5": 0.0635252630032036,
+        "6.5": 0.023673341512000956
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-01|crystal palace fc|aston villa fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6319542305269333,
+        "3.5": 0.4102418810143822,
+        "4.5": 0.22968833591194804,
+        "5.5": 0.1120599486047762,
+        "6.5": 0.04819875675059926
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-01|fulham fc|everton fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5336378410966022,
+        "3.5": 0.3109546810299253,
+        "4.5": 0.1543531205276616,
+        "5.5": 0.0662492917715003,
+        "6.5": 0.024943378127774807
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-01|hull city afc|afc bournemouth",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5193593171136571,
+        "3.5": 0.2977084848008581,
+        "4.5": 0.1451363893230978,
+        "5.5": 0.06111867885269806,
+        "6.5": 0.02256326864600422
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-01|ipswich town fc|leeds united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5693280329830624,
+        "3.5": 0.3453277154978037,
+        "4.5": 0.1791873464437327,
+        "5.5": 0.08060669249000996,
+        "6.5": 0.03186204065697251
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-01|liverpool fc|chelsea fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6247398785857641,
+        "3.5": 0.402450738187053,
+        "4.5": 0.22337773789500082,
+        "5.5": 0.10797078863574394,
+        "6.5": 0.04599064685182097
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-01|manchester city fc|brentford fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5838730598410085,
+        "3.5": 0.359868495654337,
+        "4.5": 0.19009017296203456,
+        "5.5": 0.08714698888587125,
+        "6.5": 0.03513161682261501
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-01|sunderland afc|newcastle united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6056587092699648,
+        "3.5": 0.382245273546,
+        "4.5": 0.2073296451123876,
+        "5.5": 0.09777320068036222,
+        "6.5": 0.04059032426506737
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-08|afc bournemouth|manchester united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5582550090830811,
+        "3.5": 0.3344670246807595,
+        "4.5": 0.17119784350572542,
+        "5.5": 0.07590470042564679,
+        "6.5": 0.029555970000188503
+      },
+      "league_n": 183,
+      "team_n": [
+        19,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-08|brentford fc|aston villa fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.561736935983695,
+        "3.5": 0.3378629049671602,
+        "4.5": 0.17368181913636382,
+        "5.5": 0.07735826138494795,
+        "6.5": 0.030264794787074
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-08|brighton hove albion fc|sunderland afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6368839086995992,
+        "3.5": 0.4156144855768562,
+        "4.5": 0.23407985162007572,
+        "5.5": 0.11493162820724023,
+        "6.5": 0.049763626776840986
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-08|everton fc|hull city afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.4931373286347466,
+        "3.5": 0.2741121517719328,
+        "4.5": 0.12920911088599274,
+        "5.5": 0.052516955002401944,
+        "6.5": 0.018691538951133957
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-08|fulham fc|ipswich town fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6060354281751905,
+        "3.5": 0.38263864019763316,
+        "4.5": 0.20763770768479506,
+        "5.5": 0.09796620646897769,
+        "6.5": 0.04069109176804775
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-08|leeds united fc|arsenal fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.49820507432237116,
+        "3.5": 0.27859972293668167,
+        "4.5": 0.13218948851709666,
+        "5.5": 0.054100474355870065,
+        "6.5": 0.01939266541041984
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-08|manchester city fc|liverpool fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5817971445179816,
+        "3.5": 0.3577738857795436,
+        "4.5": 0.18850506711709725,
+        "5.5": 0.08618735909791986,
+        "6.5": 0.03464747982470984
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-08|newcastle united fc|coventry city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5497892938805233,
+        "3.5": 0.3262836298107319,
+        "4.5": 0.16526489764241958,
+        "5.5": 0.07246355511896663,
+        "6.5": 0.027892709964373763
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-08|nottingham forest fc|crystal palace fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5846531894411926,
+        "3.5": 0.36065732484743585,
+        "4.5": 0.19068839237867596,
+        "5.5": 0.08750992323340201,
+        "6.5": 0.03531510768419899
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-08|tottenham hotspur fc|chelsea fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6476839044251921,
+        "3.5": 0.42752536486853554,
+        "4.5": 0.24393209094931145,
+        "5.5": 0.12145129943877331,
+        "6.5": 0.05335900694531226
+      },
+      "league_n": 183,
+      "team_n": [
+        3,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-15|arsenal fc|nottingham forest fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.4843866255990945,
+        "3.5": 0.2664443335024562,
+        "4.5": 0.12416983204222365,
+        "5.5": 0.04986747036280381,
+        "6.5": 0.017530679543669936
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-15|aston villa fc|newcastle united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6060354281751905,
+        "3.5": 0.38263864019763316,
+        "4.5": 0.20763770768479506,
+        "5.5": 0.09796620646897769,
+        "6.5": 0.04069109176804775
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-15|chelsea fc|everton fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6012634154368792,
+        "3.5": 0.37767204249538644,
+        "4.5": 0.20376085348099704,
+        "5.5": 0.09554522327486048,
+        "6.5": 0.03943122486337647
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-15|coventry city fc|tottenham hotspur fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5271200103153262,
+        "3.5": 0.30487287847011324,
+        "4.5": 0.15009687896684365,
+        "5.5": 0.06386634875178432,
+        "6.5": 0.023831586875298072
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        3
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-15|crystal palace fc|brighton hove albion fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6802015338788748,
+        "3.5": 0.46459184550153665,
+        "4.5": 0.27562736474296134,
+        "5.5": 0.14313767837648894,
+        "6.5": 0.06572667092586593
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-15|hull city afc|fulham fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.546724531202716,
+        "3.5": 0.3233464460009613,
+        "4.5": 0.16315370715219224,
+        "5.5": 0.07124956693470474,
+        "6.5": 0.027310980569847487
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-15|ipswich town fc|manchester city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6266715069787137,
+        "3.5": 0.4045285367971264,
+        "4.5": 0.2250540114345707,
+        "5.5": 0.10905266247346102,
+        "6.5": 0.046572518779835925
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-15|liverpool fc|brentford fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5358554184329445,
+        "3.5": 0.31303747872730003,
+        "4.5": 0.15582027913292884,
+        "5.5": 0.06707608598241577,
+        "6.5": 0.025331650904410807
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-15|manchester united fc|leeds united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5463130787246586,
+        "3.5": 0.3229531429097825,
+        "4.5": 0.16287174143080263,
+        "5.5": 0.0710878500861577,
+        "6.5": 0.027233688846239112
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-15|sunderland afc|afc bournemouth",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5582550090830811,
+        "3.5": 0.3344670246807595,
+        "4.5": 0.17119784350572542,
+        "5.5": 0.07590470042564679,
+        "6.5": 0.029555970000188503
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-23|afc bournemouth|chelsea fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6238989248267013,
+        "3.5": 0.40154802676631585,
+        "4.5": 0.2226509844840907,
+        "5.5": 0.10750271383078613,
+        "6.5": 0.045739422194353785
+      },
+      "league_n": 183,
+      "team_n": [
+        19,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-23|brentford fc|hull city afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5225921098429039,
+        "3.5": 0.30068273880976404,
+        "4.5": 0.1471886870700988,
+        "5.5": 0.06225158392832819,
+        "6.5": 0.023084422897490908
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-23|brighton hove albion fc|liverpool fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6142944219488,
+        "3.5": 0.3913184383148911,
+        "4.5": 0.2144793265830105,
+        "5.5": 0.1022804397667002,
+        "6.5": 0.04295820198262823
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-23|everton fc|arsenal fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.4843866255990945,
+        "3.5": 0.2664443335024562,
+        "4.5": 0.12416983204222365,
+        "5.5": 0.04986747036280381,
+        "6.5": 0.017530679543669936
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-23|fulham fc|coventry city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5265930485572419,
+        "3.5": 0.3043837604464047,
+        "4.5": 0.14975638492258625,
+        "5.5": 0.06367672384394418,
+        "6.5": 0.023743583359642106
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-23|leeds united fc|sunderland afc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5463130787246586,
+        "3.5": 0.3229531429097825,
+        "4.5": 0.16287174143080263,
+        "5.5": 0.0710878500861577,
+        "6.5": 0.027233688846239112
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-23|manchester city fc|aston villa fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6060354281751905,
+        "3.5": 0.38263864019763316,
+        "4.5": 0.20763770768479506,
+        "5.5": 0.09796620646897769,
+        "6.5": 0.04069109176804775
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-23|newcastle united fc|crystal palace fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6516323113694099,
+        "3.5": 0.431928697952631,
+        "4.5": 0.247615107996369,
+        "5.5": 0.12391573350089002,
+        "6.5": 0.05473320942058113
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-23|nottingham forest fc|ipswich town fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5566311672926714,
+        "3.5": 0.3328893234925584,
+        "4.5": 0.1700481892101081,
+        "5.5": 0.07523450728448677,
+        "6.5": 0.029230394544457416
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-23|tottenham hotspur fc|manchester united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5847506398175446,
+        "3.5": 0.36075592629577846,
+        "4.5": 0.19076321696629872,
+        "5.5": 0.0875553482774909,
+        "6.5": 0.03533808848391162
+      },
+      "league_n": 183,
+      "team_n": [
+        3,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-30|arsenal fc|brighton hove albion fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.594861456405704,
+        "3.5": 0.3710642871134333,
+        "4.5": 0.19864568926865733,
+        "5.5": 0.09237741795219678,
+        "6.5": 0.037796369128045626
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-30|aston villa fc|tottenham hotspur fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5851402949656082,
+        "3.5": 0.36115032692895355,
+        "4.5": 0.1910626199087092,
+        "5.5": 0.08773717785258905,
+        "6.5": 0.03543011050124334
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        3
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-30|chelsea fc|brentford fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6266715069787135,
+        "3.5": 0.4045285367971263,
+        "4.5": 0.2250540114345707,
+        "5.5": 0.10905266247346102,
+        "6.5": 0.046572518779835925
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-30|coventry city fc|nottingham forest fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.47179512683138614,
+        "3.5": 0.2555896837270032,
+        "4.5": 0.11715157945873145,
+        "5.5": 0.04623714386188105,
+        "6.5": 0.01596575047997717
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-30|crystal palace fc|leeds united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5968358830305973,
+        "3.5": 0.37309546542479854,
+        "4.5": 0.20021286132305005,
+        "5.5": 0.09334475006865417,
+        "6.5": 0.038293938457593324
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-30|hull city afc|newcastle united fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5693280329830624,
+        "3.5": 0.3453277154978037,
+        "4.5": 0.1791873464437327,
+        "5.5": 0.08060669249000996,
+        "6.5": 0.03186204065697251
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-30|ipswich town fc|everton fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5566311672926714,
+        "3.5": 0.3328893234925584,
+        "4.5": 0.1700481892101081,
+        "5.5": 0.07523450728448677,
+        "6.5": 0.029230394544457416
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-30|liverpool fc|afc bournemouth",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.5326729802715793,
+        "3.5": 0.31005061842740356,
+        "4.5": 0.15371779884949943,
+        "5.5": 0.0658921185369915,
+        "6.5": 0.024776044599452596
+      },
+      "league_n": 183,
+      "team_n": [
+        4,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-30|manchester united fc|fulham fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.584263241635488,
+        "3.5": 0.3602629140804178,
+        "4.5": 0.19038919876501292,
+        "5.5": 0.08732835248847437,
+        "6.5": 0.03522328326339719
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        4
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "eng 1|2027-05-30|sunderland afc|manchester city fc",
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "probabilities": {
+        "2.5": 0.6056587092699648,
+        "3.5": 0.382245273546,
+        "4.5": 0.2073296451123876,
+        "5.5": 0.09777320068036222,
+        "6.5": 0.04059032426506737
+      },
+      "league_n": 183,
+      "team_n": [
+        5,
+        5
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-04-24|1 fc koln|1 fsv mainz 05",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6682306694055649,
+        "3.5": 0.4507314494926421,
+        "4.5": 0.263590889912652,
+        "5.5": 0.1347753877552358,
+        "6.5": 0.06088514524933142
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-04-24|borussia monchengladbach|fc schalke 04",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6659147184292618,
+        "3.5": 0.44807923763917445,
+        "4.5": 0.26131291582308613,
+        "5.5": 0.13321015189061658,
+        "6.5": 0.05998889351291725
+      },
+      "league_n": 187,
+      "team_n": [
+        18,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-04-24|eintracht frankfurt|bayer 04 leverkusen",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.7104068163809509,
+        "3.5": 0.5007329823201508,
+        "4.5": 0.30806603147270717,
+        "5.5": 0.1664344192493632,
+        "6.5": 0.07967194522898713
+      },
+      "league_n": 187,
+      "team_n": [
+        16,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-04-24|hamburger sv|sv 07 elversberg",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6682306694055649,
+        "3.5": 0.4507314494926421,
+        "4.5": 0.263590889912652,
+        "5.5": 0.1347753877552358,
+        "6.5": 0.06088514524933142
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-04-24|sv werder bremen|fc bayern munchen",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.7078089929471932,
+        "3.5": 0.49755672496061143,
+        "4.5": 0.30515341287930764,
+        "5.5": 0.16429772612032112,
+        "6.5": 0.07836571401111758
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-08|1 fc union berlin|sv werder bremen",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6902471256254431,
+        "3.5": 0.476422590174267,
+        "4.5": 0.28607742278838344,
+        "5.5": 0.1505222296644103,
+        "6.5": 0.07007534714376507
+      },
+      "league_n": 187,
+      "team_n": [
+        19,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-08|1 fsv mainz 05|borussia dortmund",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6588708081793992,
+        "3.5": 0.4400700666589079,
+        "4.5": 0.2544828204885641,
+        "5.5": 0.12855042848022646,
+        "6.5": 0.05733968311114879
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-08|bayer 04 leverkusen|hamburger sv",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6856557768293942,
+        "3.5": 0.47099243694952675,
+        "4.5": 0.28126075168471754,
+        "5.5": 0.14710421647541594,
+        "6.5": 0.06805409228624526
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-08|fc bayern munchen|borussia monchengladbach",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.7466043312238955,
+        "3.5": 0.5464015831067754,
+        "4.5": 0.35129183568604183,
+        "5.5": 0.19917478875594663,
+        "6.5": 0.10034324961524854
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-08|fc schalke 04|eintracht frankfurt",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.5948857391832827,
+        "3.5": 0.37108923159442575,
+        "4.5": 0.19866490743048104,
+        "5.5": 0.09238926306515893,
+        "6.5": 0.03780245307363783
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        16
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-08|rb leipzig|sc paderborn 07",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.7136216706700835,
+        "3.5": 0.5046818683023834,
+        "4.5": 0.311703926030408,
+        "5.5": 0.1691155411213856,
+        "6.5": 0.08131860056781526
+      },
+      "league_n": 187,
+      "team_n": [
+        19,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-08|sc freiburg|1 fc koln",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6117855222972945,
+        "3.5": 0.38867037568508533,
+        "4.5": 0.21238311562988021,
+        "5.5": 0.10095294684161404,
+        "6.5": 0.042257636545731225
+      },
+      "league_n": 187,
+      "team_n": [
+        18,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-08|sv 07 elversberg|tsg hoffenheim",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6900948257038099,
+        "3.5": 0.4762418431390929,
+        "4.5": 0.2859165420873594,
+        "5.5": 0.1504076713257526,
+        "6.5": 0.07000736916932959
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-15|bayer 04 leverkusen|fc bayern munchen",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.7184266030003925,
+        "3.5": 0.5106217955219572,
+        "4.5": 0.3172112214492391,
+        "5.5": 0.1732005005537841,
+        "6.5": 0.08384358098746991
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-15|borussia dortmund|1 fc koln",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.5737916928356448,
+        "3.5": 0.34975665185893035,
+        "4.5": 0.18248322080126478,
+        "5.5": 0.08256884806450415,
+        "6.5": 0.03283549722560708
+      },
+      "league_n": 187,
+      "team_n": [
+        18,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-15|eintracht frankfurt|sv 07 elversberg",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6940186368878892,
+        "3.5": 0.48091228907060624,
+        "4.5": 0.2900859195893897,
+        "5.5": 0.1533853335679779,
+        "6.5": 0.0717795162421705
+      },
+      "league_n": 187,
+      "team_n": [
+        16,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-15|hamburger sv|sc freiburg",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6312970727559101,
+        "3.5": 0.40952868318317726,
+        "4.5": 0.22910782327453805,
+        "5.5": 0.11168193853816721,
+        "6.5": 0.04799363399519585
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-15|sv werder bremen|fc schalke 04",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6183566875580577,
+        "3.5": 0.3956271469002154,
+        "4.5": 0.21790691390288375,
+        "5.5": 0.10446176918309635,
+        "6.5": 0.04411504405488731
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-15|tsg hoffenheim|1 fsv mainz 05",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.7066440867899599,
+        "3.5": 0.4961366844951327,
+        "4.5": 0.30385512235808665,
+        "5.5": 0.1633481426136647,
+        "6.5": 0.07778693427643302
+      },
+      "league_n": 187,
+      "team_n": [
+        18,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-15|vfb stuttgart|rb leipzig",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.7268156024634194,
+        "3.5": 0.5211029367938879,
+        "4.5": 0.3270326546092185,
+        "5.5": 0.18056321169123446,
+        "6.5": 0.08844324417567528
+      },
+      "league_n": 187,
+      "team_n": [
+        19,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-22|1 fc koln|sc paderborn 07",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6025041078518132,
+        "3.5": 0.37895992748057183,
+        "4.5": 0.20476350824140188,
+        "5.5": 0.09616969944582321,
+        "6.5": 0.03975533991499014
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-22|1 fc union berlin|borussia monchengladbach",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.7308752659190263,
+        "3.5": 0.5262263389944657,
+        "4.5": 0.33188207357116706,
+        "5.5": 0.18423529498104219,
+        "6.5": 0.09076040228414006
+      },
+      "league_n": 187,
+      "team_n": [
+        19,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-22|1 fsv mainz 05|vfb stuttgart",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6976849135174503,
+        "3.5": 0.48530217495238703,
+        "4.5": 0.2940281652913296,
+        "5.5": 0.1562175427557876,
+        "6.5": 0.07347512993274075
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-22|fc augsburg|hamburger sv",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.7156832263986439,
+        "3.5": 0.5072248031261362,
+        "4.5": 0.31405646613059335,
+        "5.5": 0.17085666318918946,
+        "6.5": 0.08239244297673443
+      },
+      "league_n": 187,
+      "team_n": [
+        19,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-22|fc bayern munchen|eintracht frankfurt",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6884022787426602,
+        "3.5": 0.47423604044148027,
+        "4.5": 0.28413376431923054,
+        "5.5": 0.14914002983139463,
+        "6.5": 0.06925623989343954
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        16
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-22|fc schalke 04|bayer 04 leverkusen",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6312881600561155,
+        "3.5": 0.4095190152817947,
+        "4.5": 0.22909995795432347,
+        "5.5": 0.1116768194737805,
+        "6.5": 0.04799085758564514
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-22|rb leipzig|tsg hoffenheim",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.7350944893151514,
+        "3.5": 0.531587136898263,
+        "4.5": 0.33699052574393196,
+        "5.5": 0.1881296983663463,
+        "6.5": 0.0932344781289075
+      },
+      "league_n": 187,
+      "team_n": [
+        19,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-22|sc freiburg|borussia dortmund",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.6013430538617043,
+        "3.5": 0.3777546386181606,
+        "4.5": 0.20382510123125386,
+        "5.5": 0.09558520358656775,
+        "6.5": 0.039451957435330365
+      },
+      "league_n": 187,
+      "team_n": [
+        18,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 1|2027-05-22|sv 07 elversberg|sv werder bremen",
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "probabilities": {
+        "2.5": 0.7131558074533313,
+        "3.5": 0.5041083829902242,
+        "4.5": 0.3111744485895518,
+        "5.5": 0.16872446380194295,
+        "6.5": 0.081077889215739
+      },
+      "league_n": 187,
+      "team_n": [
+        11,
+        11
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-04-25|1 fc heidenheim 1846|fc st pauli",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5840602295177784,
+        "3.5": 0.36005766905887315,
+        "4.5": 0.19023357190023094,
+        "5.5": 0.08723394933640272,
+        "6.5": 0.03517556252228693
+      },
+      "league_n": 183,
+      "team_n": [
+        17,
+        13
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-04-25|dynamo dresden|dsc arminia bielefeld",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5664788439464791,
+        "3.5": 0.3425160338736235,
+        "4.5": 0.1771063423495285,
+        "5.5": 0.07937452324546967,
+        "6.5": 0.0312540635887012
+      },
+      "league_n": 183,
+      "team_n": [
+        19,
+        13
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-04-25|eintracht braunschweig|sv darmstadt 98",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5238158799617016,
+        "3.5": 0.3018124141869465,
+        "4.5": 0.14797079892106157,
+        "5.5": 0.06268476969616887,
+        "6.5": 0.02328436229026798
+      },
+      "league_n": 183,
+      "team_n": [
+        13,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-04-25|hertha bsc|hannover 96",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5727726314170818,
+        "3.5": 0.3487429251110177,
+        "4.5": 0.18172690565362593,
+        "5.5": 0.0821174343372344,
+        "6.5": 0.032610971782693565
+      },
+      "league_n": 183,
+      "team_n": [
+        13,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-04-25|spvgg greuther furth|1 fc kaiserslautern",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.42994877671219456,
+        "3.5": 0.22100318247524275,
+        "4.5": 0.09570429131646885,
+        "5.5": 0.035593668996998895,
+        "6.5": 0.011562551068912352
+      },
+      "league_n": 183,
+      "team_n": [
+        18,
+        13
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-09|1 fc heidenheim 1846|vfl bochum",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5623781650753904,
+        "3.5": 0.3384902098837008,
+        "4.5": 0.17414208149809507,
+        "5.5": 0.0776284221340593,
+        "6.5": 0.03039694194554421
+      },
+      "league_n": 183,
+      "team_n": [
+        17,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-09|1 fc kaiserslautern|dsc arminia bielefeld",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.453965574205766,
+        "3.5": 0.24057597935586572,
+        "4.5": 0.10766904932127952,
+        "5.5": 0.0414455689734452,
+        "6.5": 0.01394794746593142
+      },
+      "league_n": 183,
+      "team_n": [
+        13,
+        13
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-09|fc st pauli|vfl osnabruck",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.4919965884564028,
+        "3.5": 0.2731067678740453,
+        "4.5": 0.12854454432516083,
+        "5.5": 0.05216552798973584,
+        "6.5": 0.018536674884401583
+      },
+      "league_n": 183,
+      "team_n": [
+        13,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-09|hannover 96|holstein kiel",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.4844754200933614,
+        "3.5": 0.2665216264417728,
+        "4.5": 0.12422029292828451,
+        "5.5": 0.04989382517397778,
+        "6.5": 0.017542150079354557
+      },
+      "league_n": 183,
+      "team_n": [
+        17,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-09|karlsruher sc|eintracht braunschweig",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5946052622343939,
+        "3.5": 0.37080116663850926,
+        "4.5": 0.198443013740921,
+        "5.5": 0.09225252498807912,
+        "6.5": 0.03773223438005069
+      },
+      "league_n": 183,
+      "team_n": [
+        17,
+        13
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-09|sv darmstadt 98|hertha bsc",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5436023468057285,
+        "3.5": 0.3203680116552069,
+        "4.5": 0.16102272622323632,
+        "5.5": 0.07002984209624696,
+        "6.5": 0.026729193971734455
+      },
+      "league_n": 183,
+      "team_n": [
+        18,
+        13
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-16|1 fc kaiserslautern|hannover 96",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.45156997286837697,
+        "3.5": 0.23859027398176635,
+        "4.5": 0.10643458982000908,
+        "5.5": 0.04083162410050001,
+        "6.5": 0.013693498219567113
+      },
+      "league_n": 183,
+      "team_n": [
+        13,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-16|dsc arminia bielefeld|vfl wolfsburg",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5765703446841033,
+        "3.5": 0.3525285797208776,
+        "4.5": 0.18455713886507363,
+        "5.5": 0.08381019126695599,
+        "6.5": 0.03345466952555898
+      },
+      "league_n": 183,
+      "team_n": [
+        13,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-16|eintracht braunschweig|1 fc heidenheim 1846",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.6141011831020754,
+        "3.5": 0.39111412781649224,
+        "4.5": 0.21431731420524402,
+        "5.5": 0.10217766282302754,
+        "6.5": 0.04290386919866762
+      },
+      "league_n": 183,
+      "team_n": [
+        13,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-16|hertha bsc|fc st pauli",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5558888451729067,
+        "3.5": 0.33216936425021937,
+        "4.5": 0.1695244866122092,
+        "5.5": 0.07492975176737016,
+        "6.5": 0.029082607207629563
+      },
+      "league_n": 183,
+      "team_n": [
+        13,
+        13
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-16|spvgg greuther furth|sv darmstadt 98",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.4874946863171672,
+        "3.5": 0.26915605952197397,
+        "4.5": 0.12594428382113543,
+        "5.5": 0.05079637985038887,
+        "6.5": 0.01793591008128481
+      },
+      "league_n": 183,
+      "team_n": [
+        18,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-16|vfl osnabruck|1 fc nurnberg",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5659349093342908,
+        "3.5": 0.3419806137484557,
+        "4.5": 0.1767110631381097,
+        "5.5": 0.07914106819786237,
+        "6.5": 0.031139163241774237
+      },
+      "league_n": 183,
+      "team_n": [
+        19,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-23|1 fc heidenheim 1846|1 fc magdeburg",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.6449356722274389,
+        "3.5": 0.424475991716163,
+        "4.5": 0.24139445329231735,
+        "5.5": 0.11976187309839759,
+        "6.5": 0.05242172922954891
+      },
+      "league_n": 183,
+      "team_n": [
+        17,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-23|1 fc nurnberg|hertha bsc",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.6238658890373433,
+        "3.5": 0.401512588134774,
+        "4.5": 0.22262247230161625,
+        "5.5": 0.10748436222940072,
+        "6.5": 0.04572957899622332
+      },
+      "league_n": 183,
+      "team_n": [
+        19,
+        13
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-23|energie cottbus|1 fc kaiserslautern",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.4855998463124529,
+        "3.5": 0.26750131408429545,
+        "4.5": 0.12486047818254165,
+        "5.5": 0.050228492872466224,
+        "6.5": 0.017687944461072025
+      },
+      "league_n": 183,
+      "team_n": [
+        18,
+        13
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-23|fc st pauli|eintracht braunschweig",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5364088713186074,
+        "3.5": 0.31355837240660756,
+        "4.5": 0.15618796658339096,
+        "5.5": 0.0672837200149562,
+        "6.5": 0.02542936046243649
+      },
+      "league_n": 183,
+      "team_n": [
+        13,
+        13
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-23|hannover 96|dsc arminia bielefeld",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5407669904897272,
+        "3.5": 0.31767520364187085,
+        "4.5": 0.1591046535826317,
+        "5.5": 0.0689368542158616,
+        "6.5": 0.026210172834352563
+      },
+      "league_n": 183,
+      "team_n": [
+        17,
+        13
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-23|karlsruher sc|spvgg greuther furth",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.561473451972516,
+        "3.5": 0.33760531602211463,
+        "4.5": 0.17349294980469976,
+        "5.5": 0.07724747518674546,
+        "6.5": 0.030210641024781326
+      },
+      "league_n": 183,
+      "team_n": [
+        17,
+        18
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-23|sv darmstadt 98|vfl osnabruck",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.4787881899635421,
+        "3.5": 0.26159222077709465,
+        "4.5": 0.12101585156941486,
+        "5.5": 0.04822733471567964,
+        "6.5": 0.016819921224421108
+      },
+      "league_n": 183,
+      "team_n": [
+        18,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-23|vfl bochum|holstein kiel",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.4410400129136324,
+        "3.5": 0.2299499713491311,
+        "4.5": 0.1011171526367981,
+        "5.5": 0.0382135876771289,
+        "6.5": 0.012619316718173401
+      },
+      "league_n": 183,
+      "team_n": [
+        18,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 2|2027-05-23|vfl wolfsburg|dynamo dresden",
+      "owner": "TEMPO X",
+      "league": "ger.2",
+      "probabilities": {
+        "2.5": 0.5989898324801748,
+        "3.5": 0.37531815174299865,
+        "4.5": 0.20193307533881744,
+        "5.5": 0.09440981760460898,
+        "6.5": 0.038843467866668924
+      },
+      "league_n": 183,
+      "team_n": [
+        18,
+        19
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-08|alemannia aachen|sg sonnenhof grossaspach",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.590152361868963,
+        "3.5": 0.36624387941885717,
+        "4.5": 0.19494491005779702,
+        "5.5": 0.09010444458521227,
+        "6.5": 0.036633003973192135
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-08|fortuna dusseldorf|viktoria koln",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6380435035587236,
+        "3.5": 0.41688407283947093,
+        "4.5": 0.23512236156318678,
+        "5.5": 0.11561646636843204,
+        "6.5": 0.05013852601996904
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-08|fortuna koln|fc ingolstadt 04",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.516602189902421,
+        "3.5": 0.29518325493209596,
+        "4.5": 0.1434017590684139,
+        "5.5": 0.0601654360693733,
+        "6.5": 0.022126733201496274
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-08|jahn regensburg|sv waldhof mannheim",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6097908944899724,
+        "3.5": 0.38657218164088636,
+        "4.5": 0.2107277611244105,
+        "5.5": 0.09990816241924105,
+        "6.5": 0.04170811915986394
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-08|msv duisburg|rot weiss essen",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6049409400723842,
+        "3.5": 0.38149639676265457,
+        "4.5": 0.206743645644751,
+        "5.5": 0.09740636285975257,
+        "6.5": 0.04039895606008759
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-08|sc verl|hansa rostock",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6000510664222107,
+        "3.5": 0.37641587804735466,
+        "4.5": 0.2027846806560476,
+        "5.5": 0.09493835136727591,
+        "6.5": 0.039116822192183154
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-08|sv meppen|preussen munster",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.575010391652083,
+        "3.5": 0.35097099085097516,
+        "4.5": 0.1833907171234085,
+        "5.5": 0.08311139824578961,
+        "6.5": 0.03310580206751179
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-08|tsg 1899 hoffenheim ii|tsv havelse",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.642609956036519,
+        "3.5": 0.4219053133040995,
+        "4.5": 0.23926336965253836,
+        "5.5": 0.11834854278588991,
+        "6.5": 0.05164063028102772
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-08|vfb stuttgart ii|sv wehen wiesbaden",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6334362267283107,
+        "3.5": 0.41185284552529666,
+        "4.5": 0.23100170351401306,
+        "5.5": 0.11291654608311619,
+        "6.5": 0.04866432806924581
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-08|wurzburger kickers|1 fc saarbrucken",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6982460893802643,
+        "3.5": 0.48597633927891115,
+        "4.5": 0.29463559194490396,
+        "5.5": 0.15665537922837525,
+        "6.5": 0.07373812573094252
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-15|1 fc saarbrucken|vfb stuttgart ii",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.7022397926737072,
+        "3.5": 0.49079136012406077,
+        "4.5": 0.29898953995703526,
+        "5.5": 0.1598050105631028,
+        "6.5": 0.07563682589841192
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-15|alemannia aachen|msv duisburg",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6334362267283107,
+        "3.5": 0.41185284552529666,
+        "4.5": 0.23100170351401306,
+        "5.5": 0.11291654608311619,
+        "6.5": 0.04866432806924581
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-15|fc ingolstadt 04|sv meppen",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.5490090054648479,
+        "3.5": 0.3255345482937868,
+        "4.5": 0.16472555555003865,
+        "5.5": 0.07215289208017506,
+        "6.5": 0.027743590731998502
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-15|fortuna koln|jahn regensburg",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.5383488635699357,
+        "3.5": 0.3153876446605387,
+        "4.5": 0.15748162097437146,
+        "5.5": 0.06801561450619276,
+        "6.5": 0.025774422949581655
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-15|preussen munster|hansa rostock",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6146007514588103,
+        "3.5": 0.3916424399904911,
+        "4.5": 0.21473634659951857,
+        "5.5": 0.10244354828129154,
+        "6.5": 0.04304446111385152
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-15|rot weiss essen|fortuna dusseldorf",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.48866209781871317,
+        "3.5": 0.2701779346869503,
+        "4.5": 0.12661514567724252,
+        "5.5": 0.051148717015989664,
+        "6.5": 0.018090116581938265
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-15|sg sonnenhof grossaspach|wurzburger kickers",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6380435035587237,
+        "3.5": 0.41688407283947115,
+        "4.5": 0.235122361563187,
+        "5.5": 0.11561646636843226,
+        "6.5": 0.050138526019969265
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-15|sv waldhof mannheim|viktoria koln",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6901367247170522,
+        "3.5": 0.4762915639184201,
+        "4.5": 0.28596079413006525,
+        "5.5": 0.1504391791711378,
+        "6.5": 0.07002606405624834
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-15|sv wehen wiesbaden|tsg 1899 hoffenheim ii",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.5951214691851774,
+        "3.5": 0.37133143211305375,
+        "4.5": 0.19885154391508686,
+        "5.5": 0.09250431873206233,
+        "6.5": 0.03786155998160445
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-15|tsv havelse|sc verl",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.642609956036519,
+        "3.5": 0.4219053133040995,
+        "4.5": 0.23926336965253836,
+        "5.5": 0.11834854278588991,
+        "6.5": 0.05164063028102772
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-22|fortuna dusseldorf|tsv havelse",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.5901523618689629,
+        "3.5": 0.36624387941885717,
+        "4.5": 0.1949449100577969,
+        "5.5": 0.09010444458521227,
+        "6.5": 0.036633003973192135
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-22|hansa rostock|fc ingolstadt 04",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.590152361868963,
+        "3.5": 0.36624387941885717,
+        "4.5": 0.19494491005779702,
+        "5.5": 0.09010444458521227,
+        "6.5": 0.036633003973192135
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-22|jahn regensburg|sg sonnenhof grossaspach",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6146007514588103,
+        "3.5": 0.3916424399904911,
+        "4.5": 0.21473634659951857,
+        "5.5": 0.10244354828129154,
+        "6.5": 0.04304446111385152
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-22|msv duisburg|fortuna koln",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.5851439762799471,
+        "3.5": 0.36115405416748636,
+        "4.5": 0.19106545021043053,
+        "5.5": 0.08773889721833683,
+        "6.5": 0.03543098090861374
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-22|sc verl|1 fc saarbrucken",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6691485245162729,
+        "3.5": 0.4517851777901474,
+        "4.5": 0.2644981765000566,
+        "5.5": 0.13540034512950738,
+        "6.5": 0.0612438813876901
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-22|sv meppen|sv waldhof mannheim",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.564722952580012,
+        "3.5": 0.3407891861663904,
+        "4.5": 0.17583262828683777,
+        "5.5": 0.07862293481984994,
+        "6.5": 0.03088448464132032
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-22|tsg 1899 hoffenheim ii|alemannia aachen",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.5800965629641366,
+        "3.5": 0.3560628041955274,
+        "4.5": 0.18721383159418592,
+        "5.5": 0.08540783340808289,
+        "6.5": 0.034255309809673284
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-22|vfb stuttgart ii|rot weiss essen",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.590152361868963,
+        "3.5": 0.36624387941885717,
+        "4.5": 0.19494491005779702,
+        "5.5": 0.09010444458521227,
+        "6.5": 0.036633003973192135
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-22|viktoria koln|sv wehen wiesbaden",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.6860208985542369,
+        "3.5": 0.4714228461308444,
+        "4.5": 0.2816412797163067,
+        "5.5": 0.1473733586647381,
+        "6.5": 0.0682127260661528
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    },
+    {
+      "id": "ger 3|2027-05-22|wurzburger kickers|preussen munster",
+      "owner": "TEMPO X",
+      "league": "ger.3",
+      "probabilities": {
+        "2.5": 0.642609956036519,
+        "3.5": 0.4219053133040995,
+        "4.5": 0.23926336965253836,
+        "5.5": 0.11834854278588991,
+        "6.5": 0.05164063028102772
+      },
+      "league_n": 170,
+      "team_n": [
+        17,
+        17
+      ],
+      "publish": false,
+      "model": "independent_history_support"
+    }
+  ]
+}

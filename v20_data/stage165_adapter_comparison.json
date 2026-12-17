@@ -1,0 +1,188 @@
+{
+  "cutoff": "2026-12-14",
+  "motors": {
+    "PUSULA X": {
+      "90": {
+        "before": 850,
+        "after": 841
+      },
+      "150": {
+        "before": 1214,
+        "after": 1179
+      },
+      "180": {
+        "before": 1214,
+        "after": 1179
+      },
+      "365": {
+        "before": 1214,
+        "after": 1739
+      }
+    },
+    "ATLAS X": {
+      "90": {
+        "before": 315,
+        "after": 338
+      },
+      "150": {
+        "before": 407,
+        "after": 513
+      },
+      "180": {
+        "before": 407,
+        "after": 513
+      },
+      "365": {
+        "before": 407,
+        "after": 513
+      }
+    },
+    "TEMPO X": {
+      "90": {
+        "before": 532,
+        "after": 532
+      },
+      "150": {
+        "before": 720,
+        "after": 720
+      },
+      "180": {
+        "before": 720,
+        "after": 720
+      },
+      "365": {
+        "before": 720,
+        "after": 720
+      }
+    },
+    "MATRIX X": {
+      "90": {
+        "before": 416,
+        "after": 423
+      },
+      "150": {
+        "before": 531,
+        "after": 573
+      },
+      "180": {
+        "before": 531,
+        "after": 573
+      },
+      "365": {
+        "before": 531,
+        "after": 712
+      }
+    },
+    "ASLAN": {
+      "90": {
+        "before": 178,
+        "after": 178
+      },
+      "150": {
+        "before": 227,
+        "after": 227
+      },
+      "180": {
+        "before": 227,
+        "after": 227
+      },
+      "365": {
+        "before": 227,
+        "after": 227
+      }
+    },
+    "ZEUS X": {
+      "90": {
+        "before": 544,
+        "after": 552
+      },
+      "150": {
+        "before": 695,
+        "after": 754
+      },
+      "180": {
+        "before": 695,
+        "after": 754
+      },
+      "365": {
+        "before": 695,
+        "after": 754
+      }
+    },
+    "ATHENA X": {
+      "90": {
+        "before": 377,
+        "after": 387
+      },
+      "150": {
+        "before": 452,
+        "after": 541
+      },
+      "180": {
+        "before": 452,
+        "after": 543
+      },
+      "365": {
+        "before": 452,
+        "after": 713
+      }
+    },
+    "APOLLO X": {
+      "90": {
+        "before": 129,
+        "after": 129
+      },
+      "150": {
+        "before": 129,
+        "after": 129
+      },
+      "180": {
+        "before": 129,
+        "after": 129
+      },
+      "365": {
+        "before": 129,
+        "after": 129
+      }
+    },
+    "ODIN X": {
+      "90": {
+        "before": 139,
+        "after": 139
+      },
+      "150": {
+        "before": 139,
+        "after": 139
+      },
+      "180": {
+        "before": 139,
+        "after": 139
+      },
+      "365": {
+        "before": 139,
+        "after": 139
+      }
+    },
+    "HADES X": {
+      "90": {
+        "before": 163,
+        "after": 163
+      },
+      "150": {
+        "before": 163,
+        "after": 163
+      },
+      "180": {
+        "before": 163,
+        "after": 163
+      },
+      "365": {
+        "before": 163,
+        "after": 163
+      }
+    }
+  },
+  "production": false,
+  "precision": "date",
+  "note": "Research consumer comparison, not production runner or prediction test"
+}

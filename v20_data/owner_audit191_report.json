@@ -1,0 +1,789 @@
+{
+  "schema": 1,
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "checked_at": "2026-12-17T00:44:37.021608+00:00",
+  "history_sha256": "f00495d1c14b1b70f1ab0ab5d39500f33632f327777e7391c2e340fd58cd8bfc",
+  "history_count": 5290,
+  "owners": 10,
+  "historical_confirmed": 10,
+  "upcoming_confirmed": 7,
+  "upcoming_fixture_count": 50,
+  "upcoming_sample_outputs": 14,
+  "outside_owner_outputs": 0,
+  "routes": [
+    {
+      "owner": "PUSULA X",
+      "league": "eng.1",
+      "packaged_history": 183,
+      "historical_attempts": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "source_finals": 5
+        }
+      ],
+      "historical": {
+        "league": "eng.1",
+        "event_id": "401878746",
+        "home": "Arsenal",
+        "away": "AFC Bournemouth",
+        "kickoff": "2026-12-13T14:00:00+00:00",
+        "status": "OWNER_OUTPUT",
+        "history_count": 178,
+        "home_count": 13,
+        "away_count": 18,
+        "owner_output": true,
+        "main_outputs": [
+          "PUSULA X"
+        ],
+        "market_eligible": false,
+        "unavailable": {},
+        "input_sha256": "39aff6f8594d464a25fe2b08cbb43a572b55d2fd5ad1b73bcf8a74b946bba631",
+        "outside_owner_outputs": 0,
+        "scoreboard_sha256": "d763ecb96c2b292363f159cc575b8f1ca33c973e1c20a087623af22390c2b316",
+        "summary_sha256": "1037a451e5107eb75cd07e6458f8b1661937c7a2404b9f761a85a1db1da81f31",
+        "historical_replay": true,
+        "score_excluded_from_input": true
+      },
+      "upcoming_days": [
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "source_events": 5,
+          "scheduled": 5
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "source_events": 4,
+          "scheduled": 4
+        }
+      ],
+      "upcoming": [
+        {
+          "event_id": "401879203",
+          "home": "Brentford",
+          "away": "Newcastle United",
+          "kickoff": "2026-12-19T12:30:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 183,
+          "home_count": 14,
+          "away_count": 14,
+          "owner_output": true,
+          "main_outputs": [
+            "PUSULA X"
+          ],
+          "market_eligible": false,
+          "unavailable": {},
+          "input_sha256": "f344386d095b51b2eaa8a3358b22a579e5c4017dcd15de53f29fdad7385f68d7",
+          "outside_owner_outputs": 0
+        },
+        {
+          "event_id": "401878740",
+          "home": "AFC Bournemouth",
+          "away": "Coventry City",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 183,
+          "home_count": 19,
+          "away_count": 13,
+          "owner_output": true,
+          "main_outputs": [
+            "PUSULA X"
+          ],
+          "market_eligible": false,
+          "unavailable": {},
+          "input_sha256": "f344386d095b51b2eaa8a3358b22a579e5c4017dcd15de53f29fdad7385f68d7",
+          "outside_owner_outputs": 0
+        }
+      ],
+      "upcoming_source_fixtures": 9
+    },
+    {
+      "owner": "ATLAS X",
+      "league": "esp.1",
+      "packaged_history": 143,
+      "historical_attempts": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "source_finals": 4
+        }
+      ],
+      "historical": {
+        "league": "esp.1",
+        "event_id": "401882776",
+        "home": "Atlético Madrid",
+        "away": "Valencia",
+        "kickoff": "2026-12-13T13:00:00+00:00",
+        "status": "OWNER_OUTPUT",
+        "history_count": 139,
+        "home_count": 14,
+        "away_count": 13,
+        "owner_output": true,
+        "main_outputs": [
+          "ATLAS X"
+        ],
+        "market_eligible": false,
+        "unavailable": {},
+        "input_sha256": "029108c8c3dc9c8f78ae3fc4c991bf46408465628a337f1f7c60f985b48343b9",
+        "outside_owner_outputs": 0,
+        "scoreboard_sha256": "47d64c06036ebc468d89952a122458e4bb0cd910b39ed85ea2d82d8a0b0c5fd8",
+        "summary_sha256": "7a644e174c776f75d253efab731b21563eefd6cf7892203e5395a17929a62aea",
+        "historical_replay": true,
+        "score_excluded_from_input": true
+      },
+      "upcoming_days": [
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "source_events": 4,
+          "scheduled": 4
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "source_events": 5,
+          "scheduled": 5
+        }
+      ],
+      "upcoming": [
+        {
+          "event_id": "401882758",
+          "home": "Sevilla",
+          "away": "Racing Santander",
+          "kickoff": "2026-12-19T13:00:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 143,
+          "home_count": 14,
+          "away_count": 14,
+          "owner_output": true,
+          "main_outputs": [
+            "ATLAS X"
+          ],
+          "market_eligible": false,
+          "unavailable": {},
+          "input_sha256": "2c00d9fc2eb4bbad65631ef92aaa3b15d4f495d7274772a0486d569ae861df0b",
+          "outside_owner_outputs": 0
+        },
+        {
+          "event_id": "401882757",
+          "home": "Valencia",
+          "away": "Espanyol",
+          "kickoff": "2026-12-19T15:15:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 143,
+          "home_count": 14,
+          "away_count": 13,
+          "owner_output": true,
+          "main_outputs": [
+            "ATLAS X"
+          ],
+          "market_eligible": false,
+          "unavailable": {},
+          "input_sha256": "2c00d9fc2eb4bbad65631ef92aaa3b15d4f495d7274772a0486d569ae861df0b",
+          "outside_owner_outputs": 0
+        }
+      ],
+      "upcoming_source_fixtures": 9
+    },
+    {
+      "owner": "TEMPO X",
+      "league": "ger.1",
+      "packaged_history": 187,
+      "historical_attempts": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "source_finals": 3
+        }
+      ],
+      "historical": {
+        "league": "ger.1",
+        "event_id": "401884706",
+        "home": "Mainz",
+        "away": "SC Freiburg",
+        "kickoff": "2026-12-13T14:30:00+00:00",
+        "status": "OWNER_OUTPUT",
+        "history_count": 184,
+        "home_count": 12,
+        "away_count": 17,
+        "owner_output": true,
+        "main_outputs": [
+          "TEMPO X"
+        ],
+        "market_eligible": true,
+        "unavailable": {},
+        "input_sha256": "0bb065f8bc814f362ca701cd8960ad7c951f405ec2873298551b5422f91bee60",
+        "outside_owner_outputs": 0,
+        "scoreboard_sha256": "da2fa84fe26779f0f7621c408e5b35aee3b966db4c6df9ea724a0f54d4c328ea",
+        "summary_sha256": "e50692233e32010eaea3190ac7c2a43ec5dd93550d21d26816381cea89e0a68c",
+        "historical_replay": true,
+        "score_excluded_from_input": true
+      },
+      "upcoming_days": [
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "source_events": 5,
+          "scheduled": 5
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "source_events": 3,
+          "scheduled": 3
+        }
+      ],
+      "upcoming": [
+        {
+          "event_id": "401884698",
+          "home": "Bayer Leverkusen",
+          "away": "Eintracht Frankfurt",
+          "kickoff": "2026-12-19T14:30:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 187,
+          "home_count": 13,
+          "away_count": 16,
+          "owner_output": true,
+          "main_outputs": [
+            "TEMPO X"
+          ],
+          "market_eligible": true,
+          "unavailable": {},
+          "input_sha256": "1c57aa70dfd612ba40b5ac1dec8d7b2e9714ced2ef90414289dd4d6a2e3a6b12",
+          "outside_owner_outputs": 0
+        },
+        {
+          "event_id": "401884696",
+          "home": "FC Augsburg",
+          "away": "SC Paderborn 07",
+          "kickoff": "2026-12-19T14:30:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 187,
+          "home_count": 19,
+          "away_count": 18,
+          "owner_output": true,
+          "main_outputs": [
+            "TEMPO X"
+          ],
+          "market_eligible": true,
+          "unavailable": {},
+          "input_sha256": "1c57aa70dfd612ba40b5ac1dec8d7b2e9714ced2ef90414289dd4d6a2e3a6b12",
+          "outside_owner_outputs": 0
+        }
+      ],
+      "upcoming_source_fixtures": 8
+    },
+    {
+      "owner": "MATRIX X",
+      "league": "ita.1",
+      "packaged_history": 140,
+      "historical_attempts": [
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "source_finals": 2
+        }
+      ],
+      "historical": {
+        "league": "ita.1",
+        "event_id": "401875032",
+        "home": "Atalanta",
+        "away": "Genoa",
+        "kickoff": "2026-12-14T17:30:00+00:00",
+        "status": "OWNER_OUTPUT",
+        "history_count": 138,
+        "home_count": 13,
+        "away_count": 13,
+        "owner_output": true,
+        "main_outputs": [
+          "MATRIX X"
+        ],
+        "market_eligible": false,
+        "unavailable": {},
+        "input_sha256": "e65d7d71972c78f296c018b0e13c70b5c0eb3e36451b1cc1362683f875cab700",
+        "outside_owner_outputs": 0,
+        "scoreboard_sha256": "2e10f7804fa1b012ed9abcf7fd1615b45be706c567b7b7562d56276c8ba988ef",
+        "summary_sha256": "168263c3734fbdef05445947c7b85d527ee467468bb3c42416623b51a49a901c",
+        "historical_replay": true,
+        "score_excluded_from_input": true
+      },
+      "upcoming_days": [
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "source_events": 3,
+          "scheduled": 3
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "source_events": 5,
+          "scheduled": 5
+        }
+      ],
+      "upcoming": [
+        {
+          "event_id": "401874973",
+          "home": "Sassuolo",
+          "away": "Parma",
+          "kickoff": "2026-12-19T14:00:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 140,
+          "home_count": 14,
+          "away_count": 14,
+          "owner_output": true,
+          "main_outputs": [
+            "MATRIX X"
+          ],
+          "market_eligible": false,
+          "unavailable": {},
+          "input_sha256": "2942363004d10eb9d297a07786d81f7bee5f097dbc8890cf51b00dc4897d89d5",
+          "outside_owner_outputs": 0
+        },
+        {
+          "event_id": "401875044",
+          "home": "AC Milan",
+          "away": "Como",
+          "kickoff": "2026-12-19T17:00:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 140,
+          "home_count": 14,
+          "away_count": 14,
+          "owner_output": true,
+          "main_outputs": [
+            "MATRIX X"
+          ],
+          "market_eligible": false,
+          "unavailable": {},
+          "input_sha256": "2942363004d10eb9d297a07786d81f7bee5f097dbc8890cf51b00dc4897d89d5",
+          "outside_owner_outputs": 0
+        }
+      ],
+      "upcoming_source_fixtures": 8
+    },
+    {
+      "owner": "ASLAN",
+      "league": "tur.1",
+      "packaged_history": 116,
+      "historical_attempts": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "source_finals": 4
+        }
+      ],
+      "historical": {
+        "league": "tur.1",
+        "event_id": "401888222",
+        "home": "Kocaelispor",
+        "away": "Genclerbirligi",
+        "kickoff": "2026-12-13T10:30:00+00:00",
+        "status": "OWNER_OUTPUT",
+        "history_count": 112,
+        "home_count": 12,
+        "away_count": 12,
+        "owner_output": true,
+        "main_outputs": [
+          "ASLAN"
+        ],
+        "market_eligible": false,
+        "unavailable": {},
+        "input_sha256": "60647135734c087a24865b988655665fa03996209045b497bf5bd6029715d27c",
+        "outside_owner_outputs": 0,
+        "scoreboard_sha256": "b287b686fe402ab220dd49d34174419a33e92d2ff78b5be16c43e8f530da1b9a",
+        "summary_sha256": "0cf966a14e13d16282c0ead0e4cbfc0f26b9d57a291d0fde20a3a08be16652ad",
+        "historical_replay": true,
+        "score_excluded_from_input": true
+      },
+      "upcoming_days": [
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "source_events": 3,
+          "scheduled": 3
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "source_events": 3,
+          "scheduled": 3
+        }
+      ],
+      "upcoming": [
+        {
+          "event_id": "401888217",
+          "home": "Konyaspor",
+          "away": "Eyupspor",
+          "kickoff": "2026-12-19T10:30:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 116,
+          "home_count": 13,
+          "away_count": 13,
+          "owner_output": true,
+          "main_outputs": [
+            "ASLAN"
+          ],
+          "market_eligible": false,
+          "unavailable": {},
+          "input_sha256": "1f30327fde58ad7b81a5578f1e4da3aed310e5f4d6eaaaf574e067e1968160d5",
+          "outside_owner_outputs": 0
+        },
+        {
+          "event_id": "401888218",
+          "home": "Istanbul Basaksehir",
+          "away": "Erzurum BB",
+          "kickoff": "2026-12-19T13:00:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 116,
+          "home_count": 13,
+          "away_count": 13,
+          "owner_output": true,
+          "main_outputs": [
+            "ASLAN"
+          ],
+          "market_eligible": false,
+          "unavailable": {},
+          "input_sha256": "1f30327fde58ad7b81a5578f1e4da3aed310e5f4d6eaaaf574e067e1968160d5",
+          "outside_owner_outputs": 0
+        }
+      ],
+      "upcoming_source_fixtures": 6
+    },
+    {
+      "owner": "ZEUS X",
+      "league": "ned.2",
+      "packaged_history": 160,
+      "historical_attempts": [
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "source_finals": 2
+        }
+      ],
+      "historical": {
+        "league": "ned.2",
+        "event_id": "401875828",
+        "home": "FC Emmen",
+        "away": "Helmond Sport",
+        "kickoff": "2026-12-14T19:00:00+00:00",
+        "status": "OWNER_OUTPUT",
+        "history_count": 158,
+        "home_count": 15,
+        "away_count": 15,
+        "owner_output": true,
+        "main_outputs": [
+          "ZEUS X"
+        ],
+        "market_eligible": true,
+        "unavailable": {},
+        "input_sha256": "769dec296f351e92378088cfa29d86ac9850b2ed52079ab1568c2c956f3e11d8",
+        "outside_owner_outputs": 0,
+        "scoreboard_sha256": "b49031c0eee351053b4873ab37209bec93ee1d33f203bdea2fb0240d82d133dc",
+        "summary_sha256": "a3412bc1cdad67e723014a8976b63928793b79cdd8ad8c99b8f85f3d5d158a34",
+        "historical_replay": true,
+        "score_excluded_from_input": true
+      },
+      "upcoming_days": [
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "source_events": 2,
+          "scheduled": 2
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "source_events": 0,
+          "scheduled": 0
+        }
+      ],
+      "upcoming": [
+        {
+          "event_id": "401876077",
+          "home": "VVV-Venlo",
+          "away": "Jong FC Utrecht",
+          "kickoff": "2026-12-19T15:30:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 160,
+          "home_count": 16,
+          "away_count": 16,
+          "owner_output": true,
+          "main_outputs": [
+            "ZEUS X"
+          ],
+          "market_eligible": true,
+          "unavailable": {},
+          "input_sha256": "755c88ec23e2d2f2896b110347556245d6aafa857997b4ed31411d0a1974dd9e",
+          "outside_owner_outputs": 0
+        },
+        {
+          "event_id": "401875481",
+          "home": "Almere City",
+          "away": "Vitesse",
+          "kickoff": "2026-12-19T19:00:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 160,
+          "home_count": 16,
+          "away_count": 16,
+          "owner_output": true,
+          "main_outputs": [
+            "ZEUS X"
+          ],
+          "market_eligible": true,
+          "unavailable": {},
+          "input_sha256": "755c88ec23e2d2f2896b110347556245d6aafa857997b4ed31411d0a1974dd9e",
+          "outside_owner_outputs": 0
+        }
+      ],
+      "upcoming_source_fixtures": 2
+    },
+    {
+      "owner": "ATHENA X",
+      "league": "arg.1",
+      "packaged_history": 163,
+      "historical_attempts": [
+        {
+          "day": "2026-12-06",
+          "status": "OK",
+          "source_finals": 2
+        }
+      ],
+      "historical": {
+        "league": "arg.1",
+        "event_id": "401937453",
+        "home": "River Plate",
+        "away": "Independiente",
+        "kickoff": "2026-12-06T22:00:00+00:00",
+        "status": "OWNER_OUTPUT",
+        "history_count": 161,
+        "home_count": 11,
+        "away_count": 12,
+        "owner_output": true,
+        "main_outputs": [
+          "ATHENA X"
+        ],
+        "market_eligible": false,
+        "unavailable": {},
+        "input_sha256": "de8a41c443d79ac7933eced46631092d30b6d2b876a5a446c0be7aad6d2dbaea",
+        "outside_owner_outputs": 0,
+        "scoreboard_sha256": "53d75d51039c23383d197ab0e87188f982d3a76d54c08a612cddbcafe39dc605",
+        "summary_sha256": "3348c759912d909f2aa4d5789de7dba4710e5e5c452810189c5c4bd315ae111c",
+        "historical_replay": true,
+        "score_excluded_from_input": true
+      },
+      "upcoming_days": [
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "source_events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "source_events": 0,
+          "scheduled": 0
+        }
+      ],
+      "upcoming": [],
+      "upcoming_source_fixtures": 0
+    },
+    {
+      "owner": "APOLLO X",
+      "league": "jpn.1",
+      "packaged_history": 67,
+      "historical_attempts": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "source_finals": 6
+        }
+      ],
+      "historical": {
+        "league": "jpn.1",
+        "event_id": "401877506",
+        "home": "Fagiano Okayama",
+        "away": "Kashiwa Reysol",
+        "kickoff": "2026-12-13T05:00:00+00:00",
+        "status": "OWNER_OUTPUT",
+        "history_count": 61,
+        "home_count": 6,
+        "away_count": 5,
+        "owner_output": true,
+        "main_outputs": [
+          "APOLLO X"
+        ],
+        "market_eligible": false,
+        "unavailable": {},
+        "input_sha256": "2e45eaa9ead2e91666f8606f2782092856133d901d75b651ac66f67d8303e307",
+        "outside_owner_outputs": 0,
+        "scoreboard_sha256": "4f97d548d7db085fc806988a35558e66005a147678bbad29ecd861b76471d980",
+        "summary_sha256": "8becd46885accd8a6f4123e972cb7c9f960f15f30dcdd12f06bd4df9dba36de4",
+        "historical_replay": true,
+        "score_excluded_from_input": true
+      },
+      "upcoming_days": [
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "source_events": 8,
+          "scheduled": 8
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "source_events": 0,
+          "scheduled": 0
+        }
+      ],
+      "upcoming": [
+        {
+          "event_id": "401877502",
+          "home": "Mito Hollyhock",
+          "away": "FC Tokyo",
+          "kickoff": "2026-12-19T05:00:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 67,
+          "home_count": 7,
+          "away_count": 7,
+          "owner_output": true,
+          "main_outputs": [
+            "APOLLO X"
+          ],
+          "market_eligible": false,
+          "unavailable": {},
+          "input_sha256": "7b8939978369c84362890786d889939eeb07ec263c1baba8bc42613096c63a17",
+          "outside_owner_outputs": 0
+        },
+        {
+          "event_id": "401877499",
+          "home": "Nagoya Grampus",
+          "away": "Sanfrecce Hiroshima",
+          "kickoff": "2026-12-19T05:00:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 67,
+          "home_count": 7,
+          "away_count": 7,
+          "owner_output": true,
+          "main_outputs": [
+            "APOLLO X"
+          ],
+          "market_eligible": false,
+          "unavailable": {},
+          "input_sha256": "7b8939978369c84362890786d889939eeb07ec263c1baba8bc42613096c63a17",
+          "outside_owner_outputs": 0
+        }
+      ],
+      "upcoming_source_fixtures": 8
+    },
+    {
+      "owner": "ODIN X",
+      "league": "mex.1",
+      "packaged_history": 42,
+      "historical_attempts": [
+        {
+          "day": "2026-12-10",
+          "status": "OK",
+          "source_finals": 1
+        }
+      ],
+      "historical": {
+        "league": "mex.1",
+        "event_id": "401938871",
+        "home": "Cruz Azul",
+        "away": "Guadalajara",
+        "kickoff": "2026-12-11T02:00:00+00:00",
+        "status": "OWNER_OUTPUT",
+        "history_count": 41,
+        "home_count": 9,
+        "away_count": 9,
+        "owner_output": true,
+        "main_outputs": [
+          "ODIN X"
+        ],
+        "market_eligible": false,
+        "unavailable": {},
+        "input_sha256": "70bb709504a5c1d5ccc5628f78e95bdfc9c5cbc34217c2616ac29f49d2b61121",
+        "outside_owner_outputs": 0,
+        "scoreboard_sha256": "3746c31849586641ec8d2583c6211c19c8e05708318f7ec60c539b0f3f62053e",
+        "summary_sha256": "3881966999d56e8f4ca9024c6c795cd30cfa99500bbc7a218932334b6ca112b8",
+        "historical_replay": true,
+        "score_excluded_from_input": true
+      },
+      "upcoming_days": [
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "source_events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "source_events": 0,
+          "scheduled": 0
+        }
+      ],
+      "upcoming": [],
+      "upcoming_source_fixtures": 0
+    },
+    {
+      "owner": "HADES X",
+      "league": "col.1",
+      "packaged_history": 56,
+      "historical_attempts": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "source_finals": 1
+        }
+      ],
+      "historical": {
+        "league": "col.1",
+        "event_id": "401940753",
+        "home": "Independiente Santa Fe",
+        "away": "Atlético Bucaramanga",
+        "kickoff": "2026-12-13T23:30:00+00:00",
+        "status": "OWNER_OUTPUT",
+        "history_count": 55,
+        "home_count": 10,
+        "away_count": 10,
+        "owner_output": true,
+        "main_outputs": [
+          "HADES X"
+        ],
+        "market_eligible": false,
+        "unavailable": {},
+        "input_sha256": "52729fe02096075655b63ef1ce0d159b2b746d1e26b1592dcc2489a706048ffb",
+        "outside_owner_outputs": 0,
+        "scoreboard_sha256": "6abb7cb8fa16a06ea94d330821fa6ae1d0c086a34fbf63b73efeae65e3fc5040",
+        "summary_sha256": "03813620a55059ce31fd0b1cd68916f1749714e1915dd6624f04f7fdc43a0756",
+        "historical_replay": true,
+        "score_excluded_from_input": true
+      },
+      "upcoming_days": [
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "source_events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "source_events": 0,
+          "scheduled": 0
+        }
+      ],
+      "upcoming": [],
+      "upcoming_source_fixtures": 0
+    }
+  ],
+  "daily_route_count": 28,
+  "fixture_route_count": 35,
+  "review_route_count": 46
+}

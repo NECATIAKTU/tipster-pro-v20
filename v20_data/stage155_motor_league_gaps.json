@@ -1,0 +1,1113 @@
+{
+  "research_only": true,
+  "production": false,
+  "cutoff": "2026-12-14",
+  "motors": {
+    "PUSULA X": [
+      {
+        "league": "cze.1",
+        "history": 252,
+        "recent": 0,
+        "status": "stale"
+      },
+      {
+        "league": "cze.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "cze.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "cze.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "eng.1",
+        "history": 881,
+        "recent": 355,
+        "status": "present"
+      },
+      {
+        "league": "eng.2",
+        "history": 1394,
+        "recent": 600,
+        "status": "present"
+      },
+      {
+        "league": "eng.3",
+        "history": 453,
+        "recent": 228,
+        "status": "present"
+      },
+      {
+        "league": "eng.4",
+        "history": 462,
+        "recent": 234,
+        "status": "present"
+      },
+      {
+        "league": "eng.5",
+        "history": 219,
+        "recent": 219,
+        "status": "present"
+      },
+      {
+        "league": "eng.6",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "eng.7",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "eng.8",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "fin.1",
+        "history": 197,
+        "recent": 0,
+        "status": "stale"
+      },
+      {
+        "league": "fin.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "fin.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "fin.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "fin.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "irl.1",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "irl.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "nor.1",
+        "history": 103,
+        "recent": 103,
+        "status": "present"
+      },
+      {
+        "league": "nor.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "nor.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "nor.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "nor.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      }
+    ],
+    "ATLAS X": [
+      {
+        "league": "cro.1",
+        "history": 161,
+        "recent": 0,
+        "status": "stale"
+      },
+      {
+        "league": "cro.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "cro.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "cro.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "esp.1",
+        "history": 203,
+        "recent": 203,
+        "status": "present"
+      },
+      {
+        "league": "esp.2",
+        "history": 290,
+        "recent": 175,
+        "status": "present"
+      },
+      {
+        "league": "esp.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "esp.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "esp.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "por.1",
+        "history": 135,
+        "recent": 135,
+        "status": "present"
+      },
+      {
+        "league": "por.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "por.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "por.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "por.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "rou.1",
+        "history": 479,
+        "recent": 0,
+        "status": "stale"
+      },
+      {
+        "league": "rou.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "rou.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "rou.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "sui.1",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "sui.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "sui.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "sui.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "sui.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      }
+    ],
+    "TEMPO X": [
+      {
+        "league": "aut.1",
+        "history": 75,
+        "recent": 75,
+        "status": "present"
+      },
+      {
+        "league": "aut.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "aut.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "aut.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "den.1",
+        "history": 74,
+        "recent": 74,
+        "status": "present"
+      },
+      {
+        "league": "den.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "den.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "den.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "den.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "ger.1",
+        "history": 187,
+        "recent": 187,
+        "status": "present"
+      },
+      {
+        "league": "ger.2",
+        "history": 583,
+        "recent": 183,
+        "status": "present"
+      },
+      {
+        "league": "ger.3",
+        "history": 170,
+        "recent": 170,
+        "status": "present"
+      },
+      {
+        "league": "ger.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "ger.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "hun.1",
+        "history": 178,
+        "recent": 0,
+        "status": "stale"
+      },
+      {
+        "league": "hun.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "hun.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "ksa.1",
+        "history": 31,
+        "recent": 31,
+        "status": "present"
+      }
+    ],
+    "MATRIX X": [
+      {
+        "league": "bel.1",
+        "history": 102,
+        "recent": 102,
+        "status": "present"
+      },
+      {
+        "league": "bel.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bel.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bel.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bel.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "ind.1",
+        "history": 33,
+        "recent": 33,
+        "status": "present"
+      },
+      {
+        "league": "ita.1",
+        "history": 180,
+        "recent": 180,
+        "status": "present"
+      },
+      {
+        "league": "ita.2",
+        "history": 443,
+        "recent": 299,
+        "status": "present"
+      },
+      {
+        "league": "ita.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "ita.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "ita.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "swe.1",
+        "history": 98,
+        "recent": 98,
+        "status": "present"
+      },
+      {
+        "league": "swe.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "swe.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "swe.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "swe.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      }
+    ],
+    "ASLAN": [
+      {
+        "league": "gre.1",
+        "history": 89,
+        "recent": 89,
+        "status": "present"
+      },
+      {
+        "league": "gre.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "gre.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "pol.1",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "pol.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "pol.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "pol.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "pol.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "rsa.1",
+        "history": 22,
+        "recent": 22,
+        "status": "present"
+      },
+      {
+        "league": "tur.1",
+        "history": 116,
+        "recent": 116,
+        "status": "present"
+      },
+      {
+        "league": "tur.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "tur.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "tur.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "tur.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      }
+    ],
+    "ZEUS X": [
+      {
+        "league": "aus.1",
+        "history": 26,
+        "recent": 26,
+        "status": "present"
+      },
+      {
+        "league": "aus.w.1",
+        "history": 3,
+        "recent": 3,
+        "status": "present"
+      },
+      {
+        "league": "fra.1",
+        "history": 148,
+        "recent": 148,
+        "status": "present"
+      },
+      {
+        "league": "fra.2",
+        "history": 215,
+        "recent": 108,
+        "status": "present"
+      },
+      {
+        "league": "fra.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "fra.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "fra.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "ned.1",
+        "history": 146,
+        "recent": 146,
+        "status": "present"
+      },
+      {
+        "league": "ned.2",
+        "history": 158,
+        "recent": 158,
+        "status": "present"
+      },
+      {
+        "league": "ned.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "ned.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "ned.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "sco.1",
+        "history": 150,
+        "recent": 92,
+        "status": "present"
+      },
+      {
+        "league": "sco.2",
+        "history": 73,
+        "recent": 73,
+        "status": "present"
+      },
+      {
+        "league": "sco.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "sco.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "sco.5",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      }
+    ],
+    "ATHENA X": [
+      {
+        "league": "arg.1",
+        "history": 163,
+        "recent": 163,
+        "status": "present"
+      },
+      {
+        "league": "arg.2",
+        "history": 37,
+        "recent": 37,
+        "status": "present"
+      },
+      {
+        "league": "arg.3",
+        "history": 11,
+        "recent": 11,
+        "status": "present"
+      },
+      {
+        "league": "arg.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "arg.tfa",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bol.1",
+        "history": 55,
+        "recent": 55,
+        "status": "present"
+      },
+      {
+        "league": "bol.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.1",
+        "history": 406,
+        "recent": 406,
+        "status": "present"
+      },
+      {
+        "league": "bra.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.acreano",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.alagoano",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.amapaense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.amazonense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.baiano",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.brasiliense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.capixaba",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.carioca",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.catarinense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.cearense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.gaucho",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.goiano",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.maranhense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.matogrossense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.mineiro",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.paraense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.paraibano",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.paranaense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.paulista",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.pernambucano",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.piauiense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.potiguar",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.rondoniense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.roraimense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.sergipano",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.sulmatogrossense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "bra.camp.tocantinense",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "crc.1",
+        "history": 15,
+        "recent": 15,
+        "status": "present"
+      },
+      {
+        "league": "uru.1",
+        "history": 26,
+        "recent": 26,
+        "status": "present"
+      },
+      {
+        "league": "uru.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      }
+    ],
+    "APOLLO X": [
+      {
+        "league": "chn.1",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "gua.1",
+        "history": 28,
+        "recent": 28,
+        "status": "present"
+      },
+      {
+        "league": "jpn.1",
+        "history": 67,
+        "recent": 67,
+        "status": "present"
+      },
+      {
+        "league": "par.1",
+        "history": 34,
+        "recent": 34,
+        "status": "present"
+      },
+      {
+        "league": "par.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      }
+    ],
+    "ODIN X": [
+      {
+        "league": "can.1",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "can.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "hon.1",
+        "history": 23,
+        "recent": 23,
+        "status": "present"
+      },
+      {
+        "league": "mex.1",
+        "history": 42,
+        "recent": 42,
+        "status": "present"
+      },
+      {
+        "league": "mex.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "mex.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "usa.1",
+        "history": 55,
+        "recent": 55,
+        "status": "present"
+      },
+      {
+        "league": "usa.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "usa.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "usa.4",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "ven.1",
+        "history": 19,
+        "recent": 19,
+        "status": "present"
+      },
+      {
+        "league": "ven.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      }
+    ],
+    "HADES X": [
+      {
+        "league": "chi.1",
+        "history": 35,
+        "recent": 35,
+        "status": "present"
+      },
+      {
+        "league": "chi.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "chi.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "col.1",
+        "history": 56,
+        "recent": 56,
+        "status": "present"
+      },
+      {
+        "league": "col.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "ecu.1",
+        "history": 41,
+        "recent": 41,
+        "status": "present"
+      },
+      {
+        "league": "ecu.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "per.1",
+        "history": 31,
+        "recent": 31,
+        "status": "present"
+      },
+      {
+        "league": "per.2",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "per.3",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      },
+      {
+        "league": "slv.1",
+        "history": 0,
+        "recent": 0,
+        "status": "missing"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "PUSULA X": {
+    "records": 936,
+    "no_explicit_locked_pick": 278,
+    "unauthorized": 658,
+    "success": null
+  },
+  "ATLAS X": {
+    "records": 736,
+    "unauthorized": 647,
+    "no_explicit_locked_pick": 89,
+    "success": null
+  },
+  "TEMPO X": {
+    "records": 934,
+    "unauthorized": 825,
+    "no_explicit_locked_pick": 109,
+    "success": null
+  },
+  "MATRIX X": {
+    "records": 938,
+    "unauthorized": 808,
+    "no_explicit_locked_pick": 130,
+    "success": null
+  },
+  "MERSIN": {
+    "records": 965,
+    "no_explicit_locked_pick": 965,
+    "success": null
+  }
+}

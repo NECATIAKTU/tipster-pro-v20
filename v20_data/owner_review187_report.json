@@ -1,0 +1,365 @@
+{
+  "stage": 187,
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "synthetic_provider": true,
+  "real_package": {
+    "history_total": 5280,
+    "target_history_count": 1678,
+    "old_review_leagues": 21,
+    "new_review_leagues": 42,
+    "routes": [
+      {
+        "owner": "MATRIX X",
+        "league": "ita.1",
+        "packaged_history_count": 138,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "MATRIX X",
+        "league": "ita.2",
+        "packaged_history_count": 160,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "MATRIX X",
+        "league": "bel.1",
+        "packaged_history_count": 102,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "MATRIX X",
+        "league": "swe.1",
+        "packaged_history_count": 98,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "MATRIX X",
+        "league": "ind.1",
+        "packaged_history_count": 33,
+        "known_fixture_catalogue": false,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ZEUS X",
+        "league": "fra.1",
+        "packaged_history_count": 117,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ZEUS X",
+        "league": "fra.2",
+        "packaged_history_count": 108,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ZEUS X",
+        "league": "ned.1",
+        "packaged_history_count": 118,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ZEUS X",
+        "league": "ned.2",
+        "packaged_history_count": 158,
+        "known_fixture_catalogue": false,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ZEUS X",
+        "league": "sco.1",
+        "packaged_history_count": 92,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ZEUS X",
+        "league": "sco.2",
+        "packaged_history_count": 73,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ZEUS X",
+        "league": "sco.3",
+        "packaged_history_count": 0,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ZEUS X",
+        "league": "aus.1",
+        "packaged_history_count": 26,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ZEUS X",
+        "league": "aus.w.1",
+        "packaged_history_count": 3,
+        "known_fixture_catalogue": false,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ATHENA X",
+        "league": "bra.1",
+        "packaged_history_count": 145,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ATHENA X",
+        "league": "arg.1",
+        "packaged_history_count": 163,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ATHENA X",
+        "league": "arg.2",
+        "packaged_history_count": 37,
+        "known_fixture_catalogue": false,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ATHENA X",
+        "league": "arg.3",
+        "packaged_history_count": 11,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ATHENA X",
+        "league": "crc.1",
+        "packaged_history_count": 15,
+        "known_fixture_catalogue": true,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ATHENA X",
+        "league": "bol.1",
+        "packaged_history_count": 55,
+        "known_fixture_catalogue": false,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      },
+      {
+        "owner": "ATHENA X",
+        "league": "uru.1",
+        "packaged_history_count": 26,
+        "known_fixture_catalogue": false,
+        "review_scope_before": false,
+        "review_scope_after": true,
+        "live_confirmed": false
+      }
+    ],
+    "live_confirmed": false
+  },
+  "transfer_rehearsal": {
+    "routes": 21,
+    "fixture_records": 21,
+    "history_records": 21,
+    "review_records": 42,
+    "independently_confirmed_history": 21,
+    "scope_mismatch_blocked": true
+  },
+  "end_to_end": {
+    "stage": 186,
+    "review_allowlist_missing_owners": [],
+    "untested_owners": [],
+    "mode": "isolated_synthetic_provider",
+    "synthetic_provider": true,
+    "production": false,
+    "publication_blocked": true,
+    "live_verified": false,
+    "history_verified": 648,
+    "fixture_rechecked": 18,
+    "calculation_recomputed": true,
+    "calculated_motor_counts": {
+      "ZEUS X": 18,
+      "ATHENA X": 18,
+      "APOLLO X": 18,
+      "ODIN X": 18,
+      "HADES X": 18,
+      "CHAOS X": 18,
+      "PUSULA X": 18,
+      "ATLAS X": 18,
+      "TEMPO X": 18,
+      "MATRIX X": 18,
+      "MERSIN": 18,
+      "V18 GOL MODELI": 18,
+      "V19": 18,
+      "ASLAN": 1
+    },
+    "locked_motor_counts": {
+      "ATHENA X": 3,
+      "CHAOS X": 18,
+      "MERSIN": 18,
+      "PUSULA X": 3,
+      "ZEUS X": 3,
+      "MATRIX X": 3,
+      "APOLLO X": 1,
+      "ATLAS X": 1,
+      "ODIN X": 1,
+      "TEMPO X": 1,
+      "HADES X": 1,
+      "ASLAN": 1
+    },
+    "temporary_locked_count": 54,
+    "verified_final_fixtures": 12,
+    "pending_fixtures": 6,
+    "identity_conflict_rejected": true,
+    "coupon_retry_unchanged": true,
+    "result_retry_unchanged": true,
+    "panel": {
+      "match_details": 18,
+      "correct": 18,
+      "wrong": 18,
+      "pending": 18,
+      "motor_performance": {
+        "ATHENA X": {
+          "correct": 1,
+          "wrong": 1,
+          "pending": 1
+        },
+        "CHAOS X": {
+          "correct": 6,
+          "wrong": 6,
+          "pending": 6
+        },
+        "MERSIN": {
+          "correct": 6,
+          "wrong": 6,
+          "pending": 6
+        },
+        "PUSULA X": {
+          "correct": 1,
+          "wrong": 1,
+          "pending": 1
+        },
+        "ZEUS X": {
+          "correct": 1,
+          "wrong": 1,
+          "pending": 1
+        },
+        "MATRIX X": {
+          "correct": 1,
+          "wrong": 1,
+          "pending": 1
+        },
+        "APOLLO X": {
+          "correct": 1,
+          "wrong": 0,
+          "pending": 0
+        },
+        "ATLAS X": {
+          "correct": 1,
+          "wrong": 0,
+          "pending": 0
+        },
+        "ODIN X": {
+          "correct": 0,
+          "wrong": 1,
+          "pending": 0
+        },
+        "TEMPO X": {
+          "correct": 0,
+          "wrong": 1,
+          "pending": 0
+        },
+        "HADES X": {
+          "correct": 0,
+          "wrong": 0,
+          "pending": 1
+        },
+        "ASLAN": {
+          "correct": 0,
+          "wrong": 0,
+          "pending": 1
+        }
+      },
+      "whole_coupon_groups": 3,
+      "coupon_rows": {
+        "banko": 18,
+        "foryou": 18,
+        "power": 12
+      },
+      "power_unique_matches": true,
+      "identity_conflict_removes_credit": true,
+      "actual_browser_test": false
+    },
+    "provider_simulation_calls": {
+      "history": 648,
+      "scoreboard": 32,
+      "scheduled": 18,
+      "final": 25
+    },
+    "real_package": {
+      "production": false,
+      "publication_blocked": true,
+      "live_verified": false,
+      "locked": false,
+      "rehearsal": false,
+      "mode": "packaged_offline_diagnostic",
+      "fixture_count": 836,
+      "composite_research_ids": 836,
+      "numeric_research_ids": 0,
+      "confirmed_fixture_count": 0,
+      "temporary_locked_count": 0,
+      "current_receipt_available": false,
+      "reasons": [
+        "NO_INDEPENDENT_LIVE_BINDING_RUN",
+        "OFFLINE_RECEIPT_PUBLICATION_BLOCKED"
+      ],
+      "existing_locks": 0,
+      "existing_result_records": 0
+    }
+  }
+}

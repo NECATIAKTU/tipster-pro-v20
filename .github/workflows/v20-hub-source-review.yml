@@ -1,0 +1,22 @@
+name: V20 - Source review only
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  review:
+    if: github.repository == 'necatiaktu/tipster-pro-v20'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest test_v20_hub_review test_v20_hub_pipeline test_v20_hub_verified_import
+      - run: python v20_hub_review.py --cutoff "$(date -u +%F)" > source-review.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v20-source-review
+          path: source-review.json

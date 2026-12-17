@@ -1,0 +1,29 @@
+{
+  "changes": {
+    "aslan_tahmin_arsivi.json": {
+      "old_sha256": "7ec8c8171d5d8ba685209216da3b2a264048cc35a3c1017df7521c6192348cb5",
+      "new_sha256": "ed9d16d1e24f52382f4afdefe6066989156300fec0d438dea59bfe29712d1a88",
+      "added": 1,
+      "result_updates": 13
+    },
+    "v18_tahmin_arsivi.json": {
+      "old_sha256": "8ff2930790bba34c1aa7c6623406812e2aae2df163c6089a98e3bc45d684f8ca",
+      "new_sha256": "02f00fced9a5e436babdee5e4d082430bd8c14dda12c61abb03a39867875c97b",
+      "added": 15,
+      "result_updates": 13
+    },
+    "mersin_lab/mersin_kalici_arsiv.json": {
+      "old_sha256": "4bb1dba1c18d9a7a96b7cb2256c760365a9f32d9930b1d32ab0f18a307c8342e",
+      "new_sha256": "5bc93113df2fb99843caf56c03efce3ea8e3a5b1c37d6875b381228a64d1417b",
+      "added": 12,
+      "result_updates": 0
+    },
+    "mersin_lab/mersin_tahmin_arsivi.json": {
+      "old_sha256": "a1c1cd5ed6833c3bcf18c046791a1a7b43f413630a2f4b3b4b10324afcead551",
+      "new_sha256": "2e0ec5806a409159add62d1f231dd734a8e15617fdf6b37cd79e495a6a677568",
+      "added": 23,
+      "result_updates": 0
+    }
+  },
+  "production_enabled": false
+}

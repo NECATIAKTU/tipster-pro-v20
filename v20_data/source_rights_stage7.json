@@ -1,0 +1,16 @@
+{
+  "as_of": "2026-12-14",
+  "window_days": 1095,
+  "leagues": {
+    "fin.1": 525,
+    "rou.1": 933,
+    "rus.1": 596
+  },
+  "count": 2054,
+  "invalid_dates": 0,
+  "public_permission_verified": false,
+  "production_promoted": 0,
+  "automated_download_enabled": false,
+  "source_policy": "https://football-data.co.uk/contact.php",
+  "status": "HOLD_PUBLIC_USE"
+}

@@ -1,0 +1,526 @@
+name: V20 - Manuel cevrimdisi kabul
+on:
+  workflow_dispatch:
+    inputs:
+      publish_readonly_panel195:
+        description: "Publish validated research-only mobile page after durable state and browser checks (not live picks)"
+        type: boolean
+        default: false
+      durable_branch:
+        description: "Use persistent V20 data branch (offline state only)"
+        type: boolean
+        default: false
+      bootstrap_durable_branch:
+        description: "Explicitly create persistent data branch from first current calculation"
+        type: boolean
+        default: false
+      previous_review_run:
+        description: "Optional successful prior run ID for review bank restoration"
+        type: string
+        default: ""
+      auto_restore_current:
+        description: "Restore latest durable state automatically; fail if unavailable"
+        type: boolean
+        default: false
+      restore_current_receipt:
+        description: "Require previous calculation receipt from selected prior review run"
+        type: boolean
+        default: false
+      verify_review_history:
+        description: "Reverify restored review results and run offline motors"
+        type: boolean
+        default: false
+      hades_feed192:
+        description: "Verified El Salvador recovery and daily continuation (offline only)"
+        type: boolean
+        default: false
+      owner_feed191:
+        description: "Daily representative routes for all ten main motors (offline only)"
+        type: boolean
+        default: false
+      daily_feed190:
+        description: "Verified daily result feed and strict main-engine routing (offline only)"
+        type: boolean
+        default: false
+      current_offline_execution:
+        description: "Fetch fresh fixtures and reverify review history for offline calculation"
+        type: boolean
+        default: false
+      fixture_binding_rehearsal:
+        description: "Independently verify fixture IDs and rehearse bound locks (offline publication blocked)"
+        type: boolean
+        default: false
+      expanded_leagues:
+        description: "Use expanded fixture scope for current offline calculation"
+        type: boolean
+        default: false
+      owner_review_scope:
+        description: "Optional owner review: matrix, zeus, athena, all or a listed league code (blank = unchanged)"
+        type: string
+        default: ""
+      source_probe:
+        description: "Read-only source endpoint check"
+        type: boolean
+        default: false
+      fixture_staging:
+        description: "Read-only seven-day ESPN fixture staging"
+        type: boolean
+        default: false
+      fixture_coverage:
+        description: "Read-only expanded league discovery (no transfer)"
+        type: boolean
+        default: false
+      history_staging:
+        description: "Read-only seven-day ESPN result staging"
+        type: boolean
+        default: false
+      event_probe:
+        description: "Read-only quarantined ESPN event check"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: v20-offline-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  test:
+    if: github.repository == 'necatiaktu/tipster-pro-v20'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    outputs:
+      state_parent: ${{ steps.branch_restore.outputs.parent }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate explicit read-only panel publication request
+        if: inputs.publish_readonly_panel195
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          CURRENT: ${{ inputs.current_offline_execution }}
+          HADES: ${{ inputs.hades_feed192 }}
+          DURABLE: ${{ inputs.durable_branch }}
+        run: |
+          [[ "$GITHUB_REF" == "refs/heads/$DEFAULT_BRANCH" && "$CURRENT" == true && "$HADES" == true && "$DURABLE" == true ]] || {
+            echo 'Read-only Pages publication requires the default branch, all-owner current feed and persistent state.' >&2
+            exit 1
+          }
+      - name: Resolve prior state
+        id: prior
+        env:
+          BRANCH: ${{ inputs.durable_branch }}
+          BOOTSTRAP: ${{ inputs.bootstrap_durable_branch }}
+          AUTO: ${{ inputs.auto_restore_current }}
+          CURRENT: ${{ inputs.current_offline_execution }}
+          PRIOR: ${{ inputs.previous_review_run }}
+          RESTORE: ${{ inputs.restore_current_receipt }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ "$BOOTSTRAP" == true && "$BRANCH" != true ]]; then exit 1; fi
+          if [[ "$BRANCH" == true ]]; then
+            [[ "$CURRENT" == true && "$AUTO" != true && -z "$PRIOR" && "$RESTORE" != true ]] || exit 1
+          fi
+          python v20_workflow_restore.py
+      - name: Protect explicit seed-only first installation
+        if: inputs.durable_branch && inputs.bootstrap_durable_branch && inputs.hades_feed192
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          if ! existing=$(git ls-remote --heads origin refs/heads/v20-data-state); then
+            echo 'Cannot verify existing state branch; refusing bootstrap.' >&2
+            exit 1
+          fi
+          if [[ -n "$existing" ]]; then
+            echo 'State branch already exists; restore instead.' >&2
+            exit 1
+          fi
+          prior_count=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/actions/artifacts?name=v20-durable-state&per_page=100" --jq '[.[].artifacts[] | select(.name == "v20-durable-state")] | length')
+          if [[ "$prior_count" != 0 ]]; then
+            echo 'Prior durable artifact exists; restore it instead of bootstrapping.' >&2
+            exit 1
+          fi
+      - name: Validate current execution prerequisites
+        env:
+          RESTORE_CURRENT: ${{ steps.prior.outputs.restore == 'true' }}
+          CURRENT: ${{ inputs.current_offline_execution }}
+          DAILY_FEED: ${{ inputs.daily_feed190 }}
+          OWNER_FEED: ${{ inputs.owner_feed191 }}
+          HADES_FEED: ${{ inputs.hades_feed192 }}
+          PRIOR: ${{ steps.prior.outputs.run_id }}
+          BRANCH: ${{ inputs.durable_branch }}
+          BOOTSTRAP: ${{ inputs.bootstrap_durable_branch }}
+          FIXTURES: ${{ inputs.fixture_staging }}
+          HISTORY: ${{ inputs.history_staging }}
+          BINDING: ${{ inputs.fixture_binding_rehearsal }}
+          OWNER_REVIEW: ${{ inputs.owner_review_scope }}
+          EXPANDED: ${{ inputs.expanded_leagues }}
+        run: |
+          if [[ ( "$DAILY_FEED" == true || "$OWNER_FEED" == true || "$HADES_FEED" == true ) && "$CURRENT" != true ]]; then
+            echo "Daily feed requires current offline execution." >&2
+            exit 1
+          fi
+          if [[ -n "$OWNER_REVIEW" ]]; then
+            python -c 'import sys; from v20_owner_review187 import review_scope; print(review_scope(sys.argv[1]))' "$OWNER_REVIEW"
+            if [[ "$EXPANDED" == true ]]; then
+              echo 'Choose owner review or expanded leagues, not both.' >&2
+              exit 1
+            fi
+          fi
+          if [[ "$BINDING" == true && "$CURRENT" != true ]]; then
+            echo 'Fixture binding requires current offline execution.' >&2
+            exit 1
+          fi
+          if [[ "$RESTORE_CURRENT" == true && ( "$CURRENT" != true || -z "$PRIOR" ) ]]; then
+            echo 'Receipt continuity requires current execution and previous run.' >&2
+            exit 1
+          fi
+          if [[ "$BRANCH" == true && "$BOOTSTRAP" == true && "$HADES_FEED" == true ]]; then
+            if [[ "$FIXTURES" == true || "$HISTORY" == true || "$EXPANDED" == true || -n "$OWNER_REVIEW" ]]; then
+              echo 'Seed-only first installation must use default all-owner scope without legacy staging.' >&2
+              exit 1
+            fi
+          elif [[ "$CURRENT" == true && -z "$PRIOR" && ( "$BRANCH" != true || "$BOOTSTRAP" == true ) && ( "$FIXTURES" != true || "$HISTORY" != true ) ]]; then
+            echo 'Current calculation requires a restored review bank or both staging options.' >&2
+            exit 1
+          fi
+      - run: python v20_security.py
+        timeout-minutes: 10
+      - run: python -m compileall -q .
+      - run: python -m unittest discover -v
+        timeout-minutes: 15
+      - run: python -m unittest -v test_lab
+        timeout-minutes: 15
+        working-directory: mersin_lab
+      - run: python -m unittest discover -s v19_motor/tests -v
+        timeout-minutes: 15
+        env:
+          PYTHONPATH: v19_motor
+      - name: Isolated end-to-end engine and panel rehearsal
+        run: |
+          node --test test_v20_*.js
+          python v20_e2e186.py --report
+          python v20_e2e187.py --report
+        timeout-minutes: 10
+      - name: Validate offline panel data contracts
+        run: node v20_panel_contract_check.js
+      - run: python v20_acceptance_runner.py
+        timeout-minutes: 60
+      - run: python v20_transaction.py
+        timeout-minutes: 15
+      - run: python v20_snapshot_export.py
+        timeout-minutes: 15
+      - run: python v20_snapshot_reader.py
+        timeout-minutes: 15
+      - run: python v20_snapshot_execution.py --days 180
+        timeout-minutes: 30
+      - run: python v20_security.py
+        timeout-minutes: 10
+      - run: python v20_release_gate.py
+        timeout-minutes: 10
+      - name: Optional source endpoint check
+        if: inputs.source_probe
+        run: python v20_provider_probe.py --report-only
+        timeout-minutes: 15
+      - name: Optional exact event check
+        if: inputs.event_probe
+        run: python v20_event_probe.py
+        timeout-minutes: 15
+      - name: Optional fixture staging
+        if: inputs.fixture_staging
+        env:
+          OWNER_REVIEW: ${{ inputs.owner_review_scope }}
+        run: |
+          scope=()
+          if [[ -n "$OWNER_REVIEW" ]]; then scope+=(--owner-review "$OWNER_REVIEW"); fi
+          python v20_fixture_staging.py "${scope[@]}"
+        timeout-minutes: 15
+      - name: Expanded fixture coverage
+        if: inputs.fixture_coverage
+        run: python v20_fixture_coverage.py
+        timeout-minutes: 15
+      - name: Optional history staging
+        if: inputs.history_staging
+        env:
+          OWNER_REVIEW: ${{ inputs.owner_review_scope }}
+        run: |
+          scope=()
+          if [[ -n "$OWNER_REVIEW" ]]; then scope+=(--owner-review "$OWNER_REVIEW"); fi
+          python v20_history_staging.py "${scope[@]}"
+        timeout-minutes: 15
+      - name: Optional safe transfer preview
+        if: inputs.fixture_staging && inputs.history_staging
+        run: python v20_ingest_preview.py
+        timeout-minutes: 10
+      - name: Validate selected prior run
+        if: steps.prior.outputs.run_id != ''
+        env:
+          RUN_ID: ${{ steps.prior.outputs.run_id }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$RUN_ID" =~ ^[0-9]+$ ]] || exit 1
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" --jq '.conclusion == "success" and .path == ".github/workflows/v20-offline.yml"' | grep -qx true
+      - uses: actions/download-artifact@v4
+        if: steps.prior.outputs.run_id != '' && steps.prior.outputs.restore != 'true'
+        with:
+          name: v20-review-bank
+          path: ${{ runner.temp }}/v20-review-restore
+          run-id: ${{ steps.prior.outputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Restore prior review bank
+        if: steps.prior.outputs.run_id != '' && steps.prior.outputs.restore != 'true'
+        run: python v20_ingest_restore.py "$RUNNER_TEMP/v20-review-restore/ingest_review_bank.json"
+        timeout-minutes: 10
+      - uses: actions/download-artifact@v4
+        if: steps.prior.outputs.restore == 'true'
+        with:
+          name: v20-durable-state
+          path: ${{ runner.temp }}/v20-current-restore
+          run-id: ${{ steps.prior.outputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Restore combined review and calculation state
+        if: steps.prior.outputs.restore == 'true'
+        run: python v20_durable_state.py "$RUNNER_TEMP/v20-current-restore/current_state.json"
+        timeout-minutes: 10
+      - name: Restore persistent branch state
+        id: branch_restore
+        if: inputs.durable_branch && !inputs.bootstrap_durable_branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          parent=$(python v20_branch_state.py restore "$RUNNER_TEMP/v20-branch-state.json")
+          echo "parent=$parent" >> "$GITHUB_OUTPUT"
+          python v20_durable_state.py "$RUNNER_TEMP/v20-branch-state.json"
+      - name: Optional persistent review bank
+        if: inputs.fixture_staging && inputs.history_staging
+        run: python v20_ingest_commit.py
+        timeout-minutes: 10
+      - name: Independent history verification and offline motor calculation
+        if: (inputs.history_staging && inputs.fixture_staging && inputs.event_probe) || (inputs.verify_review_history && (steps.prior.outputs.run_id != '' || (inputs.history_staging && inputs.fixture_staging)))
+        run: python v20_verified_execution.py
+        timeout-minutes: 30
+      - name: Fresh fixture and verified history offline calculation
+        if: inputs.current_offline_execution
+        env:
+          RESTORE_CURRENT: ${{ steps.prior.outputs.restore == 'true' }}
+          BRANCH: ${{ inputs.durable_branch }}
+          BOOTSTRAP: ${{ inputs.bootstrap_durable_branch }}
+          EXPANDED: ${{ inputs.expanded_leagues }}
+          BINDING: ${{ inputs.fixture_binding_rehearsal }}
+          DAILY_FEED: ${{ inputs.daily_feed190 }}
+          OWNER_FEED: ${{ inputs.owner_feed191 }}
+          HADES_FEED: ${{ inputs.hades_feed192 }}
+          OWNER_REVIEW: ${{ inputs.owner_review_scope }}
+        run: |
+          scope=(--lock-rehearsal --verify-calculation)
+          if [[ "$DAILY_FEED" == true ]]; then scope+=(--daily-feed190); fi
+          if [[ "$OWNER_FEED" == true ]]; then scope+=(--owner-feed191); fi
+          if [[ "$HADES_FEED" == true ]]; then scope+=(--hades-feed192); fi
+          if [[ "$BRANCH" == true && "$BOOTSTRAP" == true && "$HADES_FEED" == true ]]; then scope+=(--bootstrap-hades194); fi
+          if [[ "$BINDING" == true ]]; then scope+=(--fixture-binding-rehearsal); fi
+          if [[ "$EXPANDED" == true ]]; then scope+=(--expanded-leagues); fi
+          if [[ -n "$OWNER_REVIEW" ]]; then scope+=(--owner-review "$OWNER_REVIEW"); fi
+          if [[ "$BRANCH" == true && "$BOOTSTRAP" != true ]]; then
+            python v20_current_execution.py "${scope[@]}" --previous-state "$RUNNER_TEMP/v20-branch-state.json" --state-out v20_data/current_state.json
+          elif [[ "$RESTORE_CURRENT" == true ]]; then
+            python v20_current_execution.py "${scope[@]}" --previous-state "$RUNNER_TEMP/v20-current-restore/current_state.json" --state-out v20_data/current_state.json
+          else
+            python v20_current_execution.py "${scope[@]}" --state-out v20_data/current_state.json
+          fi
+        timeout-minutes: 30
+      - name: Validate mobile feed from current receipt
+        id: mobile_feed
+        if: success() && inputs.current_offline_execution
+        run: |
+          if python -c 'import json,sys; r=json.load(open("v20_data/current_offline_execution.json")); sys.exit(0 if "fixture_coverage193" in r["output"]["current_input"] else 1)'; then
+            node v20_current_panel193_check.cjs v20_data/current_panel193.json v20_data/current_offline_execution.json
+            node v20_panel194_real_check.cjs v20_data/current_panel193.json
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: success() && steps.mobile_feed.outputs.ready == 'true'
+        with:
+          name: v20-current-mobile-panel
+          path: v20_data/current_panel193.json
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: success() && inputs.current_offline_execution && inputs.fixture_binding_rehearsal
+        with:
+          name: v20-fixture-binding-rehearsal
+          path: v20_data/fixture_binding185_report.json
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: success() && inputs.current_offline_execution
+        with:
+          name: v20-lock-rehearsal
+          path: v20_data/current_lock_rehearsal.json
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: success() && inputs.current_offline_execution
+        with:
+          name: v20-durable-state
+          path: v20_data/current_state.json
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: success() && inputs.current_offline_execution
+        with:
+          name: v20-current-receipt
+          path: v20_data/current_offline_execution.json
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: success() && (steps.prior.outputs.run_id != '' || (inputs.fixture_staging && inputs.history_staging))
+        with:
+          name: v20-review-bank
+          path: v20_data/ingest_review_bank.json
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: v20-kabul-raporu
+          path: |
+            v20_data/release_readiness_stage6.json
+            v20_data/offline_snapshot.zip
+            v20_data/offline_motor_outputs_180.json
+            v20_data/e2e186_report.json
+            v20_data/owner_review187_report.json
+            v20_data/daily_feed190_report.json
+            v20_data/audit.json
+            v20_data/dvm_stage3.json
+            v20_data/league_stage4.json
+            v20_data/team_stage5.json
+            v20_data/quarantine.json
+            v20_data/time_variants_stage6.json
+            v20_data/event_review_stage6.json
+            v20_data/event_probe_stage6.json
+            v20_data/reference_gate_stage6.json
+            v20_data/date_reference_stage6.json
+            v20_data/ingest_review_bank.json
+            v20_data/verified_history_motor_outputs.json
+            v20_data/current_offline_execution.json
+            v20_data/verified_history_audit.json
+            v20_data/ingest_preview_stage6.json
+            v20_data/history_staging_stage6.json
+            v20_data/fixture_coverage_stage81.json
+            v20_data/fixture_staging_stage6.json
+            v20_data/provider_probe_stage6.json
+            v20_data/source_stage6.json
+            v20_data/replay.json
+            v20_data/motor_execution_stage6.json
+            v20_data/special_adapter_stage6.json
+            v20_data/legacy_adapter_stage6.json
+            v20_data/aslan_validation.json
+            v20_data/aslan_stage6.json
+            v20_data/motor_inputs_stage6.json
+            v20_data/joint_motor_stage6.json
+            v20_data/joint_receipt.json
+            V20_27_KABUL.md
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: v20-basarisiz-islem-tani
+          path: |
+            v20_data/joint_receipt.json
+            v20_data/event_probe_stage6.json
+            v20_data/history_staging_stage6.json
+            v20_data/fixture_coverage_stage81.json
+            v20_data/fixture_staging_stage6.json
+            v20_data/provider_probe_stage6.json
+
+  persist-state:
+    needs: test
+    if: success() && inputs.durable_branch && inputs.current_offline_execution && github.repository == 'necatiaktu/tipster-pro-v20'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: v20-durable-state
+          path: ${{ runner.temp }}/v20-persist
+      - name: Persist validated offline state to dedicated branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BOOTSTRAP: ${{ inputs.bootstrap_durable_branch }}
+          STATE_PARENT: ${{ needs.test.outputs.state_parent }}
+        run: |
+          gh auth setup-git
+          git config user.name 'V20 state'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [[ "$BOOTSTRAP" == true ]]; then
+            python v20_branch_state.py publish "$RUNNER_TEMP/v20-persist/current_state.json" --bootstrap
+          else
+            python v20_branch_state.py publish "$RUNNER_TEMP/v20-persist/current_state.json" --expected-parent "$STATE_PARENT"
+          fi
+
+  prepare-readonly-pages:
+    needs: [test, persist-state]
+    if: success() && inputs.publish_readonly_panel195 && github.repository == 'necatiaktu/tipster-pro-v20' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: v20-durable-state
+          path: ${{ runner.temp }}/v20-pages-state
+      - uses: actions/download-artifact@v4
+        with:
+          name: v20-current-mobile-panel
+          path: ${{ runner.temp }}/v20-pages-feed
+      - name: Recompute and stage only browser-facing files
+        run: |
+          python v20_pages195.py --state "$RUNNER_TEMP/v20-pages-state/current_state.json" --feed "$RUNNER_TEMP/v20-pages-feed/current_panel193.json" --output "$RUNNER_TEMP/v20-pages-site"
+      - name: Check actual Chromium phone viewports before deployment
+        run: |
+          npm install --prefix "$RUNNER_TEMP/v20-browser" --no-package-lock --no-audit --no-fund playwright@1.62.1
+          "$RUNNER_TEMP/v20-browser/node_modules/.bin/playwright" install --with-deps chromium
+          NODE_PATH="$RUNNER_TEMP/v20-browser/node_modules" node v20_browser195.cjs "$RUNNER_TEMP/v20-pages-site"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/v20-pages-site
+  deploy-readonly-pages:
+    needs: prepare-readonly-pages
+    if: success() && inputs.publish_readonly_panel195 && github.repository == 'necatiaktu/tipster-pro-v20' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy research-only mobile panel
+        id: deployment
+        uses: actions/deploy-pages@v4

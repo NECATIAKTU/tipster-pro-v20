@@ -1,0 +1,1 @@
+Added opt-in read-only seven-day ESPN fixture staging for ten league codes. Responses are checked for league, event identity, status, UTC kickoff and team roles. All outputs remain review-only; no promotion, archive mutation or publication. Six new fixture tests and twelve related tests passed. Live eng.1 attempt failed DNS. Full regression and live ingestion remain open.

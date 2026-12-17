@@ -1,0 +1,3 @@
+# Stage 6 supplementary audit
+Football-Data downloads remain disabled: free private use does not establish public panel permission; provider policy https://football-data.co.uk/contact.php limits light personal automated downloads to twice weekly. No downloads performed.
+20 same-day groups have matching ESPN IDs and scores between Mersin and V18 but divergent kickoff times. Both variants (40 rows) are preserved in v20_data/time_variants_stage6.json and excluded from local common history until kickoff verification. Original archives unchanged. Live verification and legacy motor integration remain pending. Date-only records remain reference only.

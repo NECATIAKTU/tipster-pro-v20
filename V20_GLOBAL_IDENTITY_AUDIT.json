@@ -1,0 +1,477 @@
+{
+  "research_only": true,
+  "production": false,
+  "leagues": {
+    "arg.1": {
+      "history": 163
+    },
+    "arg.2": {
+      "history": 37
+    },
+    "arg.3": {
+      "history": 11
+    },
+    "aus.1": {
+      "history": 26
+    },
+    "aus.w.1": {
+      "history": 3
+    },
+    "aut.1": {
+      "history": 75
+    },
+    "bel.1": {
+      "history": 102
+    },
+    "bol.1": {
+      "history": 55
+    },
+    "bra.1": {
+      "history": 145,
+      "alternative": 261
+    },
+    "chi.1": {
+      "history": 35
+    },
+    "col.1": {
+      "history": 56
+    },
+    "crc.1": {
+      "history": 15
+    },
+    "cro.1": {
+      "history": 161
+    },
+    "cze.1": {
+      "history": 252
+    },
+    "den.1": {
+      "history": 74
+    },
+    "ecu.1": {
+      "history": 41
+    },
+    "eng.1": {
+      "history": 183,
+      "alternative": 733
+    },
+    "eng.2": {
+      "history": 316,
+      "alternative": 1078
+    },
+    "eng.3": {
+      "history": 192,
+      "alternative": 261
+    },
+    "eng.4": {
+      "history": 201,
+      "alternative": 261
+    },
+    "eng.5": {
+      "history": 219
+    },
+    "esp.1": {
+      "history": 143,
+      "alternative": 64
+    },
+    "esp.2": {
+      "history": 175,
+      "alternative": 115
+    },
+    "fin.1": {
+      "alternative": 197
+    },
+    "fra.1": {
+      "history": 117,
+      "alternative": 41
+    },
+    "fra.2": {
+      "history": 108,
+      "alternative": 107
+    },
+    "ger.1": {
+      "history": 187,
+      "alternative": 33
+    },
+    "ger.2": {
+      "history": 183,
+      "alternative": 400
+    },
+    "ger.3": {
+      "history": 170
+    },
+    "gre.1": {
+      "history": 89
+    },
+    "gua.1": {
+      "history": 29
+    },
+    "hon.1": {
+      "history": 23
+    },
+    "hun.1": {
+      "history": 178
+    },
+    "ind.1": {
+      "history": 33
+    },
+    "ita.1": {
+      "history": 138,
+      "alternative": 50
+    },
+    "ita.2": {
+      "history": 160,
+      "alternative": 283
+    },
+    "jpn.1": {
+      "history": 67
+    },
+    "ksa.1": {
+      "history": 31
+    },
+    "mex.1": {
+      "history": 42
+    },
+    "ned.1": {
+      "history": 118,
+      "alternative": 53
+    },
+    "ned.2": {
+      "history": 158
+    },
+    "nor.1": {
+      "history": 103
+    },
+    "par.1": {
+      "history": 34
+    },
+    "per.1": {
+      "history": 31
+    },
+    "por.1": {
+      "history": 100,
+      "alternative": 58
+    },
+    "rou.1": {
+      "alternative": 479
+    },
+    "rsa.1": {
+      "history": 22
+    },
+    "rus.1": {
+      "alternative": 336
+    },
+    "sco.1": {
+      "history": 92,
+      "alternative": 58
+    },
+    "sco.2": {
+      "history": 73
+    },
+    "swe.1": {
+      "history": 98
+    },
+    "tur.1": {
+      "history": 116
+    },
+    "uru.1": {
+      "history": 26
+    },
+    "usa.1": {
+      "history": 55
+    },
+    "ven.1": {
+      "history": 19
+    }
+  },
+  "candidates": [
+    {
+      "league": "esp.1",
+      "alternative": "club atlético de madrid",
+      "existing": "Atlético Madrid",
+      "dates": [
+        "2026-09-05"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "esp.1",
+      "alternative": "elche cf",
+      "existing": "Elche",
+      "dates": [
+        "2026-09-12"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "esp.1",
+      "alternative": "fc barcelona",
+      "existing": "Barcelona",
+      "dates": [
+        "2026-08-27"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "esp.1",
+      "alternative": "rc celta de vigo",
+      "existing": "Celta Vigo",
+      "dates": [
+        "2026-08-30"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "fra.1",
+      "alternative": "angers sco",
+      "existing": "Angers",
+      "dates": [
+        "2026-08-29"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "fra.1",
+      "alternative": "ogc nice",
+      "existing": "Nice",
+      "dates": [
+        "2026-08-30",
+        "2026-09-12"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "fra.1",
+      "alternative": "olympique de marseille",
+      "existing": "Marseille",
+      "dates": [
+        "2026-09-06"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "fra.1",
+      "alternative": "olympique lyonnais",
+      "existing": "Lyon",
+      "dates": [
+        "2026-08-29",
+        "2026-09-04"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "fra.1",
+      "alternative": "stade brestois 29",
+      "existing": "Brest",
+      "dates": [
+        "2026-09-05"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "fra.1",
+      "alternative": "toulouse fc",
+      "existing": "Toulouse",
+      "dates": [
+        "2026-09-19"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ger.1",
+      "alternative": "1. FC Union Berlin",
+      "existing": "Union Berlin",
+      "dates": [
+        "2026-08-29"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ger.1",
+      "alternative": "TSG 1899 Hoffenheim",
+      "existing": "TSG Hoffenheim",
+      "dates": [
+        "2026-09-05",
+        "2026-09-12",
+        "2026-09-20"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ita.1",
+      "alternative": "atalanta bc",
+      "existing": "Atalanta",
+      "dates": [
+        "2026-09-05"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ita.1",
+      "alternative": "fc internazionale milano",
+      "existing": "Internazionale",
+      "dates": [
+        "2026-09-19"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ita.1",
+      "alternative": "ss lazio",
+      "existing": "Lazio",
+      "dates": [
+        "2026-09-12"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ita.1",
+      "alternative": "torino fc",
+      "existing": "Torino",
+      "dates": [
+        "2026-09-14"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ita.1",
+      "alternative": "us lecce",
+      "existing": "Lecce",
+      "dates": [
+        "2026-08-31",
+        "2026-09-20"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ita.1",
+      "alternative": "venezia fc",
+      "existing": "Venezia",
+      "dates": [
+        "2026-08-28"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "afc ajax",
+      "existing": "Ajax Amsterdam",
+      "dates": [
+        "2026-09-12"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "az",
+      "existing": "AZ Alkmaar",
+      "dates": [
+        "2026-08-29"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "fc twente '65",
+      "existing": "FC Twente",
+      "dates": [
+        "2026-09-12"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "nec",
+      "existing": "NEC Nijmegen",
+      "dates": [
+        "2026-08-29",
+        "2026-09-20"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "psv",
+      "existing": "PSV Eindhoven",
+      "dates": [
+        "2026-08-30",
+        "2026-09-13"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "sbv excelsior",
+      "existing": "Excelsior",
+      "dates": [
+        "2026-08-29",
+        "2026-09-13"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "sc cambuur-leeuwarden",
+      "existing": "SC Cambuur",
+      "dates": [
+        "2026-09-19"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "sc heerenveen",
+      "existing": "Heerenveen",
+      "dates": [
+        "2026-09-19"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "willem ii tilburg",
+      "existing": "Willem II",
+      "dates": [
+        "2026-09-19"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "por.1",
+      "alternative": "académico de viseu fc",
+      "existing": "Académico de Viseu",
+      "dates": [
+        "2026-08-29"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "por.1",
+      "alternative": "casa pia ac",
+      "existing": "Casa Pia",
+      "dates": [
+        "2026-09-12"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "por.1",
+      "alternative": "moreirense fc",
+      "existing": "Moreirense",
+      "dates": [
+        "2026-09-04"
+      ],
+      "review_required": true
+    },
+    {
+      "league": "por.1",
+      "alternative": "sport lisboa e benfica",
+      "existing": "Benfica",
+      "dates": [
+        "2026-09-20"
+      ],
+      "review_required": true
+    }
+  ],
+  "automatic_merges": 0
+}

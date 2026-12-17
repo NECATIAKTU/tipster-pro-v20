@@ -1,0 +1,43 @@
+{
+  "production": false,
+  "live_verified": false,
+  "fixtures": 836,
+  "windows": {
+    "180": 724,
+    "270": 112
+  },
+  "leagues": {
+    "eng.1": {
+      "fixtures": 230,
+      "before_180": 30,
+      "after_180": 203,
+      "after_270": 27
+    },
+    "eng.2": {
+      "fixtures": 36,
+      "before_180": 36,
+      "after_180": 36
+    },
+    "ger.1": {
+      "fixtures": 189,
+      "before_180": 160,
+      "after_180": 160,
+      "after_270": 29
+    },
+    "ger.2": {
+      "fixtures": 171,
+      "before_180": 145,
+      "after_180": 145,
+      "after_270": 26
+    },
+    "ger.3": {
+      "fixtures": 210,
+      "before_180": 180,
+      "after_180": 180,
+      "after_270": 30
+    }
+  },
+  "duplicates": 35,
+  "conflicts": [],
+  "identity_unavailable": {}
+}

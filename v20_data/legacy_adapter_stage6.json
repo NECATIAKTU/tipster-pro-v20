@@ -1,0 +1,47 @@
+{
+  "production": false,
+  "live_verified": false,
+  "as_of": "2026-12-14T13:52:21.958879+00:00",
+  "windows": {
+    "90": {
+      "fixtures": 836,
+      "engine_outputs": {
+        "V18 GOL MODELI": 119,
+        "V19": 82
+      },
+      "unavailable": {
+        "V18 GOL MODELI": 717,
+        "V19": 754
+      }
+    },
+    "150": {
+      "fixtures": 836,
+      "engine_outputs": {
+        "V18 GOL MODELI": 441,
+        "V19": 386
+      },
+      "unavailable": {
+        "V19": 450,
+        "V18 GOL MODELI": 395
+      }
+    },
+    "180": {
+      "fixtures": 836,
+      "engine_outputs": {
+        "V18 GOL MODELI": 551,
+        "V19": 494
+      },
+      "unavailable": {
+        "V19": 342,
+        "V18 GOL MODELI": 285
+      }
+    }
+  },
+  "not_connected": [
+    "V18 production runner",
+    "TOP ELIT",
+    "Yildiz/Firsat/Gol Kesif production",
+    "V19 production publishing"
+  ],
+  "note": "Original math only; no score or locked pick fabricated."
+}

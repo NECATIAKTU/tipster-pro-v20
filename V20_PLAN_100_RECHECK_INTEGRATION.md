@@ -1,0 +1,1 @@
+Stage 100: current execution CLI performs a second fixture query before calculation. Changed, missing, expired or new fixtures abort the run. Offline only; no publication authorization. 30 offline tests passed (current execution, fixture recheck, durable state). Live source not tested. Second query increases source requests.

@@ -1,0 +1,1 @@
+Offline acceptance: 16/16 passed; transaction verified; snapshot export/read and 180-day snapshot calculation completed, 836 fixtures. 12 targeted tests passed. No live/source approval or publication. Aslan has no assigned-league fixtures.

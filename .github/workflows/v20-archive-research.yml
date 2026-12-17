@@ -1,0 +1,40 @@
+name: V20 - Manuel karma arsiv arastirmasi
+on:
+  workflow_dispatch:
+    inputs:
+      mapping:
+        description: 'verified = archive with pinned fallback; pinned = seven exact blobs; custom JSON or {} = discovery only'
+        default: 'verified'
+        required: true
+      start:
+        description: 'First date YYYY-MM-DD'
+        required: true
+      end:
+        description: 'Last date YYYY-MM-DD'
+        required: true
+permissions:
+  contents: read
+jobs:
+  research:
+    if: github.repository == 'necatiaktu/tipster-pro-v20'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest test_v20_open_archive test_v20_archive_matches test_v20_archive_intake test_v20_football_txt test_v20_archive_mixed test_v20_archive_manual test_v20_archive_mapping_guard test_v20_archive_pinned
+      - run: python v20_archive_manual.py --mapping "$MAPPING" --start "$START" --end "$END"
+        env:
+          MAPPING: ${{ inputs.mapping }}
+          START: ${{ inputs.start }}
+          END: ${{ inputs.end }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v20-archive-research
+          path: v20_archive_research/report.json
+          retention-days: 7

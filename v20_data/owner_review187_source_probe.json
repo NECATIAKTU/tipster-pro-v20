@@ -1,0 +1,56 @@
+{
+  "stage": 187,
+  "checked_at": "2026-12-16T20:00:26.535288+00:00",
+  "mode": "real_read_only_provider_probe",
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "routes": [
+    {
+      "league": "ita.1",
+      "fixture": {
+        "status": "REVIEW_REQUIRED",
+        "request_mode": "daily_fallback",
+        "count": 10,
+        "rejected_count": 0
+      },
+      "history": {
+        "status": "REVIEW_REQUIRED",
+        "request_mode": "daily_fallback",
+        "count": 0,
+        "rejected_count": 10
+      }
+    },
+    {
+      "league": "fra.1",
+      "fixture": {
+        "status": "REVIEW_REQUIRED",
+        "request_mode": "daily_fallback",
+        "count": 0,
+        "rejected_count": 0
+      },
+      "history": {
+        "status": "REVIEW_REQUIRED",
+        "request_mode": "daily_fallback",
+        "count": 0,
+        "rejected_count": 9
+      }
+    },
+    {
+      "league": "bra.1",
+      "fixture": {
+        "status": "REVIEW_REQUIRED",
+        "request_mode": "daily_fallback",
+        "count": 0,
+        "rejected_count": 0
+      },
+      "history": {
+        "status": "REVIEW_REQUIRED",
+        "request_mode": "daily_fallback",
+        "count": 0,
+        "rejected_count": 0
+      }
+    }
+  ],
+  "note": "No match records stored or promoted. REVIEW_REQUIRED indicates parsed source response only; independent verification not performed."
+}

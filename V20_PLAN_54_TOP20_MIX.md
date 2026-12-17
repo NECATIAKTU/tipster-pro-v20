@@ -1,0 +1,3 @@
+# Plan 54 — TOP20 MIX (yerel)
+Ortak v20_lists.snapshot fonksiyonuna TOP20_MIX eklendi. Olympus mevcut ağırlıklandırması (olasılık × (çizgi/2.5)^0.35) referans alındı; yalnızca geçerli kilitli 2.5+ seçimler kullanılır. UTC hafta sınırı, tek maç, en fazla 20, ayrı haftalık arşiv anahtarı MIX:WEEK:YYYY-MM-DD. Eski günlük kayıtlar geriye dönük doldurulmaz. Mevcut motorlar, arşivler ve TOP20 sıralaması değiştirilmedi.
+39 hedefli regresyon testi başarılı (7 yeni MIX testi dahil). 571 Python dosyası AST, 426 JSON dosyası ayrıştırma kontrolünden geçti. Tüm test paketi, canlı Actions, panel bağlantısı ve gerçek maç başarısı doğrulanmadı. Bu değişiklik ortak liste fonksiyonundadır; üretim yayını açılmadı.

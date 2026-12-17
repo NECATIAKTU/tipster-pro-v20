@@ -1,0 +1,1 @@
+Stage 62 (additional repair): performance ignores malformed or unidentified records, deduplicates engine/match records, excludes conflicting duplicates and future completed results. Settlement rejects naive evaluation times. No archive migration; excluded records are not deleted. Local tests only.

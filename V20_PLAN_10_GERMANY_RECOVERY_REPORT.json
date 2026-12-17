@@ -1,0 +1,23 @@
+{
+  "research_only": true,
+  "production": false,
+  "source_records": 33,
+  "merge_counts": {
+    "blocked": 3,
+    "duplicate": 30
+  },
+  "before": 3760,
+  "after": 3760,
+  "gained": 0,
+  "lost": 0,
+  "remaining": 1324,
+  "gained_leagues": [],
+  "before_reasons": {
+    "league_history": 1114,
+    "team_history": 210
+  },
+  "after_reasons": {
+    "league_history": 1114,
+    "team_history": 210
+  }
+}

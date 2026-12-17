@@ -1,0 +1,3279 @@
+{
+  "production": false,
+  "live_verified": false,
+  "mirror_consistent": true,
+  "assigned_countries": 47,
+  "conflicts": {},
+  "countries_without_history": [
+    "can",
+    "chn",
+    "fin",
+    "irl",
+    "kor",
+    "pol",
+    "rou",
+    "slv",
+    "sui"
+  ],
+  "summary": {
+    "assigned_leagues": 181,
+    "with_local_history": 52,
+    "without_local_history": 129,
+    "outside_scope": 100
+  },
+  "rows": [
+    {
+      "league": "alb.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "alb.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "alb.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "and.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "and.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "arg.1",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 163,
+      "lab_records": 159,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "arg.2",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 37,
+      "lab_records": 38,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "arg.3",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 11,
+      "lab_records": 11,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "arg.4",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "arg.tfa",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "arm.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "arm.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "aus.1",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 26,
+      "lab_records": 27,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "aus.w.1",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 3,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "aut.1",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 75,
+      "lab_records": 75,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "aut.2",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "aut.3",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "aut.4",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "aze.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "aze.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "aze.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bel.1",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 102,
+      "lab_records": 102,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bel.2",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bel.3",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bel.4",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bel.5",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bih.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bih.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bih.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "blr.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "blr.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "blr.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "blz.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bol.1",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 55,
+      "lab_records": 54,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bol.2",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.1",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 145,
+      "lab_records": 145,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.2",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.3",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.4",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.acreano",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.alagoano",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.amapaense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.amazonense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.baiano",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.brasiliense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.capixaba",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.carioca",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.catarinense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.cearense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.gaucho",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.goiano",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.maranhense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.matogrossense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.mineiro",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.paraense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.paraibano",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.paranaense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.paulista",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.pernambucano",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.piauiense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.potiguar",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.rondoniense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.roraimense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.sergipano",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.sulmatogrossense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bra.camp.tocantinense",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bul.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bul.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "bul.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "can.1",
+      "owner": "ODIN X",
+      "allowed": [
+        "ODIN X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "can.2",
+      "owner": "ODIN X",
+      "allowed": [
+        "ODIN X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "chi.1",
+      "owner": "HADES X",
+      "allowed": [
+        "HADES X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 35,
+      "lab_records": 38,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "chi.2",
+      "owner": "HADES X",
+      "allowed": [
+        "HADES X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "chi.3",
+      "owner": "HADES X",
+      "allowed": [
+        "HADES X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "chn.1",
+      "owner": "APOLLO X",
+      "allowed": [
+        "APOLLO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "col.1",
+      "owner": "HADES X",
+      "allowed": [
+        "HADES X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 56,
+      "lab_records": 54,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "col.2",
+      "owner": "HADES X",
+      "allowed": [
+        "HADES X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "crc.1",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 15,
+      "lab_records": 15,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "cro.1",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 161,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "cro.2",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "cro.3",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "cro.4",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "cyp.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "cyp.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "cyp.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "cze.1",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 252,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "cze.2",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "cze.3",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "cze.4",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "den.1",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 74,
+      "lab_records": 74,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "den.2",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "den.3",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "den.4",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "den.5",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ecu.1",
+      "owner": "HADES X",
+      "allowed": [
+        "HADES X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 41,
+      "lab_records": 41,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ecu.2",
+      "owner": "HADES X",
+      "allowed": [
+        "HADES X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "eng.1",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 183,
+      "lab_records": 139,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "eng.2",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 316,
+      "lab_records": 228,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "eng.3",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 192,
+      "lab_records": 192,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "eng.4",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 201,
+      "lab_records": 201,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "eng.5",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 219,
+      "lab_records": 219,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "eng.6",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "eng.7",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "eng.8",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "esp.1",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 143,
+      "lab_records": 143,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "esp.2",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 175,
+      "lab_records": 175,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "esp.3",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "esp.4",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "esp.5",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "est.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "est.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "est.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "est.4",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fin.1",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fin.2",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fin.3",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fin.4",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fin.5",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fra.1",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 117,
+      "lab_records": 117,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fra.2",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 108,
+      "lab_records": 107,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fra.3",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fra.4",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fra.5",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fro.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fro.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "fro.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "geo.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "geo.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "geo.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "geo.4",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ger.1",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 187,
+      "lab_records": 117,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ger.2",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 183,
+      "lab_records": 117,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ger.3",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 170,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ger.4",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ger.5",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "gib.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "gre.1",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 89,
+      "lab_records": 89,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "gre.2",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "gre.3",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "gua.1",
+      "owner": "APOLLO X",
+      "allowed": [
+        "APOLLO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 29,
+      "lab_records": 29,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "hon.1",
+      "owner": "ODIN X",
+      "allowed": [
+        "ODIN X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 23,
+      "lab_records": 23,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "hun.1",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 178,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "hun.2",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "hun.3",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ind.1",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 33,
+      "lab_records": 33,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "irl.1",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "irl.2",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "isl.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "isl.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "isl.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "isl.4",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "isl.5",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "isr.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "isr.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "isr.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "isr.4",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ita.1",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 138,
+      "lab_records": 138,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ita.2",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 160,
+      "lab_records": 160,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ita.3",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ita.4",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ita.5",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "jpn.1",
+      "owner": "APOLLO X",
+      "allowed": [
+        "APOLLO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 67,
+      "lab_records": 67,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "kaz.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "kaz.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "kaz.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "kos.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "kos.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "kos.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ksa.1",
+      "owner": "TEMPO X",
+      "allowed": [
+        "TEMPO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 31,
+      "lab_records": 32,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ltu.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ltu.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ltu.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "lux.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "lux.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "lux.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "lva.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "lva.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "lva.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mda.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mda.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mda.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mex.1",
+      "owner": "ODIN X",
+      "allowed": [
+        "ODIN X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 42,
+      "lab_records": 38,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mex.2",
+      "owner": "ODIN X",
+      "allowed": [
+        "ODIN X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mex.3",
+      "owner": "ODIN X",
+      "allowed": [
+        "ODIN X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mkd.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mkd.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mkd.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mlt.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mlt.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mlt.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mne.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mne.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "mne.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ned.1",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 118,
+      "lab_records": 118,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ned.2",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 158,
+      "lab_records": 158,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ned.3",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ned.4",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ned.5",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "nic.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "nir.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "nir.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "nir.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "nor.1",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 103,
+      "lab_records": 104,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "nor.2",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "nor.3",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "nor.4",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "nor.5",
+      "owner": "PUSULA X",
+      "allowed": [
+        "PUSULA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "pan.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "par.1",
+      "owner": "APOLLO X",
+      "allowed": [
+        "APOLLO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 34,
+      "lab_records": 34,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "par.2",
+      "owner": "APOLLO X",
+      "allowed": [
+        "APOLLO X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "per.1",
+      "owner": "HADES X",
+      "allowed": [
+        "HADES X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 31,
+      "lab_records": 31,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "per.2",
+      "owner": "HADES X",
+      "allowed": [
+        "HADES X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "per.3",
+      "owner": "HADES X",
+      "allowed": [
+        "HADES X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "pol.1",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "pol.2",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "pol.3",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "pol.4",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "pol.5",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "por.1",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 100,
+      "lab_records": 100,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "por.2",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "por.3",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "por.4",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "por.5",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "rou.1",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "rou.2",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "rou.3",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "rou.4",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "rsa.1",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 22,
+      "lab_records": 22,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "rus.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "rus.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "rus.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "rus.4",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "sco.1",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 92,
+      "lab_records": 92,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "sco.2",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 73,
+      "lab_records": 73,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "sco.3",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "sco.4",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "sco.5",
+      "owner": "ZEUS X",
+      "allowed": [
+        "ZEUS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "slv.1",
+      "owner": "HADES X",
+      "allowed": [
+        "HADES X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "smr.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "srb.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "srb.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "srb.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "sui.1",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "sui.2",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "sui.3",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "sui.4",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "sui.5",
+      "owner": "ATLAS X",
+      "allowed": [
+        "ATLAS X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "svk.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "svk.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "svk.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "svk.4",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "svn.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "svn.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "svn.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "swe.1",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 98,
+      "lab_records": 98,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "swe.2",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "swe.3",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "swe.4",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "swe.5",
+      "owner": "MATRIX X",
+      "allowed": [
+        "MATRIX X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "tur.1",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 116,
+      "lab_records": 116,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "tur.2",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "tur.3",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "tur.4",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "tur.5",
+      "owner": "ASLAN",
+      "allowed": [
+        "ASLAN",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "uefa.champions",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "uefa.europa",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "uefa.europa.conf",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ukr.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ukr.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ukr.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "uru.1",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 26,
+      "lab_records": 26,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "uru.2",
+      "owner": "ATHENA X",
+      "allowed": [
+        "ATHENA X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "usa.1",
+      "owner": "ODIN X",
+      "allowed": [
+        "ODIN X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 55,
+      "lab_records": 55,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "usa.2",
+      "owner": "ODIN X",
+      "allowed": [
+        "ODIN X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "usa.3",
+      "owner": "ODIN X",
+      "allowed": [
+        "ODIN X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "usa.4",
+      "owner": "ODIN X",
+      "allowed": [
+        "ODIN X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ven.1",
+      "owner": "ODIN X",
+      "allowed": [
+        "ODIN X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 19,
+      "lab_records": 19,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "ven.2",
+      "owner": "ODIN X",
+      "allowed": [
+        "ODIN X",
+        "MERSIN",
+        "CHAOS X"
+      ],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "wal.1",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "wal.2",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    },
+    {
+      "league": "wal.3",
+      "owner": null,
+      "allowed": [],
+      "central_records": 0,
+      "lab_records": 0,
+      "catalog": true,
+      "live_verified": false
+    }
+  ]
+}

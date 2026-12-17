@@ -1,0 +1,36 @@
+name: V20 OpenPlay xG Research
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    if: github.repository == 'necatiaktu/tipster-pro-v20'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openplay==0.1.0 pandas pyarrow
+      - run: python -m unittest -v test_v20_openplay_probe test_v20_openplay_audit test_v20_openplay_coverage test_v20_xg_features test_v20_xg_shadow
+      - run: python v20_openplay_probe.py --season 2024/25
+      - run: python v20_openplay_probe.py --season 2025/26
+      - name: Verify both research exports
+        run: |
+          set -euo pipefail
+          python v20_openplay_audit.py openplay_research/2024-25 > openplay_research/2024-25/audit.json
+          python v20_openplay_audit.py openplay_research/2025-26 > openplay_research/2025-26/audit.json
+      - name: Generate per-match coverage
+        run: |
+          python v20_openplay_coverage.py openplay_research/2024-25
+          python v20_openplay_coverage.py openplay_research/2025-26
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v20-openplay-research
+          path: openplay_research/
+          if-no-files-found: error
+          retention-days: 7

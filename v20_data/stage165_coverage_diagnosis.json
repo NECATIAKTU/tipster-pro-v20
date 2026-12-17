@@ -1,0 +1,398 @@
+{
+  "cutoff": "2026-12-14",
+  "production": false,
+  "motors": {
+    "PUSULA X": {
+      "windows": {
+        "90": {
+          "raw": 850,
+          "normalized": 841,
+          "hub": 841,
+          "net": 0
+        },
+        "150": {
+          "raw": 1214,
+          "normalized": 1179,
+          "hub": 1179,
+          "net": 0
+        },
+        "180": {
+          "raw": 1214,
+          "normalized": 1179,
+          "hub": 1179,
+          "net": 0
+        },
+        "365": {
+          "raw": 1214,
+          "normalized": 1179,
+          "hub": 1739,
+          "net": 560
+        }
+      },
+      "sources": [
+        {
+          "file": "open_championship_extended_stage7.json",
+          "raw": 1078,
+          "first": "2024-08-09",
+          "last": "2026-05-23"
+        },
+        {
+          "file": "open_championship_stage7.json",
+          "raw": 557,
+          "first": "2024-08-09",
+          "last": "2025-05-24"
+        },
+        {
+          "file": "open_europe_offline_stage7.json",
+          "raw": 197,
+          "first": "2024-04-06",
+          "last": "2025-05-03"
+        },
+        {
+          "file": "open_premier_extended_stage7.json",
+          "raw": 733,
+          "first": "2024-08-16",
+          "last": "2026-05-24"
+        },
+        {
+          "file": "open_premier_stage7.json",
+          "raw": 380,
+          "first": "2024-08-16",
+          "last": "2025-05-25"
+        },
+        {
+          "file": "open_verified_stage7.json",
+          "raw": 522,
+          "first": "2025-08-01",
+          "last": "2025-12-29"
+        }
+      ]
+    },
+    "ATLAS X": {
+      "windows": {
+        "90": {
+          "raw": 315,
+          "normalized": 315,
+          "hub": 338,
+          "net": 23
+        },
+        "150": {
+          "raw": 407,
+          "normalized": 407,
+          "hub": 513,
+          "net": 106
+        },
+        "180": {
+          "raw": 407,
+          "normalized": 407,
+          "hub": 513,
+          "net": 106
+        },
+        "365": {
+          "raw": 407,
+          "normalized": 407,
+          "hub": 513,
+          "net": 106
+        }
+      },
+      "sources": [
+        {
+          "file": "open_europe_offline_stage7.json",
+          "raw": 479,
+          "first": "2023-12-15",
+          "last": "2025-05-24"
+        },
+        {
+          "file": "open_reference_stage7.json",
+          "raw": 122,
+          "first": "2026-08-07",
+          "last": "2026-09-20"
+        },
+        {
+          "file": "open_verified_stage7.json",
+          "raw": 237,
+          "first": "2025-08-15",
+          "last": "2026-09-20"
+        }
+      ]
+    },
+    "TEMPO X": {
+      "windows": {
+        "90": {
+          "raw": 532,
+          "normalized": 532,
+          "hub": 532,
+          "net": 0
+        },
+        "150": {
+          "raw": 720,
+          "normalized": 720,
+          "hub": 720,
+          "net": 0
+        },
+        "180": {
+          "raw": 720,
+          "normalized": 720,
+          "hub": 720,
+          "net": 0
+        },
+        "365": {
+          "raw": 720,
+          "normalized": 720,
+          "hub": 720,
+          "net": 0
+        }
+      },
+      "sources": [
+        {
+          "file": "open_bundesliga2_stage7.json",
+          "raw": 400,
+          "first": "2024-08-02",
+          "last": "2025-11-02"
+        },
+        {
+          "file": "open_bundesliga_partial_stage10.json",
+          "raw": 33,
+          "first": "2026-08-28",
+          "last": "2026-09-20"
+        }
+      ]
+    },
+    "MATRIX X": {
+      "windows": {
+        "90": {
+          "raw": 416,
+          "normalized": 416,
+          "hub": 423,
+          "net": 7
+        },
+        "150": {
+          "raw": 531,
+          "normalized": 531,
+          "hub": 573,
+          "net": 42
+        },
+        "180": {
+          "raw": 531,
+          "normalized": 531,
+          "hub": 573,
+          "net": 42
+        },
+        "365": {
+          "raw": 531,
+          "normalized": 531,
+          "hub": 712,
+          "net": 181
+        }
+      },
+      "sources": [
+        {
+          "file": "open_reference_stage7.json",
+          "raw": 50,
+          "first": "2026-08-22",
+          "last": "2026-09-20"
+        },
+        {
+          "file": "open_verified_stage7.json",
+          "raw": 333,
+          "first": "2025-08-22",
+          "last": "2026-09-20"
+        }
+      ]
+    },
+    "ASLAN": {
+      "windows": {
+        "90": {
+          "raw": 178,
+          "normalized": 178,
+          "hub": 178,
+          "net": 0
+        },
+        "150": {
+          "raw": 227,
+          "normalized": 227,
+          "hub": 227,
+          "net": 0
+        },
+        "180": {
+          "raw": 227,
+          "normalized": 227,
+          "hub": 227,
+          "net": 0
+        },
+        "365": {
+          "raw": 227,
+          "normalized": 227,
+          "hub": 227,
+          "net": 0
+        }
+      },
+      "sources": []
+    },
+    "ZEUS X": {
+      "windows": {
+        "90": {
+          "raw": 544,
+          "normalized": 544,
+          "hub": 552,
+          "net": 8
+        },
+        "150": {
+          "raw": 695,
+          "normalized": 695,
+          "hub": 754,
+          "net": 59
+        },
+        "180": {
+          "raw": 695,
+          "normalized": 695,
+          "hub": 754,
+          "net": 59
+        },
+        "365": {
+          "raw": 695,
+          "normalized": 695,
+          "hub": 754,
+          "net": 59
+        }
+      },
+      "sources": [
+        {
+          "file": "open_reference_stage7.json",
+          "raw": 94,
+          "first": "2026-08-07",
+          "last": "2026-09-20"
+        },
+        {
+          "file": "open_verified_stage7.json",
+          "raw": 259,
+          "first": "2025-08-02",
+          "last": "2026-09-20"
+        }
+      ]
+    },
+    "ATHENA X": {
+      "windows": {
+        "90": {
+          "raw": 377,
+          "normalized": 377,
+          "hub": 387,
+          "net": 10
+        },
+        "150": {
+          "raw": 452,
+          "normalized": 452,
+          "hub": 541,
+          "net": 89
+        },
+        "180": {
+          "raw": 452,
+          "normalized": 452,
+          "hub": 543,
+          "net": 91
+        },
+        "365": {
+          "raw": 452,
+          "normalized": 452,
+          "hub": 713,
+          "net": 261
+        }
+      },
+      "sources": [
+        {
+          "file": "open_brazil_partial_stage10.json",
+          "raw": 261,
+          "first": "2026-01-28",
+          "last": "2026-09-20"
+        }
+      ]
+    },
+    "APOLLO X": {
+      "windows": {
+        "90": {
+          "raw": 129,
+          "normalized": 129,
+          "hub": 129,
+          "net": 0
+        },
+        "150": {
+          "raw": 129,
+          "normalized": 129,
+          "hub": 129,
+          "net": 0
+        },
+        "180": {
+          "raw": 129,
+          "normalized": 129,
+          "hub": 129,
+          "net": 0
+        },
+        "365": {
+          "raw": 129,
+          "normalized": 129,
+          "hub": 129,
+          "net": 0
+        }
+      },
+      "sources": []
+    },
+    "ODIN X": {
+      "windows": {
+        "90": {
+          "raw": 139,
+          "normalized": 139,
+          "hub": 139,
+          "net": 0
+        },
+        "150": {
+          "raw": 139,
+          "normalized": 139,
+          "hub": 139,
+          "net": 0
+        },
+        "180": {
+          "raw": 139,
+          "normalized": 139,
+          "hub": 139,
+          "net": 0
+        },
+        "365": {
+          "raw": 139,
+          "normalized": 139,
+          "hub": 139,
+          "net": 0
+        }
+      },
+      "sources": []
+    },
+    "HADES X": {
+      "windows": {
+        "90": {
+          "raw": 163,
+          "normalized": 163,
+          "hub": 163,
+          "net": 0
+        },
+        "150": {
+          "raw": 163,
+          "normalized": 163,
+          "hub": 163,
+          "net": 0
+        },
+        "180": {
+          "raw": 163,
+          "normalized": 163,
+          "hub": 163,
+          "net": 0
+        },
+        "365": {
+          "raw": 163,
+          "normalized": 163,
+          "hub": 163,
+          "net": 0
+        }
+      },
+      "sources": []
+    }
+  }
+}

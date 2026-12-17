@@ -1,0 +1,59 @@
+{
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "checked_at": "2026-12-16T20:19:02.083248+00:00",
+  "history_sha256": "f00495d1c14b1b70f1ab0ab5d39500f33632f327777e7391c2e340fd58cd8bfc",
+  "verified_fixtures": 4,
+  "matched": 4,
+  "counts": {
+    "ZEUS X": 4,
+    "ATHENA X": 4,
+    "APOLLO X": 4,
+    "ODIN X": 4,
+    "HADES X": 4,
+    "CHAOS X": 4,
+    "PUSULA X": 4,
+    "ATLAS X": 4,
+    "TEMPO X": 4,
+    "MATRIX X": 4,
+    "MERSIN": 4,
+    "V18 GOL MODELI": 4,
+    "V19": 4
+  },
+  "fixture_failures": [],
+  "unavailable": [
+    {
+      "fixture_id": "401874973",
+      "reasons": {
+        "labs": {},
+        "legacy": {},
+        "aslan": "COUNTRY_FILTER"
+      }
+    },
+    {
+      "fixture_id": "401875044",
+      "reasons": {
+        "labs": {},
+        "legacy": {},
+        "aslan": "COUNTRY_FILTER"
+      }
+    },
+    {
+      "fixture_id": "401875481",
+      "reasons": {
+        "labs": {},
+        "legacy": {},
+        "aslan": "COUNTRY_FILTER"
+      }
+    },
+    {
+      "fixture_id": "401876077",
+      "reasons": {
+        "labs": {},
+        "legacy": {},
+        "aslan": "COUNTRY_FILTER"
+      }
+    }
+  ]
+}

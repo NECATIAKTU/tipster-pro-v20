@@ -1,0 +1,2137 @@
+{
+  "version": "V20-LOCAL",
+  "generated": "2026-12-14T13:52:21.958879+00:00",
+  "production": false,
+  "dvm_blocked_keys": 0,
+  "history": 5280,
+  "date_only_reference": 11809,
+  "conflicts": 0,
+  "time_variant_groups": 20,
+  "time_variant_rows": 40,
+  "rejected": {},
+  "leagues": [
+    {
+      "kod": "alb.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "alb.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "alb.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "and.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "and.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "arg.1",
+      "gecmis": 163,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "arg.2",
+      "gecmis": 37,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "arg.3",
+      "gecmis": 11,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "arg.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "arg.tfa",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "arm.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "arm.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "aus.1",
+      "gecmis": 26,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "aus.w.1",
+      "gecmis": 3,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "aut.1",
+      "gecmis": 75,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "aut.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "aut.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "aut.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "aze.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "aze.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "aze.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bel.1",
+      "gecmis": 102,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bel.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bel.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bel.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bel.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bih.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bih.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bih.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "blr.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "blr.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "blr.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "blz.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bol.1",
+      "gecmis": 55,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bol.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.1",
+      "gecmis": 145,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.acreano",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.alagoano",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.amapaense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.amazonense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.baiano",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.brasiliense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.capixaba",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.carioca",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.catarinense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.cearense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.gaucho",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.goiano",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.maranhense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.matogrossense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.mineiro",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.paraense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.paraibano",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.paranaense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.paulista",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.pernambucano",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.piauiense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.potiguar",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.rondoniense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.roraimense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.sergipano",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.sulmatogrossense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bra.camp.tocantinense",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bul.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bul.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "bul.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "can.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "can.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "chi.1",
+      "gecmis": 35,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "chi.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "chi.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "chn.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "col.1",
+      "gecmis": 56,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "col.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "crc.1",
+      "gecmis": 15,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "cro.1",
+      "gecmis": 161,
+      "dvm_eslesme": true,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "cro.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "cro.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "cro.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "cyp.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "cyp.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "cyp.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "cze.1",
+      "gecmis": 252,
+      "dvm_eslesme": true,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "cze.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "cze.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "cze.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "den.1",
+      "gecmis": 74,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "den.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "den.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "den.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "den.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ecu.1",
+      "gecmis": 41,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ecu.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "eng.1",
+      "gecmis": 183,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "eng.2",
+      "gecmis": 316,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "eng.3",
+      "gecmis": 192,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "eng.4",
+      "gecmis": 201,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "eng.5",
+      "gecmis": 219,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "eng.6",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "eng.7",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "eng.8",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "esp.1",
+      "gecmis": 143,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "esp.2",
+      "gecmis": 175,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "esp.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "esp.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "esp.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "est.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "est.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "est.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "est.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fin.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fin.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fin.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fin.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fin.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fra.1",
+      "gecmis": 117,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fra.2",
+      "gecmis": 108,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fra.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fra.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fra.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fro.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fro.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "fro.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "geo.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "geo.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "geo.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "geo.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ger.1",
+      "gecmis": 187,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ger.2",
+      "gecmis": 183,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ger.3",
+      "gecmis": 170,
+      "dvm_eslesme": true,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ger.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ger.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "gib.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "gre.1",
+      "gecmis": 89,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "gre.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "gre.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "gua.1",
+      "gecmis": 29,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "hon.1",
+      "gecmis": 23,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "hun.1",
+      "gecmis": 178,
+      "dvm_eslesme": true,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "hun.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "hun.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ind.1",
+      "gecmis": 33,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "irl.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "irl.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "isl.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "isl.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "isl.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "isl.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "isl.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "isr.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "isr.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "isr.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "isr.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ita.1",
+      "gecmis": 138,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ita.2",
+      "gecmis": 160,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ita.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ita.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ita.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "jpn.1",
+      "gecmis": 67,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "kaz.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "kaz.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "kaz.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "kos.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "kos.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "kos.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ksa.1",
+      "gecmis": 31,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ltu.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ltu.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ltu.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "lux.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "lux.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "lux.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "lva.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "lva.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "lva.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mda.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mda.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mda.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mex.1",
+      "gecmis": 42,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mex.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mex.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mkd.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mkd.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mkd.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mlt.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mlt.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mlt.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mne.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mne.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "mne.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ned.1",
+      "gecmis": 118,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ned.2",
+      "gecmis": 158,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ned.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ned.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ned.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "nic.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "nir.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "nir.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "nir.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "nor.1",
+      "gecmis": 103,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "nor.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "nor.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "nor.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "nor.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "pan.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "par.1",
+      "gecmis": 34,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "par.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "per.1",
+      "gecmis": 31,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "per.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "per.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "pol.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "pol.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "pol.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "pol.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "pol.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "por.1",
+      "gecmis": 100,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "por.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "por.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "por.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "por.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "rou.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "rou.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "rou.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "rou.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "rsa.1",
+      "gecmis": 22,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "rus.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "rus.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "rus.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "rus.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "sco.1",
+      "gecmis": 92,
+      "dvm_eslesme": true,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "sco.2",
+      "gecmis": 73,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "sco.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "sco.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "sco.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "slv.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "smr.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "srb.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "srb.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "srb.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "sui.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "sui.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "sui.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "sui.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "sui.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "svk.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "svk.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "svk.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "svk.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "svn.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "svn.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "svn.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "swe.1",
+      "gecmis": 98,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "swe.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "swe.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "swe.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "swe.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "tur.1",
+      "gecmis": 116,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "tur.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "tur.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "tur.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "tur.5",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "uefa.champions",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "uefa.europa",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "uefa.europa.conf",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ukr.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ukr.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ukr.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "uru.1",
+      "gecmis": 26,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "uru.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "usa.1",
+      "gecmis": 55,
+      "dvm_eslesme": false,
+      "espn_tanim": true,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "usa.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "usa.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "usa.4",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ven.1",
+      "gecmis": 19,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "ven.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "wal.1",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "wal.2",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    },
+    {
+      "kod": "wal.3",
+      "gecmis": 0,
+      "dvm_eslesme": false,
+      "espn_tanim": false,
+      "canli": "DOGRULANMADI"
+    }
+  ],
+  "window_coverage": {
+    "90": {
+      "arg.1": 118,
+      "arg.2": 37,
+      "arg.3": 11,
+      "aus.1": 26,
+      "aus.w.1": 3,
+      "aut.1": 60,
+      "bel.1": 72,
+      "bol.1": 55,
+      "bra.1": 114,
+      "chi.1": 35,
+      "col.1": 56,
+      "crc.1": 15,
+      "den.1": 54,
+      "ecu.1": 41,
+      "eng.1": 117,
+      "eng.2": 185,
+      "eng.3": 145,
+      "eng.4": 153,
+      "eng.5": 171,
+      "esp.1": 110,
+      "esp.2": 142,
+      "fra.1": 90,
+      "fra.2": 81,
+      "ger.1": 141,
+      "ger.2": 126,
+      "ger.3": 120,
+      "gre.1": 67,
+      "gua.1": 29,
+      "hon.1": 23,
+      "ind.1": 33,
+      "ita.1": 108,
+      "ita.2": 130,
+      "jpn.1": 67,
+      "ksa.1": 31,
+      "mex.1": 42,
+      "ned.1": 89,
+      "ned.2": 124,
+      "nor.1": 79,
+      "par.1": 34,
+      "per.1": 31,
+      "por.1": 71,
+      "rsa.1": 22,
+      "sco.1": 72,
+      "sco.2": 59,
+      "swe.1": 73,
+      "tur.1": 89,
+      "uru.1": 26,
+      "usa.1": 55,
+      "ven.1": 19
+    },
+    "150": {
+      "arg.1": 163,
+      "arg.2": 37,
+      "arg.3": 11,
+      "aus.1": 26,
+      "aus.w.1": 3,
+      "aut.1": 75,
+      "bel.1": 102,
+      "bol.1": 55,
+      "bra.1": 145,
+      "chi.1": 35,
+      "col.1": 56,
+      "crc.1": 15,
+      "den.1": 74,
+      "ecu.1": 41,
+      "eng.1": 183,
+      "eng.2": 316,
+      "eng.3": 192,
+      "eng.4": 201,
+      "eng.5": 219,
+      "esp.1": 143,
+      "esp.2": 175,
+      "fra.1": 117,
+      "fra.2": 108,
+      "ger.1": 187,
+      "ger.2": 183,
+      "ger.3": 170,
+      "gre.1": 89,
+      "gua.1": 29,
+      "hon.1": 23,
+      "ind.1": 33,
+      "ita.1": 138,
+      "ita.2": 160,
+      "jpn.1": 67,
+      "ksa.1": 31,
+      "mex.1": 42,
+      "ned.1": 118,
+      "ned.2": 158,
+      "nor.1": 103,
+      "par.1": 34,
+      "per.1": 31,
+      "por.1": 100,
+      "rsa.1": 22,
+      "sco.1": 92,
+      "sco.2": 73,
+      "swe.1": 98,
+      "tur.1": 116,
+      "uru.1": 26,
+      "usa.1": 55,
+      "ven.1": 19
+    },
+    "180": {
+      "arg.1": 163,
+      "arg.2": 37,
+      "arg.3": 11,
+      "aus.1": 26,
+      "aus.w.1": 3,
+      "aut.1": 75,
+      "bel.1": 102,
+      "bol.1": 55,
+      "bra.1": 145,
+      "chi.1": 35,
+      "col.1": 56,
+      "crc.1": 15,
+      "den.1": 74,
+      "ecu.1": 41,
+      "eng.1": 183,
+      "eng.2": 316,
+      "eng.3": 192,
+      "eng.4": 201,
+      "eng.5": 219,
+      "esp.1": 143,
+      "esp.2": 175,
+      "fra.1": 117,
+      "fra.2": 108,
+      "ger.1": 187,
+      "ger.2": 183,
+      "ger.3": 170,
+      "gre.1": 89,
+      "gua.1": 29,
+      "hon.1": 23,
+      "ind.1": 33,
+      "ita.1": 138,
+      "ita.2": 160,
+      "jpn.1": 67,
+      "ksa.1": 31,
+      "mex.1": 42,
+      "ned.1": 118,
+      "ned.2": 158,
+      "nor.1": 103,
+      "par.1": 34,
+      "per.1": 31,
+      "por.1": 100,
+      "rsa.1": 22,
+      "sco.1": 92,
+      "sco.2": 73,
+      "swe.1": 98,
+      "tur.1": 116,
+      "uru.1": 26,
+      "usa.1": 55,
+      "ven.1": 19
+    }
+  },
+  "live_verified": false
+}

@@ -1,0 +1,30 @@
+{
+  "production": false,
+  "live_verified": false,
+  "checked_at": "2026-12-15T12:06:02.334755+00:00",
+  "providers": {
+    "Football-Data": {
+      "status": "DISABLED_POLICY"
+    },
+    "OpenFootball": {
+      "status": "FAILED",
+      "error_kind": "DNS_ERROR",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    "OpenLigaDB": {
+      "status": "FAILED",
+      "error_kind": "DNS_ERROR",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    "ESPN": {
+      "status": "FAILED",
+      "error_kind": "DNS_ERROR",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    "OpenPlay": {
+      "status": "PACKAGE_MISSING",
+      "live_verified": false
+    }
+  },
+  "note": "Endpoint smoke test only; no match validation, imports, or activation."
+}

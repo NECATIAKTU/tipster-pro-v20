@@ -1,0 +1,35 @@
+{
+  "research_only": true,
+  "production": false,
+  "reused_evaluation_period": true,
+  "combined_history": 9556,
+  "development": 656,
+  "evaluation_count": 3104,
+  "cutoff": "2026-09-06",
+  "mapping": [
+    0.05,
+    0.14705882352941177,
+    0.3242753623188406,
+    0.3274647887323944,
+    0.4010416666666667,
+    0.5350877192982456,
+    0.65,
+    0.75,
+    0.85,
+    0.95
+  ],
+  "raw": {
+    "n": 3104,
+    "qualified": 2,
+    "correct": 1,
+    "wrong": 1,
+    "brier": 0.2214886986905217
+  },
+  "challenger": {
+    "n": 3104,
+    "qualified": 2,
+    "correct": 1,
+    "wrong": 1,
+    "brier": 0.22056925931658813
+  }
+}

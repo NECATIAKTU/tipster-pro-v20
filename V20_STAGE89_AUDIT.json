@@ -1,0 +1,18 @@
+{
+  "stage": 89,
+  "python_syntax": 587,
+  "json_parse": 432,
+  "panel_scripts": [
+    "v20_panel.js",
+    "v20_motor_panel.js",
+    "v20_top_panel.js",
+    "v20_package_panel.js",
+    "v20_power_panel.js"
+  ],
+  "unit_tests_passed": 9,
+  "node_contracts_passed": 3,
+  "browser": "timeout; not verified",
+  "github_actions": "not run",
+  "production_ready": false,
+  "source_entries": 1144
+}

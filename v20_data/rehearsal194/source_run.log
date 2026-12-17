@@ -1,0 +1,42 @@
+Daily source update started 2026-12-17T01:40:34.157889+00:00
+Source successful requests 20
+Source successful requests 40
+Source successful requests 60
+Source successful requests 80
+Source successful requests 100
+Source successful requests 120
+Source successful requests 140
+Daily update verified 30 92 0 55
+Source successful requests 160
+Source successful requests 180
+Source successful requests 200
+Source successful requests 220
+Source successful requests 240
+Source successful requests 260
+Source successful requests 280
+Source successful requests 300
+Source successful requests 320
+Source successful requests 340
+Source successful requests 360
+Source successful requests 380
+Source successful requests 400
+Source successful requests 420
+Fixture pass 1 requested 37 good 35 failures [('ger.3', 'HTTP Error 400: Bad Request'), ('pol.1', 'HTTP Error 400: Bad Request')] fixtures 167
+Source successful requests 440
+Source successful requests 460
+Source successful requests 480
+Source successful requests 500
+Source successful requests 520
+Source successful requests 540
+Source successful requests 560
+Source successful requests 580
+Source successful requests 600
+Source successful requests 620
+Source successful requests 640
+Source successful requests 660
+Source successful requests 680
+Source successful requests 700
+Fixture pass 2 requested 37 good 35 failures [('ger.3', 'HTTP Error 400: Bad Request'), ('pol.1', 'HTTP Error 400: Bad Request')] fixtures 167
+Prepared 167 164 5335
+Calculated {'CHAOS X': 145, 'MATRIX X': 33, 'MERSIN': 145, 'V18 GOL MODELI': 145, 'V19': 138, 'ZEUS X': 32, 'APOLLO X': 10, 'PUSULA X': 22, 'ATLAS X': 10, 'TEMPO X': 18, 'ASLAN': 17, 'ODIN X': 1, 'ATHENA X': 1, 'HADES X': 1}
+State restored, panel built 6b9ec40b2eded66a7d460eba1fa1386b77657481e05d972f575ff2c774cad7d2 164 {'CHAOS X': 145, 'MATRIX X': 33, 'MERSIN': 145, 'V18 GOL MODELI': 145, 'V19': 138, 'ZEUS X': 32, 'APOLLO X': 10, 'PUSULA X': 22, 'ATLAS X': 10, 'TEMPO X': 18, 'ASLAN': 17, 'ODIN X': 1, 'ATHENA X': 1, 'HADES X': 1}

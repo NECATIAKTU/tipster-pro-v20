@@ -1,0 +1,82 @@
+{
+  "production": false,
+  "stage": 159,
+  "owners": {
+    "PUSULA X": [
+      "eng",
+      "nor",
+      "irl",
+      "fin",
+      "cze"
+    ],
+    "ATLAS X": [
+      "esp",
+      "por",
+      "sui",
+      "rou",
+      "cro"
+    ],
+    "TEMPO X": [
+      "ger",
+      "aut",
+      "den",
+      "hun",
+      "ksa"
+    ],
+    "MATRIX X": [
+      "ita",
+      "bel",
+      "swe",
+      "ind"
+    ],
+    "ASLAN": [
+      "tur",
+      "gre",
+      "pol",
+      "rsa"
+    ],
+    "ZEUS X": [
+      "fra",
+      "ned",
+      "sco",
+      "aus"
+    ],
+    "ATHENA X": [
+      "bra",
+      "arg",
+      "uru",
+      "crc",
+      "bol"
+    ],
+    "APOLLO X": [
+      "jpn",
+      "kor",
+      "chn",
+      "gua",
+      "par"
+    ],
+    "ODIN X": [
+      "usa",
+      "mex",
+      "can",
+      "hon",
+      "ven"
+    ],
+    "HADES X": [
+      "col",
+      "chi",
+      "ecu",
+      "slv",
+      "per"
+    ]
+  },
+  "unique_countries": 47,
+  "duplicates": [],
+  "mix_exceptions": [
+    "MERSIN",
+    "CHAOS X"
+  ],
+  "existing_tests_passed": 11,
+  "strict_independence_complete": false,
+  "note": "Existing mix exceptions intentionally retained pending explicit routing design; no production changes."
+}

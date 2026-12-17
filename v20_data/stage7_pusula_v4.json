@@ -1,0 +1,398 @@
+{
+  "windows": {
+    "90": {
+      "holdout": 914,
+      "cutoff": "2026-11-22T13:00:00+00:00",
+      "models": {
+        "poisson": {
+          "brier": 0.1495693420744057,
+          "line_brier": [
+            0.16122838615997925,
+            0.24011636097859534,
+            0.2293189082283481,
+            0.1519631697682084,
+            0.07971459945533163,
+            0.03507462785597154
+          ],
+          "eligible": [
+            836,
+            220,
+            16,
+            0,
+            0,
+            0
+          ],
+          "eligible_hits": [
+            677,
+            156,
+            10,
+            0,
+            0,
+            0
+          ],
+          "reasons": {
+            "eligible": 157,
+            "no_eligible_line": 694,
+            "score_conflict": 63
+          },
+          "selected_hits": 111,
+          "selected_by_line": {
+            "2.5": 146,
+            "3.5": 11
+          },
+          "selected_hits_by_line": {
+            "2.5": 103,
+            "3.5": 8
+          }
+        },
+        "negative_binomial": {
+          "brier": 0.14980664906129196,
+          "line_brier": [
+            0.16207998504612758,
+            0.2407474116042246,
+            0.229313008160298,
+            0.15168405892702483,
+            0.07976682498459334,
+            0.035248605645483384
+          ],
+          "eligible": [
+            828,
+            203,
+            13,
+            0,
+            0,
+            0
+          ],
+          "eligible_hits": [
+            671,
+            142,
+            7,
+            0,
+            0,
+            0
+          ],
+          "reasons": {
+            "eligible": 126,
+            "no_eligible_line": 711,
+            "score_conflict": 77
+          },
+          "selected_hits": 85,
+          "selected_by_line": {
+            "2.5": 118,
+            "3.5": 8
+          },
+          "selected_hits_by_line": {
+            "2.5": 79,
+            "3.5": 6
+          }
+        },
+        "mixture": {
+          "brier": 0.14967237554535207,
+          "line_brier": [
+            0.16162025320692433,
+            0.24040972266019642,
+            0.22930898080219203,
+            0.15181543406687772,
+            0.07972873255793497,
+            0.035151129977986875
+          ],
+          "eligible": [
+            830,
+            213,
+            15,
+            0,
+            0,
+            0
+          ],
+          "eligible_hits": [
+            672,
+            152,
+            9,
+            0,
+            0,
+            0
+          ],
+          "reasons": {
+            "eligible": 140,
+            "no_eligible_line": 701,
+            "score_conflict": 73
+          },
+          "selected_hits": 97,
+          "selected_by_line": {
+            "2.5": 131,
+            "3.5": 9
+          },
+          "selected_hits_by_line": {
+            "2.5": 91,
+            "3.5": 6
+          }
+        }
+      },
+      "reused_archive": true,
+      "production": false
+    },
+    "150": {
+      "holdout": 921,
+      "cutoff": "2026-11-22T12:30:00+00:00",
+      "models": {
+        "poisson": {
+          "brier": 0.14965757320558698,
+          "line_brier": [
+            0.16138328468095509,
+            0.24017887211449412,
+            0.2303928245014855,
+            0.15208729916842342,
+            0.07911931263282969,
+            0.034783846135334
+          ],
+          "eligible": [
+            851,
+            225,
+            13,
+            0,
+            0,
+            0
+          ],
+          "eligible_hits": [
+            687,
+            157,
+            7,
+            0,
+            0,
+            0
+          ],
+          "reasons": {
+            "no_eligible_line": 696,
+            "eligible": 163,
+            "score_conflict": 62
+          },
+          "selected_hits": 114,
+          "selected_by_line": {
+            "2.5": 154,
+            "3.5": 9
+          },
+          "selected_hits_by_line": {
+            "2.5": 109,
+            "3.5": 5
+          }
+        },
+        "negative_binomial": {
+          "brier": 0.14988885792629167,
+          "line_brier": [
+            0.16219532598307004,
+            0.24070683257324463,
+            0.2304156895275471,
+            0.1519016240849053,
+            0.0791469174179503,
+            0.03496675797103279
+          ],
+          "eligible": [
+            843,
+            211,
+            12,
+            0,
+            0,
+            0
+          ],
+          "eligible_hits": [
+            681,
+            145,
+            7,
+            0,
+            0,
+            0
+          ],
+          "reasons": {
+            "no_eligible_line": 710,
+            "eligible": 141,
+            "score_conflict": 70
+          },
+          "selected_hits": 95,
+          "selected_by_line": {
+            "2.5": 132,
+            "3.5": 9
+          },
+          "selected_hits_by_line": {
+            "2.5": 90,
+            "3.5": 5
+          }
+        },
+        "mixture": {
+          "brier": 0.1497595081259763,
+          "line_brier": [
+            0.16175930815180836,
+            0.24042394789502486,
+            0.2303981643262735,
+            0.15198685131325787,
+            0.0791224790504552,
+            0.034866298019038025
+          ],
+          "eligible": [
+            847,
+            219,
+            13,
+            0,
+            0,
+            0
+          ],
+          "eligible_hits": [
+            684,
+            152,
+            7,
+            0,
+            0,
+            0
+          ],
+          "reasons": {
+            "no_eligible_line": 702,
+            "eligible": 151,
+            "score_conflict": 68
+          },
+          "selected_hits": 104,
+          "selected_by_line": {
+            "2.5": 142,
+            "3.5": 9
+          },
+          "selected_hits_by_line": {
+            "2.5": 99,
+            "3.5": 5
+          }
+        }
+      },
+      "reused_archive": true,
+      "production": false
+    },
+    "180": {
+      "holdout": 921,
+      "cutoff": "2026-11-22T12:30:00+00:00",
+      "models": {
+        "poisson": {
+          "brier": 0.14965757320558698,
+          "line_brier": [
+            0.16138328468095509,
+            0.24017887211449412,
+            0.2303928245014855,
+            0.15208729916842342,
+            0.07911931263282969,
+            0.034783846135334
+          ],
+          "eligible": [
+            851,
+            225,
+            13,
+            0,
+            0,
+            0
+          ],
+          "eligible_hits": [
+            687,
+            157,
+            7,
+            0,
+            0,
+            0
+          ],
+          "reasons": {
+            "no_eligible_line": 696,
+            "eligible": 163,
+            "score_conflict": 62
+          },
+          "selected_hits": 114,
+          "selected_by_line": {
+            "2.5": 154,
+            "3.5": 9
+          },
+          "selected_hits_by_line": {
+            "2.5": 109,
+            "3.5": 5
+          }
+        },
+        "negative_binomial": {
+          "brier": 0.14988885792629167,
+          "line_brier": [
+            0.16219532598307004,
+            0.24070683257324463,
+            0.2304156895275471,
+            0.1519016240849053,
+            0.0791469174179503,
+            0.03496675797103279
+          ],
+          "eligible": [
+            843,
+            211,
+            12,
+            0,
+            0,
+            0
+          ],
+          "eligible_hits": [
+            681,
+            145,
+            7,
+            0,
+            0,
+            0
+          ],
+          "reasons": {
+            "no_eligible_line": 710,
+            "eligible": 141,
+            "score_conflict": 70
+          },
+          "selected_hits": 95,
+          "selected_by_line": {
+            "2.5": 132,
+            "3.5": 9
+          },
+          "selected_hits_by_line": {
+            "2.5": 90,
+            "3.5": 5
+          }
+        },
+        "mixture": {
+          "brier": 0.1497595081259763,
+          "line_brier": [
+            0.16175930815180836,
+            0.24042394789502486,
+            0.2303981643262735,
+            0.15198685131325787,
+            0.0791224790504552,
+            0.034866298019038025
+          ],
+          "eligible": [
+            847,
+            219,
+            13,
+            0,
+            0,
+            0
+          ],
+          "eligible_hits": [
+            684,
+            152,
+            7,
+            0,
+            0,
+            0
+          ],
+          "reasons": {
+            "no_eligible_line": 702,
+            "eligible": 151,
+            "score_conflict": 68
+          },
+          "selected_hits": 104,
+          "selected_by_line": {
+            "2.5": 142,
+            "3.5": 9
+          },
+          "selected_hits_by_line": {
+            "2.5": 99,
+            "3.5": 5
+          }
+        }
+      },
+      "reused_archive": true,
+      "production": false
+    }
+  },
+  "production": false
+}

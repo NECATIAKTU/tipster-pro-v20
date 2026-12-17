@@ -1,0 +1,137 @@
+{
+  "stage": 186,
+  "review_allowlist_missing_owners": [
+    "MATRIX X",
+    "ZEUS X",
+    "ATHENA X"
+  ],
+  "mode": "isolated_synthetic_provider",
+  "synthetic_provider": true,
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "history_verified": 324,
+  "fixture_rechecked": 9,
+  "calculation_recomputed": true,
+  "calculated_motor_counts": {
+    "ZEUS X": 9,
+    "ATHENA X": 9,
+    "APOLLO X": 9,
+    "ODIN X": 9,
+    "HADES X": 9,
+    "CHAOS X": 9,
+    "PUSULA X": 9,
+    "ATLAS X": 9,
+    "TEMPO X": 9,
+    "MATRIX X": 9,
+    "MERSIN": 9,
+    "V18 GOL MODELI": 9,
+    "V19": 9,
+    "ASLAN": 1
+  },
+  "locked_motor_counts": {
+    "CHAOS X": 9,
+    "PUSULA X": 3,
+    "MERSIN": 9,
+    "APOLLO X": 1,
+    "ATLAS X": 1,
+    "ODIN X": 1,
+    "TEMPO X": 1,
+    "HADES X": 1,
+    "ASLAN": 1
+  },
+  "temporary_locked_count": 27,
+  "verified_final_fixtures": 6,
+  "pending_fixtures": 3,
+  "identity_conflict_rejected": true,
+  "coupon_retry_unchanged": true,
+  "result_retry_unchanged": true,
+  "panel": {
+    "match_details": 9,
+    "correct": 9,
+    "wrong": 9,
+    "pending": 9,
+    "motor_performance": {
+      "CHAOS X": {
+        "correct": 3,
+        "wrong": 3,
+        "pending": 3
+      },
+      "PUSULA X": {
+        "correct": 1,
+        "wrong": 1,
+        "pending": 1
+      },
+      "MERSIN": {
+        "correct": 3,
+        "wrong": 3,
+        "pending": 3
+      },
+      "APOLLO X": {
+        "correct": 1,
+        "wrong": 0,
+        "pending": 0
+      },
+      "ATLAS X": {
+        "correct": 1,
+        "wrong": 0,
+        "pending": 0
+      },
+      "ODIN X": {
+        "correct": 0,
+        "wrong": 1,
+        "pending": 0
+      },
+      "TEMPO X": {
+        "correct": 0,
+        "wrong": 1,
+        "pending": 0
+      },
+      "HADES X": {
+        "correct": 0,
+        "wrong": 0,
+        "pending": 1
+      },
+      "ASLAN": {
+        "correct": 0,
+        "wrong": 0,
+        "pending": 1
+      }
+    },
+    "whole_coupon_groups": 3,
+    "coupon_rows": {
+      "banko": 12,
+      "foryou": 12,
+      "power": 9
+    },
+    "power_unique_matches": true,
+    "identity_conflict_removes_credit": true,
+    "actual_browser_test": false
+  },
+  "provider_simulation_calls": {
+    "history": 324,
+    "scoreboard": 14,
+    "scheduled": 9,
+    "final": 13
+  },
+  "real_package": {
+    "production": false,
+    "publication_blocked": true,
+    "live_verified": false,
+    "locked": false,
+    "rehearsal": false,
+    "mode": "packaged_offline_diagnostic",
+    "fixture_count": 836,
+    "composite_research_ids": 836,
+    "numeric_research_ids": 0,
+    "confirmed_fixture_count": 0,
+    "temporary_locked_count": 0,
+    "current_receipt_available": false,
+    "reasons": [
+      "NO_INDEPENDENT_LIVE_BINDING_RUN",
+      "OFFLINE_RECEIPT_PUBLICATION_BLOCKED"
+    ],
+    "existing_locks": 0,
+    "existing_result_records": 0
+  }
+}

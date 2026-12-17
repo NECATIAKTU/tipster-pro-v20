@@ -1,0 +1,576 @@
+{
+  "source": "existing offline_motor_outputs_180.json",
+  "run_id": "b3f2882fe55345d5930c47d22dab0991",
+  "as_of": "2026-12-14T13:52:21.958879+00:00",
+  "production": false,
+  "fixtures": 836,
+  "engines": {
+    "ZEUS X": {
+      "n": 551,
+      "missing_score": 0,
+      "invalid": 0,
+      "over25": 111,
+      "over35": 0,
+      "score_below_highest_eligible": 14
+    },
+    "ATHENA X": {
+      "n": 551,
+      "missing_score": 0,
+      "invalid": 0,
+      "over25": 158,
+      "over35": 6,
+      "score_below_highest_eligible": 36
+    },
+    "APOLLO X": {
+      "n": 551,
+      "missing_score": 0,
+      "invalid": 0,
+      "over25": 112,
+      "over35": 0,
+      "score_below_highest_eligible": 30
+    },
+    "ODIN X": {
+      "n": 551,
+      "missing_score": 0,
+      "invalid": 0,
+      "over25": 128,
+      "over35": 2,
+      "score_below_highest_eligible": 47
+    },
+    "HADES X": {
+      "n": 551,
+      "missing_score": 0,
+      "invalid": 0,
+      "over25": 125,
+      "over35": 1,
+      "score_below_highest_eligible": 31
+    },
+    "CHAOS X": {
+      "n": 551,
+      "missing_score": 0,
+      "invalid": 0,
+      "over25": 127,
+      "over35": 1,
+      "score_below_highest_eligible": 37
+    },
+    "PUSULA X": {
+      "n": 551,
+      "missing_score": 551,
+      "invalid": 0,
+      "over25": 170,
+      "over35": 0
+    },
+    "TEMPO X": {
+      "n": 551,
+      "missing_score": 551,
+      "invalid": 0,
+      "over25": 108,
+      "over35": 0
+    },
+    "MATRIX X": {
+      "n": 551,
+      "missing_score": 551,
+      "invalid": 0,
+      "over25": 145,
+      "over35": 0
+    },
+    "MERSIN": {
+      "n": 551,
+      "missing_score": 551,
+      "invalid": 0,
+      "over25": 145,
+      "over35": 0
+    },
+    "V18 GOL MODELI": {
+      "n": 551,
+      "missing_score": 551,
+      "invalid": 0,
+      "over25": 181,
+      "over35": 7
+    },
+    "V19": {
+      "n": 494,
+      "missing_score": 494,
+      "invalid": 0,
+      "over25": 137,
+      "over35": 8
+    },
+    "ATLAS X": {
+      "n": 352,
+      "missing_score": 352,
+      "invalid": 0,
+      "over25": 101,
+      "over35": 0
+    }
+  },
+  "pairs": [
+    {
+      "a": "APOLLO X",
+      "b": "ATHENA X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "APOLLO X",
+      "b": "CHAOS X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "APOLLO X",
+      "b": "HADES X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "APOLLO X",
+      "b": "MATRIX X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "APOLLO X",
+      "b": "MERSIN",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "APOLLO X",
+      "b": "ODIN X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "APOLLO X",
+      "b": "PUSULA X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "APOLLO X",
+      "b": "TEMPO X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "APOLLO X",
+      "b": "V18 GOL MODELI",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "APOLLO X",
+      "b": "ZEUS X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ATHENA X",
+      "b": "CHAOS X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ATHENA X",
+      "b": "HADES X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ATHENA X",
+      "b": "MATRIX X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ATHENA X",
+      "b": "MERSIN",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ATHENA X",
+      "b": "ODIN X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ATHENA X",
+      "b": "PUSULA X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ATHENA X",
+      "b": "TEMPO X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ATHENA X",
+      "b": "V18 GOL MODELI",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ATHENA X",
+      "b": "ZEUS X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "CHAOS X",
+      "b": "HADES X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "CHAOS X",
+      "b": "MATRIX X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "CHAOS X",
+      "b": "MERSIN",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "CHAOS X",
+      "b": "ODIN X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "CHAOS X",
+      "b": "PUSULA X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "CHAOS X",
+      "b": "TEMPO X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "CHAOS X",
+      "b": "V18 GOL MODELI",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "CHAOS X",
+      "b": "ZEUS X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "HADES X",
+      "b": "MATRIX X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "HADES X",
+      "b": "MERSIN",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "HADES X",
+      "b": "ODIN X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "HADES X",
+      "b": "PUSULA X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "HADES X",
+      "b": "TEMPO X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "HADES X",
+      "b": "V18 GOL MODELI",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "HADES X",
+      "b": "ZEUS X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "MATRIX X",
+      "b": "MERSIN",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "MATRIX X",
+      "b": "ODIN X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "MATRIX X",
+      "b": "PUSULA X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "MATRIX X",
+      "b": "TEMPO X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "MATRIX X",
+      "b": "V18 GOL MODELI",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "MATRIX X",
+      "b": "ZEUS X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "MERSIN",
+      "b": "ODIN X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "MERSIN",
+      "b": "PUSULA X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "MERSIN",
+      "b": "TEMPO X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "MERSIN",
+      "b": "V18 GOL MODELI",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "MERSIN",
+      "b": "ZEUS X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ODIN X",
+      "b": "PUSULA X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ODIN X",
+      "b": "TEMPO X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ODIN X",
+      "b": "V18 GOL MODELI",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "ODIN X",
+      "b": "ZEUS X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "PUSULA X",
+      "b": "TEMPO X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "PUSULA X",
+      "b": "V18 GOL MODELI",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "PUSULA X",
+      "b": "ZEUS X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "TEMPO X",
+      "b": "V18 GOL MODELI",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "TEMPO X",
+      "b": "ZEUS X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "V18 GOL MODELI",
+      "b": "ZEUS X",
+      "shared": 551,
+      "identical": 0
+    },
+    {
+      "a": "APOLLO X",
+      "b": "V19",
+      "shared": 494,
+      "identical": 0
+    },
+    {
+      "a": "ATHENA X",
+      "b": "V19",
+      "shared": 494,
+      "identical": 0
+    },
+    {
+      "a": "CHAOS X",
+      "b": "V19",
+      "shared": 494,
+      "identical": 0
+    },
+    {
+      "a": "HADES X",
+      "b": "V19",
+      "shared": 494,
+      "identical": 0
+    },
+    {
+      "a": "MATRIX X",
+      "b": "V19",
+      "shared": 494,
+      "identical": 0
+    },
+    {
+      "a": "MERSIN",
+      "b": "V19",
+      "shared": 494,
+      "identical": 0
+    },
+    {
+      "a": "ODIN X",
+      "b": "V19",
+      "shared": 494,
+      "identical": 0
+    },
+    {
+      "a": "PUSULA X",
+      "b": "V19",
+      "shared": 494,
+      "identical": 0
+    },
+    {
+      "a": "TEMPO X",
+      "b": "V19",
+      "shared": 494,
+      "identical": 0
+    },
+    {
+      "a": "V18 GOL MODELI",
+      "b": "V19",
+      "shared": 494,
+      "identical": 0
+    },
+    {
+      "a": "V19",
+      "b": "ZEUS X",
+      "shared": 494,
+      "identical": 0
+    },
+    {
+      "a": "APOLLO X",
+      "b": "ATLAS X",
+      "shared": 352,
+      "identical": 0
+    },
+    {
+      "a": "ATHENA X",
+      "b": "ATLAS X",
+      "shared": 352,
+      "identical": 0
+    },
+    {
+      "a": "ATLAS X",
+      "b": "CHAOS X",
+      "shared": 352,
+      "identical": 0
+    },
+    {
+      "a": "ATLAS X",
+      "b": "HADES X",
+      "shared": 352,
+      "identical": 0
+    },
+    {
+      "a": "ATLAS X",
+      "b": "MATRIX X",
+      "shared": 352,
+      "identical": 0
+    },
+    {
+      "a": "ATLAS X",
+      "b": "MERSIN",
+      "shared": 352,
+      "identical": 0
+    },
+    {
+      "a": "ATLAS X",
+      "b": "ODIN X",
+      "shared": 352,
+      "identical": 0
+    },
+    {
+      "a": "ATLAS X",
+      "b": "PUSULA X",
+      "shared": 352,
+      "identical": 0
+    },
+    {
+      "a": "ATLAS X",
+      "b": "TEMPO X",
+      "shared": 352,
+      "identical": 0
+    },
+    {
+      "a": "ATLAS X",
+      "b": "V18 GOL MODELI",
+      "shared": 352,
+      "identical": 0
+    },
+    {
+      "a": "ATLAS X",
+      "b": "V19",
+      "shared": 352,
+      "identical": 0
+    },
+    {
+      "a": "ATLAS X",
+      "b": "ZEUS X",
+      "shared": 352,
+      "identical": 0
+    }
+  ]
+}

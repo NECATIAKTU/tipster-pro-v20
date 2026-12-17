@@ -1,0 +1,1 @@
+Stage 61: settlement rejects unsupported goal lines as RISKLI; locked valid choices are not recomputed. Performance periods normalized to UTC; naive timestamps rejected. Local tests only; no live deployment.

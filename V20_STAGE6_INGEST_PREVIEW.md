@@ -1,0 +1,2 @@
+# Stage 6 transfer preview
+Eight synthetic regression tests and 13 fixture/history staging tests passed. Preview refuses stale (>2h), failed or unsafe staging reports and quarantined, duplicate, conflicting or out-of-window candidates. It writes a separate candidate report, never accepted history. Both manual staging options must be enabled for the workflow preview. No live source or production promotion verified. Full regression not rerun. Legacy archive guard passed (13).

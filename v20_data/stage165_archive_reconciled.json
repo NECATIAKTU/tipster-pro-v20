@@ -1,0 +1,670 @@
+{
+  "cutoff": "2026-12-14",
+  "production": false,
+  "records": [
+    {
+      "league": "eng.1",
+      "match_date": "2026-11-21",
+      "home": "AFC Bournemouth",
+      "away": "Nottingham Forest",
+      "home_goals": 2,
+      "away_goals": 0,
+      "source": "V18 verified archive",
+      "owner": "PUSULA X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "eng.1",
+          "match_date": "2026-11-21",
+          "home": "afc bournemouth",
+          "away": "nottingham forest fc",
+          "home_goals": 2,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "eng.1",
+      "match_date": "2026-11-22",
+      "home": "Liverpool",
+      "away": "Manchester United",
+      "home_goals": 4,
+      "away_goals": 0,
+      "source": "V18 verified archive",
+      "owner": "PUSULA X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "eng.1",
+          "match_date": "2026-11-22",
+          "home": "liverpool fc",
+          "away": "manchester united fc",
+          "home_goals": 4,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "ger.1",
+      "match_date": "2026-11-21",
+      "home": "1. FC Union Berlin",
+      "away": "RB Leipzig",
+      "home_goals": 1,
+      "away_goals": 5,
+      "source": "V18 verified archive",
+      "owner": "TEMPO X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "ger.1",
+          "match_date": "2026-11-21",
+          "home": "union berlin",
+          "away": "rb leipzig",
+          "home_goals": 1,
+          "away_goals": 5,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "ger.2",
+      "match_date": "2026-11-22",
+      "home": "Karlsruher SC",
+      "away": "VfL Osnabruck",
+      "home_goals": 0,
+      "away_goals": 0,
+      "source": "V18 verified archive",
+      "owner": "TEMPO X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "ger.2",
+          "match_date": "2026-11-22",
+          "home": "karlsruher sc",
+          "away": "vfl osnabrück",
+          "home_goals": 0,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "nor.1",
+      "match_date": "2026-11-22",
+      "home": "KFUM Oslo",
+      "away": "SK Brann",
+      "home_goals": 3,
+      "away_goals": 4,
+      "source": "V18 verified archive",
+      "owner": "PUSULA X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "usa.1",
+      "match_date": "2026-11-24",
+      "home": "St. Louis CITY SC",
+      "away": "LAFC",
+      "home_goals": 3,
+      "away_goals": 2,
+      "source": "V18 verified archive",
+      "owner": "ODIN X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "eng.1",
+      "match_date": "2026-11-27",
+      "home": "Nottingham Forest",
+      "away": "Chelsea",
+      "home_goals": 3,
+      "away_goals": 2,
+      "source": "V18 verified archive",
+      "owner": "PUSULA X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "eng.1",
+          "match_date": "2026-11-27",
+          "home": "nottingham forest fc",
+          "away": "chelsea fc",
+          "home_goals": 3,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "ger.1",
+      "match_date": "2026-11-28",
+      "home": "Mainz",
+      "away": "1. FC Union Berlin",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "TEMPO X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "ger.1",
+          "match_date": "2026-11-28",
+          "home": "1. fsv mainz 05",
+          "away": "union berlin",
+          "home_goals": 2,
+          "away_goals": 1,
+          "research_only": true
+        },
+        {
+          "league": "ger.1",
+          "match_date": "2026-11-28",
+          "home": "mainz",
+          "away": "union berlin",
+          "home_goals": 2,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "eng.1",
+      "match_date": "2026-11-28",
+      "home": "Manchester United",
+      "away": "Brentford",
+      "home_goals": 0,
+      "away_goals": 4,
+      "source": "V18 verified archive",
+      "owner": "PUSULA X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "eng.1",
+          "match_date": "2026-11-28",
+          "home": "manchester united fc",
+          "away": "brentford fc",
+          "home_goals": 0,
+          "away_goals": 4,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "ger.2",
+      "match_date": "2026-11-28",
+      "home": "VfL Osnabruck",
+      "away": "Hannover 96",
+      "home_goals": 0,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "TEMPO X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "ger.2",
+          "match_date": "2026-11-28",
+          "home": "vfl osnabrück",
+          "away": "hannover 96",
+          "home_goals": 0,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "arg.1",
+      "match_date": "2026-11-29",
+      "home": "Instituto (Córdoba)",
+      "away": "River Plate",
+      "home_goals": 0,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "ATHENA X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "eng.1",
+      "match_date": "2026-12-02",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "home_goals": 1,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "PUSULA X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "eng.1",
+          "match_date": "2026-12-02",
+          "home": "hull city afc",
+          "away": "nottingham forest fc",
+          "home_goals": 1,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "eng.1",
+      "match_date": "2026-12-02",
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "PUSULA X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "eng.1",
+          "match_date": "2026-12-02",
+          "home": "newcastle united fc",
+          "away": "manchester united fc",
+          "home_goals": 2,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "usa.1",
+      "match_date": "2026-12-03",
+      "home": "St. Louis CITY SC",
+      "away": "LAFC",
+      "home_goals": 1,
+      "away_goals": 0,
+      "source": "V18 verified archive",
+      "owner": "ODIN X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "ger.2",
+      "match_date": "2026-12-04",
+      "home": "Energie Cottbus",
+      "away": "VfL Osnabruck",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "TEMPO X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "ger.2",
+          "match_date": "2026-12-04",
+          "home": "energie cottbus",
+          "away": "vfl osnabrück",
+          "home_goals": 2,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "eng.1",
+      "match_date": "2026-12-05",
+      "home": "Manchester United",
+      "away": "Coventry City",
+      "home_goals": 3,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "PUSULA X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "ger.1",
+      "match_date": "2026-12-05",
+      "home": "1. FC Union Berlin",
+      "away": "Hamburg SV",
+      "home_goals": 1,
+      "away_goals": 2,
+      "source": "V18 verified archive",
+      "owner": "TEMPO X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "ger.1",
+          "match_date": "2026-12-05",
+          "home": "union berlin",
+          "away": "hamburg sv",
+          "home_goals": 1,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "eng.1",
+      "match_date": "2026-12-05",
+      "home": "Nottingham Forest",
+      "away": "Brighton & Hove Albion",
+      "home_goals": 0,
+      "away_goals": 0,
+      "source": "V18 verified archive",
+      "owner": "PUSULA X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "eng.1",
+          "match_date": "2026-12-05",
+          "home": "nottingham forest fc",
+          "away": "brighton & hove albion fc",
+          "home_goals": 0,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "arg.2",
+      "match_date": "2026-12-02",
+      "home": "Colón (Santa Fe)",
+      "away": "Tristán Suárez",
+      "home_goals": 1,
+      "away_goals": 0,
+      "source": "V18 verified archive",
+      "owner": "ATHENA X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "arg.2",
+      "match_date": "2026-12-02",
+      "home": "Deportivo Madryn",
+      "away": "Atlanta",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "ATHENA X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "arg.2",
+      "match_date": "2026-12-06",
+      "home": "Atlanta",
+      "away": "Deportivo Madryn",
+      "home_goals": 1,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "ATHENA X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "chi.1",
+      "match_date": "2026-12-05",
+      "home": "Deportes Limache",
+      "away": "Deportes Concepcion",
+      "home_goals": 1,
+      "away_goals": 0,
+      "source": "V18 verified archive",
+      "owner": "HADES X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "chi.1",
+      "match_date": "2026-12-05",
+      "home": "Huachipato",
+      "away": "Ñublense",
+      "home_goals": 1,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "HADES X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "chi.1",
+      "match_date": "2026-12-05",
+      "home": "Palestino",
+      "away": "Everton CD",
+      "home_goals": 0,
+      "away_goals": 3,
+      "source": "V18 verified archive",
+      "owner": "HADES X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "chi.1",
+      "match_date": "2026-12-06",
+      "home": "Universidad de Concepción",
+      "away": "Universidad Católica",
+      "home_goals": 0,
+      "away_goals": 3,
+      "source": "V18 verified archive",
+      "owner": "HADES X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "ecu.1",
+      "match_date": "2026-12-06",
+      "home": "Barcelona SC",
+      "away": "Macará",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "HADES X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "ecu.1",
+      "match_date": "2026-12-06",
+      "home": "Deportivo Cuenca",
+      "away": "Delfín",
+      "home_goals": 1,
+      "away_goals": 0,
+      "source": "V18 verified archive",
+      "owner": "HADES X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "ecu.1",
+      "match_date": "2026-12-06",
+      "home": "Técnico Universitario",
+      "away": "Orense",
+      "home_goals": 1,
+      "away_goals": 0,
+      "source": "V18 verified archive",
+      "owner": "HADES X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "arg.1",
+      "match_date": "2026-12-06",
+      "home": "River Plate",
+      "away": "Independiente",
+      "home_goals": 6,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "ATHENA X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "col.1",
+      "match_date": "2026-12-06",
+      "home": "Independiente Medellín",
+      "away": "Atlético Nacional",
+      "home_goals": 2,
+      "away_goals": 0,
+      "source": "V18 verified archive",
+      "owner": "HADES X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "ger.1",
+      "match_date": "2026-12-12",
+      "home": "VfB Stuttgart",
+      "away": "1. FC Union Berlin",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "TEMPO X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "ger.1",
+          "match_date": "2026-12-12",
+          "home": "vfb stuttgart",
+          "away": "union berlin",
+          "home_goals": 2,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "ksa.1",
+      "match_date": "2026-12-12",
+      "home": "Al Nassr",
+      "away": "Al Shabab",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "TEMPO X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "ven.1",
+      "match_date": "2026-12-12",
+      "home": "Carabobo",
+      "away": "Deportivo Táchira",
+      "home_goals": 1,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "ODIN X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "aus.1",
+      "match_date": "2026-12-13",
+      "home": "Western Sydney Wanderers FC",
+      "away": "Wellington Phoenix",
+      "home_goals": 1,
+      "away_goals": 6,
+      "source": "V18 verified archive",
+      "owner": "ZEUS X",
+      "research_only": true,
+      "matches": [],
+      "status": "unconfirmed"
+    },
+    {
+      "league": "eng.1",
+      "match_date": "2026-12-13",
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
+      "home_goals": 2,
+      "away_goals": 2,
+      "source": "V18 verified archive",
+      "owner": "PUSULA X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "eng.1",
+          "match_date": "2026-12-13",
+          "home": "sunderland afc",
+          "away": "nottingham forest fc",
+          "home_goals": 2,
+          "away_goals": 2,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "eng.1",
+      "match_date": "2026-12-13",
+      "home": "Crystal Palace",
+      "away": "Manchester United",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "V18 verified archive",
+      "owner": "PUSULA X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "eng.1",
+          "match_date": "2026-12-13",
+          "home": "crystal palace fc",
+          "away": "manchester united fc",
+          "home_goals": 2,
+          "away_goals": 1,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    },
+    {
+      "league": "ger.2",
+      "match_date": "2026-12-13",
+      "home": "VfL Osnabruck",
+      "away": "St. Pauli",
+      "home_goals": 0,
+      "away_goals": 0,
+      "source": "V18 verified archive",
+      "owner": "TEMPO X",
+      "research_only": true,
+      "matches": [
+        {
+          "league": "ger.2",
+          "match_date": "2026-12-13",
+          "home": "vfl osnabrück",
+          "away": "st. pauli",
+          "home_goals": 0,
+          "away_goals": 0,
+          "research_only": true
+        }
+      ],
+      "status": "duplicate"
+    }
+  ],
+  "counts": {
+    "duplicate": 17,
+    "unconfirmed": 20
+  }
+}

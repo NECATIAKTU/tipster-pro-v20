@@ -1,0 +1,2 @@
+# Stage 6 review persistence
+Prior successful V20 workflow run ID is an optional manual input. The dedicated review artifact is retained for 30 days, subject to GitHub settings. Missing or invalid artifacts fail closed. Restore refuses to discard or alter existing review records. No production promotion or repository write permission. Local targeted tests: 31 passed. GitHub execution and source permissions not verified. The next unresolved issue is safe fixture-to-result lifecycle and approved production integration.

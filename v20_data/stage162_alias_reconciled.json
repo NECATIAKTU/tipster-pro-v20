@@ -1,0 +1,368 @@
+{
+  "stage": 162,
+  "research_only": true,
+  "production": false,
+  "tests_passed": 23,
+  "history_rows": 5280,
+  "live_aliases": 4,
+  "research_approved": 7,
+  "pending": 23,
+  "candidates": [
+    {
+      "league": "esp.1",
+      "alternative": "club atlético de madrid",
+      "existing": "Atlético Madrid",
+      "dates": [
+        "2026-09-05"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "esp.1",
+      "alternative": "elche cf",
+      "existing": "Elche",
+      "dates": [
+        "2026-09-12"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "esp.1",
+      "alternative": "fc barcelona",
+      "existing": "Barcelona",
+      "dates": [
+        "2026-08-27"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "esp.1",
+      "alternative": "rc celta de vigo",
+      "existing": "Celta Vigo",
+      "dates": [
+        "2026-08-30"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "fra.1",
+      "alternative": "angers sco",
+      "existing": "Angers",
+      "dates": [
+        "2026-08-29"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "fra.1",
+      "alternative": "ogc nice",
+      "existing": "Nice",
+      "dates": [
+        "2026-08-30",
+        "2026-09-12"
+      ],
+      "review_required": true,
+      "status": "research_approved",
+      "target_in_history": true
+    },
+    {
+      "league": "fra.1",
+      "alternative": "olympique de marseille",
+      "existing": "Marseille",
+      "dates": [
+        "2026-09-06"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "fra.1",
+      "alternative": "olympique lyonnais",
+      "existing": "Lyon",
+      "dates": [
+        "2026-08-29",
+        "2026-09-04"
+      ],
+      "review_required": true,
+      "status": "research_approved",
+      "target_in_history": true
+    },
+    {
+      "league": "fra.1",
+      "alternative": "stade brestois 29",
+      "existing": "Brest",
+      "dates": [
+        "2026-09-05"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "fra.1",
+      "alternative": "toulouse fc",
+      "existing": "Toulouse",
+      "dates": [
+        "2026-09-19"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "ger.1",
+      "alternative": "1. FC Union Berlin",
+      "existing": "Union Berlin",
+      "dates": [
+        "2026-08-29"
+      ],
+      "review_required": true,
+      "status": "existing_live",
+      "target_in_history": true
+    },
+    {
+      "league": "ger.1",
+      "alternative": "TSG 1899 Hoffenheim",
+      "existing": "TSG Hoffenheim",
+      "dates": [
+        "2026-09-05",
+        "2026-09-12",
+        "2026-09-20"
+      ],
+      "review_required": true,
+      "status": "research_approved",
+      "target_in_history": true
+    },
+    {
+      "league": "ita.1",
+      "alternative": "atalanta bc",
+      "existing": "Atalanta",
+      "dates": [
+        "2026-09-05"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "ita.1",
+      "alternative": "fc internazionale milano",
+      "existing": "Internazionale",
+      "dates": [
+        "2026-09-19"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "ita.1",
+      "alternative": "ss lazio",
+      "existing": "Lazio",
+      "dates": [
+        "2026-09-12"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "ita.1",
+      "alternative": "torino fc",
+      "existing": "Torino",
+      "dates": [
+        "2026-09-14"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "ita.1",
+      "alternative": "us lecce",
+      "existing": "Lecce",
+      "dates": [
+        "2026-08-31",
+        "2026-09-20"
+      ],
+      "review_required": true,
+      "status": "research_approved",
+      "target_in_history": true
+    },
+    {
+      "league": "ita.1",
+      "alternative": "venezia fc",
+      "existing": "Venezia",
+      "dates": [
+        "2026-08-28"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "afc ajax",
+      "existing": "Ajax Amsterdam",
+      "dates": [
+        "2026-09-12"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "az",
+      "existing": "AZ Alkmaar",
+      "dates": [
+        "2026-08-29"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "fc twente '65",
+      "existing": "FC Twente",
+      "dates": [
+        "2026-09-12"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "nec",
+      "existing": "NEC Nijmegen",
+      "dates": [
+        "2026-08-29",
+        "2026-09-20"
+      ],
+      "review_required": true,
+      "status": "research_approved",
+      "target_in_history": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "psv",
+      "existing": "PSV Eindhoven",
+      "dates": [
+        "2026-08-30",
+        "2026-09-13"
+      ],
+      "review_required": true,
+      "status": "research_approved",
+      "target_in_history": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "sbv excelsior",
+      "existing": "Excelsior",
+      "dates": [
+        "2026-08-29",
+        "2026-09-13"
+      ],
+      "review_required": true,
+      "status": "research_approved",
+      "target_in_history": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "sc cambuur-leeuwarden",
+      "existing": "SC Cambuur",
+      "dates": [
+        "2026-09-19"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "sc heerenveen",
+      "existing": "Heerenveen",
+      "dates": [
+        "2026-09-19"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "ned.1",
+      "alternative": "willem ii tilburg",
+      "existing": "Willem II",
+      "dates": [
+        "2026-09-19"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "por.1",
+      "alternative": "académico de viseu fc",
+      "existing": "Académico de Viseu",
+      "dates": [
+        "2026-08-29"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "por.1",
+      "alternative": "casa pia ac",
+      "existing": "Casa Pia",
+      "dates": [
+        "2026-09-12"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "por.1",
+      "alternative": "moreirense fc",
+      "existing": "Moreirense",
+      "dates": [
+        "2026-09-04"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    },
+    {
+      "league": "por.1",
+      "alternative": "sport lisboa e benfica",
+      "existing": "Benfica",
+      "dates": [
+        "2026-09-20"
+      ],
+      "review_required": true,
+      "status": "pending",
+      "target_in_history": true
+    }
+  ],
+  "new_matches": 0,
+  "counts": {
+    "pending": 23,
+    "research_approved": 7,
+    "existing_live": 1
+  },
+  "method": "NFKC casefold exact league, alias and target reconciliation; no new identity approvals"
+}

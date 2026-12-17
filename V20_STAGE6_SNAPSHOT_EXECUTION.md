@@ -1,0 +1,1 @@
+Offline snapshot execution: Olympus/Mersin, V18/V19 and ASLAN adapters; 90/150/180 supported, manual workflow uses 180. No publication. Targeted tests 8/8 (3 new). Actual acceptance attempt interrupted at 14/16; rollback performed; no accepted snapshot or real snapshot-based outputs generated. Special-list adapter not yet connected to this runner. Full suite not rerun. 

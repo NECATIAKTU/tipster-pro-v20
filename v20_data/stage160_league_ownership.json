@@ -1,0 +1,1717 @@
+{
+  "stage": 160,
+  "production": false,
+  "registry_snapshot_only": true,
+  "counts": {
+    "unassigned": 99,
+    "assigned": 181,
+    "passive": 1
+  },
+  "duplicate_codes": 0,
+  "assigned_by_motor": {
+    "ATHENA X": 41,
+    "ZEUS X": 17,
+    "TEMPO X": 18,
+    "MATRIX X": 16,
+    "ODIN X": 12,
+    "HADES X": 11,
+    "APOLLO X": 5,
+    "ATLAS X": 23,
+    "PUSULA X": 24,
+    "ASLAN": 14
+  },
+  "groups": {
+    "unassigned": [
+      {
+        "code": "alb.1",
+        "name": "Superliga",
+        "country": "Arnavutluk",
+        "owner": null
+      },
+      {
+        "code": "alb.2",
+        "name": "Arnavutluk First Division",
+        "country": "alb",
+        "owner": null
+      },
+      {
+        "code": "alb.3",
+        "name": "Arnavutluk Second Division",
+        "country": "alb",
+        "owner": null
+      },
+      {
+        "code": "and.1",
+        "name": "Primera Divisio",
+        "country": "Andorra",
+        "owner": null
+      },
+      {
+        "code": "and.2",
+        "name": "Andorra Second Division",
+        "country": "and",
+        "owner": null
+      },
+      {
+        "code": "arm.1",
+        "name": "Premier League",
+        "country": "Ermenistan",
+        "owner": null
+      },
+      {
+        "code": "arm.2",
+        "name": "Ermenistan First League",
+        "country": "arm",
+        "owner": null
+      },
+      {
+        "code": "aze.1",
+        "name": "Premier League",
+        "country": "Azerbaycan",
+        "owner": null
+      },
+      {
+        "code": "aze.2",
+        "name": "Azerbaycan First League",
+        "country": "aze",
+        "owner": null
+      },
+      {
+        "code": "aze.3",
+        "name": "Azerbaycan Second League",
+        "country": "aze",
+        "owner": null
+      },
+      {
+        "code": "bih.1",
+        "name": "Premier League",
+        "country": "Bosna Hersek",
+        "owner": null
+      },
+      {
+        "code": "bih.2",
+        "name": "Bosna Hersek First League",
+        "country": "bih",
+        "owner": null
+      },
+      {
+        "code": "bih.3",
+        "name": "Bosna Hersek Alt Lig",
+        "country": "bih",
+        "owner": null
+      },
+      {
+        "code": "blr.1",
+        "name": "Premier League",
+        "country": "Belarus",
+        "owner": null
+      },
+      {
+        "code": "blr.2",
+        "name": "Belarus First League",
+        "country": "blr",
+        "owner": null
+      },
+      {
+        "code": "blr.3",
+        "name": "Belarus Second League",
+        "country": "blr",
+        "owner": null
+      },
+      {
+        "code": "blz.1",
+        "name": "Belize Premier League",
+        "country": "blz",
+        "owner": null
+      },
+      {
+        "code": "bul.1",
+        "name": "First League",
+        "country": "Bulgaristan",
+        "owner": null
+      },
+      {
+        "code": "bul.2",
+        "name": "Bulgaristan Second League",
+        "country": "bul",
+        "owner": null
+      },
+      {
+        "code": "bul.3",
+        "name": "Bulgaristan Third League",
+        "country": "bul",
+        "owner": null
+      },
+      {
+        "code": "cyp.1",
+        "name": "First Division",
+        "country": "Kıbrıs",
+        "owner": null
+      },
+      {
+        "code": "cyp.2",
+        "name": "Kibris Second Division",
+        "country": "cyp",
+        "owner": null
+      },
+      {
+        "code": "cyp.3",
+        "name": "Kibris Third Division",
+        "country": "cyp",
+        "owner": null
+      },
+      {
+        "code": "est.1",
+        "name": "Meistriliiga",
+        "country": "Estonya",
+        "owner": null
+      },
+      {
+        "code": "est.2",
+        "name": "Estonya Esiliiga",
+        "country": "est",
+        "owner": null
+      },
+      {
+        "code": "est.3",
+        "name": "Estonya Esiliiga B",
+        "country": "est",
+        "owner": null
+      },
+      {
+        "code": "est.4",
+        "name": "Estonya Second League",
+        "country": "est",
+        "owner": null
+      },
+      {
+        "code": "fro.1",
+        "name": "Premier League",
+        "country": "Faroe Adaları",
+        "owner": null
+      },
+      {
+        "code": "fro.2",
+        "name": "Faroe Adalari First Division",
+        "country": "fro",
+        "owner": null
+      },
+      {
+        "code": "fro.3",
+        "name": "Faroe Adalari Second Division",
+        "country": "fro",
+        "owner": null
+      },
+      {
+        "code": "geo.1",
+        "name": "Erovnuli Liga",
+        "country": "Gürcistan",
+        "owner": null
+      },
+      {
+        "code": "geo.2",
+        "name": "Gurcistan Erovnuli Liga 2",
+        "country": "geo",
+        "owner": null
+      },
+      {
+        "code": "geo.3",
+        "name": "Gurcistan Liga 3",
+        "country": "geo",
+        "owner": null
+      },
+      {
+        "code": "geo.4",
+        "name": "Gurcistan Liga 4",
+        "country": "geo",
+        "owner": null
+      },
+      {
+        "code": "gib.1",
+        "name": "Football League",
+        "country": "Cebelitarık",
+        "owner": null
+      },
+      {
+        "code": "isl.1",
+        "name": "Premier League",
+        "country": "İzlanda",
+        "owner": null
+      },
+      {
+        "code": "isl.2",
+        "name": "Izlanda First Division",
+        "country": "isl",
+        "owner": null
+      },
+      {
+        "code": "isl.3",
+        "name": "Izlanda Second Division",
+        "country": "isl",
+        "owner": null
+      },
+      {
+        "code": "isl.4",
+        "name": "Izlanda Third Division",
+        "country": "isl",
+        "owner": null
+      },
+      {
+        "code": "isl.5",
+        "name": "Izlanda Fourth Division",
+        "country": "isl",
+        "owner": null
+      },
+      {
+        "code": "isr.1",
+        "name": "Premier League",
+        "country": "İsrail",
+        "owner": null
+      },
+      {
+        "code": "isr.2",
+        "name": "Israil Liga Leumit",
+        "country": "isr",
+        "owner": null
+      },
+      {
+        "code": "isr.3",
+        "name": "Israil Liga Alef",
+        "country": "isr",
+        "owner": null
+      },
+      {
+        "code": "isr.4",
+        "name": "Israil Liga Bet",
+        "country": "isr",
+        "owner": null
+      },
+      {
+        "code": "kaz.1",
+        "name": "Premier League",
+        "country": "Kazakistan",
+        "owner": null
+      },
+      {
+        "code": "kaz.2",
+        "name": "Kazakistan First League",
+        "country": "kaz",
+        "owner": null
+      },
+      {
+        "code": "kaz.3",
+        "name": "Kazakistan Second League",
+        "country": "kaz",
+        "owner": null
+      },
+      {
+        "code": "kos.1",
+        "name": "Superleague",
+        "country": "Kosova",
+        "owner": null
+      },
+      {
+        "code": "kos.2",
+        "name": "Kosova First League",
+        "country": "kos",
+        "owner": null
+      },
+      {
+        "code": "kos.3",
+        "name": "Kosova Second League",
+        "country": "kos",
+        "owner": null
+      },
+      {
+        "code": "ltu.1",
+        "name": "A Lyga",
+        "country": "Litvanya",
+        "owner": null
+      },
+      {
+        "code": "ltu.2",
+        "name": "Litvanya I Lyga",
+        "country": "ltu",
+        "owner": null
+      },
+      {
+        "code": "ltu.3",
+        "name": "Litvanya II Lyga",
+        "country": "ltu",
+        "owner": null
+      },
+      {
+        "code": "lux.1",
+        "name": "National Division",
+        "country": "Lüksemburg",
+        "owner": null
+      },
+      {
+        "code": "lux.2",
+        "name": "Luksemburg Division Honour",
+        "country": "lux",
+        "owner": null
+      },
+      {
+        "code": "lux.3",
+        "name": "Luksemburg First Division",
+        "country": "lux",
+        "owner": null
+      },
+      {
+        "code": "lva.1",
+        "name": "Virsliga",
+        "country": "Letonya",
+        "owner": null
+      },
+      {
+        "code": "lva.2",
+        "name": "Letonya First League",
+        "country": "lva",
+        "owner": null
+      },
+      {
+        "code": "lva.3",
+        "name": "Letonya Second League",
+        "country": "lva",
+        "owner": null
+      },
+      {
+        "code": "mda.1",
+        "name": "Super Liga",
+        "country": "Moldova",
+        "owner": null
+      },
+      {
+        "code": "mda.2",
+        "name": "Moldova Liga 1",
+        "country": "mda",
+        "owner": null
+      },
+      {
+        "code": "mda.3",
+        "name": "Moldova Liga 2",
+        "country": "mda",
+        "owner": null
+      },
+      {
+        "code": "mkd.1",
+        "name": "First League",
+        "country": "Kuzey Makedonya",
+        "owner": null
+      },
+      {
+        "code": "mkd.2",
+        "name": "Kuzey Makedonya Second League",
+        "country": "mkd",
+        "owner": null
+      },
+      {
+        "code": "mkd.3",
+        "name": "Kuzey Makedonya Third League",
+        "country": "mkd",
+        "owner": null
+      },
+      {
+        "code": "mlt.1",
+        "name": "Premier League",
+        "country": "Malta",
+        "owner": null
+      },
+      {
+        "code": "mlt.2",
+        "name": "Malta Challenge League",
+        "country": "mlt",
+        "owner": null
+      },
+      {
+        "code": "mlt.3",
+        "name": "Malta Amateur League",
+        "country": "mlt",
+        "owner": null
+      },
+      {
+        "code": "mne.1",
+        "name": "First League",
+        "country": "Karadağ",
+        "owner": null
+      },
+      {
+        "code": "mne.2",
+        "name": "Karadag Second League",
+        "country": "mne",
+        "owner": null
+      },
+      {
+        "code": "mne.3",
+        "name": "Karadag Third League",
+        "country": "mne",
+        "owner": null
+      },
+      {
+        "code": "nic.1",
+        "name": "Nikaragua Liga Primera",
+        "country": "nic",
+        "owner": null
+      },
+      {
+        "code": "nir.1",
+        "name": "Premiership",
+        "country": "Kuzey İrlanda",
+        "owner": null
+      },
+      {
+        "code": "nir.2",
+        "name": "Kuzey Irlanda Championship",
+        "country": "nir",
+        "owner": null
+      },
+      {
+        "code": "nir.3",
+        "name": "Kuzey Irlanda Intermediate",
+        "country": "nir",
+        "owner": null
+      },
+      {
+        "code": "pan.1",
+        "name": "Panama Premier League",
+        "country": "pan",
+        "owner": null
+      },
+      {
+        "code": "rus.2",
+        "name": "Rusya First League",
+        "country": "rus",
+        "owner": null
+      },
+      {
+        "code": "rus.3",
+        "name": "Rusya Second League",
+        "country": "rus",
+        "owner": null
+      },
+      {
+        "code": "rus.4",
+        "name": "Rusya Alt Lig",
+        "country": "rus",
+        "owner": null
+      },
+      {
+        "code": "smr.1",
+        "name": "Campionato",
+        "country": "San Marino",
+        "owner": null
+      },
+      {
+        "code": "srb.1",
+        "name": "SuperLiga",
+        "country": "Sırbistan",
+        "owner": null
+      },
+      {
+        "code": "srb.2",
+        "name": "Sirbistan First League",
+        "country": "srb",
+        "owner": null
+      },
+      {
+        "code": "srb.3",
+        "name": "Sirbistan Regional League",
+        "country": "srb",
+        "owner": null
+      },
+      {
+        "code": "svk.1",
+        "name": "First League",
+        "country": "Slovakya",
+        "owner": null
+      },
+      {
+        "code": "svk.2",
+        "name": "Slovakya Second League",
+        "country": "svk",
+        "owner": null
+      },
+      {
+        "code": "svk.3",
+        "name": "Slovakya Third League",
+        "country": "svk",
+        "owner": null
+      },
+      {
+        "code": "svk.4",
+        "name": "Slovakya Fourth League",
+        "country": "svk",
+        "owner": null
+      },
+      {
+        "code": "svn.1",
+        "name": "PrvaLiga",
+        "country": "Slovenya",
+        "owner": null
+      },
+      {
+        "code": "svn.2",
+        "name": "Slovenya Second League",
+        "country": "svn",
+        "owner": null
+      },
+      {
+        "code": "svn.3",
+        "name": "Slovenya Third League",
+        "country": "svn",
+        "owner": null
+      },
+      {
+        "code": "uefa.champions",
+        "name": "UEFA Şampiyonlar Ligi",
+        "country": "UEFA (uluslararası)",
+        "owner": null
+      },
+      {
+        "code": "uefa.europa",
+        "name": "UEFA Avrupa Ligi",
+        "country": "UEFA (uluslararası)",
+        "owner": null
+      },
+      {
+        "code": "uefa.europa.conf",
+        "name": "UEFA Konferans Ligi",
+        "country": "UEFA (uluslararası)",
+        "owner": null
+      },
+      {
+        "code": "ukr.1",
+        "name": "Premier League",
+        "country": "Ukrayna",
+        "owner": null
+      },
+      {
+        "code": "ukr.2",
+        "name": "Ukrayna First League",
+        "country": "ukr",
+        "owner": null
+      },
+      {
+        "code": "ukr.3",
+        "name": "Ukrayna Second League",
+        "country": "ukr",
+        "owner": null
+      },
+      {
+        "code": "wal.1",
+        "name": "Cymru Premier",
+        "country": "Galler",
+        "owner": null
+      },
+      {
+        "code": "wal.2",
+        "name": "Galler Cymru North South",
+        "country": "wal",
+        "owner": null
+      },
+      {
+        "code": "wal.3",
+        "name": "Galler Ardal Leagues",
+        "country": "wal",
+        "owner": null
+      }
+    ],
+    "assigned": [
+      {
+        "code": "arg.1",
+        "name": "Arjantin Primera Division",
+        "country": "Arjantin",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "arg.2",
+        "name": "Arjantin Primera Nacional",
+        "country": "Arjantin",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "arg.3",
+        "name": "Arjantin Primera B Metropolitana",
+        "country": "Arjantin",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "arg.4",
+        "name": "Arjantin Primera C",
+        "country": "Arjantin",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "arg.tfa",
+        "name": "Arjantin Federal A",
+        "country": "Arjantin",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "aus.1",
+        "name": "Avustralya A-League",
+        "country": "Avustralya",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "aus.w.1",
+        "name": "aus.w.1",
+        "country": "Avustralya",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "aut.1",
+        "name": "Avusturya Bundesliga",
+        "country": "Avusturya",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "aut.2",
+        "name": "Avusturya 2 Liga",
+        "country": "Avusturya",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "aut.3",
+        "name": "Avusturya Regionalliga",
+        "country": "Avusturya",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "aut.4",
+        "name": "Avusturya Landesliga",
+        "country": "Avusturya",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "bel.1",
+        "name": "Belcika Pro League",
+        "country": "Belçika",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "bel.2",
+        "name": "Belcika Challenger Pro League",
+        "country": "Belçika",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "bel.3",
+        "name": "Belcika National 1",
+        "country": "Belçika",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "bel.4",
+        "name": "Belcika National 2",
+        "country": "Belçika",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "bel.5",
+        "name": "Belcika National 3",
+        "country": "Belçika",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "bol.1",
+        "name": "Bolivya Primera Division",
+        "country": "bol",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bol.2",
+        "name": "Bolivya Copa Simon Bolivar",
+        "country": "bol",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.1",
+        "name": "Brezilya Serie A",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.2",
+        "name": "Brezilya Serie B",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.3",
+        "name": "Brezilya Serie C",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.4",
+        "name": "Brezilya Serie D",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.acreano",
+        "name": "Brezilya Acreano",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.alagoano",
+        "name": "Brezilya Alagoano",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.amapaense",
+        "name": "Brezilya Amapaense",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.amazonense",
+        "name": "Brezilya Amazonense",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.baiano",
+        "name": "Brezilya Baiano",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.brasiliense",
+        "name": "Brezilya Brasiliense",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.capixaba",
+        "name": "Brezilya Capixaba",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.carioca",
+        "name": "Brezilya Carioca",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.catarinense",
+        "name": "Brezilya Catarinense",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.cearense",
+        "name": "Brezilya Cearense",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.gaucho",
+        "name": "Brezilya Gaucho",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.goiano",
+        "name": "Brezilya Goiano",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.maranhense",
+        "name": "Brezilya Maranhense",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.matogrossense",
+        "name": "Brezilya Mato Grosso",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.mineiro",
+        "name": "Brezilya Mineiro",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.paraense",
+        "name": "Brezilya Paraense",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.paraibano",
+        "name": "Brezilya Paraibano",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.paranaense",
+        "name": "Brezilya Paranaense",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.paulista",
+        "name": "Brezilya Paulista",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.pernambucano",
+        "name": "Brezilya Pernambucano",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.piauiense",
+        "name": "Brezilya Piauiense",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.potiguar",
+        "name": "Brezilya Potiguar",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.rondoniense",
+        "name": "Brezilya Rondoniense",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.roraimense",
+        "name": "Brezilya Roraimense",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.sergipano",
+        "name": "Brezilya Sergipano",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.sulmatogrossense",
+        "name": "Brezilya Mato Grosso Sul",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "bra.camp.tocantinense",
+        "name": "Brezilya Tocantinense",
+        "country": "Brezilya",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "can.1",
+        "name": "Kanada Premier League",
+        "country": "can",
+        "owner": "ODIN X"
+      },
+      {
+        "code": "can.2",
+        "name": "Kanada League1",
+        "country": "can",
+        "owner": "ODIN X"
+      },
+      {
+        "code": "chi.1",
+        "name": "Sili Primera Division",
+        "country": "chi",
+        "owner": "HADES X"
+      },
+      {
+        "code": "chi.2",
+        "name": "Sili Primera B",
+        "country": "chi",
+        "owner": "HADES X"
+      },
+      {
+        "code": "chi.3",
+        "name": "Sili Segunda Division",
+        "country": "chi",
+        "owner": "HADES X"
+      },
+      {
+        "code": "chn.1",
+        "name": "Cin Super League",
+        "country": "Çin",
+        "owner": "APOLLO X"
+      },
+      {
+        "code": "col.1",
+        "name": "Kolombiya Primera A",
+        "country": "Kolombiya",
+        "owner": "HADES X"
+      },
+      {
+        "code": "col.2",
+        "name": "Kolombiya Primera B",
+        "country": "Kolombiya",
+        "owner": "HADES X"
+      },
+      {
+        "code": "crc.1",
+        "name": "Kosta Rika Primera Division",
+        "country": "crc",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "cro.1",
+        "name": "HNL",
+        "country": "Hırvatistan",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "cro.2",
+        "name": "Hirvatistan First NL",
+        "country": "Hırvatistan",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "cro.3",
+        "name": "Hirvatistan Second NL",
+        "country": "Hırvatistan",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "cro.4",
+        "name": "Hirvatistan Third NL",
+        "country": "Hırvatistan",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "cze.1",
+        "name": "First League",
+        "country": "Çekya",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "cze.2",
+        "name": "Cekya Second League",
+        "country": "Çekya",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "cze.3",
+        "name": "Cekya Third League",
+        "country": "Çekya",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "cze.4",
+        "name": "Cekya Fourth League",
+        "country": "Çekya",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "den.1",
+        "name": "Danimarka Superliga",
+        "country": "Danimarka",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "den.2",
+        "name": "Danimarka First Division",
+        "country": "Danimarka",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "den.3",
+        "name": "Danimarka Second Division",
+        "country": "Danimarka",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "den.4",
+        "name": "Danimarka Third Division",
+        "country": "Danimarka",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "den.5",
+        "name": "Danimarka Series",
+        "country": "Danimarka",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "ecu.1",
+        "name": "Ekvador Serie A",
+        "country": "ecu",
+        "owner": "HADES X"
+      },
+      {
+        "code": "ecu.2",
+        "name": "Ekvador Serie B",
+        "country": "ecu",
+        "owner": "HADES X"
+      },
+      {
+        "code": "eng.1",
+        "name": "Ingiltere Premier League",
+        "country": "İngiltere",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "eng.2",
+        "name": "Ingiltere Championship",
+        "country": "İngiltere",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "eng.3",
+        "name": "Ingiltere League One",
+        "country": "İngiltere",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "eng.4",
+        "name": "Ingiltere League Two",
+        "country": "İngiltere",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "eng.5",
+        "name": "Ingiltere National League",
+        "country": "İngiltere",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "eng.6",
+        "name": "Ingiltere National North South",
+        "country": "İngiltere",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "eng.7",
+        "name": "Ingiltere Regional Premier",
+        "country": "İngiltere",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "eng.8",
+        "name": "Ingiltere Regional Division One",
+        "country": "İngiltere",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "esp.1",
+        "name": "Ispanya La Liga",
+        "country": "İspanya",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "esp.2",
+        "name": "Ispanya La Liga 2",
+        "country": "İspanya",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "esp.3",
+        "name": "Ispanya Primera Federacion",
+        "country": "İspanya",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "esp.4",
+        "name": "Ispanya Segunda Federacion",
+        "country": "İspanya",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "esp.5",
+        "name": "Ispanya Tercera Federacion",
+        "country": "İspanya",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "fin.1",
+        "name": "Veikkausliiga",
+        "country": "Finlandiya",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "fin.2",
+        "name": "Finlandiya Ykkosliiga",
+        "country": "fin",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "fin.3",
+        "name": "Finlandiya Ykkonen",
+        "country": "fin",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "fin.4",
+        "name": "Finlandiya Kakkonen",
+        "country": "fin",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "fin.5",
+        "name": "Finlandiya Kolmonen",
+        "country": "fin",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "fra.1",
+        "name": "Fransa Ligue 1",
+        "country": "Fransa",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "fra.2",
+        "name": "Fransa Ligue 2",
+        "country": "Fransa",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "fra.3",
+        "name": "Fransa National",
+        "country": "Fransa",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "fra.4",
+        "name": "Fransa National 2",
+        "country": "Fransa",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "fra.5",
+        "name": "Fransa National 3",
+        "country": "Fransa",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "ger.1",
+        "name": "Almanya Bundesliga",
+        "country": "Almanya",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "ger.2",
+        "name": "Almanya Bundesliga 2",
+        "country": "Almanya",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "ger.3",
+        "name": "3. Liga",
+        "country": "Almanya",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "ger.4",
+        "name": "Almanya Regionalliga",
+        "country": "Almanya",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "ger.5",
+        "name": "Almanya Oberliga",
+        "country": "Almanya",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "gre.1",
+        "name": "Yunanistan Super Lig",
+        "country": "Yunanistan",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "gre.2",
+        "name": "Yunanistan Super League 2",
+        "country": "Yunanistan",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "gre.3",
+        "name": "Yunanistan Gamma Ethniki",
+        "country": "Yunanistan",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "gua.1",
+        "name": "Guatemala Liga Nacional",
+        "country": "gua",
+        "owner": "APOLLO X"
+      },
+      {
+        "code": "hon.1",
+        "name": "Honduras Liga Nacional",
+        "country": "hon",
+        "owner": "ODIN X"
+      },
+      {
+        "code": "hun.1",
+        "name": "NB I",
+        "country": "Macaristan",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "hun.2",
+        "name": "Macaristan NB II",
+        "country": "Macaristan",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "hun.3",
+        "name": "Macaristan NB III",
+        "country": "Macaristan",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "ind.1",
+        "name": "ind.1",
+        "country": "ind",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "irl.1",
+        "name": "Irlanda Premier Division",
+        "country": "İrlanda",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "irl.2",
+        "name": "Irlanda First Division",
+        "country": "İrlanda",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "ita.1",
+        "name": "Italya Serie A",
+        "country": "İtalya",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "ita.2",
+        "name": "Italya Serie B",
+        "country": "İtalya",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "ita.3",
+        "name": "Italya Serie C",
+        "country": "İtalya",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "ita.4",
+        "name": "Italya Serie D",
+        "country": "İtalya",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "ita.5",
+        "name": "Italya Eccellenza",
+        "country": "İtalya",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "jpn.1",
+        "name": "Japonya J1 League",
+        "country": "Japonya",
+        "owner": "APOLLO X"
+      },
+      {
+        "code": "ksa.1",
+        "name": "ksa.1",
+        "country": "ksa",
+        "owner": "TEMPO X"
+      },
+      {
+        "code": "mex.1",
+        "name": "Meksika Liga MX",
+        "country": "Meksika",
+        "owner": "ODIN X"
+      },
+      {
+        "code": "mex.2",
+        "name": "Meksika Liga Expansion",
+        "country": "Meksika",
+        "owner": "ODIN X"
+      },
+      {
+        "code": "mex.3",
+        "name": "Meksika Liga Premier",
+        "country": "Meksika",
+        "owner": "ODIN X"
+      },
+      {
+        "code": "ned.1",
+        "name": "Hollanda Eredivisie",
+        "country": "Hollanda",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "ned.2",
+        "name": "Hollanda Eerste Divisie",
+        "country": "Hollanda",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "ned.3",
+        "name": "Hollanda Tweede Divisie",
+        "country": "Hollanda",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "ned.4",
+        "name": "Hollanda Derde Divisie",
+        "country": "Hollanda",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "ned.5",
+        "name": "Hollanda Vierde Divisie",
+        "country": "Hollanda",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "nor.1",
+        "name": "Norvec Eliteserien",
+        "country": "Norveç",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "nor.2",
+        "name": "Norvec First Division",
+        "country": "Norveç",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "nor.3",
+        "name": "Norvec Second Division",
+        "country": "Norveç",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "nor.4",
+        "name": "Norvec Third Division",
+        "country": "Norveç",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "nor.5",
+        "name": "Norvec Fourth Division",
+        "country": "Norveç",
+        "owner": "PUSULA X"
+      },
+      {
+        "code": "par.1",
+        "name": "Paraguay Primera Division",
+        "country": "par",
+        "owner": "APOLLO X"
+      },
+      {
+        "code": "par.2",
+        "name": "Paraguay Division Intermedia",
+        "country": "par",
+        "owner": "APOLLO X"
+      },
+      {
+        "code": "per.1",
+        "name": "Peru Liga 1",
+        "country": "per",
+        "owner": "HADES X"
+      },
+      {
+        "code": "per.2",
+        "name": "Peru Liga 2",
+        "country": "per",
+        "owner": "HADES X"
+      },
+      {
+        "code": "per.3",
+        "name": "Peru Liga 3",
+        "country": "per",
+        "owner": "HADES X"
+      },
+      {
+        "code": "pol.1",
+        "name": "Polonya Ekstraklasa",
+        "country": "Polonya",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "pol.2",
+        "name": "Polonya I Liga",
+        "country": "Polonya",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "pol.3",
+        "name": "Polonya II Liga",
+        "country": "Polonya",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "pol.4",
+        "name": "Polonya III Liga",
+        "country": "Polonya",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "pol.5",
+        "name": "Polonya IV Liga",
+        "country": "Polonya",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "por.1",
+        "name": "Portekiz Primeira Liga",
+        "country": "Portekiz",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "por.2",
+        "name": "Portekiz Liga 2",
+        "country": "Portekiz",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "por.3",
+        "name": "Portekiz Liga 3",
+        "country": "Portekiz",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "por.4",
+        "name": "Portekiz Campeonato",
+        "country": "Portekiz",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "por.5",
+        "name": "Portekiz Bolgesel Ligler",
+        "country": "Portekiz",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "rou.1",
+        "name": "SuperLiga",
+        "country": "Romanya",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "rou.2",
+        "name": "Romanya Liga 2",
+        "country": "Romanya",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "rou.3",
+        "name": "Romanya Liga 3",
+        "country": "Romanya",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "rou.4",
+        "name": "Romanya Liga 4",
+        "country": "Romanya",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "rsa.1",
+        "name": "Guney Afrika Premiership",
+        "country": "Güney Afrika",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "sco.1",
+        "name": "Iskocya Premiership",
+        "country": "İskoçya",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "sco.2",
+        "name": "Iskocya Championship",
+        "country": "İskoçya",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "sco.3",
+        "name": "Iskocya League One",
+        "country": "İskoçya",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "sco.4",
+        "name": "Iskocya League Two",
+        "country": "İskoçya",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "sco.5",
+        "name": "Iskocya Highland Lowland",
+        "country": "İskoçya",
+        "owner": "ZEUS X"
+      },
+      {
+        "code": "slv.1",
+        "name": "El Salvador Primera Division",
+        "country": "slv",
+        "owner": "HADES X"
+      },
+      {
+        "code": "sui.1",
+        "name": "Isvicre Super League",
+        "country": "İsviçre",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "sui.2",
+        "name": "Isvicre Challenge League",
+        "country": "İsviçre",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "sui.3",
+        "name": "Isvicre Promotion League",
+        "country": "İsviçre",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "sui.4",
+        "name": "Isvicre 1 Liga Classic",
+        "country": "İsviçre",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "sui.5",
+        "name": "Isvicre 2 Liga Interregional",
+        "country": "İsviçre",
+        "owner": "ATLAS X"
+      },
+      {
+        "code": "swe.1",
+        "name": "Isvec Allsvenskan",
+        "country": "İsveç",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "swe.2",
+        "name": "Isvec Superettan",
+        "country": "İsveç",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "swe.3",
+        "name": "Isvec Ettan",
+        "country": "İsveç",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "swe.4",
+        "name": "Isvec Division 2",
+        "country": "İsveç",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "swe.5",
+        "name": "Isvec Division 3",
+        "country": "İsveç",
+        "owner": "MATRIX X"
+      },
+      {
+        "code": "tur.1",
+        "name": "Turkiye Super Lig",
+        "country": "Türkiye",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "tur.2",
+        "name": "Turkiye 1. Lig",
+        "country": "Türkiye",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "tur.3",
+        "name": "Turkiye 2 Lig",
+        "country": "Türkiye",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "tur.4",
+        "name": "Turkiye 3 Lig",
+        "country": "Türkiye",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "tur.5",
+        "name": "Turkiye BAL",
+        "country": "Türkiye",
+        "owner": "ASLAN"
+      },
+      {
+        "code": "uru.1",
+        "name": "Uruguay Primera Division",
+        "country": "uru",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "uru.2",
+        "name": "Uruguay Segunda Division",
+        "country": "uru",
+        "owner": "ATHENA X"
+      },
+      {
+        "code": "usa.1",
+        "name": "ABD MLS",
+        "country": "ABD",
+        "owner": "ODIN X"
+      },
+      {
+        "code": "usa.2",
+        "name": "ABD USL Championship",
+        "country": "ABD",
+        "owner": "ODIN X"
+      },
+      {
+        "code": "usa.3",
+        "name": "ABD USL League One",
+        "country": "ABD",
+        "owner": "ODIN X"
+      },
+      {
+        "code": "usa.4",
+        "name": "ABD MLS Next Pro",
+        "country": "ABD",
+        "owner": "ODIN X"
+      },
+      {
+        "code": "ven.1",
+        "name": "Venezuela Liga FUTVE",
+        "country": "ven",
+        "owner": "ODIN X"
+      },
+      {
+        "code": "ven.2",
+        "name": "Venezuela Segunda Division",
+        "country": "ven",
+        "owner": "ODIN X"
+      }
+    ],
+    "passive": [
+      {
+        "code": "rus.1",
+        "name": "Premier League",
+        "country": "Rusya",
+        "owner": null
+      }
+    ]
+  }
+}

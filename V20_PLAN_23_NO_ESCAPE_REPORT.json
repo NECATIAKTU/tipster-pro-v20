@@ -1,0 +1,48 @@
+{
+  "production": false,
+  "archive_modified": false,
+  "threshold": 65,
+  "engines": {
+    "ZEUS X": {
+      "rows": 1064,
+      "old_1.5": 1064,
+      "RISKLI": 842,
+      "2.5 UST": 221,
+      "3.5 UST": 1
+    },
+    "ATHENA X": {
+      "rows": 1064,
+      "old_1.5": 1063,
+      "RISKLI": 750,
+      "2.5 UST": 307,
+      "3.5 UST": 7
+    },
+    "APOLLO X": {
+      "rows": 1064,
+      "old_1.5": 1064,
+      "2.5 UST": 245,
+      "RISKLI": 819
+    },
+    "ODIN X": {
+      "rows": 1064,
+      "old_1.5": 1064,
+      "RISKLI": 787,
+      "2.5 UST": 276,
+      "3.5 UST": 1
+    },
+    "HADES X": {
+      "rows": 1064,
+      "old_1.5": 1064,
+      "RISKLI": 818,
+      "2.5 UST": 244,
+      "3.5 UST": 2
+    },
+    "CHAOS X": {
+      "rows": 1064,
+      "old_1.5": 1064,
+      "RISKLI": 809,
+      "2.5 UST": 254,
+      "3.5 UST": 1
+    }
+  }
+}

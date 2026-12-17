@@ -1,0 +1,1 @@
+19/19 ger.2 fixtures resolved using league-scoped approved spelling VfL Osnabruck -> VfL Osnabrück. 836/836 local fixture names matched; live fixture and engine integration not verified. Original history retained.

@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-12-15T18:44:57.756707+00:00",
+  "lists": {
+    "TOP5": {
+      "target": 5,
+      "complete": false,
+      "items": [],
+      "candidate_count": 0
+    },
+    "TOP10": {
+      "target": 10,
+      "complete": false,
+      "items": [],
+      "candidate_count": 0
+    },
+    "TOP20": {
+      "target": 20,
+      "complete": false,
+      "items": [],
+      "candidate_count": 0
+    },
+    "TOP20_MIX": {
+      "target": 20,
+      "complete": false,
+      "items": [],
+      "candidate_count": 0
+    },
+    "KALE20": {
+      "target": 20,
+      "complete": false,
+      "items": [],
+      "candidate_count": 0,
+      "weekend_start": "2026-12-19",
+      "weekend_end": "2026-12-20"
+    }
+  },
+  "production": false,
+  "publication_blocked": true
+}

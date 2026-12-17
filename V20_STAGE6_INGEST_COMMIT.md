@@ -1,0 +1,2 @@
+# Stage 6 persistent review bank
+Manual optional staging step revalidates source reports and writes a single atomic review bank. Repeated identical candidates do not duplicate records. Conflicting existing records fail closed. The bank is not production history, and the GitHub workflow uploads it as an artifact only; cross-run restoration and approved promotion are not implemented. Live source access and general regression suite were not tested in this change. 27 targeted tests passed; 13 legacy archives verified.

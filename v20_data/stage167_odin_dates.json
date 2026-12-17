@@ -1,0 +1,133 @@
+{
+  "production": false,
+  "publish": false,
+  "source": "schedule supplied in conversation; not independently refetched",
+  "details": [
+    {
+      "source_id": "76609958",
+      "source_eastern_date": "2026-11-28",
+      "utc": "2026-11-29T01:30:00+00:00",
+      "home": "lafc",
+      "away": "st. louis city sc",
+      "phase": "playoffs",
+      "history": 45,
+      "team_history": [
+        2,
+        2
+      ],
+      "status": "INSUFFICIENT"
+    },
+    {
+      "source_id": "76609144",
+      "source_eastern_date": "2026-11-28",
+      "utc": "2026-11-29T03:45:00+00:00",
+      "home": "portland timbers",
+      "away": "fc dallas",
+      "phase": "playoffs",
+      "history": 45,
+      "team_history": [
+        3,
+        3
+      ],
+      "status": "INSUFFICIENT"
+    },
+    {
+      "source_id": "77287410",
+      "source_eastern_date": "2026-12-02",
+      "utc": "2026-12-03T00:00:00+00:00",
+      "home": "new england revolution",
+      "away": "philadelphia union",
+      "phase": "playoffs",
+      "history": 47,
+      "team_history": [
+        4,
+        4
+      ],
+      "status": "INSUFFICIENT"
+    },
+    {
+      "source_id": "77285580",
+      "source_eastern_date": "2026-12-02",
+      "utc": "2026-12-03T03:00:00+00:00",
+      "home": "san jose earthquakes",
+      "away": "houston dynamo fc",
+      "phase": "playoffs",
+      "history": 47,
+      "team_history": [
+        4,
+        4
+      ],
+      "status": "INSUFFICIENT"
+    },
+    {
+      "source_id": "76760648",
+      "source_eastern_date": "2026-12-06",
+      "utc": "2026-12-06T17:00:00+00:00",
+      "home": "charlotte fc",
+      "away": "fc cincinnati",
+      "phase": "playoffs",
+      "history": 49,
+      "team_history": [
+        4,
+        5
+      ],
+      "status": "INSUFFICIENT"
+    },
+    {
+      "source_id": "76760654",
+      "source_eastern_date": "2026-12-06",
+      "utc": "2026-12-06T20:30:00+00:00",
+      "home": "fc dallas",
+      "away": "st. louis city sc",
+      "phase": "playoffs",
+      "history": 49,
+      "team_history": [
+        4,
+        3
+      ],
+      "status": "INSUFFICIENT"
+    },
+    {
+      "source_id": "76760650",
+      "source_eastern_date": "2026-12-05",
+      "utc": "2026-12-06T00:30:00+00:00",
+      "home": "new england revolution",
+      "away": "columbus crew",
+      "phase": "playoffs",
+      "history": 49,
+      "team_history": [
+        5,
+        4
+      ],
+      "status": "INSUFFICIENT"
+    },
+    {
+      "source_id": "76760652",
+      "source_eastern_date": "2026-12-06",
+      "utc": "2026-12-06T23:30:00+00:00",
+      "home": "vancouver whitecaps",
+      "away": "san jose earthquakes",
+      "phase": "playoffs",
+      "history": 49,
+      "team_history": [
+        4,
+        5
+      ],
+      "status": "INSUFFICIENT"
+    },
+    {
+      "source_id": "76760658",
+      "source_eastern_date": "2026-12-12",
+      "utc": "2026-12-13T02:00:00+00:00",
+      "home": "vancouver whitecaps",
+      "away": "st. louis city sc",
+      "phase": "playoffs",
+      "history": 54,
+      "team_history": [
+        5,
+        4
+      ],
+      "status": "INSUFFICIENT"
+    }
+  ]
+}

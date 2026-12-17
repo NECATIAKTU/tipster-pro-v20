@@ -1,0 +1,760 @@
+{
+  "checked_at": "2026-12-16T20:18:15.953730+00:00",
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "base_sha256": "3703df6040282bea8b4eec4539907322d80583f414c39f1e2c685558ad49dfec",
+  "isolated_base_sha256": "2d883fd59f6aab8cbdd35b6cc1d8705e37e8930522d7332124e1ca97aa549ada",
+  "history_sha256": "f00495d1c14b1b70f1ab0ab5d39500f33632f327777e7391c2e340fd58cd8bfc",
+  "review_sha256": "72db2bb12eeffbd84c55d25d0d2c69f52e91abe18fb094488ff2a2f141888640",
+  "league_count": 21,
+  "days_total": 85,
+  "days_successful": 85,
+  "base_count": 5280,
+  "effective_count": 5290,
+  "verified_additions": 11,
+  "duplicate_excluded": 1,
+  "alias": {
+    "event_id": "401841338",
+    "league": "bra.1",
+    "home_team_id": "3458",
+    "scoreboard_name": "Athletico-PR",
+    "summary_name": "Athletico Paranaense",
+    "scoreboard_sha256": "487c934d6d294aab097212f7f26005f31909c9d02a57905f6f9333c77a926b57",
+    "summary_sha256": "7ada69afb2d421d453c884d2315338ceb2caf759285121843f8cd1127357af0b"
+  },
+  "reconciliation": {
+    "event_id": "401937487",
+    "league": "arg.1",
+    "excluded": {
+      "lig": "arg.1",
+      "ev": "Rosario Central",
+      "dep": "Boca Juniors",
+      "tarih": "2026-12-06T20:00:00+00:00",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "V18_ESPN"
+      ]
+    },
+    "retained": {
+      "lig": "arg.1",
+      "ev": "Rosario Central",
+      "dep": "Boca Juniors",
+      "tarih": "2026-12-07T01:00:00+00:00",
+      "ev_gol": 2,
+      "dep_gol": 0,
+      "kaynaklar": [
+        "MERSIN"
+      ]
+    },
+    "excluded_sha256": "32cf3b7e74976261249c7d178274136345c8314f1f83a3b47b1eb08d9818e601",
+    "retained_sha256": "2cd950932346412fa34c99ef6b1276ea0176b6a86c6085fee085ed95aa3b556d",
+    "scoreboard_sha256": "53d75d51039c23383d197ab0e87188f982d3a76d54c08a612cddbcafe39dc605",
+    "summary_sha256": "10d2d33c79046d01217634933e52a808e4ecf83f5936b3c652c352461ef765fc",
+    "reason": "Exact duplicate with Eastern wall time stored as UTC; independent source time agrees with retained row",
+    "isolated_only": true
+  },
+  "decisions": [
+    {
+      "league": "ita.1",
+      "event_id": "401875032",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "kickoff": "2026-12-14T17:30:00+00:00",
+      "score": [
+        3,
+        0
+      ],
+      "scoreboard_sha256": "2e10f7804fa1b012ed9abcf7fd1615b45be706c567b7b7562d56276c8ba988ef",
+      "summary_sha256": "dbf9e69686a1b7f5d9d19ad44982898c8dfb4d7fa5dec89c9fef18913df89e48",
+      "status": "VERIFIED_ADDITION"
+    },
+    {
+      "league": "ita.1",
+      "event_id": "401874783",
+      "home": "Juventus",
+      "away": "Monza",
+      "kickoff": "2026-12-14T19:45:00+00:00",
+      "score": [
+        1,
+        2
+      ],
+      "scoreboard_sha256": "2e10f7804fa1b012ed9abcf7fd1615b45be706c567b7b7562d56276c8ba988ef",
+      "summary_sha256": "d0aff56b5a1d46d2ea2f563beb59a63153a4ee8b47ff002608b154fc0d9f0712",
+      "status": "VERIFIED_ADDITION"
+    },
+    {
+      "league": "ind.1",
+      "event_id": "401925388",
+      "home": "Kerala Blasters FC",
+      "away": "Punjab FC",
+      "kickoff": "2026-12-14T14:00:00+00:00",
+      "score": [
+        0,
+        0
+      ],
+      "scoreboard_sha256": "370e0423d09c70875e0265de7997812cafcff6c59a3dc931d9bb1cf526ba6205",
+      "summary_sha256": "fc6f6da8fbfa586aec2f1451b5b0748b7dc9e23799f408f06307ead921387e16",
+      "status": "VERIFIED_ADDITION"
+    },
+    {
+      "league": "ind.1",
+      "event_id": "401925387",
+      "home": "Chennaiyin FC",
+      "away": "Inter Kashi",
+      "kickoff": "2026-12-16T11:30:00+00:00",
+      "score": [
+        2,
+        0
+      ],
+      "scoreboard_sha256": "642bc3b3c01c335e9bfb0503f54be7ce5b895e2a7657d3eb77a93cab02969811",
+      "summary_sha256": "31f17bf2888399b7ada485be6563b21b7c8deb138e3d26a045e1f83313d34b22",
+      "status": "VERIFIED_ADDITION"
+    },
+    {
+      "league": "ind.1",
+      "event_id": "401925386",
+      "home": "Odisha FC",
+      "away": "Sporting Club Delhi",
+      "kickoff": "2026-12-16T14:00:00+00:00",
+      "score": [
+        0,
+        1
+      ],
+      "scoreboard_sha256": "642bc3b3c01c335e9bfb0503f54be7ce5b895e2a7657d3eb77a93cab02969811",
+      "summary_sha256": "58508a2be3f2c4199c29d3ffc2bd01ab8523de9680dd8a210d317657edb6af61",
+      "status": "VERIFIED_ADDITION"
+    },
+    {
+      "league": "fra.2",
+      "event_id": "401876665",
+      "home": "Sochaux",
+      "away": "Montpellier",
+      "kickoff": "2026-12-14T19:45:00+00:00",
+      "score": [
+        0,
+        0
+      ],
+      "scoreboard_sha256": "12777ff0d5a5de911bafb0a64eb1e4be4871de47fcc8f3294a43031ac70a847d",
+      "summary_sha256": "361695189265d0d78c98f1931394792467011cbca13530128ed9ce85f0dda4bf",
+      "status": "VERIFIED_ADDITION"
+    },
+    {
+      "league": "ned.2",
+      "event_id": "401875828",
+      "home": "FC Emmen",
+      "away": "Helmond Sport",
+      "kickoff": "2026-12-14T19:00:00+00:00",
+      "score": [
+        2,
+        3
+      ],
+      "scoreboard_sha256": "b49031c0eee351053b4873ab37209bec93ee1d33f203bdea2fb0240d82d133dc",
+      "summary_sha256": "0c3108fdb89607f74c44b1fb70d96bc46228746fc2e531191a4c6f45d27a5609",
+      "status": "VERIFIED_ADDITION"
+    },
+    {
+      "league": "ned.2",
+      "event_id": "401876062",
+      "home": "FC Volendam",
+      "away": "FC Eindhoven",
+      "kickoff": "2026-12-14T19:00:00+00:00",
+      "score": [
+        4,
+        0
+      ],
+      "scoreboard_sha256": "b49031c0eee351053b4873ab37209bec93ee1d33f203bdea2fb0240d82d133dc",
+      "summary_sha256": "13421c96126d65a75c23e16d3f0c11dae0113706619a0abd35d387c27bd48ca8",
+      "status": "VERIFIED_ADDITION"
+    },
+    {
+      "league": "sco.2",
+      "event_id": "401878520",
+      "home": "Dunfermline Athletic",
+      "away": "Greenock Morton",
+      "kickoff": "2026-12-15T19:45:00+00:00",
+      "score": [
+        1,
+        0
+      ],
+      "scoreboard_sha256": "f7cd9d1df79f29099576eecafdacf11b8f32982e214564f047c4ed3e9b7a99ff",
+      "summary_sha256": "94073e4fb7c7484f4306cf3b2788846954e2c0482f56911fdb5ff894dddf82d9",
+      "status": "VERIFIED_ADDITION"
+    },
+    {
+      "league": "aus.1",
+      "event_id": "401892157",
+      "home": "Adelaide United FC",
+      "away": "Brisbane Roar FC",
+      "kickoff": "2026-12-15T08:30:00+00:00",
+      "score": [
+        0,
+        1
+      ],
+      "scoreboard_sha256": "86c8a03bc677b8360df05bddf63fde5a2755acd3025156a72a5f610348c4136f",
+      "summary_sha256": "e15abb1ec31e1201330e0fe968797b86a42e5ae259387d52adc5c0faba449c39",
+      "status": "VERIFIED_ADDITION"
+    },
+    {
+      "league": "arg.1",
+      "event_id": "401937453",
+      "home": "River Plate",
+      "away": "Independiente",
+      "kickoff": "2026-12-06T22:00:00+00:00",
+      "score": [
+        6,
+        1
+      ],
+      "scoreboard_sha256": "53d75d51039c23383d197ab0e87188f982d3a76d54c08a612cddbcafe39dc605",
+      "summary_sha256": "5b9d081794f371f8bae18ebf04fd6e458a4c12d3da76d6867770e7b05452f8fa",
+      "status": "VERIFIED_ADDITION"
+    },
+    {
+      "league": "arg.1",
+      "event_id": "401937487",
+      "home": "Rosario Central",
+      "away": "Boca Juniors",
+      "kickoff": "2026-12-07T01:00:00+00:00",
+      "score": [
+        2,
+        0
+      ],
+      "scoreboard_sha256": "53d75d51039c23383d197ab0e87188f982d3a76d54c08a612cddbcafe39dc605",
+      "summary_sha256": "6865be5a25def2b479ae3bcfd1c44a0639cea2f43cb5c4f744b9198bc69fbd49",
+      "status": "ALREADY_PRESENT"
+    }
+  ],
+  "source_days": [
+    {
+      "league": "ita.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 4
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 2
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "ita.2",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 5
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "bel.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 4
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "swe.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "ind.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 2
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 1
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 2
+        }
+      ]
+    },
+    {
+      "league": "fra.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 3
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "fra.2",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 1
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "ned.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 5
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "ned.2",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 2
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "sco.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 1
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "sco.2",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 1
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "sco.3",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "aus.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 1
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 1
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "aus.w.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 1
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "bra.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "arg.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-06",
+          "status": "OK",
+          "event_count": 2
+        }
+      ]
+    },
+    {
+      "league": "arg.2",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 1
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "arg.3",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 1
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "crc.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 1
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 1
+        }
+      ]
+    },
+    {
+      "league": "bol.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 2
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    },
+    {
+      "league": "uru.1",
+      "days": [
+        {
+          "day": "2026-12-13",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-14",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-15",
+          "status": "OK",
+          "event_count": 0
+        },
+        {
+          "day": "2026-12-16",
+          "status": "OK",
+          "event_count": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+'use strict';
+(function(){
+const specs={TOP5:5,TOP10:10,TOP20:20,TOP20_MIX:20,KALE20:20};
+function validate(data,locks){
+ if(data.production!==false||data.publication_blocked!==true||!data.lists||!locks||Array.isArray(locks))throw Error('Unsafe list data');
+ return Object.entries(specs).map(([name,target])=>{const l=data.lists[name];if(!l||l.target!==target||!Array.isArray(l.items)||l.items.length>target||l.complete!==(l.items.length===target)||!Number.isInteger(l.candidate_count)||l.candidate_count<l.items.length)throw Error('Invalid list');const seen=new Set();for(const r of l.items){const k=r.choice?.split(' ')[0], original=locks[r.engine+'|'+r.id];if(!['2.5','3.5','4.5','5.5','6.5'].includes(k)||r.choice!==k+' UST'||!original||original.choice!==r.choice||original.kickoff!==r.kickoff||original.locked_at!==r.locked_at||!Number.isFinite(r.probabilities?.[k])||r.probabilities[k]!==original.probabilities?.[k]||seen.has(r.id)||!(Date.parse(r.locked_at)<Date.parse(r.kickoff)))throw Error('Invalid lock');seen.add(r.id);}return {name,...l};});
+}
+if(typeof module!=='undefined'&&module.exports){module.exports={validate};return;}
+const el=id=>document.getElementById(id),load=async p=>{const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw Error(r.status);return r.json()};
+Promise.all([load('v20_data/top_panel.json'),load('v20_data/locks.json')]).then(([data,locks])=>{const lists=validate(data,locks);for(const l of lists){const section=document.createElement('section'),h=document.createElement('h3'),p=document.createElement('p');h.textContent=l.name;p.textContent=`${l.items.length}/${l.target} • ${l.candidate_count} aday • ${l.complete?'Tam':'Eksik'}`;section.append(h,p);for(const r of l.items){const row=document.createElement('p');row.textContent=`${r.id} • ${r.engine} • ${r.kickoff} • ${r.choice} • %${r.probabilities[r.choice.split(' ')[0]]}`;const a=document.createElement("a");a.textContent=" · Tüm motorları gör →";a.href="v20_match181.html?"+new URLSearchParams({source:"lock",id:r.id,kickoff:r.kickoff});row.append(a);section.append(row)}el('topLists').append(section)}el('topStatus').textContent='Çevrimdışı denetim • Yayın kapalı • '+data.created_at;}).catch(()=>{el('topLists').replaceChildren();el('topStatus').textContent='Liste verisi okunamadı veya doğrulanamadı. Yayın kapalı.'});
+})();

@@ -1,0 +1,34 @@
+{
+  "production": false,
+  "source": "user supplied offline archives; not V20 locks",
+  "archives": {
+    "v18_tahmin_arsivi.json": {
+      "before": 1489,
+      "after": 1504,
+      "added": 15,
+      "settlement_updates": 13,
+      "conflicts_preserved": []
+    },
+    "aslan_tahmin_arsivi.json": {
+      "before": 1106,
+      "after": 1107,
+      "added": 1,
+      "settlement_updates": 13,
+      "conflicts_preserved": []
+    },
+    "mersin_lab/mersin_tahmin_arsivi.json": {
+      "before": 965,
+      "after": 988,
+      "added": 23,
+      "settlement_updates": 0,
+      "conflicts_preserved": []
+    },
+    "mersin_lab/mersin_kalici_arsiv.json": {
+      "before": 4243,
+      "after": 4255,
+      "added": 12,
+      "settlement_updates": 0,
+      "conflicts_preserved": []
+    }
+  }
+}

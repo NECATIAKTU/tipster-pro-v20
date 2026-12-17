@@ -1,0 +1,9 @@
+{
+  "production": false,
+  "live_verified": false,
+  "as_of": "2026-12-14T13:52:21.958879+00:00",
+  "history_sha256": "5bfe8c312b5dacf42dc30eb6aedbf3dc3e980c69fd330d4f50a6546e432f9c27",
+  "fixtures": 836,
+  "status": "PASSED_OFFLINE_CONTRACT",
+  "publication_blocked": true
+}

@@ -1,0 +1,51 @@
+{
+  "input_rows": 5280,
+  "output_rows": 5245,
+  "premier": {
+    "merged": 35,
+    "conflicts": []
+  },
+  "research_only": true,
+  "production": false,
+  "approved": [
+    {
+      "league": "fra.1",
+      "alternative": "ogc nice",
+      "existing": "Nice"
+    },
+    {
+      "league": "fra.1",
+      "alternative": "olympique lyonnais",
+      "existing": "Lyon"
+    },
+    {
+      "league": "ger.1",
+      "alternative": "tsg 1899 hoffenheim",
+      "existing": "TSG Hoffenheim"
+    },
+    {
+      "league": "ita.1",
+      "alternative": "us lecce",
+      "existing": "Lecce"
+    },
+    {
+      "league": "ned.1",
+      "alternative": "nec",
+      "existing": "NEC Nijmegen"
+    },
+    {
+      "league": "ned.1",
+      "alternative": "psv",
+      "existing": "PSV Eindhoven"
+    },
+    {
+      "league": "ned.1",
+      "alternative": "sbv excelsior",
+      "existing": "Excelsior"
+    }
+  ],
+  "pending": 24,
+  "changed_rows": 0,
+  "merged": 0,
+  "conflicts": []
+}

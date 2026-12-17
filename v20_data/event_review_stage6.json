@@ -1,0 +1,568 @@
+{
+  "production": false,
+  "live_verified": false,
+  "as_of": "2026-12-14T13:52:21.958879+00:00",
+  "groups": [
+    {
+      "league": "arg.1",
+      "home": "Instituto (Córdoba)",
+      "away": "River Plate",
+      "score": [
+        0,
+        1
+      ],
+      "event_id": "401936413",
+      "evidence": [
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-11-29T01:00:00+00:00",
+          "ids": [
+            "401936413"
+          ]
+        },
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-11-29T20:00:00+00:00",
+          "ids": [
+            "401936413"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "arg.1",
+      "home": "River Plate",
+      "away": "Independiente",
+      "score": [
+        6,
+        1
+      ],
+      "event_id": "401937453",
+      "evidence": [
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-06T20:00:00+00:00",
+          "ids": [
+            "401937453"
+          ]
+        },
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-06T22:00:00+00:00",
+          "ids": [
+            "401937453"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "arg.2",
+      "home": "Colón (Santa Fe)",
+      "away": "Tristán Suárez",
+      "score": [
+        1,
+        0
+      ],
+      "event_id": "401937337",
+      "evidence": [
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-02T20:00:00+00:00",
+          "ids": [
+            "401937337"
+          ]
+        },
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-02T23:00:00+00:00",
+          "ids": [
+            "401937337"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "arg.2",
+      "home": "Deportivo Madryn",
+      "away": "Atlanta",
+      "score": [
+        2,
+        1
+      ],
+      "event_id": "401937355",
+      "evidence": [
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-02T20:00:00+00:00",
+          "ids": [
+            "401937355"
+          ]
+        },
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-02T23:00:00+00:00",
+          "ids": [
+            "401937355"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "arg.2",
+      "home": "Atlanta",
+      "away": "Deportivo Madryn",
+      "score": [
+        1,
+        1
+      ],
+      "event_id": "401937354",
+      "evidence": [
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-06T20:00:00+00:00",
+          "ids": [
+            "401937354"
+          ]
+        },
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-06T22:00:00+00:00",
+          "ids": [
+            "401937354"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "aus.1",
+      "home": "Western Sydney Wanderers FC",
+      "away": "Wellington Phoenix",
+      "score": [
+        1,
+        6
+      ],
+      "event_id": "401892123",
+      "evidence": [
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-13T06:00:00+00:00",
+          "ids": [
+            "401892123"
+          ]
+        },
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-13T08:00:00+00:00",
+          "ids": [
+            "401892123"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "chi.1",
+      "home": "Deportes Limache",
+      "away": "Deportes Concepcion",
+      "score": [
+        1,
+        0
+      ],
+      "event_id": "401850709",
+      "evidence": [
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-05T21:00:00+00:00",
+          "ids": [
+            "401850709"
+          ]
+        },
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-05T23:30:00+00:00",
+          "ids": [
+            "401850709"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "chi.1",
+      "home": "Huachipato",
+      "away": "Ñublense",
+      "score": [
+        1,
+        1
+      ],
+      "event_id": "401850710",
+      "evidence": [
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-05T21:00:00+00:00",
+          "ids": [
+            "401850710"
+          ]
+        },
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-05T23:30:00+00:00",
+          "ids": [
+            "401850710"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "chi.1",
+      "home": "Palestino",
+      "away": "Everton CD",
+      "score": [
+        0,
+        3
+      ],
+      "event_id": "401850713",
+      "evidence": [
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-05T21:00:00+00:00",
+          "ids": [
+            "401850713"
+          ]
+        },
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-05T23:30:00+00:00",
+          "ids": [
+            "401850713"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "chi.1",
+      "home": "Universidad de Concepción",
+      "away": "Universidad Católica",
+      "score": [
+        0,
+        3
+      ],
+      "event_id": "401850711",
+      "evidence": [
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-06T15:00:00+00:00",
+          "ids": [
+            "401850711"
+          ]
+        },
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-06T21:00:00+00:00",
+          "ids": [
+            "401850711"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "col.1",
+      "home": "Independiente Medellín",
+      "away": "Atlético Nacional",
+      "score": [
+        2,
+        0
+      ],
+      "event_id": "401937613",
+      "evidence": [
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-06T20:00:00+00:00",
+          "ids": [
+            "401937613"
+          ]
+        },
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-06T23:30:00+00:00",
+          "ids": [
+            "401937613"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "ecu.1",
+      "home": "Deportivo Cuenca",
+      "away": "Delfín",
+      "score": [
+        1,
+        0
+      ],
+      "event_id": "401921358",
+      "evidence": [
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-06T19:00:00+00:00",
+          "ids": [
+            "401921358"
+          ]
+        },
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-06T20:00:00+00:00",
+          "ids": [
+            "401921358"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "ecu.1",
+      "home": "Técnico Universitario",
+      "away": "Orense",
+      "score": [
+        1,
+        0
+      ],
+      "event_id": "401921359",
+      "evidence": [
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-06T19:00:00+00:00",
+          "ids": [
+            "401921359"
+          ]
+        },
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-06T20:00:00+00:00",
+          "ids": [
+            "401921359"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "ecu.1",
+      "home": "Barcelona SC",
+      "away": "Macará",
+      "score": [
+        2,
+        1
+      ],
+      "event_id": "401921314",
+      "evidence": [
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-06T20:00:00+00:00",
+          "ids": [
+            "401921314"
+          ]
+        },
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-06T21:30:00+00:00",
+          "ids": [
+            "401921314"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "eng.1",
+      "home": "Man United",
+      "away": "Coventry City",
+      "score": [
+        3,
+        1
+      ],
+      "event_id": "401879210",
+      "evidence": [
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-05T15:00:00+00:00",
+          "ids": [
+            "401879210"
+          ]
+        },
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-05T16:35:00+00:00",
+          "ids": [
+            "401879210"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "ksa.1",
+      "home": "Al Nassr",
+      "away": "Al Shabab",
+      "score": [
+        2,
+        1
+      ],
+      "event_id": "401900858",
+      "evidence": [
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-12T16:00:00+00:00",
+          "ids": [
+            "401900858"
+          ]
+        },
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-12T17:30:00+00:00",
+          "ids": [
+            "401900858"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "nor.1",
+      "home": "KFUM Oslo",
+      "away": "SK Brann",
+      "score": [
+        3,
+        4
+      ],
+      "event_id": "401843488",
+      "evidence": [
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-11-22T16:00:00+00:00",
+          "ids": [
+            "401843488"
+          ]
+        },
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-11-22T18:00:00+00:00",
+          "ids": [
+            "401843488"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "usa.1",
+      "home": "St. Louis CITY SC",
+      "away": "LAFC",
+      "score": [
+        3,
+        2
+      ],
+      "event_id": "401933728",
+      "evidence": [
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-11-24T01:00:00+00:00",
+          "ids": [
+            "401933728"
+          ]
+        },
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-11-24T01:15:00+00:00",
+          "ids": [
+            "401933728"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "usa.1",
+      "home": "St. Louis CITY SC",
+      "away": "LAFC",
+      "score": [
+        1,
+        0
+      ],
+      "event_id": "401933735",
+      "evidence": [
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-03T01:00:00+00:00",
+          "ids": [
+            "401933735"
+          ]
+        },
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-03T01:30:00+00:00",
+          "ids": [
+            "401933735"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    },
+    {
+      "league": "ven.1",
+      "home": "Carabobo",
+      "away": "Deportivo Táchira",
+      "score": [
+        1,
+        1
+      ],
+      "event_id": "401937634",
+      "evidence": [
+        {
+          "source": "V18_ESPN",
+          "kickoff": "2026-12-12T20:00:00+00:00",
+          "ids": [
+            "401937634"
+          ]
+        },
+        {
+          "source": "MERSIN",
+          "kickoff": "2026-12-12T21:30:00+00:00",
+          "ids": [
+            "401937634"
+          ]
+        }
+      ],
+      "status": "PROVIDER_REVIEW_REQUIRED",
+      "promoted": false
+    }
+  ],
+  "identified": 20
+}

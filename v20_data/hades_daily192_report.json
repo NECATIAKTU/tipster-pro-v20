@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-17T01:03:03.682735+00:00",
+  "league": "slv.1",
+  "source": "ESPN scoreboard",
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "scope_version": 192,
+  "daily_routes": 30,
+  "fixture_routes": 37,
+  "start": "2026-12-13T02:00:00+00:00",
+  "days": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+  ],
+  "successful_days": 6,
+  "known": 2,
+  "new": 0,
+  "seed_sha256": "2eef40ee3ab2cd318794bd622e3df8550bc62fa6aa64b3b9b491013f550e61bc",
+  "note": "Isolated real Salvador route recheck; not a full daily transaction."
+}

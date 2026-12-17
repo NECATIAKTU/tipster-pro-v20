@@ -1,0 +1,2 @@
+# Stage 6 — motor report contract
+Added cross-report gate for shared snapshot, history digest, fixture coverage, Aslan identity and special-list eligibility. Five new regression tests passed; main discovery 423, Mersin 8, V19 13. Existing snapshot passed gate before rerun. Fresh 15-step chain timed out during step 13; only 12 steps confirmed. Receipt marked INCOMPLETE_TIMEOUT, stale joint motor report removed. No production or live approval. Legacy archives verified (13). Live data and score/lock publication remain blocked.

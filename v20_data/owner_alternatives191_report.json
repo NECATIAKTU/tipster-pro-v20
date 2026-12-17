@@ -1,0 +1,339 @@
+{
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "checked_at": "2026-12-17T00:46:38.147638+00:00",
+  "routes": [
+    {
+      "league": "bol.1",
+      "owner": "ATHENA X",
+      "days": [
+        {
+          "day": "2026-12-18",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        }
+      ],
+      "scheduled": 0,
+      "outputs": []
+    },
+    {
+      "league": "arg.2",
+      "owner": "ATHENA X",
+      "days": [
+        {
+          "day": "2026-12-18",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "events": 1,
+          "scheduled": 1
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        }
+      ],
+      "scheduled": 1,
+      "outputs": [
+        {
+          "event_id": "401938815",
+          "home": "Deportivo Madryn",
+          "away": "Colón (Santa Fe)",
+          "kickoff": "2026-12-19T20:30:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 37,
+          "home_count": 5,
+          "away_count": 8,
+          "owner_output": true,
+          "main_outputs": [
+            "ATHENA X"
+          ],
+          "market_eligible": false,
+          "unavailable": {},
+          "input_sha256": "0f19847bc872f792b0561339a7cad980bd77030490cf5cdf49ce9fcfe694f609",
+          "outside_owner_outputs": 0
+        }
+      ]
+    },
+    {
+      "league": "crc.1",
+      "owner": "ATHENA X",
+      "days": [
+        {
+          "day": "2026-12-18",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "events": 1,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        }
+      ],
+      "scheduled": 0,
+      "outputs": []
+    },
+    {
+      "league": "uru.1",
+      "owner": "ATHENA X",
+      "days": [
+        {
+          "day": "2026-12-18",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        }
+      ],
+      "scheduled": 0,
+      "outputs": []
+    },
+    {
+      "league": "hon.1",
+      "owner": "ODIN X",
+      "days": [
+        {
+          "day": "2026-12-18",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "events": 1,
+          "scheduled": 1
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        }
+      ],
+      "scheduled": 1,
+      "outputs": [
+        {
+          "event_id": "401942478",
+          "home": "Club Deportivo Olimpia",
+          "away": "Club Deportivo Marathón",
+          "kickoff": "2026-12-20T00:00:00+00:00",
+          "status": "OWNER_UNAVAILABLE",
+          "history_count": 23,
+          "home_count": 4,
+          "away_count": 5,
+          "owner_output": false,
+          "main_outputs": [],
+          "market_eligible": false,
+          "unavailable": {
+            "labs": {
+              "DATA": "Insufficient history"
+            },
+            "legacy": {
+              "V18 GOL MODELI": "Insufficient history",
+              "V19": "LIG_VERISI_YETERSIZ"
+            },
+            "aslan": "COUNTRY_FILTER"
+          },
+          "input_sha256": "bde1bad770951f2f411ace904d8d97019951e85864fad07337887fcfed2f942f",
+          "outside_owner_outputs": 0
+        }
+      ]
+    },
+    {
+      "league": "usa.1",
+      "owner": "ODIN X",
+      "days": [
+        {
+          "day": "2026-12-18",
+          "status": "OK",
+          "events": 1,
+          "scheduled": 1
+        },
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        }
+      ],
+      "scheduled": 1,
+      "outputs": [
+        {
+          "event_id": "401938809",
+          "home": "Vancouver Whitecaps",
+          "away": "New England Revolution",
+          "kickoff": "2026-12-19T02:00:00+00:00",
+          "status": "OWNER_OUTPUT",
+          "history_count": 55,
+          "home_count": 6,
+          "away_count": 7,
+          "owner_output": true,
+          "main_outputs": [
+            "ODIN X"
+          ],
+          "market_eligible": false,
+          "unavailable": {},
+          "input_sha256": "d1640ce2a78bc3f0993d50b80ee3f16b065c36c35b7c0d2c976e90b7042d3ac4",
+          "outside_owner_outputs": 0
+        }
+      ]
+    },
+    {
+      "league": "ven.1",
+      "owner": "ODIN X",
+      "days": [
+        {
+          "day": "2026-12-18",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        }
+      ],
+      "scheduled": 0,
+      "outputs": []
+    },
+    {
+      "league": "ecu.1",
+      "owner": "HADES X",
+      "days": [
+        {
+          "day": "2026-12-18",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        }
+      ],
+      "scheduled": 0,
+      "outputs": []
+    },
+    {
+      "league": "chi.1",
+      "owner": "HADES X",
+      "days": [
+        {
+          "day": "2026-12-18",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        }
+      ],
+      "scheduled": 0,
+      "outputs": []
+    },
+    {
+      "league": "per.1",
+      "owner": "HADES X",
+      "days": [
+        {
+          "day": "2026-12-18",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-19",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        },
+        {
+          "day": "2026-12-20",
+          "status": "OK",
+          "events": 0,
+          "scheduled": 0
+        }
+      ],
+      "scheduled": 0,
+      "outputs": []
+    }
+  ],
+  "source_days": 30,
+  "successful_days": 30,
+  "scheduled": 3,
+  "owners_with_output": [
+    "ATHENA X",
+    "ODIN X"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "production": false,
+  "publication_blocked": true,
+  "live_verified": false,
+  "locked": false,
+  "rehearsal": false,
+  "mode": "packaged_offline_diagnostic",
+  "fixture_count": 836,
+  "composite_research_ids": 836,
+  "numeric_research_ids": 0,
+  "confirmed_fixture_count": 0,
+  "temporary_locked_count": 0,
+  "current_receipt_available": false,
+  "reasons": [
+    "NO_INDEPENDENT_LIVE_BINDING_RUN",
+    "OFFLINE_RECEIPT_PUBLICATION_BLOCKED"
+  ]
+}

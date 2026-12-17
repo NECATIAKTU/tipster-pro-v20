@@ -1,0 +1,48 @@
+{
+  "finland/2023_fi1.txt": {
+    "league": "fin.1",
+    "season_years": [
+      2023
+    ]
+  },
+  "finland/2024_fi1.txt": {
+    "league": "fin.1",
+    "season_years": [
+      2024
+    ]
+  },
+  "finland/2025_fi1.txt": {
+    "league": "fin.1",
+    "season_years": [
+      2025
+    ]
+  },
+  "romania/2023-24_ro1.txt": {
+    "league": "rou.1",
+    "season_years": [
+      2023,
+      2024
+    ]
+  },
+  "romania/2024-25_ro1.txt": {
+    "league": "rou.1",
+    "season_years": [
+      2024,
+      2025
+    ]
+  },
+  "russia/2023-24_ru1.txt": {
+    "league": "rus.1",
+    "season_years": [
+      2023,
+      2024
+    ]
+  },
+  "russia/2024-25_ru1.txt": {
+    "league": "rus.1",
+    "season_years": [
+      2024,
+      2025
+    ]
+  }
+}

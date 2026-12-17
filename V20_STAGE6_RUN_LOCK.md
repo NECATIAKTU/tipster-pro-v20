@@ -1,0 +1,2 @@
+# Stage 6 concurrency repair
+Linux advisory lock covers the acceptance runner's entire shared output workspace. Competing runners are rejected before changing the receipt. GitHub concurrency scope is repository-wide. Direct legacy scripts and independent test processes do not acquire this lock; production integration and crash-safe transaction publication remain open. 433 root, 8 Mersin, 13 V19 tests passed. Full chain interrupted by execution time limit after 13/16 steps. 13 legacy archives verified. No live source approval.

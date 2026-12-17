@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-12-15T18:49:34.543892+00:00",
+  "coupon_id": "POWER_X:2026-12-15",
+  "expected_engines": [
+    "APOLLO X",
+    "ASLAN",
+    "ATHENA X",
+    "ATLAS X",
+    "CHAOS X",
+    "HADES X",
+    "MATRIX X",
+    "MERSIN",
+    "ODIN X",
+    "PUSULA X",
+    "TEMPO X",
+    "V18 GOL MODELI",
+    "V19",
+    "ZEUS X"
+  ],
+  "production": false,
+  "publication_blocked": true,
+  "items": [],
+  "missing_engines": [
+    "APOLLO X",
+    "ASLAN",
+    "ATHENA X",
+    "ATLAS X",
+    "CHAOS X",
+    "HADES X",
+    "MATRIX X",
+    "MERSIN",
+    "ODIN X",
+    "PUSULA X",
+    "TEMPO X",
+    "V18 GOL MODELI",
+    "V19",
+    "ZEUS X"
+  ],
+  "complete": false
+}

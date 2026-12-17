@@ -1,0 +1,29 @@
+{
+  "stage": 195,
+  "previous_stage": 194,
+  "source": "194 real-state rehearsal, no fresh network query in stage 195",
+  "static_files_served": 77,
+  "static_dependency_paths_verified": 226,
+  "fixture_count": 164,
+  "match_links_verified": 145,
+  "independent_recomputation_verified": true,
+  "source_receipt_sha256": "6b9ec40b2eded66a7d460eba1fa1386b77657481e05d972f575ff2c774cad7d2",
+  "tests": {
+    "python": 1813,
+    "javascript": 33,
+    "mersin": 8,
+    "v19": 13,
+    "total": 1867
+  },
+  "legacy_archives_verified": 13,
+  "workflow_yaml_valid": true,
+  "workflow_manual_opt_in": true,
+  "workflow_publication_default": false,
+  "browser_visual_test_passed": false,
+  "browser_error": "Chromium executable absent locally; required CI check prepared",
+  "github_pages_deployed": false,
+  "github_action_executed": false,
+  "production": false,
+  "publication_blocked": true,
+  "read_only_pages_staging_verified": true
+}

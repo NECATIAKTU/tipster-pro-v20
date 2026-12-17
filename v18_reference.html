@@ -1,0 +1,5810 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080f1c">
+<meta name="description" content="TIPSTER NECATİ gerçek maç tahminleri paneli">
+<title>TIPSTER NECATİ | Profesyonel Panel</title>
+<link rel="stylesheet" href="panel.css">
+<style>
+[hidden]{display:none!important}body{background:#080f1c}main{max-width:1080px;padding:20px 16px}.intro h1{font-size:clamp(27px,5vw,40px)}.intro .actions{display:none}#dashboard-stats{gap:8px;margin:18px 0;grid-template-columns:repeat(4,minmax(0,1fr))}#dashboard-stats article{padding:12px}#dashboard-stats strong{font-size:24px}#dashboard-stats span{font-size:12px}.tp-group{margin:22px 0}.tp-group h2{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#9eb4d1;margin:0 0 10px}.tp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.tp-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.tp-tile{min-height:78px;text-align:left;background:#142238;border:1px solid #304764;padding:12px;display:flex;flex-direction:column;justify-content:center;gap:4px;min-width:0;overflow-wrap:anywhere}.tp-tile b{font-size:15px}.tp-tile small{font-size:11px;color:#a5b8d1;font-weight:400}.tp-tile.goal b{font-size:22px;color:#82bfff}.tp-tile.star{border-color:#8b7137;background:#29251b}.tp-tile.opp{border-color:#346657;background:#152c2a}.tp-tile.hot{border-color:#83543b;background:#2c211d}.tp-tile.top{background:#2358c8;border-color:#487ce6;text-align:center;align-items:center}.tp-back{position:sticky;top:0;z-index:9;background:#080f1c;padding:10px 0;display:flex;gap:10px;align-items:center}.tp-back button{white-space:nowrap}.tp-back strong{font-size:16px}.tp-list{display:grid;gap:9px}.tp-match{background:#111e31;border:1px solid #2b405e;border-radius:12px;padding:12px}.tp-match h3{font-size:16px;margin:5px 0}.tp-match small{color:#a6b5ca}.tp-match .tp-pick{color:#93d5ff;font-weight:700}.tp-probs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:9px}.tp-probs span{background:#1c2d46;padding:7px;border-radius:7px;font-size:12px}.tp-probs b{display:block;color:#e9f0fb;font-size:15px}.tp-controls{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.tp-controls input{flex:1;min-width:0}.tp-controls select{max-width:100%}.tp-note{color:#a6b5ca;font-size:13px}.tp-perf{margin:12px 0;padding:12px}.tp-perf table{min-width:480px}.tp-perf td,.tp-perf th{padding:8px}.tp-home-meta{font-size:12px;color:#a6b5ca}#tp-custom{padding:0}#dashboard-results,#dashboard-archive,#aslan-modu{padding:14px}#dashboard-archive .scroll{margin-top:12px}@media(max-width:460px){#dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.tp-tile{padding:10px;min-height:70px}.tp-tile b{font-size:14px}.tp-grid.three .tp-tile{padding:8px}.tp-grid.three .tp-tile b{font-size:15px}.tp-grid.three .goal b{font-size:22px}}
+</style>
+<link rel="stylesheet" href="panel_mobil_v1.css">
+<script src="panel_mobil_v1.js" defer></script>
+<link rel="stylesheet" href="panel_neon_v19.css">
+<script src="panel_neon_v19.js" defer></script>
+<script src="ozel_tahmin_merkezi_v2.js" defer></script>
+<script src="gunluk_top_v1.js" defer></script>
+<script>
+// MERSIN LAB freshness: archive data remains readable but must not appear current.
+function mersinFreshnessLabel(value, now = Date.now()) {
+  const time = typeof value === 'string' && /(?:Z|[+-]\d{2}:\d{2})$/i.test(value) ? Date.parse(value) : NaN;
+  if (!Number.isFinite(time) || time > now + 360000) return 'GÜNCELLİK DOĞRULANAMADI';
+  const hours = Math.max(0, (now - time) / 3600000);
+  return (hours > 36 ? 'ESKİ VERİ — ' : 'Veri yaşı: ') + hours.toFixed(1) + ' saat | ' + new Date(time).toISOString();
+}
+</script>
+</head>
+<body><div style="background:#7f1d1d;color:white;padding:12px;text-align:center">V20 TEST KOPYASI — Aşağıdaki eski panel V18 referansıdır. <a style="color:white" href="v20.html">V20 ön kontrol ekranı</a></div>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header>
+<div class="brand">
+  <img class="logo neon-trophy" src="kupa_v19.svg" alt="Kupa" width="52" height="52">
+  <div>
+    <strong>TIPSTER PRO V20 — TEST</strong>
+    <small>Profesyonel Futbol Analiz Merkezi</small>
+  </div>
+</div>
+<span class="status" id="status" role="status" aria-live="polite">Veri yükleniyor</span>
+</header>
+<main id="main">
+<section class="intro" id="dashboard-intro">
+<div><p class="eyebrow">DÜNYA LİGLERİ / GOL ANALİZİ</p><h1>Tahmin kontrol merkezi</h1><p>Gerçek dosya kayıtları • Tahmin zamanı ve maç başlangıcı denetimi • UTC saatleri</p></div>
+<div class="actions"><button id="refresh">Yenile</button><button id="export" class="secondary">Filtreyi CSV indir</button></div>
+</section>
+<section id="dashboard-stats" class="stats" aria-label="Özet">
+<article><span>Toplam kayıt</span><strong id="total">—</strong></article>
+<article><span>Tekil maç</span><strong id="unique">—</strong></article>
+<article><span>Maç öncesi kayıt</span><strong id="pre">—</strong></article>
+<article><span>İnceleme gerekli</span><strong id="flagged">—</strong></article>
+</section>
+   
+<nav id="tp-home" aria-label="Kontrol merkezi"><p class="tp-home-meta" id="tp-data-status" role="status">Veri yükleniyor…</p><button type="button" id="tp-refresh" class="secondary">Verileri yenile</button><section class="tp-group"><h2>MAÇ MERKEZİ</h2><div class="tp-grid"><button type="button" class="tp-tile " data-tp="today"><b>Bugünün maçları</b><small>UTC gününe göre</small></button><button type="button" class="tp-tile " data-tp="week"><b>Haftalık maçlar</b><small>Önümüzdeki 7 gün</small></button><button type="button" class="tp-tile " data-tp="all"><b>Tüm maçlar</b><small>Güncel kayıtlar</small></button><button type="button" class="tp-tile " data-tp="league"><b>Ülke ve ligler</b><small>Ülke / lig seç</small></button></div></section><section class="tp-group"><h2>GOL MERKEZİ</h2><div class="tp-grid three"><button type="button" class="tp-tile goal" data-tp="g1.5"><b>1.5 ÜST</b><small>Kilitli seçim</small></button><button type="button" class="tp-tile goal" data-tp="g2.5"><b>2.5 ÜST</b><small>Kilitli seçim</small></button><button type="button" class="tp-tile goal" data-tp="g3.5"><b>3.5 ÜST</b><small>Kilitli seçim</small></button><button type="button" class="tp-tile goal" data-tp="g4.5"><b>4.5 ÜST</b><small>Kilitli seçim</small></button><button type="button" class="tp-tile goal" data-tp="g5.5"><b>5.5 ÜST</b><small>Kilitli seçim</small></button><button type="button" class="tp-tile goal" data-tp="g6.5"><b>6.5 ÜST</b><small>Kilitli seçim</small></button></div></section><section class="tp-group"><h2>ÖZEL TAHMİN MERKEZİ</h2><div class="tp-grid"><button type="button" class="tp-tile star" data-tp="star"><b>★ Yıldız tahminler</b><small>En yüksek model yüzdeleri</small></button><button type="button" class="tp-tile opp" data-tp="opp"><b>⚡ Fırsat tahminleri</b><small>Alternatif gol adayları</small></button><button type="button" class="tp-tile hot" data-tp="discover"><b>Gol keşif</b><small>3.5–6.5 model analizi</small></button><button type="button" class="tp-tile " data-tp="aslan"><b>ASLAN MODU</b><small>Mevcut bağımsız bölüm</small></button></div></section><section class="tp-group"><h2>TOP LİSTELERİ</h2><div class="tp-grid three"><button type="button" class="tp-tile top" data-tp="top5"><b>TOP 5</b><small>Güncel</small></button><button type="button" class="tp-tile top" data-tp="top10"><b>TOP 10</b><small>Güncel</small></button><button type="button" class="tp-tile top" data-tp="top20"><b>TOP 20</b><small>Güncel</small></button></div></section><section class="tp-group"><h2>ARŞİV VE PERFORMANS</h2><div class="tp-grid"><button type="button" class="tp-tile " data-tp="archive"><b>Kilitli TOP arşivi</b><small>Hafta ve liste sürümü</small></button><button type="button" class="tp-tile " data-tp="performance"><b>Başarı analiz merkezi</b><small>Lig / gol çizgisi</small></button><button type="button" class="tp-tile " data-tp="results"><b>Geçmiş maç sonuçları</b><small>Doğru / yanlış</small></button><button type="button" class="tp-tile " data-tp="search"><b>Takım ve maç arama</b><small>İsimle ara</small></button></div></section></nav><div id="tp-back" class="tp-back" hidden><button type="button" id="tp-home-button">← Ana menü</button><strong id="tp-title"></strong></div><section id="tp-custom" hidden><p id="tp-note" class="tp-note" role="status"></p><div class="tp-controls"><input id="tp-search" type="search" placeholder="Takım veya lig ara" aria-label="Takım veya lig ara"><select id="tp-order" aria-label="Sıralama"><option value="date">Başlangıç saati</option><option value="prob">Model yüzdesi</option></select></div><div id="tp-list" class="tp-list"></div><button id="tp-more" type="button" class="secondary" hidden>Daha fazla göster</button></section>
+<section id="league-center" class="panel" hidden aria-label="Ülke ve lig merkezi" style="padding:20px;margin:16px 0">
+<h2>🌐 ÜLKE VE LİG MERKEZİ</h2><p class="muted">Ülke seç · Lig seç · Tahminleri ve geçmiş sonuçları incele</p>
+<p id="lc-status" class="muted" role="status">Veriler okunuyor…</p>
+<details id="dvm-bank-details" style="margin:12px 0"><summary style="cursor:pointer;font-weight:700">Dünya Veri Merkezi — kaynak ve lig kapasitesi</summary><p id="dvm-bank-status" class="muted" role="status">Açınca rapor yüklenir.</p><div id="dvm-bank-rows"></div><p class="muted">Arşiv sayıları tahmin değildir. 16 lig kaynak denetiminde. Macaristan, Çekya ve Hırvatistan beklemede. Almanya 3. Liga bağımsız fikstür; diğer liglerde ESPN maç kimliği ve güvenli DVM geçmiş veri desteği. Kaynak yoksa tahmin üretilmez. Kaynak: <a href="https://www.openligadb.de/">OpenLigaDB</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>) ve DVM arşivi.</p></details>
+<script>
+(()=>{const details=document.getElementById('dvm-bank-details');let loaded=false;details.addEventListener('toggle',async()=>{if(!details.open||loaded)return;const status=document.getElementById('dvm-bank-status');const rows=document.getElementById('dvm-bank-rows');try{const res=await fetch('dvm_raporu.json',{cache:'no-store'});if(!res.ok)throw Error('Rapor yok');const d=await res.json();if(d.surum!=='DVM-KOPRU-1')throw Error('Rapor biçimi');rows.replaceChildren();status.textContent='Rapor UTC: '+d.rapor_utc+' | Banka UTC: '+d.banka_utc+' | Pasif arşiv: '+d.pasif_gecmis+' | Karantina: '+d.karantina;for(const [code,v] of Object.entries(d.ligler).sort()){const el=document.createElement('p');el.className='tp-note';el.textContent=(v.ad||code)+' — geçmiş: '+v.gecmis+' | banka fikstürü: '+v.fikstur+' | banka 7 gün: '+v.haftalik_fikstur+' | ESPN panel: '+(v.espn_panel||0)+' | DVM canlı fikstür/model/panel: '+(v.canli_fikstur||0)+'/'+(v.canli_model||0)+'/'+(v.canli_panel||0)+' | DVM geçmiş aday/eşleşen/eklenen: '+(v.dvm_aday||0)+'/'+(v.dvm_eslesen||0)+'/'+(v.dvm_eklenen||0)+' | Çelişki/belirsiz: '+(v.dvm_celiski||0)+'/'+(v.dvm_belirsiz||0)+' | '+(v.kaynak_durumu||'');rows.append(el);}loaded=true;}catch(e){status.textContent='DVM raporu henüz yayınlanmadı veya okunamadı.';}});})();
+</script>
+<div class="filters"><label>Ülke<br><select id="lc-country"><option value="">Ülke seç</option></select></label><label>Lig<br><select id="lc-league"><option value="">Tüm ülke ligleri</option></select></label><label>Liste<br><select id="lc-mode"><option value="0">Tüm güncel maçlar</option><option value="5">TOP 5</option><option value="10">TOP 10</option></select></label></div>
+<p id="lc-summary" class="muted" aria-live="polite">Bir ülke seçerek başlayın.</p>
+<h3>Güncel tahminler</h3><p class="muted">Kilitli seçimler ve orijinal model yüzdeleri. TOP listesi seçilen ülke/lig için dinamik hesaplanır.</p>
+<div class="scroll"><table><thead><tr><th>Maç</th><th>Lig</th><th>UTC</th><th>Kilitli seçim</th><th>1.5 ÜST</th><th>2.5 ÜST</th><th>3.5 ÜST</th><th>4.5 ÜST</th><th>5.5 ÜST</th><th>6.5 ÜST</th></tr></thead><tbody id="lc-current"></tbody></table></div>
+<details style="margin-top:16px"><summary style="cursor:pointer;font-weight:700">Geçmiş maç sonuçları</summary><div class="scroll"><table><thead><tr><th>Maç</th><th>Lig</th><th>UTC</th><th>Kilitli seçim</th><th>Skor</th><th>Sonuç</th></tr></thead><tbody id="lc-past"></tbody></table></div></details>
+</section>
+<section id="dashboard-results" class="panel" aria-label="Dogrulanmis sonuclar" hidden>
+<h2>Gerçek maç sonuçları</h2>
+<p class="muted">Yalnızca maçtan önce kilitlenmiş açık ÜST seçimleri başarı hesabına girer. Eski seçim yapılmamış maçlar sayılmaz.</p>
+<div class="result-summary" aria-label="Dogru ve yanlis tahmin ozeti">
+<span>✅ Doğru: <strong id="wins">—</strong></span>
+<span>❌ Yanlış: <strong id="losses">—</strong></span>
+<span>Başarı: <strong id="winrate">—</strong></span>
+<span>Skoru doğrulanan maç: <strong id="finished">—</strong></span>
+<span>⏳ Bekleyen: <strong id="pending">—</strong></span>
+<span>Seçimsiz / PAS: <strong id="ungraded">—</strong></span>
+</div>
+<div class="result-periods"><span>Bugün: <strong id="todayrate">—</strong></span><span>Son 7 gün: <strong id="weekrate">—</strong></span><span>Son 30 gün: <strong id="monthrate">—</strong></span></div>
+<p class="muted">Günlük ve haftalık başarı oranları yalnızca o dönem oynanmış ve maç öncesinde seçimi kilitlenmiş tahminlerden hesaplanır (UTC).</p>
+<p class="muted" id="result-note">Sonuç dosyası yükleniyor…</p>
+<div class="result-controls"><label for="result-filter">Sonuç filtresi</label><select id="result-filter" aria-label="Sonuçları filtrele"><option value="all">Tümü</option><option value="DOGRU">✅ Doğru</option><option value="YANLIS">❌ Yanlış</option><option value="BEKLIYOR">⏳ Bekleyen</option><option value="DEGERLENDIRILMEDI">Seçimsiz / PAS</option></select></div>
+<div class="scroll"><table><thead><tr><th>Maç</th><th>Başlangıç UTC</th><th>Kilitli seçim</th><th>Skor</th><th>Değerlendirme</th></tr></thead><tbody id="result-rows"></tbody></table></div>
+</section>
+<section id="dashboard-oldtop" class="panel" aria-label="En güvenilen tahminler" hidden>
+  <h2>🔄 GÜNCEL TOP LİSTELERİ</h2>
+  <p class="muted">Otomatik yenilenen tahminler</p>
+  <div class="actions">
+    <button type="button" id="top5" class="secondary">TOP 5</button>
+    <button type="button" id="top10" class="secondary">TOP 10</button>
+    <button type="button" id="top20" class="secondary">TOP 20</button>
+    <button type="button" id="topall" class="secondary">Tüm maçlar</button>
+  </div>
+</section>
+
+<section id="dashboard-archive" class="panel" aria-label="Kilitli TOP arşivi" hidden>
+<h2>🔒 KİLİTLİ TOP ARŞİVİ</h2><p class="muted">Orijinal sıralamalar korunur. Yayın kayıtları ve başlangıç saatine göre oluşan liste değişimleri ayrı gösterilir. Hafta, liste oluşturulma zamanına göredir (UTC).</p>
+<div class="filters"><label>Liste <select id="top-archive-size"><option value="5">TOP 5</option><option value="10" selected>TOP 10</option><option value="20">TOP 20</option></select></label><label>Hafta <select id="top-archive-week"></select></label><label>Sürüm <select id="top-archive-version"></select></label></div>
+<p id="top-archive-summary" class="muted" role="status">Arşiv yükleniyor…</p><div class="scroll"><table><thead><tr><th>Sıra</th><th>Maç / Lig</th><th>UTC</th><th>Kilitli tahmin</th><th>Skor</th><th>Sonuç</th></tr></thead><tbody id="top-archive-rows"></tbody></table></div></section>
+<section id="dashboard-oldmatches" class="panel" hidden>
+<div class="toolbar">
+<div><h2>Maç listesi</h2><p class="muted" id="meta">Kaynak okunuyor…</p></div>
+<div class="filters">
+<input id="search" type="search" aria-label="Takım veya lig ara" placeholder="Takım veya lig ara">
+<select id="market" aria-label="Gol çizgisi">
+<option value="all">Tüm gol çizgileri</option>
+<option value="1.5">1.5 ÜST</option>
+<option value="2.5">2.5 ÜST</option>
+<option value="3.5">3.5 ÜST</option>
+<option value="4.5">4.5 ÜST</option>
+<option value="5.5">5.5 ÜST</option>
+<option value="6.5">6.5 ÜST</option>
+</select>
+<select id="valid" aria-label="Kayıt durumu">
+<option value="all">Tüm kayıtlar</option>
+<option value="pre">Maç öncesi</option>
+<option value="review">İnceleme gerekli</option>
+</select>
+<select id="sort" aria-label="Sıralama">
+<option value="date">Tarih: yakın → uzak</option>
+<option value="prob">Olasılık: yüksek → düşük</option>
+<option value="league">Lig adına göre</option>
+</select>
+</div></div>
+<p class="notice" id="notice" role="status"></p>
+<div class="scroll"><table><thead><tr>
+<th>Maç / Lig</th><th>NİHAİ TAHMİN</th><th>Başlangıç (UTC)</th>
+<th>1.5 ÜST</th><th>2.5 ÜST</th><th>3.5 ÜST</th>
+<th>4.5 ÜST</th><th>5.5 ÜST</th><th>6.5 ÜST</th><th>Durum</th>
+</tr></thead><tbody id="rows"></tbody></table></div>
+<div class="pagination"><button class="secondary" id="prev">Önceki</button><span id="page" aria-live="polite"></span><button class="secondary" id="next">Sonraki</button></div>
+</section>
+  
+<section id="aslan-modu" class="panel" hidden aria-label="ASLAN MODU">
+  <h2>🦁 ASLAN MODU V1</h2>
+  <p id="aslan-durum">Bağımsız test sonuçları bekleniyor.</p>
+</section>
+
+<footer>TIPSTER NECATİ • Dosya tabanlı görüntüleme • Yüzdeler model çıktısıdır; doğrulanmış başarı oranı değildir.</footer>
+</main>
+<script src="panel.js" defer></script>
+<script src="v18_top_arsiv.js" defer></script>
+<script>
+(() => {
+'use strict';
+const countries={
+eng:'İngiltere',
+sco:'İskoçya',
+ger:'Almanya',
+esp:'İspanya',
+ita:'İtalya',
+fra:'Fransa',
+ned:'Hollanda',
+por:'Portekiz',
+sui:'İsviçre',
+nor:'Norveç',
+tur:'Türkiye',
+bel:'Belçika',
+aut:'Avusturya',
+den:'Danimarka',
+swe:'İsveç',
+irl:'İrlanda',
+usa:'ABD',
+mex:'Meksika',
+bra:'Brezilya',
+arg:'Arjantin',
+col:'Kolombiya',
+jpn:'Japonya',
+chn:'Çin',
+aus:'Avustralya',
+rsa:'Güney Afrika',
+gre:'Yunanistan',
+pol:'Polonya',
+bol:'Bolivya',
+chi:'Şili',
+ecu:'Ekvador',
+ind:'Hindistan',
+ksa:'Suudi Arabistan',
+par:'Paraguay',
+per:'Peru',
+uru:'Uruguay',
+ven:'Venezuela',
+fin:'Finlandiya',
+rou:'Romanya',
+cze:'Çekya',
+cro:'Hırvatistan',
+srb:'Sırbistan',
+hun:'Macaristan',
+isl:'İzlanda',
+kor:'Güney Kore',
+tha:'Tayland',
+idn:'Endonezya',
+egy:'Mısır',
+mar:'Fas',
+tun:'Tunus',
+alg:'Cezayir'
+};
+const lines=['1.5','2.5','3.5','4.5','5.5','6.5'];
+const $=id=>document.getElementById('lc-'+id);
+const code=r=>String(r.lig_kodu||'');
+const country=c=>c.split('.')[0];
+const national=c=>/^([a-z]{3})\.\d+$/.test(c)&&c.split('.')[0]!=='uefa';
+const prob=(r,l)=>{const v=r.olasiliklar?.[l+'_ust']??r.tahmin?.[l+'_ust'];return typeof v==='number'&&Number.isFinite(v)&&v>=0&&v<=100?v:null;};
+const choice=r=>String(r.kilitli_secim||'');
+const fmt=s=>s.replace('UST','ÜST').replace('RISKLI','RİSKLİ');
+const time=r=>Date.parse(r.tarih);
+const stamp=s=>Number.isFinite(Date.parse(s))?new Date(s).toISOString().slice(0,16).replace('T',' '):'—';
+const match=r=>[r.ev_sahibi,r.deplasman].join(' – ');
+const verified=r=>Number.isFinite(Date.parse(r.kilit_zamani_utc))&&Date.parse(r.kilit_zamani_utc)<time(r)&&Date.parse(r.hesaplama_zamani_utc)<=Date.parse(r.kilit_zamani_utc);
+function top(rows,n){return rows.filter(r=>verified(r)&&/^([1-6]\.5) UST$/.test(choice(r))&&prob(r,choice(r).split(' ')[0])!==null).sort((a,b)=>prob(b,choice(b).split(' ')[0])-prob(a,choice(a).split(' ')[0])).slice(0,n);}
+function summary(rows){const w=rows.filter(r=>r.tahmin_sonucu==='DOGRU').length,l=rows.filter(r=>r.tahmin_sonucu==='YANLIS').length;return {w,l,rate:w+l?(100*w/(w+l)).toFixed(1):null};}
+let current=[],past=[],catalog=new Map(),generation=0;
+function add(r){if(national(code(r)))catalog.set(code(r),r.lig||code(r));}
+function option(s,v,t){const o=document.createElement('option');o.value=v;o.textContent=t;s.append(o);}
+function fill(s,items,old){s.replaceChildren();for(const [v,t] of items)option(s,v,t);if(items.some(x=>x[0]===old))s.value=old;}
+function future(){return current.filter(r=>national(code(r))&&time(r)>Date.now());}
+function count(rows,p){return rows.filter(p).length;}
+function countriesRender(){const rows=future(),keys=[...new Set([...catalog.keys()].map(country))].sort((a,b)=>(countries[a]||a).localeCompare(countries[b]||b,'tr'));fill($('country'),[['','Ülke seç'],...keys.map(k=>[k,`${countries[k]||k} (${count(rows,r=>country(code(r))===k)})`])],$('country').value);leaguesRender();}
+function leaguesRender(){const c=$('country').value,rows=future();fill($('league'),[['','Tüm ülke ligleri'],...[...catalog].filter(([k])=>country(k)===c).sort((a,b)=>a[0].localeCompare(b[0],undefined,{numeric:true})).map(([k,t])=>[k,`${t} (${count(rows,r=>code(r)===k)})`])],$('league').value);render();}
+function cells(body,values){const tr=document.createElement('tr');for(const v of values){const td=document.createElement('td');td.textContent=String(v??'—');tr.append(td);}body.append(tr);}
+function render(){const c=$('country').value,l=$('league').value;const a=$('current'),b=$('past');a.replaceChildren();b.replaceChildren();if(!c){$('summary').textContent='Bir ülke seçerek başlayın.';return;}
+const filter=r=>country(code(r))===c&&(!l||code(r)===l);
+const rows=future().filter(filter).sort((a,b)=>time(a)-time(b));const results=past.filter(r=>filter(r.mac||{})&&r.durum==='DOGRULANDI').sort((a,b)=>time(b.mac)-time(a.mac));const s=summary(results);
+$('summary').textContent=`${rows.length} güncel maç · ${results.length} doğrulanmış skor · ${s.w} doğru · ${s.l} yanlış · Başarı: ${s.rate===null?'—':'%'+s.rate} (değerlendirilen ${s.w+s.l})`;
+const n=Number($('mode').value),shown=n?top(rows,n):rows;
+for(const r of shown)cells(a,[match(r),r.lig,stamp(r.tarih),fmt(choice(r))||'Seçim yok',...lines.map(l=>{const p=prob(r,l);return p===null?'—':'%'+p.toFixed(1);})]);
+if(!shown.length)cells(a,['Bu seçimde güncel kayıt yok.']);
+for(const r of results)cells(b,[match(r.mac),r.mac.lig,stamp(r.mac.tarih),fmt(choice(r))||'Seçim yok',r.sonuc?.skor,r.tahmin_sonucu==='DOGRU'?'✅ Doğru':r.tahmin_sonucu==='YANLIS'?'❌ Yanlış':'Hesaba dahil değil']);
+if(!results.length)cells(b,['Doğrulanmış sonuç yok.']);}
+async function load(){const token=++generation;$('status').textContent='Veriler okunuyor…';try{const [a,b]=await Promise.all(['panel_tahminler.json','v18_dogrulanan_sonuclar.json'].map(async f=>{const r=await fetch('./'+f,{cache:'no-store'});if(!r.ok)throw Error(f+' HTTP '+r.status);return r.json();}));if(token!==generation)return;if(!Array.isArray(a.tahminler)||!Array.isArray(b.kayitlar))throw Error('JSON biçimi geçersiz');current=a.tahminler;past=b.kayitlar;catalog=new Map(Object.entries(baseCatalog));current.forEach(add);past.forEach(r=>add(r.mac||{}));countriesRender();$('status').textContent='Veriler okundu · UTC';}catch(e){if(token===generation)$('status').textContent='Veri okunamadı: '+e.message;}}
+const baseCatalog={"eng.1": "Ingiltere Premier League", "eng.2": "Ingiltere Championship", "eng.3": "Ingiltere League One", "eng.4": "Ingiltere League Two", "esp.1": "Ispanya La Liga", "ger.1": "Almanya Bundesliga", "ita.1": "Italya Serie A", "fra.1": "Fransa Ligue 1", "ned.1": "Hollanda Eredivisie", "por.1": "Portekiz Primeira Liga", "sui.1": "Isvicre Super League", "nor.1": "Norvec Eliteserien", "tur.1": "Turkiye Super Lig", "tur.2": "Turkiye 1. Lig", "sco.1": "Iskocya Premiership", "bel.1": "Belcika Pro League", "aut.1": "Avusturya Bundesliga", "den.1": "Danimarka Superliga", "swe.1": "Isvec Allsvenskan", "irl.1": "Irlanda Premier Division", "usa.1": "ABD MLS", "mex.1": "Meksika Liga MX", "bra.1": "Brezilya Serie A", "arg.1": "Arjantin Primera Division", "col.1": "Kolombiya Primera A", "jpn.1": "Japonya J1 League", "chn.1": "Cin Super League", "aus.1": "Avustralya A-League", "rsa.1": "Guney Afrika Premiership", "eng.5": "Ingiltere National League", "ger.2": "Almanya Bundesliga 2", "esp.2": "Ispanya La Liga 2", "ita.2": "Italya Serie B", "fra.2": "Fransa Ligue 2", "sco.2": "Iskocya Championship", "sco.3": "Iskocya League One", "gre.1": "Yunanistan Super Lig", "pol.1": "Polonya Ekstraklasa", "pol.2": "Polonya I Liga"};
+if(typeof module!=='undefined'&&module.exports){module.exports={national,prob,top,summary,verified,baseCatalog};return;}
+document.addEventListener('DOMContentLoaded',()=>{$('country').addEventListener('change',()=>{$('league').value='';leaguesRender();});$('league').addEventListener('change',render);$('mode').addEventListener('change',render);document.getElementById('refresh').addEventListener('click',load);load();});
+})();
+</script>
+  
+<script>
+/* ASLAN MODU V1 - Gerçek maç keşif ekranı */
+window.addEventListener("DOMContentLoaded", async () => {
+  const bolum = document.getElementById("aslan-modu");
+  if (!bolum) return;
+
+  const ekran = document.createElement("div");
+  ekran.id = "aslan-kesif-ekrani";
+  bolum.appendChild(ekran);
+
+  // Panelin üstüne ASLAN MODU düğmesi ekle.
+  const dugme = document.createElement("button");
+  dugme.type = "button";
+  dugme.textContent = "🦁 ASLAN MODU";
+  dugme.onclick = () => window.tpOpen?.("aslan");
+
+  const ust = document.querySelector(".intro .actions");
+  if (ust) ust.appendChild(dugme);
+
+  ekran.innerHTML = `
+    <p class="muted">
+      Gerçek maç keşif raporu.
+      Yüzdeler V18 modelinden alınmıştır;
+      bağımsız tahmin başarısı değildir.
+    </p>
+
+    <p id="aslan-bilgi">Rapor yükleniyor...</p>
+
+    <div class="result-controls">
+      <label for="aslan-filtre">Filtre:</label>
+      <select id="aslan-filtre">
+        <option value="aday">Keşif adayları</option>
+        <option value="tum">Tüm maçlar</option>
+        <option value="diger">İnceleme / Veri yok</option>
+      </select>
+    </div>
+
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Maç</th>
+            <th>Tarih UTC</th>
+            <th>Gol çizgisi</th>
+            <th>Model %</th>
+            <th>Durum</th>
+          </tr>
+        </thead>
+        <tbody id="aslan-tablo"></tbody>
+      </table>
+    </div>
+
+    <div class="pagination">
+      <button type="button" class="secondary"
+        id="aslan-geri">Önceki</button>
+      <span id="aslan-sayfa">1 / 1</span>
+      <button type="button" class="secondary"
+        id="aslan-ileri">Sonraki</button>
+    </div>
+  `;
+
+  const bilgi = document.getElementById("aslan-bilgi");
+  const tablo = document.getElementById("aslan-tablo");
+  const filtre = document.getElementById("aslan-filtre");
+  const geri = document.getElementById("aslan-geri");
+  const ileri = document.getElementById("aslan-ileri");
+  const sayfaYazisi = document.getElementById("aslan-sayfa");
+
+  let maclar = [];
+  let sayfa = 0;
+  const sayfaBoyutu = 30;
+
+  function hucre(satir, deger) {
+    const td = document.createElement("td");
+    td.textContent = String(deger ?? "—");
+    satir.appendChild(td);
+  }
+
+  function goster() {
+    const liste = maclar.filter(m => {
+      const durum = m.analiz?.durum;
+      if (filtre.value === "tum") return true;
+      if (filtre.value === "aday") {
+        return durum === "KESIF_ADAYI";
+      }
+      return durum !== "KESIF_ADAYI";
+    }).sort((a, b) =>
+  Date.parse(a.tarih) - Date.parse(b.tarih)
+);
+
+    const toplamSayfa = Math.max(
+      1, Math.ceil(liste.length / sayfaBoyutu)
+    );
+    sayfa = Math.min(sayfa, toplamSayfa - 1);
+    tablo.replaceChildren();
+
+    const baslangic = sayfa * sayfaBoyutu;
+    const gorunen = liste.slice(
+      baslangic, baslangic + sayfaBoyutu
+    );
+
+    for (const mac of gorunen) {
+      const analiz = mac.analiz || {};
+      const secim = analiz.en_yuksek_uygun_cizgi || {};
+      const satir = document.createElement("tr");
+
+      hucre(satir,
+        (mac.ev_sahibi || "?") + " - " +
+        (mac.deplasman || "?")
+      );
+      hucre(satir,
+        String(mac.tarih || "").slice(0, 16)
+          .replace("T", " ")
+      );
+      hucre(satir,
+        String(secim.cizgi || "—").replace("UST", "ÜST")
+      );
+
+      const yuzde = secim.model_yuzdesi;
+      hucre(satir,
+        typeof yuzde === "number"
+          ? "%" + yuzde.toFixed(1)
+          : "—"
+      );
+
+      hucre(satir,
+        analiz.durum === "KESIF_ADAYI"
+          ? "KEŞİF ADAYI"
+          : analiz.durum || "VERİ YOK"
+      );
+
+      tablo.appendChild(satir);
+    }
+
+    if (!gorunen.length) {
+      const satir = document.createElement("tr");
+      const td = document.createElement("td");
+      td.colSpan = 5;
+      td.textContent = "Bu filtrede maç bulunamadı.";
+      satir.appendChild(td);
+      tablo.appendChild(satir);
+    }
+
+    sayfaYazisi.textContent =
+      (sayfa + 1) + " / " + toplamSayfa +
+      " • " + liste.length + " maç";
+
+    geri.disabled = sayfa === 0;
+    ileri.disabled = sayfa >= toplamSayfa - 1;
+  }
+
+  filtre.onchange = () => {
+    sayfa = 0;
+    goster();
+  };
+
+  geri.onclick = () => {
+    if (sayfa > 0) {
+      sayfa--;
+      goster();
+    }
+  };
+
+  ileri.onclick = () => {
+    sayfa++;
+    goster();
+  };
+
+  try {
+    const cevap = await fetch(
+      "./aslan_modu_rapor.json?t=" + Date.now(),
+      { cache: "no-store" }
+    );
+
+    if (!cevap.ok) {
+      throw new Error("HTTP " + cevap.status);
+    }
+
+    const veri = await cevap.json();
+
+    if (!Array.isArray(veri.maclar)) {
+      throw new Error("Maç listesi bulunamadı");
+    }
+
+    maclar = veri.maclar;
+
+    const adaylar = maclar.filter(
+      m => m.analiz?.durum === "KESIF_ADAYI"
+    ).length;
+
+    bilgi.textContent =
+      "Toplam: " + maclar.length +
+      " | Keşif adayı: " + adaylar +
+      " | Diğer: " + (maclar.length - adaylar);
+
+    goster();
+
+  } catch (hata) {
+    bilgi.textContent =
+      "ASLAN raporu yüklenemedi: " + hata.message;
+  }
+});
+</script>
+
+<script>
+(()=>{'use strict';const $=id=>document.getElementById(id),lines=['1.5','2.5','3.5','4.5','5.5','6.5'];let current=[],past=[],mode='home',limit=30,ready=false,err='',generation=0;
+const labels=Object.fromEntries([...document.querySelectorAll('[data-tp]')].map(b=>[b.dataset.tp,b.querySelector('b').textContent]));const dt=r=>Date.parse(r.tarih),p=(r,l)=>{let v=r.olasiliklar?.[l+'_ust']??r.tahmin?.[l+'_ust'];return typeof v==='number'&&Number.isFinite(v)&&v>=0&&v<=100?v:null},pick=r=>String(r.kilitli_secim||'').trim().toUpperCase().replace(/Ü/g,'U'),line=r=>/^([1-6]\.5) UST$/.exec(pick(r))?.[1],prob=r=>line(r)?p(r,line(r)):null,valid=r=>Number.isFinite(dt(r))&&Date.parse(r.hesaplama_zamani_utc)<=Date.parse(r.kilit_zamani_utc)&&Date.parse(r.kilit_zamani_utc)<dt(r),future=()=>current.filter(r=>dt(r)>Date.now()&&!String(r.lig_kodu||'').startsWith('uefa.')),name=r=>`${r.ev_sahibi||'—'} – ${r.deplasman||'—'}`,fmt=v=>v==null?'—':'%'+v.toFixed(1),stamp=t=>Number.isFinite(Date.parse(t))?new Date(t).toISOString().slice(0,16).replace('T',' ')+' UTC':'—';
+function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}function sorted(rows,l){return [...rows].sort((a,b)=>(l?p(b,l):prob(b))-(l?p(a,l):prob(a)))}
+const targets={league:'league-center',archive:'dashboard-archive',results:'dashboard-results',aslan:'aslan-modu'};
+function open(k,scroll=true){if(k!=='home'&&!Object.hasOwn(labels,k))k='home';mode=k;limit=30;for(const id of ['dashboard-intro','dashboard-stats','tp-home','tp-back','tp-custom',...Object.values(targets)])$(id).hidden=true; if(k==='home'){for(const id of ['dashboard-intro','dashboard-stats','tp-home'])$(id).hidden=false;}else{$('tp-back').hidden=false;$('tp-title').textContent=labels[k];if(targets[k])$(targets[k]).hidden=false;else{$('tp-custom').hidden=false;$('tp-search').value='';$('tp-order').value=(k.startsWith('g')||['star','opp','discover'].includes(k))?'prob':'date';render();}}if(scroll)window.scrollTo(0,0);}
+function go(k){if(k===mode)return;history.pushState({tp:k},'',k==='home'?location.pathname+location.search:'#'+k);open(k)}window.tpOpen=go;window.addEventListener('popstate',()=>open(location.hash.slice(1)||'home'));document.querySelectorAll('[data-tp]').forEach(b=>b.onclick=()=>go(b.dataset.tp));$('tp-home-button').onclick=()=>go('home');$('tp-refresh').onclick=()=>$('refresh').click();
+function perf(){const out=$('tp-list');const rows=past.filter(r=>['DOGRU','YANLIS'].includes(r.tahmin_sonucu));for(const [title,key] of [['Gol çizgisi',r=>pick(r).replace('UST','ÜST')],['Lig',r=>r.mac?.lig||'Bilinmeyen'],['Takım (en çok yanlış)',r=>r.mac?.ev_sahibi||'Bilinmeyen']]){const groups=new Map();for(const r of rows){const keys=title.startsWith('Takım')?[...new Set([r.mac?.ev_sahibi,r.mac?.deplasman].filter(Boolean))]:[key(r)];for(const k of keys){const v=groups.get(k)||[0,0];v[r.tahmin_sonucu==='DOGRU'?0:1]++;groups.set(k,v)}}const box=el('div',undefined,'panel tp-perf');box.append(el('h2',title));const wrap=el('div',undefined,'scroll'),table=el('table'),head=el('tr');for(const h of ['Grup','Doğru','Yanlış','Başarı'])head.append(el('th',h));table.append(head);for(const [k,[w,l]] of [...groups].sort((a,b)=>title.startsWith('Takım')?b[1][1]-a[1][1]:(b[1][0]+b[1][1])-(a[1][0]+a[1][1]))){const tr=el('tr');for(const v of [k,w,l,fmt(100*w/(w+l))])tr.append(el('td',String(v)));table.append(tr)}wrap.append(table);box.append(wrap);out.append(box)}$('tp-note').textContent=`${rows.length} değerlendirilmiş tahmin. Küçük örneklemler yanıltıcı olabilir.`;}
+function render(){const out=$('tp-list');out.replaceChildren();$('tp-more').hidden=true;const isPerf=mode==='performance';document.querySelector('#tp-custom .tp-controls').hidden=isPerf||mode.startsWith('top');if(!ready){$('tp-note').textContent=err||'Veri yükleniyor…';return}if(isPerf){perf();return}let rows=future(),focus=null,description='';const now=new Date(),day=now.toISOString().slice(0,10);if(mode==='today')rows=rows.filter(r=>new Date(dt(r)).toISOString().slice(0,10)===day);if(mode==='week')rows=rows.filter(r=>dt(r)<now.getTime()+7*86400000);if(/^g[1-6]\.5$/.test(mode)){focus=mode.slice(1);rows=rows.filter(r=>valid(r)&&line(r)===focus);description='Yalnızca bu çizgide kilitlenmiş seçimler.'}if(mode.startsWith('top')){rows=sorted(rows.filter(r=>valid(r)&&prob(r)!==null)).slice(0,Number(mode.slice(3)));description='Güncel, değişebilen TOP listesi.'}else if(mode==='star'){rows=sorted(rows.filter(r=>valid(r)&&prob(r)!==null)).slice(0,20);description='En yüksek kilitli model yüzdesine sahip 20 aday; bağımsız model veya başarı garantisi değildir.'}else if(mode==='opp'){focus='2.5';rows=sorted(rows.filter(r=>valid(r)&&line(r)!=='2.5'&&p(r,focus)!==null),focus).slice(0,20);description='Kilitli 2.5 ÜST seçimi olmayan maçlarda en yüksek 2.5 ÜST model olasılıkları. Oran verisi yok; değer bahsi veya yeni tahmin değildir.'}else if(mode==='discover'){focus='3.5';rows=sorted(rows.filter(r=>valid(r)&&p(r,focus)!==null),focus).slice(0,30);description='V18 modelinin 3.5 ÜST olasılığına göre gol keşif görünümü. Bağımsız pilot henüz bağlı değil.'}const q=$('tp-search').value.toLocaleLowerCase('tr').trim();if(q&&!mode.startsWith('top'))rows=rows.filter(r=>(name(r)+' '+r.lig).toLocaleLowerCase('tr').includes(q));if(!mode.startsWith('top')&&!['star','opp','discover'].includes(mode))rows=$('tp-order').value==='prob'?sorted(rows,focus):[...rows].sort((a,b)=>dt(a)-dt(b)); if (['star','opp','discover' ,'top20' ].includes(mode)) {
+  rows.sort((a,b) => dt(a)-dt(b));
+} $('tp-note').textContent=`${rows.length} maç · ${description||'Orijinal kilitli seçimler ve model olasılıkları.'}`;for(const r of rows.slice(0,limit)){const card=el('article',undefined,'tp-match');card.append(el('small',`${r.lig||'—'} · ${stamp(r.tarih)}`),el('h3',name(r)),el('div',`${pick(r).replace('UST','ÜST').replace('RISKLI','RİSKLİ')||'Seçim yok'}${prob(r)===null?'':' · '+fmt(prob(r))}`,'tp-pick'));const details=el('details');details.append(el('summary','Tüm gol yüzdeleri'));const grid=el('div',undefined,'tp-probs');for(const l of lines){const item=el('span',l+' ÜST');item.append(el('b',fmt(p(r,l))));grid.append(item)}details.append(grid);card.append(details);if(focus&&line(r)!==focus)card.append(el('small',focus+' ÜST model olasılığı: '+fmt(p(r,focus))));out.append(card)}if(!rows.length)out.append(el('p','Bu bölümde güncel maç yok.','tp-note'));$('tp-more').hidden=rows.length<=limit;}
+$('tp-search').oninput=()=>{limit=30;render()};$('tp-order').onchange=()=>{limit=30;render()};$('tp-more').onclick=()=>{limit+=30;render()};async function load(){const token=++generation;try{const [a,b]=await Promise.all(['panel_tahminler.json','v18_dogrulanan_sonuclar.json'].map(async f=>{const r=await fetch('./'+f,{cache:'no-store'});if(!r.ok)throw Error(f+' HTTP '+r.status);return r.json()}));if(token!==generation)return;if(!Array.isArray(a.tahminler)||!Array.isArray(b.kayitlar))throw Error('JSON biçimi');current=a.tahminler;past=b.kayitlar;ready=true;err='';$('tp-data-status').textContent=`${future().length} güncel ulusal lig maçı · Son veri: ${stamp(a.olusturulma_utc)}`;}catch(e){if(token!==generation)return;ready=false;err='Veri okunamadı: '+e.message;$('tp-data-status').textContent=err}if(!$('tp-custom').hidden)render()}
+$('refresh').addEventListener('click',load);open(location.hash.slice(1)||'home',false);load();})();
+</script>
+
+<style>
+#mersin-lab-panel {
+  display: none !important;
+}
+#mersin-center {
+  margin-top: 18px;
+}
+#mersin-center .tp-probs b {
+  font-size: 16px;
+}
+#mersin-models {
+  margin-bottom: 15px;
+}
+#mersin-list {
+  margin-top: 12px;
+}
+</style>
+
+<script>
+(() => {
+  "use strict";
+
+  const $ = id => document.getElementById(id);
+  const menu = $("tp-home");
+
+  if (!menu) return;
+
+  const section = document.createElement("section");
+  section.className = "tp-group";
+
+  section.innerHTML = `
+    <h2>MERSİN MATEMATİK MERKEZİ</h2>
+
+    <div class="tp-grid">
+      <button type="button"
+        class="tp-tile opp"
+        id="mersin-open">
+        <b>💎 MERSİN LAB</b>
+        <small>Bağımsız matematik merkezi</small>
+      </button>
+    </div>
+
+    <div id="mersin-center" hidden>
+
+      <h2>BAĞIMSIZ MATEMATİK MODELLERİ</h2>
+
+      <div class="tp-grid"
+        id="mersin-models"></div>
+
+      <div id="mersin-screen" hidden>
+
+        <div class="tp-controls">
+          <button type="button"
+            id="mersin-back">
+            ← Modeller
+          </button>
+
+          <button type="button"
+            class="secondary"
+            id="mersin-refresh">
+            Yenile
+          </button>
+        </div>
+
+        <h2 id="mersin-title"></h2>
+
+        <p id="mersin-info"
+          class="tp-note"
+          role="status"></p>
+
+        <div class="tp-controls">
+          <input
+            id="mersin-search"
+            type="search"
+            placeholder="Takım veya lig ara">
+        </div>
+
+        <div id="mersin-list"
+          class="tp-list"></div>
+
+        <button type="button"
+          id="mersin-more"
+          class="secondary"
+          hidden>
+          Daha fazla göster
+        </button>
+
+      </div>
+    </div>
+  `;
+
+  menu.appendChild(section);
+
+  const models = [
+    ["PUSULA X", "İstatistiksel analiz"],
+    ["ATLAS X", "Takım güç analizi"],
+    ["RADAR X", "Gol sapması analizi"],
+    ["MATRIX X", "Olasılık analizi"],
+    ["TEMPO X", "Gol dağılımı"],
+    ["MERSİN", "Birleşik matematik"]
+  ];
+
+  const lines = [
+    "1.5", "2.5", "3.5",
+    "4.5", "5.5", "6.5"
+  ];
+
+  let selected = "";
+  let rows = [];
+  let mersinUpdated = null;
+  let limit = 30;
+  let generation = 0;
+  let ready = false;
+
+  function node(tag, text, cls) {
+    const e = document.createElement(tag);
+
+    if (text !== undefined) {
+      e.textContent = text;
+    }
+
+    if (cls) {
+      e.className = cls;
+    }
+
+    return e;
+  }
+
+  function matchName(r) {
+    return (
+      (r.ev_sahibi || "—") +
+      " – " +
+      (r.deplasman || "—")
+    );
+  }
+
+  function normalize(text) {
+    return String(text || "")
+      .toLocaleLowerCase("tr")
+      .replace(/ı/g, "i")
+      .replace(/ğ/g, "g")
+      .replace(/ü/g, "u")
+      .replace(/ş/g, "s")
+      .replace(/ö/g, "o")
+      .replace(/ç/g, "c");
+  }
+
+  function output(r) {
+    const motors = r.motorlar || {};
+
+    if (selected === "MERSİN") {
+      return (
+        motors["MERSİN"] ??
+        motors["MERSIN"] ??
+        r.olasiliklar ??
+        null
+      );
+    }
+
+    return motors[selected] ?? null;
+  }
+
+  function probability(data, line) {
+    if (!data) return null;
+
+    const value =
+      data[line] ??
+      data[line + "_ust"] ??
+      data.olasiliklar?.[line] ??
+      data.olasiliklar?.[line + "_ust"];
+
+    if (
+      typeof value !== "number" ||
+      !Number.isFinite(value) ||
+      value < 0 ||
+      value > 100
+    ) {
+      return null;
+    }
+
+    return value;
+  }
+
+  function color(value) {
+    if (value === null) return "#94a3b8";
+    if (value >= 80) return "#22c55e";
+    if (value >= 70) return "#c46a35";
+    if (value >= 50) return "#e9f0fb";
+    return "#94a3b8";
+  }
+
+  function render() {
+    if (!ready) return;
+
+    const list = $("mersin-list");
+    list.replaceChildren();
+
+    const query = normalize(
+      $("mersin-search").value
+    ).trim();
+
+    const future = rows.filter(r =>
+      Date.parse(r.tarih) > Date.now()
+    );
+
+    const active = future.filter(r =>
+      output(r) !== null
+    ).length;
+
+    const filtered = future.filter(r =>
+      normalize(
+        matchName(r) + " " + (r.lig || "")
+      ).includes(query)
+    ).sort((a, b) =>
+      Date.parse(a.tarih) -
+      Date.parse(b.tarih)
+    );
+
+    $("mersin-info").textContent =
+      "DENEYSEL | " + mersinFreshnessLabel(mersinUpdated) +
+      " | Güncel maç: " + future.length +
+      " | Aktif: " + active +
+      " | Yetersiz veri: " +
+      (future.length - active) +
+      " | Gösterilen: " +
+      Math.min(limit, filtered.length) +
+      "/" + filtered.length +
+      " • Model yüzdeleri doğrulanmış " +
+      "başarı oranı değildir.";
+
+    for (const r of filtered.slice(0, limit)) {
+
+      const card = node(
+        "article",
+        undefined,
+        "tp-match"
+      );
+
+      const date = new Date(r.tarih);
+
+      card.append(
+        node(
+          "small",
+          (r.lig || "—") + " • " +
+          date.toISOString()
+            .slice(0, 16)
+            .replace("T", " ") +
+          " UTC"
+        ),
+        node("h3", matchName(r))
+      );
+
+      const data = output(r);
+
+      const grid = node(
+        "div",
+        undefined,
+        "tp-probs"
+      );
+
+      if (!data) {
+
+        card.append(
+          node(
+            "p",
+            "YETERSİZ VERİ",
+            "tp-note"
+          )
+        );
+
+      } else if (selected === "RADAR X") {
+
+        const radarFields = [
+          ["sapma", "Sapma"],
+          ["lig_ortalama", "Lig ortalaması"],
+          ["takim_ortalama", "Takım ortalaması"]
+        ];
+
+        for (const [key, title] of radarFields) {
+
+          const value = data[key];
+
+          const cell = node("span", title);
+
+          cell.append(
+            node(
+              "b",
+              Number.isFinite(value)
+                ? value.toFixed(2)
+                : "—"
+            )
+          );
+
+          grid.append(cell);
+        }
+
+        card.append(
+          grid,
+          node(
+            "small",
+            "RADAR X olasılık yüzdesi üretmez."
+          )
+        );
+
+      } else {
+
+        for (const line of lines) {
+
+          const value = probability(data, line);
+
+          const cell = node(
+            "span",
+            line + " ÜST"
+          );
+
+          const result = node(
+            "b",
+            value === null
+              ? "—"
+              : "%" + value.toFixed(2)
+          );
+
+          result.style.color = color(value);
+
+          cell.append(result);
+          grid.append(cell);
+        }
+
+        card.append(grid);
+      }
+
+      list.append(card);
+    }
+
+    if (!filtered.length) {
+      list.append(
+        node(
+          "p",
+          "Güncel maç bulunamadı.",
+          "tp-note"
+        )
+      );
+    }
+
+    $("mersin-more").hidden =
+      filtered.length <= limit;
+  }
+
+  async function load() {
+
+    const token = ++generation;
+
+    ready = false;
+
+    $("mersin-info").textContent =
+      "Model verileri yükleniyor…";
+
+    $("mersin-list").replaceChildren();
+    $("mersin-more").hidden = true;
+
+    const urls = [
+      "mersin_lab/mersin_panel.json",
+      "./mersin_panel.json"
+    ];
+
+    let error;
+
+    for (const url of urls) {
+
+      try {
+
+        const response = await fetch(
+          url,
+          { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+          throw new Error(
+            "HTTP " + response.status
+          );
+        }
+
+        const data = await response.json();
+
+        const records = Array.isArray(data)
+          ? data
+          : data.maclar ??
+            data.kayitlar ??
+            data.tahminler ??
+            data.fikstur;
+
+        if (!Array.isArray(records)) {
+          throw new Error(
+            "Maç listesi bulunamadı"
+          );
+        }
+
+        if (token !== generation) return;
+
+        mersinUpdated = data.guncelleme ?? null;
+        rows = records;
+        ready = true;
+
+        render();
+        return;
+
+      } catch (e) {
+        error = e;
+      }
+    }
+
+    if (token === generation) {
+
+      $("mersin-info").textContent =
+        "MERSİN verisi okunamadı: " +
+        (error?.message || "Bilinmeyen hata");
+    }
+  }
+
+  function back() {
+
+    generation++;
+    ready = false;
+    selected = "";
+
+    $("mersin-screen").hidden = true;
+    $("mersin-models").hidden = false;
+  }
+
+  for (const [name, description] of models) {
+
+    const button = node(
+      "button",
+      undefined,
+      "tp-tile"
+    );
+
+    button.type = "button";
+
+    button.append(
+      node("b", name),
+      node("small", description)
+    );
+
+    button.onclick = () => {
+
+      selected = name;
+      limit = 30;
+
+      $("mersin-models").hidden = true;
+      $("mersin-screen").hidden = false;
+      $("mersin-title").textContent = name;
+      $("mersin-search").value = "";
+
+      load();
+    };
+
+    $("mersin-models").append(button);
+  }
+
+  $("mersin-open").onclick = () => {
+
+    const center = $("mersin-center");
+
+    center.hidden = !center.hidden;
+
+    if (!center.hidden) {
+      back();
+    } else {
+      generation++;
+      ready = false;
+    }
+  };
+
+  $("mersin-back").onclick = back;
+
+  $("mersin-refresh").onclick = load;
+
+  $("mersin-search").oninput = () => {
+    limit = 30;
+    render();
+  };
+
+  $("mersin-more").onclick = () => {
+    limit += 30;
+    render();
+  };
+
+})();
+</script>
+<style>
+#tp-live-performance {
+  margin: 18px 0;
+  padding: 14px;
+}
+#tp-live-performance .stats {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+#tp-live-performance article {
+  padding: 12px;
+  min-width: 0;
+}
+#tp-live-performance strong {
+  display: block;
+  font-size: 24px;
+  overflow-wrap: anywhere;
+}
+#tp-live-performance .win {
+  color: #22c55e;
+}
+#tp-live-performance .loss {
+  color: #f87171;
+}
+</style>
+
+<script>
+(() => {
+  "use strict";
+
+  const menu = document.getElementById("tp-home");
+
+  if (!menu) return;
+
+  const section = document.createElement("section");
+
+  section.id = "tp-live-performance";
+  section.className = "panel";
+
+  section.innerHTML = `
+    <h2>📊 GERÇEK TAHMİN PERFORMANSI</h2>
+
+    <div class="stats">
+
+      <article>
+        <span>✅ Doğru tahmin</span>
+        <strong class="win"
+          data-result-copy="wins">—</strong>
+      </article>
+
+      <article>
+        <span>❌ Yanlış tahmin</span>
+        <strong class="loss"
+          data-result-copy="losses">—</strong>
+      </article>
+
+      <article>
+        <span>Başarı oranı</span>
+        <strong
+          data-result-copy="winrate">—</strong>
+      </article>
+
+      <article>
+        <span>Bekleyen kayıt</span>
+        <strong
+          data-result-copy="pending">—</strong>
+      </article>
+
+      <article>
+        <span>Bugünkü başarı</span>
+        <strong
+          data-result-copy="todayrate">—</strong>
+      </article>
+
+      <article>
+        <span>Haftalık başarı</span>
+        <strong
+          data-result-copy="weekrate">—</strong>
+      </article>
+
+      <article>
+        <span>Aylık başarı</span>
+        <strong
+          data-result-copy="monthrate">—</strong>
+      </article>
+
+      <article>
+        <span>Seçimsiz / PAS</span>
+        <strong
+          data-result-copy="ungraded">—</strong>
+      </article>
+
+    </div>
+
+    <p class="tp-note">
+      Yalnızca doğrulanmış ve değerlendirilmiş
+      tahminler başarı hesabına girer.
+    </p>
+
+    <button type="button"
+      class="secondary"
+      id="tp-performance-details">
+      📋 Geçmiş maç sonuçları
+    </button>
+  `;
+
+  menu.prepend(section);
+
+  const copies = [
+    ...section.querySelectorAll(
+      "[data-result-copy]"
+    )
+  ];
+
+  function sync() {
+
+    for (const target of copies) {
+
+      const source = document.getElementById(
+        target.dataset.resultCopy
+      );
+
+      const value =
+        source?.textContent || "—";
+
+      if (target.textContent !== value) {
+        target.textContent = value;
+      }
+    }
+  }
+
+  function start() {
+
+    const source = document.getElementById(
+      "dashboard-results"
+    );
+
+    if (source) {
+
+      const observer = new MutationObserver(sync);
+
+      observer.observe(source, {
+        childList: true,
+        subtree: true,
+        characterData: true
+      });
+    }
+
+    sync();
+  }
+
+  if (document.readyState === "loading") {
+
+    document.addEventListener(
+      "DOMContentLoaded",
+      start
+    );
+
+  } else {
+    start();
+  }
+
+  document.getElementById(
+    "tp-performance-details"
+  ).onclick = () => {
+    window.tpOpen?.("results");
+  };
+
+})();
+</script>
+   <style>
+#mersin-performans {
+  margin: 15px 0;
+  padding: 12px;
+}
+#mersin-performans .stats {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 8px;
+}
+#mersin-performans article {
+  padding: 10px;
+  min-width: 0;
+}
+#mersin-performans strong {
+  display: block;
+  font-size: 23px;
+}
+#mersin-performans .dogru {
+  color: #22c55e;
+}
+#mersin-performans .yanlis {
+  color: #f87171;
+}
+#mersin-performans table {
+  min-width: 440px;
+  font-size: 13px;
+}
+</style>
+
+<script>
+(() => {
+  "use strict";
+
+  const $ = id => document.getElementById(id);
+
+  const screen = $("mersin-screen");
+  const title = $("mersin-title");
+
+  if (!screen || !title) return;
+
+  const panel = document.createElement("section");
+
+  panel.id = "mersin-performans";
+  panel.className = "panel";
+
+  title.after(panel);
+
+  let generation = 0;
+
+  const lines = [
+    "1.5", "2.5", "3.5",
+    "4.5", "5.5", "6.5"
+  ];
+
+  function fmt(value) {
+
+    return typeof value === "number"
+      && Number.isFinite(value)
+      ? String(value)
+      : "—";
+  }
+
+  function percent(value) {
+
+    return typeof value === "number"
+      && Number.isFinite(value)
+      ? "%" + value.toFixed(2)
+      : "—";
+  }
+
+  function node(tag, value, cls) {
+
+    const e = document.createElement(tag);
+
+    if (value !== undefined) {
+      e.textContent = value;
+    }
+
+    if (cls) e.className = cls;
+
+    return e;
+  }
+
+  function card(grid, label, value, cls) {
+
+    const article = node("article");
+
+    article.append(
+      node("span", label),
+      node("strong", value, cls)
+    );
+
+    grid.append(article);
+  }
+
+  function render(name, data, updated) {
+
+    panel.replaceChildren();
+
+    panel.append(
+      node("h3", name + " — PERFORMANS"),
+      node(
+        "p",
+        "Maç öncesi kilitlenmiş deneysel kayıtlar",
+        "tp-note"
+      )
+    );
+
+    const grid = node(
+      "div", undefined, "stats"
+    );
+
+    card(grid, "Doğru",
+      fmt(data.dogru), "dogru");
+
+    card(grid, "Yanlış",
+      fmt(data.yanlis), "yanlis");
+
+    card(grid, "Başarı",
+      percent(data.basari));
+
+    card(grid, "Bekleyen",
+      fmt(data.bekleyen));
+
+    card(grid, "Toplam kayıt",
+      fmt(data.toplam));
+
+    card(grid, "PAS",
+      fmt(data.pas));
+
+    card(grid, "Günlük başarı",
+      percent(data.gunluk?.basari));
+
+    card(grid, "Haftalık başarı",
+      percent(data.haftalik?.basari));
+
+    card(grid, "Aylık başarı",
+      percent(data.aylik?.basari));
+
+    card(grid, "Yetersiz veri",
+      fmt(data.yetersiz_veri));
+
+    if (name !== "RADAR X") {
+
+      card(grid, "Brier skoru",
+        fmt(data.brier));
+
+    }
+
+    panel.append(grid);
+
+    if (name !== "RADAR X") {
+
+      panel.append(
+        node("h3", "GOL ÇİZGİSİ PERFORMANSI")
+      );
+
+      const wrap = node(
+        "div", undefined, "scroll"
+      );
+
+      const table = node("table");
+      const head = node("thead");
+      const tr = node("tr");
+
+      for (const label of [
+        "Çizgi", "Doğru", "Yanlış",
+        "Başarı", "Brier"
+      ]) {
+        tr.append(node("th", label));
+      }
+
+      head.append(tr);
+      table.append(head);
+
+      const body = node("tbody");
+
+      for (const line of lines) {
+
+        const d = data.cizgiler?.[line] || {};
+        const row = node("tr");
+
+        row.append(
+          node("td", line + " ÜST"),
+          node("td", fmt(d.dogru), "dogru"),
+          node("td", fmt(d.yanlis), "yanlis"),
+          node("td", percent(d.basari)),
+          node("td", fmt(d.brier))
+        );
+
+        body.append(row);
+      }
+
+      table.append(body);
+      wrap.append(table);
+      panel.append(wrap);
+
+      panel.append(
+        node(
+          "p",
+          "Brier skorunda düşük değer daha iyidir.",
+          "tp-note"
+        )
+      );
+
+    } else {
+
+      panel.append(
+        node(
+          "p",
+          "RADAR X gol sapmasının yönüne göre " +
+          "değerlendirilir. Nötr kayıtlar PAS sayılır.",
+          "tp-note"
+        )
+      );
+    }
+
+    const details = node("details");
+
+    details.append(
+      node("summary", "Geçmiş model sonuçları")
+    );
+
+    const records = Array.isArray(data.kayitlar)
+      ? data.kayitlar
+      : [];
+
+    const list = node(
+      "div", undefined, "tp-list"
+    );
+
+    let limit = 30;
+
+    const ordered = [...records].sort(
+      (a,b) => Date.parse(b.tarih) -
+               Date.parse(a.tarih)
+    );
+
+    const more = node(
+      "button", "Daha fazla göster", "secondary"
+    );
+
+    more.type = "button";
+
+    function showRecords() {
+
+      list.replaceChildren();
+
+      for (const r of ordered.slice(0, limit)) {
+
+        const item = node(
+          "article", undefined, "tp-match"
+        );
+
+        const status =
+          r.sonuc === "DOGRU" ? "DOĞRU" :
+          r.sonuc === "YANLIS" ? "YANLIŞ" :
+          r.sonuc === "BEKLIYOR" ? "BEKLİYOR" :
+          "PAS";
+
+        const cls =
+          r.sonuc === "DOGRU" ? "dogru" :
+          r.sonuc === "YANLIS" ? "yanlis" :
+          "";
+
+        const selection = r.secim
+          ? name === "RADAR X"
+            ? r.secim
+            : r.secim + " ÜST"
+          : "PAS";
+
+        item.append(
+          node("small", r.lig || "—"),
+          node(
+            "h3",
+            (r.ev_sahibi || "—") +
+            " – " +
+            (r.deplasman || "—")
+          ),
+          node(
+            "p",
+            "Seçim: " + selection +
+            (r.yuzde != null
+              ? " · " + percent(r.yuzde)
+              : "")
+          ),
+          node(
+            "p",
+            "Skor: " + (r.skor || "—")
+          ),
+          node("b", status, cls)
+        );
+
+        list.append(item);
+      }
+
+      if (!ordered.length) {
+        list.append(
+          node(
+            "p",
+            "Henüz kayıt bulunmuyor.",
+            "tp-note"
+          )
+        );
+      }
+
+      more.hidden = ordered.length <= limit;
+    }
+
+    more.onclick = () => {
+      limit += 30;
+      showRecords();
+    };
+
+    details.append(list, more);
+    panel.append(details);
+
+    showRecords();
+
+    panel.append(
+      node(
+        "p",
+        "Son rapor: " + mersinFreshnessLabel(updated),
+        "tp-note"
+      )
+    );
+  }
+
+  async function loadPerformance() {
+
+    const name = title.textContent.trim();
+
+    if (!name || screen.hidden) return;
+
+    const token = ++generation;
+
+    panel.textContent =
+      "Model performansı yükleniyor…";
+
+    const urls = [
+      "mersin_lab/mersin_performans.json",
+      "./mersin_performans.json"
+    ];
+
+    for (const url of urls) {
+
+      try {
+
+        const response = await fetch(
+          url,
+          { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+          throw new Error(
+            "HTTP " + response.status
+          );
+        }
+
+        const report = await response.json();
+
+        const key = name === "MERSİN"
+          ? "MERSIN"
+          : name;
+
+        const data = report.modeller?.[key];
+
+        if (!data) {
+          throw new Error(
+            "Model kaydı bulunamadı"
+          );
+        }
+
+        if (token !== generation) return;
+
+        render(name, data, report.guncelleme);
+
+        return;
+
+      } catch (error) {
+        console.warn(error);
+      }
+    }
+
+    if (token === generation) {
+
+      panel.textContent =
+        "Performans raporu henüz okunamadı. " +
+        "MERSİN LAB V17 sonuç dosyası kontrol edilmeli.";
+    }
+  }
+
+  const observer = new MutationObserver(
+    loadPerformance
+  );
+
+  observer.observe(title, {
+    childList: true,
+    characterData: true,
+    subtree: true
+  });
+
+  observer.observe(screen, {
+    attributes: true,
+    attributeFilter: ["hidden"]
+  });
+
+  $("mersin-refresh")?.addEventListener(
+    "click",
+    loadPerformance
+  );
+
+})();
+</script>
+   <script>
+(() => {
+  "use strict";
+
+  const menu = document.getElementById("tp-home");
+  const panel = document.getElementById(
+    "tp-live-performance"
+  );
+  const results = document.getElementById(
+    "dashboard-results"
+  );
+
+  if (!menu || !panel || !results) return;
+
+  results.prepend(panel);
+
+  const oldButton = document.getElementById(
+    "tp-performance-details"
+  );
+
+  if (oldButton) {
+    oldButton.remove();
+  }
+
+  const section = document.createElement("section");
+
+  section.className = "tp-group";
+
+  section.innerHTML = `
+    <h2>PERFORMANS MERKEZİ</h2>
+
+    <div class="tp-grid">
+
+      <button type="button"
+        class="tp-tile opp"
+        id="open-main-performance">
+
+        <b>📊 PERFORMANS</b>
+
+        <small>
+          Doğru / yanlış / başarı oranı
+        </small>
+
+      </button>
+
+    </div>
+  `;
+
+  menu.prepend(section);
+
+  document.getElementById(
+    "open-main-performance"
+  ).onclick = () => {
+
+    window.tpOpen("results");
+
+    document.getElementById(
+      "tp-title"
+    ).textContent = "PERFORMANS MERKEZİ";
+
+  };
+
+})();
+</script>
+   <style>
+#akademi-open {
+  background: #29251b;
+  border-color: #b89b50;
+  color: #eabf65;
+}
+
+#akademi-center {
+  margin-top: 20px;
+}
+
+#akademi-center .tp-tile {
+  min-height: 95px;
+}
+
+#akademi-center .tp-tile b {
+  color: #eabf65;
+}
+
+#akademi-content {
+  margin-top: 15px;
+}
+
+#akademi-content table {
+  min-width: 480px;
+}
+
+#akademi-content .dogru {
+  color: #22c55e;
+}
+
+#akademi-content .yanlis {
+  color: #f87171;
+}
+</style>
+
+<script>
+(() => {
+  "use strict";
+
+  const $ = id => document.getElementById(id);
+
+  const mersin = $("mersin-open");
+
+  if (!mersin) return;
+
+  const grid = mersin.parentElement;
+  const section = grid.closest(".tp-group");
+
+  if (!section) return;
+
+  const heading = section.querySelector("h2");
+
+  if (heading) {
+    heading.textContent =
+      "MATEMATİK VE ARAŞTIRMA MERKEZİ";
+  }
+
+  const button = document.createElement("button");
+
+  button.type = "button";
+  button.id = "akademi-open";
+  button.className = "tp-tile";
+
+  button.innerHTML = `
+    <b>🏛️ MATEMATİK AKADEMİSİ</b>
+    <small>Bilimsel araştırma merkezi</small>
+  `;
+
+  grid.append(button);
+
+  const center = document.createElement("div");
+
+  center.id = "akademi-center";
+  center.hidden = true;
+
+  center.innerHTML = `
+    <h2>MATEMATİK AKADEMİSİ V1</h2>
+
+    <div class="tp-controls">
+      <button type="button"
+        id="akademi-close">
+        ← Ana menü
+      </button>
+    </div>
+
+    <div id="akademi-menu"
+      class="tp-grid"></div>
+
+    <div id="akademi-screen" hidden>
+
+      <div class="tp-controls">
+        <button type="button"
+          id="akademi-back">
+          ← Akademi
+        </button>
+      </div>
+
+      <h2 id="akademi-title"></h2>
+
+      <div id="akademi-content"
+        class="panel"></div>
+
+    </div>
+  `;
+
+  section.append(center);
+
+  const modules = [
+    [
+      "league",
+      "🏆 ŞAMPİYONLAR LİGİ",
+      "Matematik performans yarışması"
+    ],
+    [
+      "arena",
+      "⚔️ MATEMATİK ARENASI",
+      "Aynı maçta model karşılaştırması"
+    ],
+    [
+      "dna",
+      "🧬 MATEMATİK DNA",
+      "Güçlü ve zayıf alanlar"
+    ],
+    [
+      "errors",
+      "🔬 HATA LABORATUVARI",
+      "Yanlışların bilimsel analizi"
+    ],
+    [
+      "challenger",
+      "👑 ŞAMPİYON VE MEYDAN OKUYAN",
+      "Yeni matematik testleri"
+    ],
+    [
+      "health",
+      "🛡️ SİSTEM SAĞLIK MERKEZİ",
+      "Teknik denetim"
+    ],
+    [
+      "calibration",
+      "🎯 KALİBRASYON MERKEZİ",
+      "Olasılık güvenilirliği"
+    ],
+    [
+      "archive",
+      "📚 ŞAMPİYONLAR ARŞİVİ",
+      "Haftalık ve aylık kayıtlar"
+    ]
+  ];
+
+  let generation = 0;
+
+  function node(tag, value, cls) {
+
+    const e = document.createElement(tag);
+
+    if (value !== undefined) {
+      e.textContent = value;
+    }
+
+    if (cls) e.className = cls;
+
+    return e;
+  }
+
+  function fmt(value) {
+    return value == null ? "—" : String(value);
+  }
+
+  function percent(value) {
+    return typeof value === "number"
+      && Number.isFinite(value)
+      ? "%" + value.toFixed(2)
+      : "—";
+  }
+
+  function back() {
+
+    generation++;
+
+    $("akademi-menu").hidden = false;
+    $("akademi-screen").hidden = true;
+  }
+
+  function close() {
+
+    back();
+    center.hidden = true;
+  }
+
+  button.onclick = () => {
+
+    const opening = center.hidden;
+
+    close();
+
+    if (opening) {
+
+      const mersinCenter = $("mersin-center");
+
+      if (mersinCenter) {
+        mersinCenter.hidden = true;
+      }
+
+      center.hidden = false;
+
+      center.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+    }
+  };
+
+  mersin.addEventListener("click", close);
+
+  $("akademi-close").onclick = () => {
+
+    close();
+
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  };
+
+  $("akademi-back").onclick = back;
+
+  async function league() {
+
+    const token = ++generation;
+
+    const content = $("akademi-content");
+
+    content.textContent =
+      "Performans raporu yükleniyor…";
+
+    try {
+
+      const response = await fetch(
+        "mersin_lab/mersin_performans.json",
+        { cache: "no-store" }
+      );
+
+      if (!response.ok) {
+        throw new Error("HTTP " + response.status);
+      }
+
+      const report = await response.json();
+
+      if (!report.modeller) {
+        throw new Error("Model raporu bulunamadı");
+      }
+
+      if (token !== generation) return;
+
+      content.replaceChildren();
+
+      content.append(
+        node("h3", "MATEMATİK PERFORMANS TABLOSU"),
+        node(
+          "p",
+          "Maç öncesinde kilitlenmiş kayıtlar.",
+          "tp-note"
+        )
+      );
+
+      const wrap = node(
+        "div", undefined, "scroll"
+      );
+
+      const table = node("table");
+      const head = node("thead");
+      const header = node("tr");
+
+      for (const label of [
+        "Model",
+        "Doğru",
+        "Yanlış",
+        "Bekleyen",
+        "Başarı",
+        "Brier"
+      ]) {
+        header.append(node("th", label));
+      }
+
+      head.append(header);
+      table.append(head);
+
+      const body = node("tbody");
+
+      const models = [
+        "PUSULA X",
+        "ATLAS X",
+        "MATRIX X",
+        "TEMPO X",
+        "MERSIN"
+      ];
+
+      for (const name of models) {
+
+        const d = report.modeller[name];
+
+        if (!d) continue;
+
+        const row = node("tr");
+
+        row.append(
+          node("td",
+            name === "MERSIN" ? "MERSİN" : name),
+          node("td", fmt(d.dogru), "dogru"),
+          node("td", fmt(d.yanlis), "yanlis"),
+          node("td", fmt(d.bekleyen)),
+          node("td", percent(d.basari)),
+          node("td", fmt(d.brier))
+        );
+
+        body.append(row);
+      }
+
+      table.append(body);
+      wrap.append(table);
+      content.append(wrap);
+
+      const radar = report.modeller["RADAR X"];
+
+      if (radar) {
+
+        content.append(
+          node("h3", "RADAR X — ÖZEL KATEGORİ"),
+          node(
+            "p",
+            "Doğru: " + fmt(radar.dogru) +
+            " | Yanlış: " + fmt(radar.yanlis) +
+            " | Bekleyen: " + fmt(radar.bekleyen) +
+            " | Başarı: " + percent(radar.basari)
+          )
+        );
+      }
+
+      content.append(
+        node("h3", "🏆 Haftanın şampiyonu"),
+        node(
+          "p",
+          "Ortak maç değerlendirmesi bekleniyor.",
+          "tp-note"
+        ),
+        node("h3", "👑 Ayın şampiyonu"),
+        node(
+          "p",
+          "Yeterli karşılaştırılabilir veri bekleniyor.",
+          "tp-note"
+        ),
+        node(
+          "p",
+          "Son güncelleme: " +
+          mersinFreshnessLabel(report.guncelleme),
+          "tp-note"
+        )
+      );
+
+      content.append(
+        node(
+          "p",
+          "Adil sıralama için aynı maçlar ve aynı " +
+          "gol çizgileri karşılaştırılacaktır. " +
+          "Bu tablo tek başına şampiyon belirlemez.",
+          "tp-note"
+        )
+      );
+
+    } catch (error) {
+
+      if (token !== generation) return;
+
+      content.textContent =
+        "Performans verisi okunamadı: " +
+        error.message;
+    }
+  }
+
+  for (const [key, name, description] of modules) {
+
+    const tile = node(
+      "button", undefined, "tp-tile"
+    );
+
+    tile.type = "button";
+
+    tile.append(
+      node("b", name),
+      node("small", description)
+    );
+
+    tile.onclick = () => {
+
+      generation++;
+
+      $("akademi-menu").hidden = true;
+      $("akademi-screen").hidden = false;
+      $("akademi-title").textContent = name;
+
+      if (key === "league") {
+
+        league();
+
+      } else {
+
+        $("akademi-content").textContent =
+          "Bu merkezin veri bağlantısı henüz kurulmadı.";
+      }
+    };
+
+    $("akademi-menu").append(tile);
+  }
+
+})();
+</script>
+   <script>
+(() => {
+  "use strict";
+
+  const $ = id => document.getElementById(id);
+
+  const menu = $("akademi-menu");
+  const content = $("akademi-content");
+
+  if (!menu || !content) return;
+
+  const models = [
+    "PUSULA X",
+    "ATLAS X",
+    "MATRIX X",
+    "TEMPO X",
+    "MERSIN"
+  ];
+
+  const lines = [
+    "1.5", "2.5", "3.5",
+    "4.5", "5.5", "6.5"
+  ];
+
+  function node(tag, text, cls) {
+
+    const e = document.createElement(tag);
+
+    if (text !== undefined) {
+      e.textContent = text;
+    }
+
+    if (cls) e.className = cls;
+
+    return e;
+  }
+
+  function output(mac, model) {
+
+    return mac.motorlar?.[model]
+      ?? (
+        model === "MERSIN"
+        ? mac.olasiliklar
+        : null
+      );
+  }
+
+  function probability(mac, model, line) {
+
+    const value = output(mac, model)?.[line];
+
+    return typeof value === "number"
+      && Number.isFinite(value)
+      && value >= 0
+      && value <= 100
+      ? value
+      : null;
+  }
+
+  function matchName(mac) {
+
+    return (mac.ev_sahibi || "—")
+      + " – "
+      + (mac.deplasman || "—");
+  }
+
+  async function arena() {
+
+    const screen = node("div");
+
+    content.replaceChildren(screen);
+
+    screen.append(
+      node("h3", "⚔️ MATEMATİK ARENASI"),
+      node(
+        "p",
+        "Aynı maçta bağımsız model karşılaştırması.",
+        "tp-note"
+      )
+    );
+
+    const status = node(
+      "p", "Veriler yükleniyor…", "tp-note"
+    );
+
+    screen.append(status);
+
+    try {
+
+      const response = await fetch(
+        "mersin_lab/mersin_panel.json",
+        { cache: "no-store" }
+      );
+
+      if (!response.ok) {
+        throw new Error("HTTP " + response.status);
+      }
+
+      const data = await response.json();
+
+      const rows = Array.isArray(data)
+        ? data
+        : data.maclar;
+
+      if (!Array.isArray(rows)) {
+        throw new Error("Maç listesi bulunamadı");
+      }
+
+      const matches = rows.filter(
+        m => Date.parse(m.tarih) > Date.now()
+      ).sort(
+        (a,b) => Date.parse(a.tarih)
+               - Date.parse(b.tarih)
+      );
+
+      status.textContent =
+        matches.length + " güncel maç";
+
+      const search = node("input");
+
+      search.type = "search";
+      search.placeholder = "Takım veya lig ara";
+      search.style.width = "100%";
+
+      const select = node("select");
+
+      select.style.width = "100%";
+
+      const market = node("select");
+
+      market.style.width = "100%";
+
+      for (const line of lines) {
+
+        const option = node(
+          "option", line + " ÜST"
+        );
+
+        option.value = line;
+        market.append(option);
+      }
+
+      market.value = "2.5";
+
+      const result = node("div");
+
+      screen.append(
+        search,
+        select,
+        market,
+        result
+      );
+
+      function render() {
+
+        result.replaceChildren();
+
+        const mac = matches[
+          Number(select.value)
+        ];
+
+        if (!mac) {
+
+          result.append(
+            node("p", "Maç bulunamadı.")
+          );
+
+          return;
+        }
+
+        const line = market.value;
+
+        result.append(
+          node("h3", matchName(mac)),
+          node("p", mac.lig || "—", "tp-note"),
+          node("p", line + " ÜST")
+        );
+
+        const values = [];
+
+        for (const model of models) {
+
+          const value = probability(
+            mac, model, line
+          );
+
+          const card = node(
+            "article", undefined, "tp-match"
+          );
+
+          card.append(
+            node(
+              "b",
+              model === "MERSIN"
+                ? "MERSİN"
+                : model
+            )
+          );
+
+          if (value === null) {
+
+            card.append(
+              node(
+                "p",
+                "YETERSİZ VERİ",
+                "tp-note"
+              )
+            );
+
+          } else {
+
+            values.push(value);
+
+            const number = node(
+              "h3", "%" + value.toFixed(2)
+            );
+
+            number.style.color = "#82bfff";
+
+            const track = node("div");
+
+            track.style.cssText =
+              "height:12px;background:#1c2d46;" +
+              "border-radius:6px;overflow:hidden";
+
+            const bar = node("div");
+
+            bar.style.cssText =
+              "height:12px;background:#427bc9;" +
+              "width:" + value + "%";
+
+            track.append(bar);
+
+            card.append(number, track);
+          }
+
+          result.append(card);
+        }
+
+        if (values.length >= 2) {
+
+          const spread =
+            Math.max(...values)
+            - Math.min(...values);
+
+          result.append(
+            node(
+              "h3",
+              "MODEL GÖRÜŞ AYRILIĞI"
+            ),
+            node(
+              "p",
+              spread.toFixed(2)
+              + " yüzde puan fark"
+            ),
+            node(
+              "p",
+              "Karşılaştırılan model: "
+              + values.length,
+              "tp-note"
+            )
+          );
+        }
+
+        const radar =
+          mac.motorlar?.["RADAR X"];
+
+        if (radar) {
+
+          result.append(
+            node("h3", "RADAR X"),
+            node(
+              "p",
+              "Sapma: " +
+              (radar.sapma ?? "—")
+            ),
+            node(
+              "p",
+              "Lig ortalaması: " +
+              (radar.lig_ortalama ?? "—")
+            ),
+            node(
+              "p",
+              "Takım ortalaması: " +
+              (radar.takim_ortalama ?? "—")
+            )
+          );
+        }
+
+        result.append(
+          node(
+            "p",
+            "Model yüzdeleri deneysel çıktılardır. " +
+            "Modellerin aynı görüşte olması " +
+            "doğruluğu garanti etmez.",
+            "tp-note"
+          )
+        );
+      }
+
+      function fill() {
+
+        const q = search.value
+          .toLocaleLowerCase("tr")
+          .trim();
+
+        select.replaceChildren();
+
+        matches.forEach((mac, index) => {
+
+          const name = matchName(mac);
+
+          const text =
+            name + " " + (mac.lig || "");
+
+          if (
+            !text.toLocaleLowerCase("tr")
+              .includes(q)
+          ) return;
+
+          const option = node("option", name);
+
+          option.value = String(index);
+
+          select.append(option);
+        });
+
+        if (!select.options.length) {
+
+          result.textContent =
+            "Aramaya uygun maç bulunamadı.";
+
+          return;
+        }
+
+        render();
+      }
+
+      search.oninput = fill;
+      select.onchange = render;
+      market.onchange = render;
+
+      fill();
+
+    } catch (error) {
+
+      status.textContent =
+        "Arena verisi okunamadı: "
+        + error.message;
+    }
+  }
+
+  const button = [...menu.querySelectorAll(
+    "button"
+  )].find(
+    b => b.textContent.includes(
+      "MATEMATİK ARENASI"
+    )
+  );
+
+  if (button) {
+
+    button.addEventListener("click", arena);
+  }
+
+})();
+</script>
+   <script>
+(() => {
+  "use strict";
+
+  const menu = document.getElementById("akademi-menu");
+  const content = document.getElementById("akademi-content");
+
+  if (!menu || !content) return;
+
+  const models = [
+    "PUSULA X",
+    "ATLAS X",
+    "MATRIX X",
+    "TEMPO X",
+    "MERSIN"
+  ];
+
+  const lines = [
+    "1.5", "2.5", "3.5",
+    "4.5", "5.5", "6.5"
+  ];
+
+  const MIN_SAMPLE = 50;
+
+  function node(tag, text) {
+    const e = document.createElement(tag);
+
+    if (text !== undefined) {
+      e.textContent = text;
+    }
+
+    return e;
+  }
+
+  async function dna() {
+
+    const screen = node("div");
+
+    content.replaceChildren(screen);
+
+    screen.append(
+      node("h3", "🧬 MATEMATİK DNA")
+    );
+
+    const status = node(
+      "p", "Performans verisi yükleniyor..."
+    );
+
+    screen.append(status);
+
+    try {
+
+      const response = await fetch(
+        "mersin_lab/mersin_performans.json",
+        { cache: "no-store" }
+      );
+
+      if (!response.ok) {
+        throw new Error("HTTP " + response.status);
+      }
+
+      const report = await response.json();
+
+      if (!report.modeller) {
+        throw new Error("Model verisi bulunamadı");
+      }
+
+      status.textContent =
+        "Gol çizgilerine göre performans haritası";
+
+      const wrap = node("div");
+
+      wrap.className = "scroll";
+
+      const table = node("table");
+
+      table.style.minWidth = "650px";
+
+      const header = node("tr");
+
+      header.append(node("th", "MODEL"));
+
+      for (const line of lines) {
+
+        header.append(
+          node("th", line + " ÜST")
+        );
+      }
+
+      const head = node("thead");
+
+      head.append(header);
+      table.append(head);
+
+      const body = node("tbody");
+
+      for (const model of models) {
+
+        const row = node("tr");
+
+        row.append(
+          node(
+            "td",
+            model === "MERSIN"
+              ? "MERSİN"
+              : model
+          )
+        );
+
+        for (const line of lines) {
+
+          const d =
+            report.modeller[model]
+              ?.cizgiler?.[line];
+
+          const cell = node("td");
+
+          const count =
+            (d?.dogru || 0)
+            + (d?.yanlis || 0);
+
+          cell.style.textAlign = "center";
+          cell.style.padding = "10px";
+          cell.style.borderRadius = "6px";
+
+          if (
+            count < MIN_SAMPLE ||
+            typeof d?.basari !== "number" ||
+            !Number.isFinite(d.basari)
+          ) {
+
+            cell.style.background = "#273448";
+            cell.style.color = "#a6b5ca";
+
+            cell.append(
+              node("b", "—"),
+              node("div", "N: " + count)
+            );
+
+          } else {
+
+            const rate = d.basari;
+
+            if (rate >= 80) {
+
+              cell.style.background = "#164b35";
+              cell.style.color = "#4ade80";
+
+            } else if (rate >= 65) {
+
+              cell.style.background = "#49351d";
+              cell.style.color = "#fbbf24";
+
+            } else {
+
+              cell.style.background = "#48252e";
+              cell.style.color = "#f87171";
+            }
+
+            cell.append(
+              node("b", "%" + rate.toFixed(1)),
+              node("div", "N: " + count)
+            );
+          }
+
+          row.append(cell);
+        }
+
+        body.append(row);
+      }
+
+      table.append(body);
+      wrap.append(table);
+      screen.append(wrap);
+
+      screen.append(
+        node("h3", "RENK HARİTASI"),
+        node("p", "🟢 %80 ve üzeri"),
+        node("p", "🟠 %65 – %79.99"),
+        node("p", "🔴 %65 altı"),
+        node("p", "⚪ Yetersiz örneklem"),
+        node(
+          "p",
+          "N: Değerlendirilen tahmin sayısı."
+        ),
+        node(
+          "p",
+          "Renkler için en az 50 sonuç gerekir."
+        ),
+        node(
+          "p",
+          "Başarı oranları farklı gol çizgileri " +
+          "arasında tek başına karşılaştırılamaz."
+        ),
+        node(
+          "p",
+          "RADAR X farklı matematiksel ölçüm " +
+          "kullandığı için ayrı değerlendirilir."
+        ),
+        node(
+          "p",
+          "Son rapor: " +
+          mersinFreshnessLabel(report.guncelleme)
+        )
+      );
+
+    } catch (error) {
+
+      status.textContent =
+        "DNA verisi okunamadı: "
+        + error.message;
+    }
+  }
+
+  const button = [
+    ...menu.querySelectorAll("button")
+  ].find(
+    b => b.textContent.includes("MATEMATİK DNA")
+  );
+
+  if (button) {
+    button.addEventListener("click", dna);
+  }
+
+})();
+</script>
+   <script>
+(() => {
+  "use strict";
+
+  const menu = document.getElementById(
+    "akademi-menu"
+  );
+
+  const content = document.getElementById(
+    "akademi-content"
+  );
+
+  if (!menu || !content) return;
+
+  const models = [
+    "PUSULA X",
+    "ATLAS X",
+    "RADAR X",
+    "MATRIX X",
+    "TEMPO X",
+    "MERSIN"
+  ];
+
+  function node(tag, text) {
+
+    const e = document.createElement(tag);
+
+    if (text !== undefined) {
+      e.textContent = text;
+    }
+
+    return e;
+  }
+
+  function group(rows, key) {
+
+    const groups = new Map();
+
+    for (const r of rows) {
+
+      if (!["DOGRU", "YANLIS"]
+        .includes(r.sonuc)) continue;
+
+      const name = key(r);
+
+      if (!groups.has(name)) {
+
+        groups.set(name, {
+          name,
+          dogru: 0,
+          yanlis: 0
+        });
+      }
+
+      const item = groups.get(name);
+
+      if (r.sonuc === "DOGRU") {
+        item.dogru++;
+      } else {
+        item.yanlis++;
+      }
+    }
+
+    return [...groups.values()].sort(
+      (a,b) => b.yanlis - a.yanlis
+    );
+  }
+
+  function table(target, title, rows) {
+
+    target.append(node("h3", title));
+
+    if (!rows.length) {
+
+      target.append(
+        node("p", "Henüz değerlendirilmiş kayıt yok.")
+      );
+
+      return;
+    }
+
+    const wrap = node("div");
+
+    wrap.className = "scroll";
+
+    const t = node("table");
+    const head = node("thead");
+    const header = node("tr");
+
+    for (const label of [
+      "Grup",
+      "Doğru",
+      "Yanlış",
+      "Hata oranı",
+      "Örneklem"
+    ]) {
+
+      header.append(node("th", label));
+    }
+
+    head.append(header);
+    t.append(head);
+
+    const body = node("tbody");
+
+    for (const r of rows) {
+
+      const tr = node("tr");
+
+      const total = r.dogru + r.yanlis;
+
+      const rate = total
+        ? 100 * r.yanlis / total
+        : null;
+
+      const dogru = node("td", r.dogru);
+      dogru.style.color = "#22c55e";
+
+      const yanlis = node("td", r.yanlis);
+      yanlis.style.color = "#f87171";
+
+      tr.append(
+        node("td", r.name),
+        dogru,
+        yanlis,
+        node(
+          "td",
+          rate === null
+            ? "—"
+            : "%" + rate.toFixed(2)
+        ),
+        node("td", total)
+      );
+
+      body.append(tr);
+    }
+
+    t.append(body);
+    wrap.append(t);
+    target.append(wrap);
+  }
+
+  async function laboratory() {
+
+    const screen = node("div");
+
+    content.replaceChildren(screen);
+
+    screen.append(
+      node("h3", "🔬 HATA LABORATUVARI"),
+      node(
+        "p",
+        "Matematiksel hataların bağımsız incelemesi."
+      )
+    );
+
+    const status = node(
+      "p", "Veriler yükleniyor..."
+    );
+
+    screen.append(status);
+
+    try {
+
+      const response = await fetch(
+        "mersin_lab/mersin_performans.json",
+        { cache: "no-store" }
+      );
+
+      if (!response.ok) {
+
+        throw new Error(
+          "HTTP " + response.status
+        );
+      }
+
+      const report = await response.json();
+
+      if (!report.modeller) {
+
+        throw new Error(
+          "Model verisi bulunamadı"
+        );
+      }
+
+      status.textContent =
+        "Son rapor: " +
+        mersinFreshnessLabel(report.guncelleme);
+
+      const select = node("select");
+
+      select.style.width = "100%";
+
+      for (const model of models) {
+
+        const option = node(
+          "option",
+          model === "MERSIN"
+            ? "MERSİN"
+            : model
+        );
+
+        option.value = model;
+
+        select.append(option);
+      }
+
+      screen.append(select);
+
+      const result = node("div");
+
+      screen.append(result);
+
+      function render() {
+
+        result.replaceChildren();
+
+        const model = select.value;
+
+        const data =
+          report.modeller[model];
+
+        if (!data) {
+
+          result.textContent =
+            "Model verisi bulunamadı.";
+
+          return;
+        }
+
+        const rows = Array.isArray(data.kayitlar)
+          ? data.kayitlar
+          : [];
+
+        const evaluated = rows.filter(
+          r => ["DOGRU", "YANLIS"]
+            .includes(r.sonuc)
+        );
+
+        const wrong = evaluated.filter(
+          r => r.sonuc === "YANLIS"
+        );
+
+        result.append(
+          node("h3", "GENEL HATA RAPORU"),
+          node(
+            "p",
+            "Değerlendirilen: " + evaluated.length
+          ),
+          node(
+            "p",
+            "Yanlış tahmin: " + wrong.length
+          ),
+          node(
+            "p",
+            "Hata oranı: " +
+            (
+              evaluated.length
+                ? "%" + (
+                  100 * wrong.length /
+                  evaluated.length
+                ).toFixed(2)
+                : "—"
+            )
+          )
+        );
+
+        table(
+          result,
+          "LİG BAZINDA HATALAR",
+          group(
+            evaluated,
+            r => r.lig || "Bilinmeyen"
+          )
+        );
+
+        table(
+          result,
+          model === "RADAR X"
+            ? "SAPMA YÖNÜ HATALARI"
+            : "GOL ÇİZGİSİ HATALARI",
+          group(
+            evaluated,
+            r => r.secim || "Bilinmeyen"
+          )
+        );
+
+        if (model !== "RADAR X") {
+
+          table(
+            result,
+            "OLASILIK ARALIĞI HATALARI",
+            group(evaluated, r => {
+
+              const p = r.yuzde;
+
+              if (
+                typeof p !== "number" ||
+                !Number.isFinite(p)
+              ) return "Veri yok";
+
+              if (p >= 90) return "%90–100";
+              if (p >= 80) return "%80–89.99";
+              if (p >= 70) return "%70–79.99";
+              if (p >= 60) return "%60–69.99";
+
+              return "%60 altı";
+            })
+          );
+        }
+
+        result.append(
+          node("h3", "YANLIŞ TAHMİN ARŞİVİ")
+        );
+
+        const list = node("div");
+
+        list.className = "tp-list";
+
+        let limit = 30;
+
+        const ordered = [...wrong].sort(
+          (a,b) => Date.parse(b.tarih)
+                 - Date.parse(a.tarih)
+        );
+
+        const more = node(
+          "button", "Daha fazla göster"
+        );
+
+        more.type = "button";
+
+        function renderErrors() {
+
+          list.replaceChildren();
+
+          for (const r of ordered.slice(0, limit)) {
+
+            const card = node("article");
+
+            card.className = "tp-match";
+
+            const status = node(
+              "b", "YANLIŞ"
+            );
+
+            status.style.color = "#f87171";
+
+            card.append(
+              node("small", r.lig || "—"),
+              node(
+                "h3",
+                (r.ev_sahibi || "—") +
+                " – " +
+                (r.deplasman || "—")
+              ),
+              node(
+                "p",
+                "Orijinal seçim: " +
+                (r.secim || "—") +
+                (
+                  model === "RADAR X"
+                    ? ""
+                    : " ÜST"
+                )
+              ),
+              node(
+                "p",
+                "Model yüzdesi: " +
+                (
+                  typeof r.yuzde === "number"
+                    ? "%" + r.yuzde.toFixed(2)
+                    : "—"
+                )
+              ),
+              node(
+                "p",
+                "Gerçek skor: " +
+                (r.skor || "—")
+              ),
+              status
+            );
+
+            list.append(card);
+          }
+
+          if (!ordered.length) {
+
+            list.append(
+              node(
+                "p",
+                "Henüz yanlış sonuç kaydı yok."
+              )
+            );
+          }
+
+          more.hidden =
+            ordered.length <= limit;
+        }
+
+        more.onclick = () => {
+
+          limit += 30;
+
+          renderErrors();
+        };
+
+        result.append(list, more);
+
+        renderErrors();
+
+        result.append(
+          node(
+            "p",
+            "Küçük örneklemler yanıltıcı olabilir. " +
+            "Hata yoğunluğu tek başına hatanın " +
+            "nedenini kanıtlamaz. Matematik " +
+            "formülleri otomatik değiştirilmez."
+          )
+        );
+      }
+
+      select.onchange = render;
+
+      render();
+
+    } catch (error) {
+
+      status.textContent =
+        "Hata raporu okunamadı: " +
+        error.message;
+    }
+  }
+
+  const button = [
+    ...menu.querySelectorAll("button")
+  ].find(
+    b => b.textContent.includes(
+      "HATA LABORATUVARI"
+    )
+  );
+
+  if (button) {
+
+    button.addEventListener(
+      "click", laboratory
+    );
+  }
+
+})();
+</script>
+   <script>
+(() => {
+  "use strict";
+
+  const menu = document.getElementById("akademi-menu");
+  const content = document.getElementById("akademi-content");
+
+  if (!menu || !content) return;
+
+  const models = [
+    "PUSULA X",
+    "ATLAS X",
+    "MATRIX X",
+    "TEMPO X",
+    "MERSIN"
+  ];
+
+  const MIN_SAMPLE = 100;
+
+  function node(tag, text) {
+    const e = document.createElement(tag);
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  function key(r) {
+    if (r.id == null || !r.lig || !r.secim) {
+      return null;
+    }
+
+    return JSON.stringify([
+      r.lig,
+      String(r.id),
+      Date.parse(r.tarih),
+      r.secim
+    ]);
+  }
+
+  function valid(r) {
+
+    return (
+      ["DOGRU", "YANLIS"].includes(r.sonuc) &&
+      typeof r.yuzde === "number" &&
+      Number.isFinite(r.yuzde) &&
+      r.yuzde >= 0 &&
+      r.yuzde <= 100 &&
+      Number.isFinite(Date.parse(r.tarih)) &&
+      Date.parse(r.kilit_zamani) < Date.parse(r.tarih) &&
+      key(r) !== null
+    );
+  }
+
+  function brier(rows) {
+
+    if (!rows.length) return null;
+
+    return rows.reduce((sum, r) => {
+
+      const actual = r.sonuc === "DOGRU" ? 1 : 0;
+
+      return sum + (r.yuzde / 100 - actual) ** 2;
+
+    }, 0) / rows.length;
+  }
+
+  function name(model) {
+    return model === "MERSIN" ? "MERSİN" : model;
+  }
+
+  function selector(value) {
+
+    const select = node("select");
+
+    select.style.width = "100%";
+
+    for (const model of models) {
+
+      const option = node("option", name(model));
+
+      option.value = model;
+      select.append(option);
+    }
+
+    select.value = value;
+
+    return select;
+  }
+
+  async function challenger() {
+
+    const screen = node("div");
+
+    content.replaceChildren(screen);
+
+    screen.append(
+      node("h3", "👑 ŞAMPİYON VE MEYDAN OKUYAN"),
+      node("p", "Bağımsız matematik karşılaştırması")
+    );
+
+    const status = node("p", "Veriler yükleniyor...");
+
+    screen.append(status);
+
+    try {
+
+      const response = await fetch(
+        "mersin_lab/mersin_performans.json",
+        { cache: "no-store" }
+      );
+
+      if (!response.ok) {
+        throw new Error("HTTP " + response.status);
+      }
+
+      const report = await response.json();
+
+      if (!report.modeller) {
+        throw new Error("Model raporu bulunamadı");
+      }
+
+      status.textContent =
+        "Son rapor: " + mersinFreshnessLabel(report.guncelleme);
+
+      const champion = selector("MERSIN");
+      const opponent = selector("PUSULA X");
+
+      screen.append(
+        node("h3", "REFERANS MODEL"),
+        champion,
+        node("h3", "MEYDAN OKUYAN"),
+        opponent
+      );
+
+      const result = node("div");
+
+      screen.append(result);
+
+      function render() {
+
+        result.replaceChildren();
+
+        const a = champion.value;
+        const b = opponent.value;
+
+        if (a === b) {
+
+          result.textContent =
+            "İki farklı model seç.";
+
+          return;
+        }
+
+        const rowsA = (
+          report.modeller[a]?.kayitlar || []
+        ).filter(valid);
+
+        const rowsB = (
+          report.modeller[b]?.kayitlar || []
+        ).filter(valid);
+
+        const mapB = new Map(
+          rowsB.map(r => [key(r), r])
+        );
+
+        const commonA = [];
+        const commonB = [];
+        const seen = new Set();
+
+        for (const r of rowsA) {
+
+          const k = key(r);
+          const other = mapB.get(k);
+
+          if (!other || seen.has(k)) continue;
+
+          if (!r.skor || r.skor !== other.skor) continue;
+
+          if (r.sonuc !== other.sonuc) continue;
+
+          seen.add(k);
+
+          commonA.push(r);
+          commonB.push(other);
+        }
+
+        const count = commonA.length;
+
+        result.append(
+          node("h3", "ORTAK DEĞERLENDİRME"),
+          node("p", "Ortak sonuç: " + count),
+          node("p", "Minimum örneklem: " + MIN_SAMPLE)
+        );
+
+        for (const [model, rows] of [
+          [a, commonA],
+          [b, commonB]
+        ]) {
+
+          const card = node("article");
+
+          card.className = "tp-match";
+
+          const wins = rows.filter(
+            r => r.sonuc === "DOGRU"
+          ).length;
+
+          const losses = rows.length - wins;
+
+          const score = brier(rows);
+
+          card.append(
+            node("h3", name(model)),
+            node("p", "Doğru: " + wins),
+            node("p", "Yanlış: " + losses),
+            node(
+              "p",
+              "Başarı: " +
+              (
+                rows.length
+                  ? "%" + (100 * wins / rows.length).toFixed(2)
+                  : "—"
+              )
+            ),
+            node(
+              "p",
+              "Brier: " +
+              (score === null ? "—" : score.toFixed(6))
+            )
+          );
+
+          result.append(card);
+        }
+
+        result.append(
+          node("h3", "KARŞILAŞTIRMA KARARI")
+        );
+
+        if (count < MIN_SAMPLE) {
+
+          result.append(
+            node("p", "YETERSİZ ORTAK SONUÇ"),
+            node(
+              "p",
+              "Matematiksel üstünlük henüz değerlendirilemez."
+            )
+          );
+
+          return;
+        }
+
+        const scoreA = brier(commonA);
+        const scoreB = brier(commonB);
+
+        const difference = scoreA - scoreB;
+
+        const leader = Math.abs(difference) < 0.000001
+          ? "BERABERE"
+          : difference > 0
+            ? name(b)
+            : name(a);
+
+        const verdict = node(
+          "h3",
+          "Brier lideri: " + leader
+        );
+
+        verdict.style.color = "#eabf65";
+
+        result.append(
+          verdict,
+          node(
+            "p",
+            "Brier farkı: " +
+            Math.abs(difference).toFixed(6)
+          ),
+          node(
+            "p",
+            "Bu sonuç geçici karşılaştırmadır. " +
+            "Kalıcı üstünlük kanıtı değildir."
+          ),
+          node(
+            "p",
+            "Matematik motorları otomatik değiştirilmez."
+          )
+        );
+      }
+
+      champion.onchange = render;
+      opponent.onchange = render;
+
+      render();
+
+    } catch (error) {
+
+      status.textContent =
+        "Karşılaştırma verisi okunamadı: " +
+        error.message;
+    }
+  }
+
+  const button = [
+    ...menu.querySelectorAll("button")
+  ].find(
+    b => b.textContent.includes(
+      "ŞAMPİYON VE MEYDAN OKUYAN"
+    )
+  );
+
+  if (button) {
+    button.addEventListener("click", challenger);
+  }
+
+})();
+</script>
+   <script>
+(() => {
+  "use strict";
+
+  const menu = document.getElementById("akademi-menu");
+  const content = document.getElementById("akademi-content");
+
+  if (!menu || !content) return;
+
+  const base =
+    "mersin_lab/";
+
+  const models = [
+    "PUSULA X",
+    "ATLAS X",
+    "RADAR X",
+    "MATRIX X",
+    "TEMPO X",
+    "MERSIN"
+  ];
+
+  function node(tag, text) {
+
+    const e = document.createElement(tag);
+
+    if (text !== undefined) {
+      e.textContent = text;
+    }
+
+    return e;
+  }
+
+  async function read(url) {
+
+    const response = await fetch(url, {
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+
+      throw new Error(
+        "HTTP " + response.status
+      );
+    }
+
+    return response.json();
+  }
+
+  async function health() {
+
+    const screen = node("div");
+
+    content.replaceChildren(screen);
+
+    screen.append(
+      node("h3", "🛡️ SİSTEM SAĞLIK MERKEZİ"),
+      node(
+        "p",
+        "Bağımsız veri ve bağlantı denetimi."
+      )
+    );
+
+    const refresh = node(
+      "button", "Yeniden kontrol et"
+    );
+
+    refresh.type = "button";
+    refresh.className = "secondary";
+    refresh.onclick = health;
+
+    screen.append(refresh);
+
+    const summary = node(
+      "p", "Sistem kontrol ediliyor..."
+    );
+
+    screen.append(summary);
+
+    const list = node("div");
+
+    list.className = "tp-list";
+
+    screen.append(list);
+
+    let success = 0;
+    let warning = 0;
+    let failed = 0;
+
+    function check(name, state, detail) {
+
+      const card = node("article");
+
+      card.className = "tp-match";
+
+      const label = node("b");
+
+      if (state === "ok") {
+
+        label.textContent = "✓ BAŞARILI";
+        label.style.color = "#22c55e";
+        success++;
+
+      } else if (state === "warning") {
+
+        label.textContent = "⚠ İNCELEME";
+        label.style.color = "#fbbf24";
+        warning++;
+
+      } else {
+
+        label.textContent = "✕ HATA";
+        label.style.color = "#f87171";
+        failed++;
+      }
+
+      card.append(
+        node("h3", name),
+        label,
+        node("p", detail)
+      );
+
+      list.append(card);
+
+      summary.textContent =
+        "Başarılı: " + success +
+        " | İnceleme: " + warning +
+        " | Hata: " + failed;
+    }
+
+    function freshness(name, value) {
+
+      const time = Date.parse(value);
+
+      if (!Number.isFinite(time)) {
+
+        check(
+          name,
+          "warning",
+          "Güncelleme zamanı doğrulanamadı."
+        );
+
+        return;
+      }
+
+      const hours =
+        (Date.now() - time) / 3600000;
+
+      const valid =
+        hours >= -0.1 && hours <= 36;
+
+      check(
+        name,
+        valid ? "ok" : "warning",
+        "Son güncelleme: " +
+        new Date(time).toISOString() +
+        " | Yaş: " + hours.toFixed(1) +
+        " saat"
+      );
+    }
+
+    const sources = [
+      [
+        "V18 tahmin dosyası",
+        "./panel_tahminler.json",
+        "tahminler"
+      ],
+      [
+        "V18 gerçek sonuçları",
+        "./v18_dogrulanan_sonuclar.json",
+        "kayitlar"
+      ],
+      [
+        "ASLAN MODU raporu",
+        "./aslan_modu_rapor.json",
+        "maclar"
+      ],
+      [
+        "MERSİN panel bağlantısı",
+        base + "mersin_panel.json",
+        null
+      ],
+      [
+        "MERSİN kalıcı arşivi",
+        base + "mersin_kalici_arsiv.json",
+        null
+      ],
+      [
+        "MERSİN tahmin arşivi",
+        base + "mersin_tahmin_arsivi.json",
+        null
+      ],
+      [
+        "MERSİN performans raporu",
+        base + "mersin_performans.json",
+        null
+      ]
+    ];
+
+    let performance = null;
+
+    for (const [name, url, field] of sources) {
+
+      try {
+
+        const data = await read(url);
+
+        if (!data || typeof data !== "object") {
+
+          throw new Error("Geçersiz JSON");
+        }
+
+        if (field && !Array.isArray(data[field])) {
+
+          throw new Error(
+            "Beklenen kayıt listesi bulunamadı."
+          );
+        }
+
+        if (
+          name === "MERSİN performans raporu"
+        ) {
+
+          if (!data.modeller) {
+
+            throw new Error(
+              "Model raporları bulunamadı."
+            );
+          }
+
+          performance = data;
+        }
+
+        const rows = Array.isArray(data)
+          ? data
+          : field
+            ? data[field]
+            : data.maclar ?? data.kayitlar;
+
+        if (Array.isArray(rows)) {
+
+          check(
+            name,
+            rows.length ? "ok" : "warning",
+            "Kayıt sayısı: " + rows.length
+          );
+
+        } else {
+
+          check(
+            name,
+            "ok",
+            "JSON dosyasına erişildi."
+          );
+        }
+
+        if (name.startsWith("MERSİN ")) {
+          freshness(name + " — güncellik", data.guncelleme);
+        }
+
+        if (name === "V18 tahmin dosyası") {
+
+          freshness(
+            "V18 veri güncelliği",
+            data.olusturulma_utc
+          );
+        }
+
+      } catch (error) {
+
+        check(
+          name,
+          "error",
+          error.message
+        );
+      }
+    }
+
+    if (performance) {
+
+      freshness(
+        "MERSİN veri güncelliği",
+        performance.guncelleme
+      );
+
+      for (const model of models) {
+
+        const d = performance.modeller[model];
+
+        if (!d) {
+
+          check(
+            model,
+            "error",
+            "Performans kaydı bulunamadı."
+          );
+
+          continue;
+        }
+
+        const fields = [
+          d.dogru,
+          d.yanlis,
+          d.bekleyen,
+          d.pas,
+          d.toplam
+        ];
+
+        const valid = fields.every(
+          v => Number.isInteger(v) && v >= 0
+        );
+
+        if (!valid) {
+
+          check(
+            model,
+            "warning",
+            "Eksik veya geçersiz sayaç."
+          );
+
+          continue;
+        }
+
+        const total =
+          d.dogru +
+          d.yanlis +
+          d.bekleyen +
+          d.pas;
+
+        check(
+          model,
+          total === d.toplam
+            ? "ok"
+            : "warning",
+          "Toplam: " + d.toplam +
+          " | Doğru: " + d.dogru +
+          " | Yanlış: " + d.yanlis +
+          " | Bekleyen: " + d.bekleyen +
+          " | PAS: " + d.pas
+        );
+      }
+    }
+
+    check(
+      "Panel navigasyonu",
+      typeof window.tpOpen === "function"
+        ? "ok"
+        : "error",
+      typeof window.tpOpen === "function"
+        ? "Ana menü bağlantısı mevcut."
+        : "Ana menü bağlantısı bulunamadı."
+    );
+
+    check(
+      "Otomatik çalışma denetimi",
+      "warning",
+      "GitHub Actions zamanlaması ayrıca doğrulanmalıdır."
+    );
+
+    screen.append(
+      node(
+        "p",
+        "Son kontrol: " +
+        new Date().toISOString()
+      ),
+      node(
+        "p",
+        "Bu denetim veri bağlantılarını ve temel " +
+        "kayıt tutarlılığını kontrol eder. " +
+        "Matematiksel doğruluğu garanti etmez."
+      )
+    );
+  }
+
+  const button = [
+    ...menu.querySelectorAll("button")
+  ].find(
+    b => b.textContent.includes(
+      "SİSTEM SAĞLIK MERKEZİ"
+    )
+  );
+
+  if (button) {
+
+    button.addEventListener("click", health);
+  }
+
+})();
+</script>
+   <script>
+(() => {
+  "use strict";
+
+  const menu = document.getElementById("akademi-menu");
+  const content = document.getElementById("akademi-content");
+
+  if (!menu || !content) return;
+
+  const base =
+    "mersin_lab/";
+
+  const models = [
+    "PUSULA X",
+    "ATLAS X",
+    "MATRIX X",
+    "TEMPO X",
+    "MERSIN"
+  ];
+
+  const lines = [
+    "1.5", "2.5", "3.5",
+    "4.5", "5.5", "6.5"
+  ];
+
+  const MIN_SAMPLE = 50;
+
+  function node(tag, text) {
+    const e = document.createElement(tag);
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  async function read(file) {
+
+    const response = await fetch(base + file, {
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error(
+        file + " HTTP " + response.status
+      );
+    }
+
+    const data = await response.json();
+
+    if (!Array.isArray(data.maclar)) {
+      throw new Error(file + ": Geçersiz kayıt listesi");
+    }
+
+    return data.maclar;
+  }
+
+  
+  function key(r) {
+    const league = String(r.lig || "").trim();
+    const raw = String(r.id ?? "").trim();
+    const time = Date.parse(r.tarih);
+
+    if (!league || !raw ||
+        !Number.isFinite(time)) return null;
+
+    const id = raw.startsWith(league + "|")
+      ? raw.slice(league.length + 1)
+      : raw;
+
+    if (!/^\d+$/.test(id)) return null;
+
+    return JSON.stringify([id, league, time]);
+  }
+
+
+  async function calibration() {
+
+    const screen = node("div");
+
+    content.replaceChildren(screen);
+
+    screen.append(
+      node("h3", "🎯 KALİBRASYON MERKEZİ"),
+      node(
+        "p",
+        "Model olasılıkları ve gerçek gerçekleşme oranları."
+      )
+    );
+
+    const status = node(
+      "p", "Kalıcı arşivler okunuyor..."
+    );
+
+    screen.append(status);
+
+    try {
+
+      const [predictions, results] =
+        await Promise.all([
+          read("mersin_tahmin_arsivi.json"),
+          read("mersin_kalici_arsiv.json")
+        ]);
+
+      const scores = new Map();
+
+      for (const r of results) {
+
+        const k = key(r);
+
+        if (
+          k !== null &&
+          Date.parse(r.tarih) < Date.now() &&
+          Number.isInteger(r.ev_gol) &&
+          Number.isInteger(r.dep_gol) &&
+          r.ev_gol >= 0 &&
+          r.dep_gol >= 0
+        ) {
+
+          scores.set(
+            k,
+            r.ev_gol + r.dep_gol
+          );
+        }
+      }
+
+      status.textContent =
+        "Arşiv kayıtları: " + predictions.length +
+        " | Skor kayıtları: " + scores.size;
+
+      const modelSelect = node("select");
+
+      modelSelect.style.width = "100%";
+
+      for (const model of models) {
+
+        const option = node(
+          "option",
+          model === "MERSIN" ? "MERSİN" : model
+        );
+
+        option.value = model;
+
+        modelSelect.append(option);
+      }
+
+      const lineSelect = node("select");
+
+      lineSelect.style.width = "100%";
+
+      for (const line of lines) {
+
+        const option = node(
+          "option", line + " ÜST"
+        );
+
+        option.value = line;
+
+        lineSelect.append(option);
+      }
+
+      lineSelect.value = "2.5";
+
+      const result = node("div");
+
+      screen.append(
+        node("h3", "MATEMATİK MODELİ"),
+        modelSelect,
+        node("h3", "GOL ÇİZGİSİ"),
+        lineSelect,
+        result
+      );
+
+      function render() {
+
+        result.replaceChildren();
+
+        const model = modelSelect.value;
+        const line = lineSelect.value;
+
+        const bins = Array.from(
+          { length: 10 },
+          (_, i) => ({
+            low: i * 10,
+            high: (i + 1) * 10,
+            count: 0,
+            expected: 0,
+            actual: 0
+          })
+        );
+
+        const seen = new Set();
+
+        let total = 0;
+        let squaredError = 0;
+
+        for (const r of predictions) {
+
+          const k = key(r);
+
+          if (
+            k === null ||
+            seen.has(k) ||
+            !scores.has(k)
+          ) continue;
+
+          const start = Date.parse(r.tarih);
+          const lock = Date.parse(r.kilit_zamani);
+          const calculated = Date.parse(
+            r.hesaplama_zamani
+          );
+
+          if (!(
+            calculated <= lock &&
+            lock < start
+          )) continue;
+
+          const p = r.motorlar?.[model]?.[line];
+
+          if (
+            typeof p !== "number" ||
+            !Number.isFinite(p) ||
+            p < 0 ||
+            p > 100
+          ) continue;
+
+          seen.add(k);
+
+          const actual =
+            scores.get(k) > Number(line)
+              ? 1 : 0;
+
+          const index = Math.min(
+            9, Math.floor(p / 10)
+          );
+
+          const bin = bins[index];
+
+          bin.count++;
+          bin.expected += p;
+          bin.actual += actual;
+
+          squaredError +=
+            (p / 100 - actual) ** 2;
+
+          total++;
+        }
+
+        result.append(
+          node("h3", "KALİBRASYON RAPORU"),
+          node("p", "Değerlendirilen maç: " + total),
+          node(
+            "p",
+            "Brier skoru: " +
+            (
+              total
+                ? (squaredError / total).toFixed(6)
+                : "—"
+            )
+          )
+        );
+
+        const wrap = node("div");
+
+        wrap.className = "scroll";
+
+        const table = node("table");
+
+        table.style.minWidth = "520px";
+
+        const head = node("thead");
+        const header = node("tr");
+
+        for (const label of [
+          "Olasılık",
+          "Model ort.",
+          "Gerçek",
+          "Sapma",
+          "N"
+        ]) {
+
+          header.append(node("th", label));
+        }
+
+        head.append(header);
+        table.append(head);
+
+        const body = node("tbody");
+
+        let ece = 0;
+
+        for (const bin of [...bins].reverse()) {
+
+          const tr = node("tr");
+
+          const expected = bin.count
+            ? bin.expected / bin.count
+            : null;
+
+          const actual = bin.count
+            ? 100 * bin.actual / bin.count
+            : null;
+
+          const gap = bin.count
+            ? Math.abs(expected - actual)
+            : null;
+
+          if (bin.count) {
+            ece += bin.count * gap;
+          }
+
+          const fmt = v =>
+            v === null ? "—" : "%" + v.toFixed(1);
+
+          const gapCell = node(
+            "td",
+            gap === null
+              ? "—"
+              : gap.toFixed(1) + " puan"
+          );
+
+          if (bin.count < MIN_SAMPLE) {
+
+            gapCell.style.color = "#a6b5ca";
+
+          } else if (gap <= 5) {
+
+            gapCell.style.color = "#22c55e";
+
+          } else if (gap <= 10) {
+
+            gapCell.style.color = "#fbbf24";
+
+          } else {
+
+            gapCell.style.color = "#f87171";
+          }
+
+          tr.append(
+            node(
+              "td",
+              "%" + bin.low + "–" + bin.high
+            ),
+            node("td", fmt(expected)),
+            node("td", fmt(actual)),
+            gapCell,
+            node("td", bin.count)
+          );
+
+          body.append(tr);
+        }
+
+        table.append(body);
+        wrap.append(table);
+        result.append(wrap);
+
+        result.append(
+          node("h3", "ORTALAMA KALİBRASYON HATASI"),
+          node(
+            "p",
+            total
+              ? (ece / total).toFixed(2) + " yüzde puan"
+              : "Henüz doğrulanmış sonuç yok."
+          ),
+          node("p", "🟢 Sapma: 0–5 puan"),
+          node("p", "🟠 Sapma: 5–10 puan"),
+          node("p", "🔴 Sapma: 10 puan üzeri"),
+          node("p", "⚪ 50 sonuçtan az örneklem"),
+          node(
+            "p",
+            "Brier skorunun düşük olması daha iyidir."
+          ),
+          node(
+            "p",
+            "PAS dahil bütün geçerli olasılıklar " +
+            "kalibrasyon hesabına katılır."
+          ),
+          node(
+            "p",
+            "RADAR X olasılık modeli olmadığı için " +
+            "bu değerlendirmeye dahil edilmez."
+          ),
+          node(
+            "p",
+            "Renk sınırları deneysel kontrol " +
+            "kriterleridir."
+          )
+        );
+      }
+
+      modelSelect.onchange = render;
+      lineSelect.onchange = render;
+
+      render();
+
+    } catch (error) {
+
+      status.textContent =
+        "Kalibrasyon verisi okunamadı: " +
+        error.message;
+    }
+  }
+
+  const button = [
+    ...menu.querySelectorAll("button")
+  ].find(
+    b => b.textContent.includes(
+      "KALİBRASYON MERKEZİ"
+    )
+  );
+
+  if (button) {
+
+    button.addEventListener(
+      "click", calibration
+    );
+  }
+
+})();
+</script>
+   <script>
+(() => {
+  "use strict";
+
+  const menu = document.getElementById("akademi-menu");
+  const content = document.getElementById("akademi-content");
+
+  if (!menu || !content) return;
+
+  const models = [
+    "PUSULA X",
+    "ATLAS X",
+    "MATRIX X",
+    "TEMPO X",
+    "MERSIN"
+  ];
+
+  const MIN_SAMPLE = 100;
+
+  function node(tag, text) {
+    const e = document.createElement(tag);
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  function name(model) {
+    return model === "MERSIN" ? "MERSİN" : model;
+  }
+
+  function period(date, type) {
+
+    const d = new Date(date);
+
+    if (!Number.isFinite(d.getTime())) {
+      return null;
+    }
+
+    if (type === "month") {
+      return d.toISOString().slice(0, 7);
+    }
+
+    d.setUTCHours(0, 0, 0, 0);
+
+    const day = (d.getUTCDay() + 6) % 7;
+
+    d.setUTCDate(d.getUTCDate() - day);
+
+    return d.toISOString().slice(0, 10);
+  }
+
+  function valid(r) {
+
+    return (
+      ["DOGRU", "YANLIS"].includes(r.sonuc) &&
+      Number.isFinite(Date.parse(r.tarih)) &&
+      Date.parse(r.tarih) < Date.now() &&
+      Date.parse(r.kilit_zamani) < Date.parse(r.tarih)
+    );
+  }
+
+  function key(r) {
+
+    if (
+      r.id == null ||
+      !r.lig ||
+      !r.secim
+    ) return null;
+
+    return JSON.stringify([
+      String(r.id),
+      r.lig,
+      Date.parse(r.tarih),
+      r.secim
+    ]);
+  }
+
+  function summarize(rows) {
+
+    const correct = rows.filter(
+      r => r.sonuc === "DOGRU"
+    ).length;
+
+    const wrong = rows.length - correct;
+
+    return {
+      correct,
+      wrong,
+      total: rows.length,
+      rate: rows.length
+        ? 100 * correct / rows.length
+        : null
+    };
+  }
+
+  function brier(rows) {
+
+    if (!rows.length) return null;
+
+    return rows.reduce((sum, r) => {
+
+      const actual =
+        r.sonuc === "DOGRU" ? 1 : 0;
+
+      return sum +
+        (r.yuzde / 100 - actual) ** 2;
+
+    }, 0) / rows.length;
+  }
+
+  async function archive() {
+
+    const screen = node("div");
+
+    content.replaceChildren(screen);
+
+    screen.append(
+      node("h3", "📚 ŞAMPİYONLAR ARŞİVİ"),
+      node(
+        "p",
+        "Haftalık ve aylık matematik performans geçmişi."
+      )
+    );
+
+    const status = node(
+      "p", "Arşiv kayıtları okunuyor..."
+    );
+
+    screen.append(status);
+
+    try {
+
+      const response = await fetch(
+        "mersin_lab/mersin_performans.json",
+        { cache: "no-store" }
+      );
+
+      if (!response.ok) {
+        throw new Error("HTTP " + response.status);
+      }
+
+      const report = await response.json();
+
+      if (!report.modeller) {
+        throw new Error("Model raporu bulunamadı");
+      }
+
+      status.textContent =
+        "Son rapor: " +
+        mersinFreshnessLabel(report.guncelleme);
+
+      const type = node("select");
+
+      type.style.width = "100%";
+
+      for (const [value, label] of [
+        ["week", "Haftalık arşiv"],
+        ["month", "Aylık arşiv"]
+      ]) {
+
+        const option = node("option", label);
+
+        option.value = value;
+        type.append(option);
+      }
+
+      const selected = node("select");
+
+      selected.style.width = "100%";
+
+      const result = node("div");
+
+      screen.append(
+        type,
+        selected,
+        result
+      );
+
+      function rowsFor(model) {
+
+        const rows =
+          report.modeller[model]?.kayitlar;
+
+        if (!Array.isArray(rows)) {
+          return [];
+        }
+
+        return rows.filter(valid);
+      }
+
+      function selectedRows(model) {
+
+        const seen = new Set();
+
+        return rowsFor(model).filter(r => {
+
+          if (
+            period(r.tarih, type.value)
+              !== selected.value
+          ) return false;
+
+          const k = key(r);
+
+          if (k === null || seen.has(k)) {
+            return false;
+          }
+
+          seen.add(k);
+
+          return true;
+        });
+      }
+
+      function render() {
+
+        result.replaceChildren();
+
+        if (!selected.value) {
+
+          result.append(
+            node(
+              "p",
+              "Henüz değerlendirilmiş arşiv kaydı yok."
+            )
+          );
+
+          return;
+        }
+
+        result.append(
+          node(
+            "h3",
+            "DÖNEM: " + selected.value
+          )
+        );
+
+        const wrap = node("div");
+
+        wrap.className = "scroll";
+
+        const table = node("table");
+
+        table.style.minWidth = "480px";
+
+        const head = node("thead");
+        const header = node("tr");
+
+        for (const label of [
+          "Model",
+          "Doğru",
+          "Yanlış",
+          "Başarı",
+          "N"
+        ]) {
+
+          header.append(node("th", label));
+        }
+
+        head.append(header);
+        table.append(head);
+
+        const body = node("tbody");
+
+        const maps = [];
+
+        for (const model of models) {
+
+          const rows = selectedRows(model);
+          const s = summarize(rows);
+
+          const tr = node("tr");
+
+          const good = node("td", s.correct);
+          good.style.color = "#22c55e";
+
+          const bad = node("td", s.wrong);
+          bad.style.color = "#f87171";
+
+          tr.append(
+            node("td", name(model)),
+            good,
+            bad,
+            node(
+              "td",
+              s.rate === null
+                ? "—"
+                : "%" + s.rate.toFixed(2)
+            ),
+            node("td", s.total)
+          );
+
+          body.append(tr);
+
+          const eligible = rows.filter(r =>
+            typeof r.yuzde === "number" &&
+            Number.isFinite(r.yuzde) &&
+            r.yuzde >= 0 &&
+            r.yuzde <= 100 &&
+            typeof r.skor === "string" &&
+            r.skor.length > 0
+          );
+
+          maps.push(
+            new Map(
+              eligible.map(r => [key(r), r])
+            )
+          );
+        }
+
+        table.append(body);
+        wrap.append(table);
+        result.append(wrap);
+
+        const common = [...maps[0].keys()]
+          .filter(k => {
+
+            const first = maps[0].get(k);
+
+            return maps.every(m => {
+
+              const r = m.get(k);
+
+              return r &&
+                r.skor === first.skor &&
+                r.sonuc === first.sonuc;
+            });
+          });
+
+        result.append(
+          node("h3", "🏆 DÖNEMİN ŞAMPİYONU"),
+          node(
+            "p",
+            "Ortak değerlendirme: " +
+            common.length
+          ),
+          node(
+            "p",
+            "Minimum ortak sonuç: " +
+            MIN_SAMPLE
+          )
+        );
+
+        if (common.length < MIN_SAMPLE) {
+
+          result.append(
+            node(
+              "p",
+              "Şampiyon belirlemek için yeterli veri yok."
+            )
+          );
+
+        } else {
+
+          const ranking = models.map(
+            (model, i) => ({
+              model,
+              score: brier(
+                common.map(k => maps[i].get(k))
+              )
+            })
+          ).sort(
+            (a,b) => a.score - b.score
+          );
+
+          const tied = ranking.filter(
+            r => Math.abs(
+              r.score - ranking[0].score
+            ) < 0.000001
+          );
+
+          const title = node(
+            "h3",
+            tied.length > 1
+              ? "BERABERLİK"
+              : "👑 " + name(ranking[0].model)
+          );
+
+          title.style.color = "#eabf65";
+
+          result.append(title);
+
+          ranking.forEach((r, i) => {
+
+            result.append(
+              node(
+                "p",
+                (i + 1) + ". " +
+                name(r.model) +
+                " | Brier: " +
+                r.score.toFixed(6)
+              )
+            );
+          });
+        }
+
+        const radar = summarize(
+          selectedRows("RADAR X")
+        );
+
+        result.append(
+          node("h3", "RADAR X — ÖZEL KATEGORİ"),
+          node("p", "Doğru: " + radar.correct),
+          node("p", "Yanlış: " + radar.wrong),
+          node(
+            "p",
+            "Başarı: " +
+            (
+              radar.rate === null
+                ? "—"
+                : "%" + radar.rate.toFixed(2)
+            )
+          ),
+          node(
+            "p",
+            "Haftalar pazartesi başlar. " +
+            "Bütün tarihler UTC kullanır."
+          ),
+          node(
+            "p",
+            "Şampiyon sıralaması aynı maç ve " +
+            "aynı seçilmiş gol çizgisindeki " +
+            "ortak kayıtların Brier skoruna dayanır."
+          ),
+          node(
+            "p",
+            "Bu ekran geçmiş kayıtları yeniden " +
+            "hesaplar. Kesinleşmiş şampiyonlukları " +
+            "ayrı bir kalıcı dosyaya henüz yazmaz."
+          )
+        );
+      }
+
+      function fill() {
+
+        const periods = new Set();
+
+        for (const model of [
+          ...models, "RADAR X"
+        ]) {
+
+          for (const r of rowsFor(model)) {
+
+            const p = period(
+              r.tarih, type.value
+            );
+
+            if (p) periods.add(p);
+          }
+        }
+
+        selected.replaceChildren();
+
+        for (const p of [...periods]
+          .sort().reverse()) {
+
+          const option = node("option", p);
+
+          option.value = p;
+          selected.append(option);
+        }
+
+        render();
+      }
+
+      type.onchange = fill;
+      selected.onchange = render;
+
+      fill();
+
+    } catch (error) {
+
+      status.textContent =
+        "Şampiyonlar arşivi okunamadı: " +
+        error.message;
+    }
+  }
+
+  const button = [
+    ...menu.querySelectorAll("button")
+  ].find(
+    b => b.textContent.includes(
+      "ŞAMPİYONLAR ARŞİVİ"
+    )
+  );
+
+  if (button) {
+
+    button.addEventListener(
+      "click", archive
+    );
+  }
+
+})();
+</script>
+   <style>
+#aslan-v2 {
+  padding: 4px;
+}
+#aslan-v2 .av-card {
+  background: #111e31;
+  border: 1px solid #304764;
+  border-radius: 15px;
+  padding: 14px;
+  margin: 12px 0;
+}
+#aslan-v2 .av-gold {
+  color: #eabf65;
+}
+#aslan-v2 .av-green {
+  color: #22c55e;
+}
+#aslan-v2 .av-red {
+  color: #ff6767;
+}
+#aslan-v2 .av-muted {
+  color: #a6b5ca;
+}
+#aslan-v2 .av-number {
+  font-size: 27px;
+  font-weight: 800;
+  margin-top: 8px;
+}
+#aslan-v2 .tp-tile {
+  min-height: 100px;
+}
+#aslan-v2 .av-scroll {
+  overflow-x: auto;
+}
+#aslan-v2 input,
+#aslan-v2 select {
+  width: 100%;
+  margin: 7px 0;
+}
+</style>
+
+<script>
+(() => {
+  "use strict";
+
+  const $ = id => document.getElementById(id);
+  const host = $("aslan-modu");
+  if (!host || $("aslan-v2")) return;
+
+  const eski = [...host.children];
+
+  for (const el of eski) {
+    el.hidden = true;
+  }
+
+  const root = document.createElement("div");
+  root.id = "aslan-v2";
+  host.prepend(root);
+
+  root.innerHTML = `
+    <h2 class="av-gold">🦁 ASLAN MODU V2</h2>
+    <p class="av-muted">
+      Gol keşif ve performans merkezi
+    </p>
+
+    <div id="av-menu" class="tp-grid"></div>
+
+    <div id="av-screen" hidden>
+      <div class="tp-controls">
+        <button id="av-back" type="button">
+          ← ASLAN Menü
+        </button>
+        <button id="av-refresh" type="button"
+          class="secondary">
+          Yenile
+        </button>
+      </div>
+
+      <h2 id="av-title" class="av-gold"></h2>
+      <p id="av-status" class="av-muted"></p>
+      <div id="av-content"></div>
+    </div>
+  `;
+
+  const menu = $("av-menu");
+  const screen = $("av-screen");
+  const content = $("av-content");
+  const status = $("av-status");
+
+  const lines = [
+    "1.5", "2.5", "3.5",
+    "4.5", "5.5", "6.5"
+  ];
+
+  const sections = [
+    ["performance", "📊 PERFORMANS",
+      "Doğru / yanlış / başarı"],
+    ["discovery", "🔍 KEŞİF MAÇLARI",
+      "Güncel model analizleri"],
+    ["goals", "🎯 GOL MERKEZİ",
+      "Gol çizgisi performansı"],
+    ["archive", "📚 KALICI ARŞİV",
+      "Kilitli tahmin ve sonuçlar"],
+    ["errors", "🔬 HATA ANALİZİ",
+      "Yanlış tahmin incelemesi"],
+    ["colors", "📈 RENK PERFORMANSI",
+      "Model yüzdesi doğruluğu"]
+  ];
+
+  let active = "";
+  let generation = 0;
+
+  function node(tag, text, cls) {
+    const el = document.createElement(tag);
+    if (text !== undefined) {
+      el.textContent = String(text);
+    }
+    if (cls) el.className = cls;
+    return el;
+  }
+
+  async function load(file) {
+    const response = await fetch(
+      "./" + file + "?t=" + Date.now(),
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error(
+        file + " HTTP " + response.status
+      );
+    }
+
+    return response.json();
+  }
+
+  function percent(value) {
+    if (
+      value === null ||
+      value === undefined ||
+      value === ""
+    ) return "—";
+
+    const n = Number(value);
+
+    return Number.isFinite(n)
+      ? "%" + n.toFixed(1)
+      : "—";
+  }
+
+  function dateText(value) {
+    const date = new Date(value);
+
+    return Number.isFinite(date.getTime())
+      ? date.toISOString()
+          .slice(0, 16)
+          .replace("T", " ") + " UTC"
+      : "—";
+  }
+
+  function verified(r) {
+    const start = Date.parse(r.tarih);
+    const lock = Date.parse(r.kilit_zamani_utc);
+    const report = Date.parse(r.rapor_zamani_utc);
+
+    return (
+      Number.isFinite(start) &&
+      Number.isFinite(lock) &&
+      Number.isFinite(report) &&
+      report <= lock &&
+      lock < start
+    );
+  }
+
+  function settled(r) {
+    return verified(r) &&
+      r.durum === "DOGRULANDI" &&
+      ["DOGRU", "YANLIS"].includes(
+        r.tahmin_sonucu
+      );
+  }
+
+  function stats(records) {
+    const valid = records.filter(settled);
+
+    const dogru = valid.filter(
+      r => r.tahmin_sonucu === "DOGRU"
+    ).length;
+
+    const yanlis = valid.filter(
+      r => r.tahmin_sonucu === "YANLIS"
+    ).length;
+
+    const bekleyen = records.filter(
+      r => verified(r) &&
+        r.durum === "BEKLIYOR"
+    ).length;
+
+    return {
+      dogru,
+      yanlis,
+      bekleyen,
+      toplam: valid.length,
+      basari: valid.length
+        ? 100 * dogru / valid.length
+        : null
+    };
+  }
+
+  function metric(label, value, cls) {
+    const box = node("div", undefined, "av-card");
+
+    box.append(
+      node("div", label, "av-muted"),
+      node("div", value,
+        "av-number " + (cls || ""))
+    );
+
+    return box;
+  }
+
+  function summary(records) {
+    const s = stats(records);
+    const grid = node(
+      "div", undefined, "tp-grid"
+    );
+
+    grid.append(
+      metric("Doğru", s.dogru, "av-green"),
+      metric("Yanlış", s.yanlis, "av-red"),
+      metric("Başarı", percent(s.basari)),
+      metric("Bekleyen", s.bekleyen),
+      metric("Toplam kayıt", records.length),
+      metric("Değerlendirilen", s.toplam)
+    );
+
+    return grid;
+  }
+
+  function table(groups) {
+    const wrap = node(
+      "div", undefined, "av-scroll av-card"
+    );
+
+    const t = document.createElement("table");
+    const head = document.createElement("thead");
+    const hr = document.createElement("tr");
+
+    for (const label of [
+      "Grup", "Doğru", "Yanlış",
+      "Bekleyen", "Başarı"
+    ]) {
+      hr.append(node("th", label));
+    }
+
+    head.append(hr);
+    t.append(head);
+
+    const body = document.createElement("tbody");
+
+    for (const [label, records] of groups) {
+      const s = stats(records);
+      const row = document.createElement("tr");
+
+      row.append(
+        node("td", label),
+        node("td", s.dogru, "av-green"),
+        node("td", s.yanlis, "av-red"),
+        node("td", s.bekleyen),
+        node("td", percent(s.basari))
+      );
+
+      body.append(row);
+    }
+
+    t.append(body);
+    wrap.append(t);
+    return wrap;
+  }
+
+  function resultCard(r) {
+    const card = node(
+      "div", undefined, "tp-match"
+    );
+
+    let outcome = "BEKLİYOR";
+    let color = "av-muted";
+
+    if (!verified(r) ||
+        r.durum === "INCELEME") {
+      outcome = "İNCELEME";
+    } else if (settled(r)) {
+      outcome = r.tahmin_sonucu === "DOGRU"
+        ? "✓ DOĞRU"
+        : "✗ YANLIŞ";
+
+      color = r.tahmin_sonucu === "DOGRU"
+        ? "av-green"
+        : "av-red";
+    }
+
+    card.append(
+      node("small",
+        (r.lig || "—") + " • " +
+        dateText(r.tarih)),
+      node("h3",
+        (r.ev_sahibi || "—") + " – " +
+        (r.deplasman || "—")),
+      node("p",
+        String(r.tahmin || "—")
+          .replace("UST", "ÜST") +
+        " • " + percent(r.model_yuzdesi),
+        "av-gold"),
+      node("p",
+        "Skor: " + (r.skor || "—")),
+      node("strong", outcome, color),
+      node("p",
+        "Kilit: " +
+        dateText(r.kilit_zamani_utc),
+        "av-muted")
+    );
+
+    if (r.skor_uyarisi) {
+      card.append(
+        node("p",
+          "Skor çelişkisi: inceleme gerekli",
+          "av-red")
+      );
+    }
+
+    return card;
+  }
+
+  function list(records, builder) {
+    const search = document.createElement("input");
+    search.type = "search";
+    search.placeholder = "Takım veya lig ara";
+
+    const info = node(
+      "p", "", "av-muted"
+    );
+
+    const holder = node(
+      "div", undefined, "tp-list"
+    );
+
+    const more = node(
+      "button", "Daha fazla göster", "secondary"
+    );
+
+    more.type = "button";
+
+    let limit = 30;
+
+    function render() {
+      const q = search.value
+        .toLocaleLowerCase("tr")
+        .trim();
+
+      const filtered = records.filter(r =>
+        [
+          r.ev_sahibi,
+          r.deplasman,
+          r.lig
+        ].join(" ")
+          .toLocaleLowerCase("tr")
+          .includes(q)
+      );
+
+      holder.replaceChildren();
+
+      for (const r of filtered.slice(0, limit)) {
+        holder.append(builder(r));
+      }
+
+      info.textContent =
+        "Gösterilen: " +
+        Math.min(limit, filtered.length) +
+        " / " + filtered.length;
+
+      if (!filtered.length) {
+        holder.append(
+          node("p",
+            "Bu bölümde henüz kayıt yok.",
+            "av-muted")
+        );
+      }
+
+      more.hidden = filtered.length <= limit;
+    }
+
+    search.oninput = () => {
+      limit = 30;
+      render();
+    };
+
+    more.onclick = () => {
+      limit += 30;
+      render();
+    };
+
+    content.append(
+      search, info, holder, more
+    );
+
+    render();
+  }
+
+  function discoveryCard(r) {
+    const card = node(
+      "div", undefined, "tp-match"
+    );
+
+    const a = r.analiz || {};
+
+    card.append(
+      node("small",
+        (r.lig || "—") +
+        " • " + dateText(r.tarih)),
+      node("h3",
+        (r.ev_sahibi || "—") + " – " +
+        (r.deplasman || "—"))
+    );
+
+    if (a.durum === "KESIF_ADAYI") {
+      const s = a.en_yuksek_uygun_cizgi || {};
+
+      card.append(node("p",
+        "Keşif etiketi: " +
+        String(s.cizgi || "—")
+          .replace("UST", "ÜST") +
+        " • " + percent(s.model_yuzdesi),
+        "av-gold"));
+    } else {
+      card.append(node(
+        "p",
+        a.durum === "VERI_YOK"
+          ? "YETERSİZ VERİ"
+          : "İNCELEME",
+        "av-muted"
+      ));
+    }
+
+    const grid = node(
+      "div", undefined, "tp-probs"
+    );
+
+    for (const c of lines) {
+      const item = (a.tum_cizgiler || []).find(
+        x => String(x.cizgi)
+          .split(" ")[0] === c
+      );
+
+      const p = item?.model_yuzdesi;
+      const box = document.createElement("span");
+
+      const color = p == null
+        ? "av-muted"
+        : p >= 80
+          ? "av-green"
+          : p >= 70
+            ? "av-gold"
+            : p >= 50
+              ? ""
+              : "av-muted";
+
+      box.append(
+        node("small", c + " ÜST"),
+        node("b", percent(p), color)
+      );
+
+      grid.append(box);
+    }
+
+    card.append(grid);
+    return card;
+  }
+
+  async function open(key) {
+    active = key;
+    const current = ++generation;
+
+    menu.hidden = true;
+    screen.hidden = false;
+
+    $("av-title").textContent =
+      sections.find(x => x[0] === key)?.[1] || "";
+
+    content.replaceChildren();
+    status.textContent = "Veri okunuyor…";
+
+    try {
+      if (key === "discovery") {
+        const report = await load(
+          "aslan_modu_rapor.json"
+        );
+
+        if (current !== generation) return;
+
+        if (!Array.isArray(report.maclar)) {
+          throw new Error("Maç listesi geçersiz");
+        }
+
+        const records = report.maclar.filter(
+          r => Date.parse(r.tarih) > Date.now()
+        );
+
+        status.textContent =
+          "Güncel maç: " + records.length +
+          " | Rapor: " +
+          dateText(report.olusturulma_utc);
+
+        list(records, discoveryCard);
+        return;
+      }
+
+      const report = await load(
+        "aslan_dogrulanan_sonuclar.json"
+      );
+
+      if (current !== generation) return;
+
+      if (!Array.isArray(report.kayitlar)) {
+        throw new Error("Sonuç arşivi geçersiz");
+      }
+
+      const records = report.kayitlar;
+
+      status.textContent =
+        "Son rapor: " +
+        dateText(report.olusturulma_utc);
+
+      if (key === "performance") {
+        content.append(summary(records));
+
+        const now = new Date();
+
+        const today = new Date(now);
+        today.setUTCHours(0, 0, 0, 0);
+
+        const week = new Date(today);
+        week.setUTCDate(
+          week.getUTCDate() -
+          ((week.getUTCDay() + 6) % 7)
+        );
+
+        const month = new Date(today);
+        month.setUTCDate(1);
+
+        const period = start =>
+          records.filter(r => {
+            const t = Date.parse(r.tarih);
+            return t >= start.getTime() &&
+              t <= now.getTime();
+          });
+
+        content.append(
+          node("h3", "DÖNEMSEL PERFORMANS"),
+          table([
+            ["Bugün", period(today)],
+            ["Bu hafta", period(week)],
+            ["Bu ay", period(month)],
+            ["Tüm zamanlar", records]
+          ]),
+          metric("İnceleme gerekli",
+            records.filter(r =>
+              !verified(r) ||
+              r.durum === "INCELEME"
+            ).length)
+        );
+      }
+
+      if (key === "goals") {
+        content.append(table(
+          lines.map(c => [
+            c + " ÜST",
+            records.filter(r =>
+              String(r.gol_cizgisi) === c
+            )
+          ])
+        ));
+      }
+
+      if (key === "colors") {
+        const groups = [
+          ["🟢 %80–100", 80, 101],
+          ["🟡 %70–80 altı", 70, 80],
+          ["⚪ %60–70 altı", 60, 70],
+          ["⚪ %50–60 altı", 50, 60]
+        ];
+
+        content.append(table(
+          groups.map(([label, min, max]) => [
+            label,
+            records.filter(r =>
+              r.model_yuzdesi != null &&
+              Number(r.model_yuzdesi) >= min &&
+              Number(r.model_yuzdesi) < max
+            )
+          ])
+        ));
+      }
+
+      if (key === "archive") {
+        const sorted = [...records].sort(
+          (a, b) =>
+            Date.parse(b.tarih) -
+            Date.parse(a.tarih)
+        );
+
+        list(sorted, resultCard);
+      }
+
+      if (key === "errors") {
+        const errors = records.filter(
+          r => settled(r) &&
+            r.tahmin_sonucu === "YANLIS"
+        );
+
+        content.append(
+          metric("Yanlış kayıt", errors.length,
+            "av-red")
+        );
+
+        list(errors, resultCard);
+      }
+
+      content.append(
+        node("p",
+          "Yalnızca maç öncesinde kilitlenmiş " +
+          "ve doğrulanmış sonuçlar başarıya " +
+          "dahil edilir. Model yüzdeleri " +
+          "gerçek başarı oranı değildir.",
+          "av-muted")
+      );
+
+    } catch (error) {
+      if (current !== generation) return;
+
+      status.textContent =
+        "Veri okunamadı: " + error.message;
+    }
+  }
+
+  function home() {
+    generation++;
+    screen.hidden = true;
+    menu.hidden = false;
+    content.replaceChildren();
+    active = "";
+  }
+
+  for (const [key, name, description]
+    of sections) {
+
+    const button = node(
+      "button", undefined, "tp-tile"
+    );
+
+    button.type = "button";
+
+    button.append(
+      node("b", name, "av-gold"),
+      node("small", description)
+    );
+
+    button.onclick = () => open(key);
+    menu.append(button);
+  }
+
+  $("av-back").onclick = home;
+
+  $("av-refresh").onclick = () => {
+    if (active) open(active);
+  };
+
+  const observer = new MutationObserver(() => {
+    if (host.hidden) home();
+  });
+
+  observer.observe(host, {
+    attributes: true,
+    attributeFilter: ["hidden"]
+  });
+
+  const mainButton = document.querySelector(
+    '[data-tp="aslan"]'
+  );
+
+  if (mainButton) {
+    mainButton.classList.add("star");
+
+    const b = mainButton.querySelector("b");
+    const small = mainButton.querySelector("small");
+
+    if (b) b.textContent = "🦁 ASLAN MODU V2";
+    if (small) {
+      small.textContent = "Keşif ve performans merkezi";
+    }
+  }
+
+})();
+</script>
+   <style>
+#aslan-modu:has(#aslan-v2) > :not(#aslan-v2) {
+  display: none !important;
+}
+</style>
+
+<script>
+(() => {
+  const title = document.getElementById("tp-title");
+
+  if (!title) return;
+
+  function updateTitle() {
+    if (title.textContent.trim() === "ASLAN MODU") {
+      title.textContent = "ASLAN MODU V2";
+    }
+  }
+
+  const observer = new MutationObserver(updateTitle);
+
+  observer.observe(title, {
+    childList: true,
+    characterData: true,
+    subtree: true
+  });
+
+  updateTitle();
+})();
+</script>
+   <style>
+@media (max-width: 768px) {
+
+  #aslan-v2 table {
+    width: 100% !important;
+    min-width: 0 !important;
+    table-layout: fixed !important;
+  }
+
+  #aslan-v2 th,
+  #aslan-v2 td {
+    padding: 10px 4px !important;
+    font-size: 11px !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+
+  #aslan-v2 th:first-child,
+  #aslan-v2 td:first-child {
+    text-align: left;
+    width: 29%;
+  }
+
+  #aslan-v2 {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+}
+</style>
+   <style>
+@media screen and (max-width: 768px) {
+
+  #dashboard-results,
+  #dashboard-archive,
+  #league-center,
+  #tp-list {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  #dashboard-results table,
+  #dashboard-archive table,
+  #league-center table {
+    display: block;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  #dashboard-results thead,
+  #dashboard-archive thead,
+  #league-center thead {
+    display: none;
+  }
+
+  #result-rows,
+  #top-archive-rows,
+  #lc-current,
+  #lc-past {
+    display: block;
+    width: 100%;
+  }
+
+  #result-rows tr,
+  #top-archive-rows tr,
+  #lc-current tr,
+  #lc-past tr {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 6px;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #30445e;
+    border-radius: 12px;
+    background: #142033;
+  }
+
+  #result-rows td,
+  #top-archive-rows td,
+  #lc-current td,
+  #lc-past td {
+    display: block;
+    width: auto !important;
+    min-width: 0 !important;
+    padding: 6px !important;
+    font-size: 13px !important;
+    white-space: normal !important;
+    overflow-wrap: break-word;
+    text-align: left;
+    border: 0;
+  }
+
+  #result-rows td:first-child,
+  #lc-current td:first-child,
+  #lc-past td:first-child,
+  #top-archive-rows td:nth-child(2) {
+    grid-column: 1 / -1;
+    font-size: 15px !important;
+    font-weight: 700;
+  }
+
+  #lc-current td:nth-child(n+5)::before {
+    display: block;
+    color: #a6b8ce;
+    font-size: 11px;
+  }
+
+  #lc-current td:nth-child(5)::before {
+    content: "1.5 ÜST";
+  }
+  #lc-current td:nth-child(6)::before {
+    content: "2.5 ÜST";
+  }
+  #lc-current td:nth-child(7)::before {
+    content: "3.5 ÜST";
+  }
+  #lc-current td:nth-child(8)::before {
+    content: "4.5 ÜST";
+  }
+  #lc-current td:nth-child(9)::before {
+    content: "5.5 ÜST";
+  }
+  #lc-current td:nth-child(10)::before {
+    content: "6.5 ÜST";
+  }
+
+  #result-rows td:only-child,
+  #top-archive-rows td:only-child,
+  #lc-current td:only-child,
+  #lc-past td:only-child {
+    grid-column: 1 / -1;
+  }
+
+  #dashboard-archive select,
+  #league-center select {
+    max-width: 100%;
+  }
+
+  #tp-list table {
+    width: 100% !important;
+    min-width: 0 !important;
+    table-layout: fixed;
+  }
+
+  #tp-list table th,
+  #tp-list table td {
+    padding: 8px 3px !important;
+    font-size: 11px !important;
+    white-space: normal !important;
+    overflow-wrap: break-word;
+  }
+
+  #tp-list table th:first-child,
+  #tp-list table td:first-child {
+    width: 40% !important;
+  }
+
+}
+</style>
+
+  <!-- V18 LIVE TRACKER V3 -->
+<style>
+#lt-dialog{box-sizing:border-box;width:min(98vw,800px);max-width:98vw;max-height:92vh;overflow-y:auto;overflow-x:hidden;background:#100d0e;color:white;border:1px solid #d33;border-radius:10px;padding:8px;font:13px/1.35 system-ui;z-index:99999}
+#lt-dialog *{box-sizing:border-box;min-width:0}#lt-dialog::backdrop{background:#000b}#lt-dialog h2{font-size:18px;margin:8px 0}#lt-dialog button,#lt-dialog select,#lt-dialog input{font:inherit;background:#251517;color:white;border:1px solid #a32b39;border-radius:5px;padding:6px;max-width:100%}#lt-dialog .lt-controls{display:grid;grid-template-columns:1fr 1fr;gap:5px}#lt-dialog .lt-controls label{display:grid;gap:2px}#lt-dialog .lt-row{display:grid;grid-template-columns:40px minmax(0,1fr) 64px 59px;gap:4px;align-items:center;border-bottom:1px solid #57232d;padding:6px 0}#lt-dialog .lt-row>*{overflow-wrap:anywhere;white-space:normal}#lt-dialog .lt-team{display:flex;gap:4px;justify-content:space-between}#lt-dialog .lt-team b{flex:none}#lt-dialog small{display:block;font-size:10px;color:#c7bfc0;white-space:normal;overflow-wrap:anywhere}#lt-dialog .lt-pick{color:#39ed20;font-weight:bold}#lt-dialog .lt-good{color:#53e522}#lt-dialog .lt-bad{color:#ff626a}#lt-dialog .lt-wait{color:#f4cc57}#lt-dialog .lt-live{color:#ff626a}#lt-dialog .lt-summary{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}#lt-dialog .lt-header{background:#350e15;font-weight:bold;font-size:11px}#lt-dialog p{margin:6px 0;font-size:11px}
+#lt-dialog .lt-match{border:1px solid #68303a;border-radius:7px;padding:6px;margin:5px 0;background:#211416}#lt-dialog .lt-match-meta{display:flex;justify-content:space-between;gap:6px;font-weight:bold}#lt-dialog .lt-match .lt-team{font-size:13px;font-weight:600;line-height:1.4}#lt-dialog .lt-system{display:grid;grid-template-columns:minmax(0,1fr) 62px 25px;align-items:center;gap:4px;border-top:1px solid #48232a;padding:3px 0;font-size:11px}#lt-dialog .lt-system span{overflow-wrap:anywhere}#lt-dialog .lt-system span:last-child{text-align:center;font-size:19px;font-weight:bold}#lt-dialog .lt-v18{color:#60a5fa}#lt-dialog .lt-aslan{color:#f4bc45}#lt-dialog .lt-elite{color:#c084fc}#lt-dialog .lt-star{color:#facc15}#lt-dialog .lt-ready{color:#eee}#lt-dialog summary{cursor:pointer;white-space:normal;overflow-wrap:anywhere;font-size:12px!important;color:#c7bfc0;padding:5px 0}#lt-dialog .lt-match p{overflow-wrap:anywhere}#lt-dialog .lt-team span{min-width:0;overflow-wrap:anywhere}#lt-dialog .lt-controls>*{min-width:0}#lt-dialog .lt-controls input,#lt-dialog .lt-controls select{width:100%}#lt-dialog .lt-system{grid-template-columns:minmax(0,1fr) 65px 24px}#lt-dialog .lt-match-meta>*{overflow-wrap:anywhere}#lt-dialog .lt-team{white-space:normal!important}#lt-dialog{max-width:calc(100vw - 8px)!important;overflow-x:hidden!important}
+</style>
+<script>
+(()=>{'use strict';
+const el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!=null)e.textContent=t;if(cls)e.className=cls;return e};
+const date=n=>new Date(n).toISOString().slice(0,10),time=n=>new Date(n).toLocaleTimeString('en-GB',{timeZone:'UTC',hour:'2-digit',minute:'2-digit'});
+const line=v=>{const m=String(v??'').match(/^([1-6]\.5)\s*(?:UST|\u00dcST)?$/i);return m?Number(m[1]):null};
+const score=v=>{const m=String(v??'').match(/^(\d+)\s*[-:]\s*(\d+)$/);return m&&m.slice(1).every(x=>Number.isSafeInteger(Number(x))&&Number(x)<=99)?[Number(m[1]),Number(m[2])]:null};
+const names={v18:'V18',aslan:'ASLAN',aslanall:'ASLAN V3',aslantop10:'ASLAN TOP 10',aslantop15:'ASLAN TOP 15',aslanhazir4:'ASLAN 4',aslanhazir8:'ASLAN 8',aslanhazir12:'ASLAN 12',aslanhazir15:'ASLAN 15',top5:'TOP 5',top10:'TOP 10',top20:'TOP 20',hazir4:'HAZIR 4',hazir8:'HAZIR 8',hazir12:'HAZIR 12',hazir15:'HAZIR 15',star:'YILDIZ',opp:'FIRSAT',discover:'GOL KESIF',oldstar:'YILDIZ (eski)',pusula:'PUSULA X',atlas:'ATLAS X',radar:'RADAR X',matrix:'MATRIX X',tempo:'TEMPO X',mersin:'MERSIN'};
+let dlg,day,filter,status,body,note,summary,timer=null,busy=false,rows=[],cache=new Map(),missing=[],loadedDay='',lastArchive=0,epoch=0,opened=new Set(),sourceNotes=[];
+async function json(url){const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);try{const r=await fetch(url,{cache:'no-store',signal:c.signal});if(!r.ok)throw Error('HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
+function collect(v,a,p,o,m,mp,d){const out=new Map();function add(r){if(!r.id||!Number.isFinite(r.t)||!Number.isFinite(r.lock)||r.lock>=r.t||r.lock>Date.now()||date(r.t)!==d||(r.l==null&&!r.analysis))return;const k=[r.source,r.id,r.l].join('|');const old=out.get(k);const conflict=!!(r.conflict||old?.conflict||(old&&(old.t!==r.t||(old.final&&r.final&&old.final.join('-')!==r.final.join('-')))));const first=!old||r.lock<old.lock?r:old;out.set(k,{...first,conflict,final:conflict?null:(first.final||r.final||old?.final||null)})}
+for(const r of v?.kayitlar||[]){const m=r.mac||{};add({source:'v18',id:r.kimlik,t:Date.parse(m.tarih),lock:Date.parse(r.kilit_zamani_utc),h:m.ev_sahibi,a:m.deplasman,league:m.lig,l:line(r.kilitli_secim),p:r.olasiliklar?.[String(line(r.kilitli_secim))+'_ust'],final:r.durum==='DOGRULANDI'?score(r.sonuc?.skor):null})}
+for(const r of a?.kayitlar||[]){add({source:'aslan',id:r.id,t:Date.parse(r.tarih),lock:Date.parse(r.kilit_zamani_utc),h:r.ev_sahibi,a:r.deplasman,league:r.lig,l:line(r.gol_cizgisi),p:r.model_yuzdesi,conflict:r.durum==='INCELEME',final:r.durum==='DOGRULANDI'?score(r.skor):null})}
+for(const pub of p?.yayinlar||[]){
+for(const [key,list] of Object.entries(pub.listeler||{})){
+const source=key.startsWith('star')?'star':key;
+if(!names[source])continue;
+for(const r of list){
+const [h,...rest]=String(r.mac||'').split(' - ');
+const aday=source==='star'&&!(r.cizgi>=2.5&&r.model_yuzdesi>=65&&r.kalibrasyon_tahmini>=65);
+add({source,id:r.id,t:Date.parse(r.tarih),lock:Date.parse(pub.zaman),h,a:rest.join(' - '),league:r.lig,l:line(r.cizgi),p:r.model_yuzdesi,analysis:aday?r.cizgi+' UST - %'+r.model_yuzdesi+' - Kesif adayi':undefined,final:['DOGRU','YANLIS'].includes(r.sonuc)?score(r.skor):null});
+}
+}
+}
+for(const r of o?.kayitlar||[]){const source=r.bolum==='star'?'oldstar':r.bolum;if(!['oldstar','opp','discover'].includes(source))continue;const [h,...rest]=String(r.mac||'').split(' - ');add({source,id:r.id,t:Date.parse(r.tarih),lock:Date.parse(r.kilit),h,a:rest.join(' - '),league:r.lig,l:line(r.cizgi),p:r.yuzde})}
+const modelKeys={'PUSULA X':'pusula','ATLAS X':'atlas','RADAR X':'radar','MATRIX X':'matrix','TEMPO X':'tempo','MERSIN':'mersin'};
+for(const [name,source] of Object.entries(modelKeys)){for(const r of mp?.modeller?.[name]?.kayitlar||[]){const l=line(r.secim);if(l==null)continue;add({source,id:r.id,t:Date.parse(r.tarih),lock:Date.parse(r.kilit_zamani),h:r.ev_sahibi,a:r.deplasman,league:r.lig,l,p:r.yuzde,final:['DOGRU','YANLIS'].includes(r.sonuc)?score(r.skor):null})}}
+for(const r of m?.maclar||[]){for(const [name,source] of Object.entries(modelKeys)){const data=r.motorlar?.[name];if(!data||typeof data!=='object')continue;const analysis=Object.entries(data).filter(([k,v])=>typeof v==='number'&&Number.isFinite(v)).map(([k,v])=>k+': '+v).join(' | ');if(analysis)add({source,id:r.id,t:Date.parse(r.tarih),lock:Date.parse(r.kilit_zamani),h:r.ev_sahibi,a:r.deplasman,league:r.lig,l:null,analysis})}}
+return [...out.values()].sort((x,y)=>x.t-y.t||x.id.localeCompare(y.id));}
+function parseEvent(e){const s=e.status?.type||{},c=e.competitions?.[0]?.competitors||[],h=c.find(x=>x.homeAway==='home'),a=c.find(x=>x.homeAway==='away');const valid=x=>x!=null&&/^\d+$/.test(String(x));const sc=valid(h?.score)&&valid(a?.score)?[Number(h.score),Number(a.score)]:null;const name=String(s.name||'');const special=/POSTPON|CANCEL|ABANDON|SUSPEND|DELAY|FORFEIT|PENALT|EXTRA_TIME|SHOOTOUT/i.test(name);return {state:special?'special':s.completed===true&&/FINAL|FULL_TIME/i.test(name)&&sc?'post':s.state==='in'?'in':s.state==='pre'?'pre':'unknown',sc,clock:e.status?.displayClock||s.shortDetail||'',name,ts:Date.now()}}
+function view(r){if(r.final)return {state:'post',sc:r.final,clock:'MS',verified:true};const x=cache.get(r.id);if(x&&Date.now()-x.ts<150000)return x;if(Date.now()<r.t)return {state:'pre',clock:time(r.t)};return {state:'unknown',clock:'?'}}
+
+function matchView(id,rr){
+  const all=rows.filter(r=>r.id===id);
+  const finals=all.filter(r=>r.final).map(r=>r.final);
+  const firstKickoff=Math.min(...all.map(r=>r.t));
+  const timeDiff=new Set(all.map(r=>r.t)).size>1;
+  const conflict=all.some(r=>r.conflict)
+    ||all.some(r=>r.lock>=firstKickoff)
+    ||new Set(finals.map(x=>x.join('-'))).size>1;
+  if(conflict)return {
+    state:'unknown',clock:'?',conflict:true
+  };
+  if(finals.length)return {
+    state:'post',sc:finals[0],
+    verified:true,clock:'MS',timeDiff
+  };
+  if(timeDiff)return {
+    state:'unknown',clock:'?',conflict:true
+  };
+  return view(rr[0]);
+}
+
+function render(){
+body.replaceChildren();
+const list=rows.filter(r=>filter.value==='all'||r.source===filter.value||(filter.value==='aslanGroup'&&r.source.startsWith('aslan')));
+const groups=new Map();for(const r of list){if(!groups.has(r.id))groups.set(r.id,[]);groups.get(r.id).push(r)}
+let good=0,bad=0,live=0,wait=0,analysisCount=0;const totals=new Map();
+const priority=(id,rr)=>{
+const state=matchView(id,rr).state;
+return ({in:0,pre:1,post:2})[state]??3;
+};
+const sortedGroups=[...groups.entries()].sort((a,b)=>
+priority(a[0],a[1])-priority(b[0],b[1])
+||a[1][0].t-b[1][0].t);
+for(const [id,rr] of sortedGroups){
+const v=matchView(id,rr),conflict=v.conflict;
+const settled=v.state==='post'&&v.sc, active=v.state==='in';if(active)live++;
+const entries=rr.map(r=>{if(r.analysis){analysisCount++;return {r,win:false,kind:'analysis'}}const win=!!v.sc&&v.sc[0]+v.sc[1]>r.l;const kind=settled?(v.verified?(win?'win':'loss'):'pendingFinal'):active?'live':v.state==='pre'?'pre':'unknown';const t=totals.get(r.source)||[0,0,0];if(settled&&v.verified){if(win){good++;t[0]++}else{bad++;t[1]++}}else{wait++;t[2]++}totals.set(r.source,t);return {r,win,kind}});
+const shown=entries.filter(x=>status.value==='all'||x.kind===status.value);if(!shown.length)continue;
+const r=rr.find(x=>x.source==='v18')||rr[0],card=el('div',null,'lt-match'),meta=el('div',null,'lt-match-meta');meta.append(el('span',v.state==='post'?'MS':active?(v.clock||'CANLI'):v.state==='pre'?time(r.t):'?',active?'lt-live':''),el('small',r.league||''));card.append(meta);
+for(const [i,n] of [[0,r.h],[1,r.a]]){const t=el('div',null,'lt-team');t.append(el('span',n||'?'),el('b',v.sc&&(active||settled)?v.sc[i]:'-'));card.append(t)}
+const primary=shown.find(x=>x.r.source==='v18');const brief=el('div',null,'lt-system');brief.append(el('span','V18','lt-v18'),el('span',primary?primary.r.l+' \u00dcST':'Secim yok','lt-pick'),el('span',primary?(primary.kind==='win'?'\u2713':primary.kind==='loss'?'\u00d7':primary.kind==='live'&&primary.win?'\u2713*':'\u25f7'):'-',primary?.kind==='win'||primary?.kind==='live'&&primary.win?'lt-good':primary?.kind==='loss'?'lt-bad':'lt-wait'));card.append(brief);
+const detail=el('details');detail.open=opened.has(id);detail.append(el('summary',shown.length+' sistem kaydi - tum tahminler'));detail.addEventListener('toggle',()=>{if(detail.open)opened.add(id);else opened.delete(id)});card.append(detail);meta.style.cursor='pointer';meta.onclick=()=>{detail.open=!detail.open};for(const team of card.querySelectorAll('.lt-team')){team.style.cursor='pointer';team.onclick=()=>{detail.open=!detail.open}};
+for(const {r,win,kind} of shown){if(r.analysis){const a=el('p',names[r.source]+' | Analiz: '+r.analysis);detail.append(a);continue;}const x=el('div',null,'lt-system');const cls=r.source.startsWith('aslan')?'lt-aslan':r.source==='v18'?'lt-v18':r.source==='star'?'lt-star':r.source.startsWith('hazir')?'lt-ready':'lt-elite';x.append(el('span',names[r.source],cls),el('span',r.l+' \u00dcST','lt-pick'));const label=kind==='win'?'\u2713':kind==='loss'?'\u00d7':kind==='live'&&win?'\u2713*':'\u25f7';const icon=el('span',label,kind==='win'||kind==='live'&&win?'lt-good':kind==='loss'?'lt-bad':'lt-wait');icon.title=kind==='win'?'Dogru':kind==='loss'?'Yanlis':kind==='live'&&win?'Gecici: gol cizgisi asildi':kind==='unknown'?'Veri yok':'Bekliyor';x.append(icon);if(Number.isFinite(r.p))x.firstChild.append(el('small','%'+r.p));detail.append(x)}
+if(conflict)card.append(el('small','Skor celiskisi: inceleme gerekli.'));else if(settled)card.append(el('small',v.verified?'Arsiv skoru':'ESPN mac sonu; arsiv dogrulamasi bekleniyor.'));else if(v.state==='unknown')card.append(el('small','Canli veri yok.'));body.append(card);
+}
+summary.textContent=`${groups.size} mac | ${list.length} sistem kaydi | ${live} canli mac | ${good} dogru | ${bad} yanlis | ${wait} bekleyen/diger | ${analysisCount} analiz`;
+if(!body.children.length)body.append(el('p','Bu filtrede kayit yok.'));
+const detail=el('details');detail.append(el('summary','Sistem bazinda performans'));for(const [k,t] of totals){detail.append(el('p',`${names[k]}: ${t[0]} dogru / ${t[1]} yanlis / ${t[2]} bekleyen | ${t[0]+t[1]?(100*t[0]/(t[0]+t[1])).toFixed(1)+'%':'-'}`))}body.prepend(detail);
+}
+async function refresh(force=false){if(busy||!dlg.open||document.hidden)return;busy=true;const token=epoch,d=day.value;try{if(force||loadedDay!==d||Date.now()-lastArchive>=300000){note.textContent='Arsivler okunuyor...';const base='mersin_lab/';const files=['./v18_dogrulanan_sonuclar.json','./aslan_dogrulanan_sonuclar.json','./top_elit_panel.json','./ozel_tahmin_arsivi_v2.json',base+'mersin_tahmin_arsivi.json',base+'mersin_performans.json'];const values=await Promise.allSettled(files.map(f=>json(f)));sourceNotes=values.slice(4).map((x,i)=>x.status==='fulfilled'?'MERSIN '+(i?'performans':'arsiv')+': '+mersinFreshnessLabel(x.value.guncelleme):'MERSIN veri yok');if(token!==epoch)return;missing=files.filter((f,i)=>values[i].status==='rejected');rows=collect(...values.map(x=>x.status==='fulfilled'?x.value:null),d);loadedDay=d;lastArchive=Date.now();cache.clear();render()}
+const finishedIds=new Set(rows.filter(r=>r.final).map(r=>r.id));const groups=new Map();for(const r of rows){if(finishedIds.has(r.id)||Date.now()<r.t-15*60000)continue;const [league,id]=r.id.split('|');if(!/^[a-z0-9.]+$/i.test(league)||!/^\d+$/.test(id||''))continue;const key=league+'|'+date(r.t);if(!groups.has(key))groups.set(key,new Set());groups.get(key).add(r.id)}
+let failures=0;const jobs=[...groups.entries()];for(let i=0;i<jobs.length;i+=4){await Promise.all(jobs.slice(i,i+4).map(async ([k,ids])=>{const [league,d]=k.split('|');try{const payload=await json('https://site.api.espn.com/apis/site/v2/sports/soccer/'+encodeURIComponent(league)+'/scoreboard?dates='+d.replace(/-/g,'')+'&limit=1000');if(token!==epoch)return;if(!Array.isArray(payload.events))throw Error('events');const seen=new Set();for(const e of payload.events){const id=league+'|'+e.id;if(ids.has(id)){const eventTime=Date.parse(e.date);if(Number.isFinite(eventTime)&&rows.some(r=>r.id===id&&r.t===eventTime)){cache.set(id,parseEvent(e));seen.add(id)}}}for(const id of ids)if(!seen.has(id))cache.delete(id)}catch(e){failures++;if(token===epoch)for(const id of ids)cache.delete(id)}}));if(token!==epoch)return}render();note.textContent='Son sorgu UTC '+time(Date.now())+' | ESPN '+(failures?failures+' lig sorgusu hatali':'sorgu tamam')+(missing.length?' | Eksik arsiv: '+missing.join(', '):'')+' | '+sourceNotes.join(' | ')+' | Desteklenmeyen maclarda veri yok.';
+}catch(e){if(token===epoch)note.textContent='Veri okunamadi: '+e.message}finally{busy=false;if(token!==epoch&&dlg.open)refresh(true)}}
+function init(){const home=document.getElementById('tp-home');if(!home||document.getElementById('lt-dialog'))return;dlg=el('dialog');dlg.id='lt-dialog';const close=el('button','< Ana menu');close.onclick=()=>dlg.close();const reload=el('button','Yenile');reload.onclick=()=>refresh(true);dlg.append(close,reload,el('h2','CANLI TAHMIN MERKEZI'));const controls=el('div',null,'lt-controls');day=el('input');day.type='date';day.value=date(Date.now());filter=el('select');status=el('select');function option(s,v,t){const o=el('option',t);o.value=v;s.append(o)}option(filter,'all','Tum sistemler');option(filter,'aslanGroup','Tum ASLAN');for(const [k,v] of Object.entries(names))option(filter,k,v);for(const [k,v] of [['all','Tum durumlar'],['live','Canli'],['win','Dogru'],['loss','Yanlis'],['pre','Baslamadi'],['pendingFinal','MS - dogrulama bekliyor'],['unknown','Veri yok'],['analysis','Analiz']])option(status,k,v);for(const [t,e] of [['Mac tarihi (UTC)',day],['Sistem',filter],['Durum',status]]){const l=el('label',t);l.append(e);controls.append(l)}dlg.append(controls);note=el('p');summary=el('div',null,'lt-summary');body=el('div');dlg.append(note,summary,body,el('p','Canli skor gecici olabilir. ESPN sonuc etiketi arsiv dogrulamasi degildir.'));document.body.append(dlg);const menu=el('section',null,'tp-group');menu.append(el('h2','CANLI TAKIP'));const grid=el('div',null,'tp-grid'),btn=el('button','\u25cf CANLI TAHMIN MERKEZI','tp-tile');btn.type='button';grid.append(btn);menu.append(grid);home.prepend(menu);btn.onclick=()=>{dlg.showModal();epoch++;loadedDay='';refresh(true);clearInterval(timer);timer=setInterval(()=>refresh(),60000)};dlg.addEventListener('close',()=>{epoch++;clearInterval(timer);timer=null});day.onchange=()=>{epoch++;rows=[];cache.clear();render();refresh(true)};filter.onchange=status.onchange=render;document.addEventListener('visibilitychange',()=>{if(!document.hidden&&dlg.open)refresh()});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
+</script>
+  <style>
+#ma-new{border:1px solid #8d2532;border-radius:14px;padding:10px;margin:12px 0;background:#160e10;color:#fff;min-width:0}#ma-new .ma-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#ma-new button{min-width:0;white-space:normal;overflow-wrap:anywhere;padding:9px 5px;font-size:13px;border:1px solid #93303d;border-radius:8px;background:#291619;color:#fff}#ma-new button[aria-pressed=true]{border-color:#39ff14;color:#39ff14}#ma-new .ma-row{display:grid;grid-template-columns:minmax(0,1fr) 77px;gap:6px;border-bottom:1px solid #60313a;padding:8px 0;font-size:13px;overflow-wrap:anywhere}#ma-new .ma-meta{font-size:11px;color:#bcb3b5}#ma-new .ma-pick{color:#39ff14;text-align:right;font-weight:bold}#ma-new .ma-note{font-size:12px;color:#c9c0c2}#ma-new select{max-width:100%;width:100%;margin:6px 0}#ma-new h3{font-size:16px;margin:4px 0 9px}
+</style>
+<script>
+(()=>{'use strict';
+const models=['PUSULA X','ATLAS X','MATRIX X','TEMPO X','MERSIN'];
+const base='mersin_lab/';
+const lines=['1.5','2.5','3.5','4.5','5.5','6.5'];
+const day=t=>new Date(t).toISOString().slice(0,10);
+const node=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+function valid(r){const t=Date.parse(r.tarih),k=Date.parse(r.kilit_zamani);return !!r.id&&!!r.ev_sahibi&&!!r.deplasman&&Number.isFinite(t)&&Number.isFinite(k)&&k<t&&k<=Date.now()&&lines.includes(String(r.secim))&&typeof r.yuzde==='number'&&Number.isFinite(r.yuzde)&&r.yuzde>=0&&r.yuzde<=100;}
+function unique(records){const groups=new Map();for(const r of records.filter(valid)){const key=r.id;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(r)}return [...groups.values()].filter(g=>new Set(g.map(r=>[r.tarih,r.secim,r.yuzde,r.sonuc,r.skor].join('|'))).size===1).map(g=>g[0]);}
+function selectRows(records,mode,now){const today=day(now),end=now+7*86400000;const upcoming=records.filter(r=>Date.parse(r.tarih)>now&&r.sonuc==='BEKLIYOR');const daily=upcoming.filter(r=>day(Date.parse(r.tarih))===today);const weekly=upcoming.filter(r=>Date.parse(r.tarih)<end);const rank=(a,b)=>b.yuzde-a.yuzde||Date.parse(a.tarih)-Date.parse(b.tarih)||a.id.localeCompare(b.id);let out;if(mode==='daily')out=daily;else if(mode==='week')out=weekly;else if(mode==='banko')out=[...daily].sort(rank).slice(0,2);else if(mode==='top5'||mode==='top10')out=[...daily].sort(rank).slice(0,Number(mode.slice(3)));else if(mode==='top20')out=[...weekly].sort(rank).slice(0,20);else if(mode==='mix'){const ranked=[...weekly].sort(rank),chosen=new Map();for(const l of lines){const best=ranked.find(r=>String(r.secim)===l);if(best)chosen.set(best.id,best)}for(const r of ranked){if(chosen.size>=20)break;chosen.set(r.id,r)}out=[...chosen.values()];}else if(lines.includes(mode))out=weekly.filter(r=>String(r.secim)===mode);else if(mode==='history')out=records.filter(r=>['DOGRU','YANLIS'].includes(r.sonuc));else out=records;return [...out].sort((a,b)=>Date.parse(a.tarih)-Date.parse(b.tarih)||a.id.localeCompare(b.id));}
+function init(){const screen=document.getElementById('mersin-screen'),title=document.getElementById('mersin-title');if(!screen||!title||document.getElementById('ma-new'))return;const root=node('section');root.id='ma-new';root.hidden=true;const heading=node('h3'),grid=node('div',null,'ma-grid'),note=node('p',null,'ma-note'),list=node('div');const period=node('select');for(const [v,t] of [['all','T\u00fcm zamanlar'],['daily','Bug\u00fcn (UTC)'],['week','Son 7 g\u00fcn'],['month','Son 30 g\u00fcn']]){const o=node('option',t);o.value=v;period.append(o)}period.hidden=true;root.append(heading,grid,period,note,list);title.after(root);let mode='daily',model='',payload=null,seq=0;const buttons=new Map();const entries=[['daily','G\u00fcnl\u00fck tahminler'],['week','Haftal\u0131k tahminler'],...lines.map(l=>[l,l+' \u00dcST']),['top5','TOP 5 \u2022 G\u00fcnl\u00fck'],['top10','TOP 10 \u2022 G\u00fcnl\u00fck'],['top20','TOP 20 \u2022 Haftal\u0131k'],['mix','TOP 20 MIX \u2022 7 g\u00fcn'],['banko','BANKO 2 \u2022 G\u00fcnl\u00fck'],['performance','Performans'],['history','Ge\u00e7mi\u015f sonu\u00e7lar'],['archive','Kal\u0131c\u0131 ar\u015fiv'],['analysis','Detayl\u0131 model analizi']];const search=document.getElementById('mersin-search'),oldList=document.getElementById('mersin-list'),more=document.getElementById('mersin-more');function showOld(show){for(const e of [search?.parentElement,oldList,more])if(e){if(show)e.style.removeProperty('display');else e.style.setProperty('display','none','important')}}
+function draw(){if(!model)return;for(const [k,b] of buttons)b.setAttribute('aria-pressed',String(k===mode));period.hidden=!['performance','history','archive'].includes(mode);showOld(mode==='analysis');list.replaceChildren();if(mode==='analysis'){note.textContent='Orijinal matematik analiz ekran\u0131 a\u015fa\u011f\u0131da.';return}if(!payload){note.textContent='Kilitli kay\u0131tlar okunuyor veya veri ba\u011flant\u0131s\u0131 kurulamad\u0131.';return}const upd=Date.parse(payload.guncelleme),now=Date.now(),age=(now-upd)/3600000;const fresh=Number.isFinite(upd)&&age>=0&&age<=36;const block=payload.modeller?.[model];if(!Array.isArray(block?.kayitlar)){note.textContent='Model ar\u015fivi bulunamad\u0131.';return}const records=unique(block.kayitlar);const scope=r=>period.value==='all'||(period.value==='daily'?day(Date.parse(r.tarih))===day(now):Date.parse(r.tarih)>=now-(period.value==='week'?7:30)*86400000&&Date.parse(r.tarih)<=now);const historical=['performance','history','archive'].includes(mode);if(!fresh&&!historical){note.textContent='ESK\u0130 / GE\u00c7ERS\u0130Z VER\u0130 \u2014 G\u00fcncel se\u00e7im g\u00f6sterilmiyor. MERS\u0130N LAB verisini yenileyin.';return}const filtered=historical?records.filter(scope):records;const rows=selectRows(filtered,mode,now);const w=filtered.filter(r=>r.sonuc==='DOGRU').length,l=filtered.filter(r=>r.sonuc==='YANLIS').length;note.textContent=(Number.isFinite(upd)?'Veri: '+new Date(upd).toISOString().slice(0,16).replace('T',' ')+' UTC':'Tarih yok')+(fresh?'':' \u2022 ESK\u0130 VER\u0130')+' | '+(mode==='performance'?`${w} do\u011fru / ${l} yanl\u0131\u015f \u2022 ${w+l?(100*w/(w+l)).toFixed(1)+'%':'\u2014'}`:`${rows.length} kay\u0131t`);if(mode==='mix'||mode==='banko'||mode.startsWith('top'))note.textContent+=' \u2022 Kilitli se\u00e7imler model y\u00fczdesine g\u00f6re se\u00e7ilir, tarih s\u0131ras\u0131yla g\u00f6sterilir. Garanti de\u011fildir; liste zorla doldurulmaz. TOP listeler anl\u0131k g\u00f6r\u00fcn\u00fcmd\u00fcr; ayr\u0131 yay\u0131n ar\u015fivi yoktur.';if(mode==='mix')note.textContent+=' \u2022 MIX: mevcut her gol \u00e7izgisinden en y\u00fcksek y\u00fczdeli bir kilitli se\u00e7im, kalan yerler genel s\u0131ralamadan. \u00c7izgi say\u0131s\u0131: '+new Set(rows.map(r=>String(r.secim))).size+'.';if(mode==='performance'){list.append(node('p','Bekleyen: '+filtered.filter(r=>r.sonuc==='BEKLIYOR').length));for(const line of lines){const a=filtered.filter(r=>String(r.secim)===line),d=a.filter(r=>r.sonuc==='DOGRU').length,y=a.filter(r=>r.sonuc==='YANLIS').length;list.append(node('p',`${line} \u00dcST: ${d} do\u011fru / ${y} yanl\u0131\u015f \u2022 ${d+y?(100*d/(d+y)).toFixed(1)+'%':'\u2014'}`))}return}if(!rows.length){list.append(node('p','Bu kapsamda uygun kay\u0131t bulunamad\u0131.'));return}let n=0;const next=node('button','Daha fazla g\u00f6ster');next.type='button';function page(){next.remove();for(const r of rows.slice(n,n+30)){const row=node('div',null,'ma-row'),left=node('div'),right=node('div',null,'ma-pick');left.append(node('div',new Date(r.tarih).toISOString().slice(0,16).replace('T',' ')+' UTC \u00b7 '+r.lig,'ma-meta'),node('div',r.ev_sahibi),node('div',r.deplasman));right.append(node('div',r.secim+' \u00dcST'),node('div','%'+r.yuzde.toFixed(1)),node('div',r.sonuc==='DOGRU'?'\u2713 '+(r.skor||''):r.sonuc==='YANLIS'?'\u2717 '+(r.skor||''):'Bekliyor','ma-meta'));row.append(left,right);list.append(row)}n+=30;if(n<rows.length)list.append(next)}next.onclick=page;page()}
+for(const [key,label] of entries){const b=node('button',label);b.type='button';b.onclick=()=>{mode=key;draw()};buttons.set(key,b);grid.append(b)}period.onchange=draw;
+async function load(){const token=++seq;payload=null;draw();try{const res=await fetch(base+'mersin_performans.json',{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status);const data=await res.json();if(token!==seq)return;payload=data;draw()}catch(e){if(token===seq){note.textContent='Veri okunamad\u0131: '+e.message;}}}
+function sync(){const name=title.textContent.trim().replace('MERS\u0130N','MERSIN');const active=models.includes(name)&&!screen.hidden;if(!active){root.hidden=true;showOld(true);model='';seq++;return}root.hidden=false;if(name!==model){model=name;heading.textContent=(model==='MERSIN'?'MERS\u0130N':model)+' \u2014 TAHM\u0130N MERKEZ\u0130';mode='daily';period.value='all';load()}}
+new MutationObserver(sync).observe(title,{childList:true,subtree:true,characterData:true});new MutationObserver(sync).observe(screen,{attributes:true,attributeFilter:['hidden']});document.getElementById('mersin-refresh')?.addEventListener('click',()=>{if(model)load()});sync();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+</script>
+<style>
+#ma-new .ma-pick .ma-meta {
+  font-weight: 800;
+}
+</style>
+<script>
+(function () {
+  function paintResults() {
+    document.querySelectorAll(
+      '#ma-new .ma-pick .ma-meta'
+    ).forEach(function (el) {
+      const t = el.textContent.trim();
+      const color = t.startsWith('✓')
+        ? '#39ff14'
+        : /^[✗✕×]/.test(t)
+        ? '#ff3030'
+        : '#eab308';
+
+      if (el.dataset.resultColor !== color) {
+        el.dataset.resultColor = color;
+        el.style.color = color;
+      }
+    });
+  }
+
+  new MutationObserver(paintResults).observe(
+    document.body,
+    {childList:true, subtree:true, characterData:true}
+  );
+
+  paintResults();
+})();
+</script>
+<script>
+(function () {
+  const home = document.getElementById('tp-home');
+  if (!home || document.getElementById('matematik-ligi-giris')) return;
+
+  const section = document.createElement('section');
+  section.className = 'tp-group';
+  section.id = 'matematik-ligi-giris';
+  section.innerHTML = `
+    <h2>MATEMATİK LİGİ</h2>
+    <div class="tp-grid">
+      <button class="tp-tile" type="button">
+        🏆 MATEMATİK LİGİ — CHAMPIONS
+      </button>
+    </div>
+  `;
+  section.querySelector('button').onclick = function () {
+    window.location.href = './matematik_ligi.html';
+  };
+  home.prepend(section);
+})();
+</script>
+
+<script>
+(function () {
+  const home = document.getElementById('tp-home');
+  if (!home || document.getElementById('for-you-giris')) return;
+
+  const section = document.createElement('section');
+  section.className = 'tp-group';
+  section.id = 'for-you-giris';
+
+  section.innerHTML = `
+    <h2>FOR YOU</h2>
+    <div class="tp-grid">
+      <button class="tp-tile" type="button"
+        style="color:#e9c16b;border:1px solid #e9c16b;">
+        ✦ FOR YOU — ELİT 22 ✦
+      </button>
+    </div>
+  `;
+
+  section.querySelector('button').onclick = function () {
+    window.location.href = './for_you.html';
+  };
+
+  home.prepend(section);
+})();
+</script>
+<script>
+(function () {
+    const mersin = document.getElementById("mersin-open");
+
+    if (!mersin) return;
+    if (document.getElementById("olympus-open")) return;
+
+    const button = document.createElement("button");
+
+    button.id = "olympus-open";
+    button.type = "button";
+    button.className = "tp-tile";
+
+    button.style.cssText = `
+        background: linear-gradient(145deg,#211c10,#09090b);
+        color: #d4af37;
+        border: 1px solid #d4af37;
+        border-radius: 12px;
+        padding: 18px 10px;
+        width: 100%;
+    `;
+
+    button.innerHTML = `
+        <b>⚡ OLYMPUS LAB</b>
+        <small>Bağımsız Matematik Akademisi</small>
+    `;
+
+    button.onclick = function () {
+        window.location.href = "./olympus.html";
+    };
+
+    mersin.after(button);
+    const master = button.cloneNode(false);
+    master.id = "master-power-open";
+    master.style.color = "#39ff88";
+    master.style.borderColor = "#39ff88";
+    master.innerHTML = `
+        <b>⚡ MASTER POWER</b>
+        <small>Matematiksel Aktivasyon Merkezi</small>
+    `;
+    master.onclick = function () {
+        window.location.href = "./master_power.html";
+    };
+    button.after(master);
+})();
+</script>
+<script src="./banko_menu.js"></script>
+</body>
+</html>

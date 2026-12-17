@@ -1,0 +1,110 @@
+{
+  "stage": 194,
+  "execution": "real_source_offline_rehearsal",
+  "as_of": "2026-12-17T01:42:46.230124+00:00",
+  "valid_until": "2026-12-18T01:42:46.230124+00:00",
+  "daily_routes_verified": 30,
+  "day_queries": 92,
+  "verified_review_records": 55,
+  "history_raw": 5335,
+  "history_effective": 5334,
+  "requested_fixture_routes": 37,
+  "verified_fixture_routes": 35,
+  "held": {
+    "ger.3": "HTTP_400",
+    "pol.1": "HTTP_400"
+  },
+  "source_fixtures": 167,
+  "rechecked_unchanged": 167,
+  "identity_matched": 164,
+  "unmatched": 3,
+  "unmatched_context": "aus.w.1 insufficient historical identity coverage",
+  "matched_without_model_output": 19,
+  "fixtures_with_model_output": 145,
+  "owner_outputs": [
+    {
+      "motor": "PUSULA X",
+      "match_count": 22
+    },
+    {
+      "motor": "ATLAS X",
+      "match_count": 10
+    },
+    {
+      "motor": "TEMPO X",
+      "match_count": 18
+    },
+    {
+      "motor": "MATRIX X",
+      "match_count": 33
+    },
+    {
+      "motor": "ASLAN",
+      "match_count": 17
+    },
+    {
+      "motor": "ZEUS X",
+      "match_count": 32
+    },
+    {
+      "motor": "ATHENA X",
+      "match_count": 1
+    },
+    {
+      "motor": "APOLLO X",
+      "match_count": 10
+    },
+    {
+      "motor": "ODIN X",
+      "match_count": 1
+    },
+    {
+      "motor": "HADES X",
+      "match_count": 1
+    }
+  ],
+  "all_model_outputs": {
+    "CHAOS X": 145,
+    "MATRIX X": 33,
+    "MERSIN": 145,
+    "V18 GOL MODELI": 145,
+    "V19": 138,
+    "ZEUS X": 32,
+    "APOLLO X": 10,
+    "PUSULA X": 22,
+    "ATLAS X": 10,
+    "TEMPO X": 18,
+    "ASLAN": 17,
+    "ODIN X": 1,
+    "ATHENA X": 1,
+    "HADES X": 1
+  },
+  "all_model_output_count": 718,
+  "temporary_records": 718,
+  "retry_added": 0,
+  "independent_calculation": {
+    "receipt_sha256": "6b9ec40b2eded66a7d460eba1fa1386b77657481e05d972f575ff2c774cad7d2",
+    "calculation_sha256": "f241c90dcde4ce93882d10ece44b18ca1ca36281eb4302838e47add50d97d42d",
+    "production": false,
+    "publication_blocked": true
+  },
+  "match_links_verified": 145,
+  "test_executions": {
+    "root_python": 1805,
+    "root_javascript": 33,
+    "mersin_python": 8,
+    "v19_python": 13,
+    "total": 1859
+  },
+  "archive_hash_checks": 13,
+  "dom_execution": true,
+  "visual_browser_test": false,
+  "github_repository_access": "404",
+  "actual_github_action_run": false,
+  "production": false,
+  "publication_blocked": true,
+  "live_in_play_implemented": false,
+  "official_lock_published": false,
+  "evidence_directory": "v20_data/rehearsal194",
+  "active_panel": "v20_data/current_panel193.json"
+}

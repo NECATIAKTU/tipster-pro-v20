@@ -1,0 +1,255 @@
+{
+  "V18": [
+    {
+      "path": "olympus_lab/__init__.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/apollo_x.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/apollo_x_v2.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/archive.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/arena.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/athena_x.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/athena_x_v2.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/backtest.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/calibration.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/champion_challenger.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/champions_archive.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/chaos_x.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/chaos_x_v2.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/config.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/consistency.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/data_bridge.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/data_loader.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/decision_backtest.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/decision_engine.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/deep_audit.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/deep_data.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/engine_manager.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/engine_tournament.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/error_lab.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/features.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/hades_x.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/hades_x_v2.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/health.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/history_bridge.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/independence.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/learning.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/math_core.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/math_dna.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/mersin_history_bridge.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/mythology_league.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/odin_x.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/odin_x_v2.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/optimizer.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/performance.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/performance_center.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/runner.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/score_center.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/system_test.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/top_archive.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/top_lists.py",
+      "status": "changed"
+    },
+    {
+      "path": "olympus_lab/zeus_x.py",
+      "status": "identical"
+    },
+    {
+      "path": "olympus_lab/zeus_x_v2.py",
+      "status": "changed"
+    }
+  ],
+  "MERSIN": [
+    {
+      "path": "mersin_lab/backtest.py",
+      "status": "changed"
+    },
+    {
+      "path": "mersin_lab/dogrulama.py",
+      "status": "changed"
+    },
+    {
+      "path": "mersin_lab/entegrasyon.py",
+      "status": "changed"
+    },
+    {
+      "path": "mersin_lab/gecmis_veri.py",
+      "status": "changed"
+    },
+    {
+      "path": "mersin_lab/kalici_arsiv.py",
+      "status": "identical"
+    },
+    {
+      "path": "mersin_lab/lab.py",
+      "status": "identical"
+    },
+    {
+      "path": "mersin_lab/lab_v04.py",
+      "status": "identical"
+    },
+    {
+      "path": "mersin_lab/motor_ulke_filtresi.py",
+      "status": "changed"
+    },
+    {
+      "path": "mersin_lab/motorlar.py",
+      "status": "changed"
+    },
+    {
+      "path": "mersin_lab/panel_aktarim.py",
+      "status": "changed"
+    },
+    {
+      "path": "mersin_lab/performans.py",
+      "status": "changed"
+    },
+    {
+      "path": "mersin_lab/performans_sonuc.py",
+      "status": "identical"
+    },
+    {
+      "path": "mersin_lab/test_lab.py",
+      "status": "identical"
+    },
+    {
+      "path": "mersin_lab/veri_baglantisi.py",
+      "status": "changed"
+    }
+  ],
+  "tests": {
+    "passed": 21,
+    "scope": "targeted mathematical regression; not live or comparative accuracy"
+  },
+  "production_code_changed": false
+}

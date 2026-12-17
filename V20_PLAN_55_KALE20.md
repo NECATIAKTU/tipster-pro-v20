@@ -1,0 +1,2 @@
+# Plan 55 — KALE20 (yerel)
+Ortak snapshot fonksiyonuna UTC Cumartesi–Pazar kapsamlı, en fazla 20 tekil, geçerli kilitli 2.5+ seçim eklendi. Mevcut yüksek çizgi önceliği korunur. Ayrı KALE:WEEKEND:YYYY-MM-DD anahtarında ilk liste (eksik olsa bile) kilitlenir; eski günlük arşivler değiştirilmez. Üretim bağlantısı, panel, canlı Actions ve gerçek maç başarısı doğrulanmadı. V18 ve bağımsız motor dosyaları değiştirilmedi.

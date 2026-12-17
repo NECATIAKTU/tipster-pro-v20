@@ -1,0 +1,18 @@
+name: V20 - Source connectivity diagnostic
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    if: github.repository == 'necatiaktu/tipster-pro-v20'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python v20_source_connectivity.py > source-connectivity.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v20-source-connectivity
+          path: source-connectivity.json

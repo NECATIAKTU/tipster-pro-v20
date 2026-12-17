@@ -1,0 +1,203 @@
+{
+  "production": false,
+  "live_verified": false,
+  "motors": {
+    "PUSULA X": {
+      "history_rows": 1466,
+      "history_leagues": [
+        "cze.1",
+        "eng.1",
+        "eng.2",
+        "eng.3",
+        "eng.4",
+        "eng.5",
+        "nor.1"
+      ],
+      "test_fixtures": 266,
+      "bridge_consumer": true
+    },
+    "ATLAS X": {
+      "history_rows": 579,
+      "history_leagues": [
+        "cro.1",
+        "esp.1",
+        "esp.2",
+        "por.1"
+      ],
+      "test_fixtures": 0,
+      "bridge_consumer": true
+    },
+    "TEMPO X": {
+      "history_rows": 898,
+      "history_leagues": [
+        "aut.1",
+        "den.1",
+        "ger.1",
+        "ger.2",
+        "ger.3",
+        "hun.1",
+        "ksa.1"
+      ],
+      "test_fixtures": 570,
+      "bridge_consumer": true
+    },
+    "MATRIX X": {
+      "history_rows": 531,
+      "history_leagues": [
+        "bel.1",
+        "ind.1",
+        "ita.1",
+        "ita.2",
+        "swe.1"
+      ],
+      "test_fixtures": 0,
+      "bridge_consumer": false
+    },
+    "ASLAN": {
+      "history_rows": 227,
+      "history_leagues": [
+        "gre.1",
+        "rsa.1",
+        "tur.1"
+      ],
+      "test_fixtures": 0,
+      "bridge_consumer": false
+    },
+    "ZEUS X": {
+      "history_rows": 695,
+      "history_leagues": [
+        "aus.1",
+        "aus.w.1",
+        "fra.1",
+        "fra.2",
+        "ned.1",
+        "ned.2",
+        "sco.1",
+        "sco.2"
+      ],
+      "test_fixtures": 0,
+      "bridge_consumer": false
+    },
+    "ATHENA X": {
+      "history_rows": 452,
+      "history_leagues": [
+        "arg.1",
+        "arg.2",
+        "arg.3",
+        "bol.1",
+        "bra.1",
+        "crc.1",
+        "uru.1"
+      ],
+      "test_fixtures": 0,
+      "bridge_consumer": false
+    },
+    "APOLLO X": {
+      "history_rows": 130,
+      "history_leagues": [
+        "gua.1",
+        "jpn.1",
+        "par.1"
+      ],
+      "test_fixtures": 0,
+      "bridge_consumer": false
+    },
+    "ODIN X": {
+      "history_rows": 139,
+      "history_leagues": [
+        "hon.1",
+        "mex.1",
+        "usa.1",
+        "ven.1"
+      ],
+      "test_fixtures": 0,
+      "bridge_consumer": false
+    },
+    "HADES X": {
+      "history_rows": 163,
+      "history_leagues": [
+        "chi.1",
+        "col.1",
+        "ecu.1",
+        "per.1"
+      ],
+      "test_fixtures": 0,
+      "bridge_consumer": false
+    }
+  },
+  "fixture_source": "v20_data/team_stage5.json",
+  "history_source": "v20_data/history.json",
+  "prior_live_probe": {
+    "checked_at": "2026-12-15T18:33:34.259075+00:00",
+    "production": false,
+    "live_verified": false,
+    "publication_blocked": true,
+    "leagues": [
+      {
+        "league": "eng.1",
+        "status": "FAILED",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "fixtures": []
+      },
+      {
+        "league": "eng.2",
+        "status": "FAILED",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "fixtures": []
+      },
+      {
+        "league": "ger.1",
+        "status": "FAILED",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "fixtures": []
+      },
+      {
+        "league": "ger.2",
+        "status": "FAILED",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "fixtures": []
+      },
+      {
+        "league": "ger.3",
+        "status": "FAILED",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "fixtures": []
+      },
+      {
+        "league": "tur.1",
+        "status": "FAILED",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "fixtures": []
+      },
+      {
+        "league": "tur.2",
+        "status": "FAILED",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "fixtures": []
+      },
+      {
+        "league": "gre.1",
+        "status": "FAILED",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "fixtures": []
+      },
+      {
+        "league": "pol.1",
+        "status": "FAILED",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "fixtures": []
+      },
+      {
+        "league": "rsa.1",
+        "status": "FAILED",
+        "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "fixtures": []
+      }
+    ],
+    "stage": 80,
+    "status": "BLOCKED_FOR_LIVE_VERIFICATION",
+    "local_fixture_tests": "10 passed",
+    "note": "No production activation; retry from authorized manual workflow."
+  },
+  "note": "Historical rows are not current fixtures; no production changes."
+}

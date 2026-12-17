@@ -1,0 +1,1 @@
+Read-only performance UI. Empty verified result input; no live feed. UTC periods. Match names require result metadata. No production activation.

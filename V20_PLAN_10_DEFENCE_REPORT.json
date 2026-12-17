@@ -1,0 +1,137 @@
+{
+  "research_only": true,
+  "window": 180,
+  "half_life_days": 60,
+  "total": 13275,
+  "common": 7454,
+  "models": {
+    "BASE": {
+      "1.5": {
+        "brier": 0.19612320897656274,
+        "qualified": 2351,
+        "correct": 1862
+      },
+      "2.5": {
+        "brier": 0.24544313194268888,
+        "qualified": 254,
+        "correct": 172
+      },
+      "3.5": {
+        "brier": 0.19378357412818897,
+        "qualified": 0,
+        "correct": 0
+      },
+      "4.5": {
+        "brier": 0.11236920816993674,
+        "qualified": 0,
+        "correct": 0
+      },
+      "5.5": {
+        "brier": 0.047431982993321554,
+        "qualified": 0,
+        "correct": 0
+      },
+      "6.5": {
+        "brier": 0.01945033381019708,
+        "qualified": 0,
+        "correct": 0
+      }
+    },
+    "RECENCY_ATTACK": {
+      "1.5": {
+        "brier": 0.19590038798985415,
+        "qualified": 2327,
+        "correct": 1833
+      },
+      "2.5": {
+        "brier": 0.24526413492335447,
+        "qualified": 257,
+        "correct": 176
+      },
+      "3.5": {
+        "brier": 0.19374250125329265,
+        "qualified": 0,
+        "correct": 0
+      },
+      "4.5": {
+        "brier": 0.11237512875660537,
+        "qualified": 0,
+        "correct": 0
+      },
+      "5.5": {
+        "brier": 0.04745619725318809,
+        "qualified": 0,
+        "correct": 0
+      },
+      "6.5": {
+        "brier": 0.019455139019870896,
+        "qualified": 0,
+        "correct": 0
+      }
+    },
+    "RECENCY_DEFENCE": {
+      "1.5": {
+        "brier": 0.19602797340298242,
+        "qualified": 2379,
+        "correct": 1872
+      },
+      "2.5": {
+        "brier": 0.24494905749375856,
+        "qualified": 250,
+        "correct": 172
+      },
+      "3.5": {
+        "brier": 0.1932225417828472,
+        "qualified": 0,
+        "correct": 0
+      },
+      "4.5": {
+        "brier": 0.11218811314442015,
+        "qualified": 0,
+        "correct": 0
+      },
+      "5.5": {
+        "brier": 0.04739004483321709,
+        "qualified": 0,
+        "correct": 0
+      },
+      "6.5": {
+        "brier": 0.019437686296543973,
+        "qualified": 0,
+        "correct": 0
+      }
+    },
+    "RECENCY_BOTH": {
+      "1.5": {
+        "brier": 0.1956899480654279,
+        "qualified": 2314,
+        "correct": 1817
+      },
+      "2.5": {
+        "brier": 0.24458407879369537,
+        "qualified": 228,
+        "correct": 154
+      },
+      "3.5": {
+        "brier": 0.19305227616338613,
+        "qualified": 0,
+        "correct": 0
+      },
+      "4.5": {
+        "brier": 0.11213263762976806,
+        "qualified": 0,
+        "correct": 0
+      },
+      "5.5": {
+        "brier": 0.047396847959730926,
+        "qualified": 0,
+        "correct": 0
+      },
+      "6.5": {
+        "brier": 0.01943747546416681,
+        "qualified": 0,
+        "correct": 0
+      }
+    }
+  }
+}

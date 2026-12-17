@@ -1,0 +1,668 @@
+{
+  "research_only": true,
+  "reused_evaluation_period": true,
+  "baseline": "BASE",
+  "summary": {
+    "research_only": true,
+    "positive_residual_cap": 2.5,
+    "selection_metric": "mean Brier 3.5\u20136.5",
+    "reused_evaluation_period": true,
+    "split": "2026-09-06",
+    "window": 180,
+    "total": 13275,
+    "chosen_on_development": "FORM_BLEND",
+    "phases": {
+      "development": {
+        "BASE": {
+          "1.5": {
+            "n": 6253,
+            "brier": 0.20318825288984058,
+            "qualified": 1508,
+            "correct": 1169
+          },
+          "2.5": {
+            "n": 6253,
+            "brier": 0.24655147416761242,
+            "qualified": 65,
+            "correct": 41
+          },
+          "3.5": {
+            "n": 6253,
+            "brier": 0.18688805938587527,
+            "qualified": 0,
+            "correct": 0
+          },
+          "4.5": {
+            "n": 6253,
+            "brier": 0.10478053283163778,
+            "qualified": 0,
+            "correct": 0
+          },
+          "5.5": {
+            "n": 6253,
+            "brier": 0.04132497623747507,
+            "qualified": 0,
+            "correct": 0
+          },
+          "6.5": {
+            "n": 6253,
+            "brier": 0.016179793773804733,
+            "qualified": 0,
+            "correct": 0
+          }
+        },
+        "FORM_BLEND": {
+          "1.5": {
+            "n": 6253,
+            "brier": 0.20292768592340266,
+            "qualified": 1771,
+            "correct": 1356
+          },
+          "2.5": {
+            "n": 6253,
+            "brier": 0.24574580125614712,
+            "qualified": 195,
+            "correct": 122
+          },
+          "3.5": {
+            "n": 6253,
+            "brier": 0.1860299354654859,
+            "qualified": 2,
+            "correct": 2
+          },
+          "4.5": {
+            "n": 6253,
+            "brier": 0.10441992968092283,
+            "qualified": 0,
+            "correct": 0
+          },
+          "5.5": {
+            "n": 6253,
+            "brier": 0.041505909787375,
+            "qualified": 0,
+            "correct": 0
+          },
+          "6.5": {
+            "n": 6253,
+            "brier": 0.016236453733653365,
+            "qualified": 0,
+            "correct": 0
+          }
+        },
+        "ROBUST_FORM": {
+          "1.5": {
+            "n": 6253,
+            "brier": 0.20299284185307193,
+            "qualified": 1594,
+            "correct": 1240
+          },
+          "2.5": {
+            "n": 6253,
+            "brier": 0.24604056259346435,
+            "qualified": 138,
+            "correct": 84
+          },
+          "3.5": {
+            "n": 6253,
+            "brier": 0.1862863047738511,
+            "qualified": 1,
+            "correct": 1
+          },
+          "4.5": {
+            "n": 6253,
+            "brier": 0.10444317756903743,
+            "qualified": 0,
+            "correct": 0
+          },
+          "5.5": {
+            "n": 6253,
+            "brier": 0.04142175672881109,
+            "qualified": 0,
+            "correct": 0
+          },
+          "6.5": {
+            "n": 6253,
+            "brier": 0.01620647144698578,
+            "qualified": 0,
+            "correct": 0
+          }
+        },
+        "ROBUST_VENUE": {
+          "1.5": {
+            "n": 6253,
+            "brier": 0.20358416065001095,
+            "qualified": 1624,
+            "correct": 1244
+          },
+          "2.5": {
+            "n": 6253,
+            "brier": 0.2466007936577263,
+            "qualified": 142,
+            "correct": 89
+          },
+          "3.5": {
+            "n": 6253,
+            "brier": 0.1865847703259193,
+            "qualified": 1,
+            "correct": 1
+          },
+          "4.5": {
+            "n": 6253,
+            "brier": 0.10462229935373409,
+            "qualified": 0,
+            "correct": 0
+          },
+          "5.5": {
+            "n": 6253,
+            "brier": 0.04140225726842187,
+            "qualified": 0,
+            "correct": 0
+          },
+          "6.5": {
+            "n": 6253,
+            "brier": 0.016191198034411186,
+            "qualified": 0,
+            "correct": 0
+          }
+        },
+        "ROBUST_NB": {
+          "1.5": {
+            "n": 6253,
+            "brier": 0.20379834647297626,
+            "qualified": 1499,
+            "correct": 1147
+          },
+          "2.5": {
+            "n": 6253,
+            "brier": 0.24666654001076965,
+            "qualified": 129,
+            "correct": 82
+          },
+          "3.5": {
+            "n": 6253,
+            "brier": 0.18645473389597184,
+            "qualified": 1,
+            "correct": 1
+          },
+          "4.5": {
+            "n": 6253,
+            "brier": 0.10455581800423679,
+            "qualified": 0,
+            "correct": 0
+          },
+          "5.5": {
+            "n": 6253,
+            "brier": 0.0414182994054114,
+            "qualified": 0,
+            "correct": 0
+          },
+          "6.5": {
+            "n": 6253,
+            "brier": 0.016205293866278846,
+            "qualified": 0,
+            "correct": 0
+          }
+        }
+      },
+      "holdout": {
+        "BASE": {
+          "1.5": {
+            "n": 1201,
+            "brier": 0.15933909607920294,
+            "qualified": 843,
+            "correct": 693
+          },
+          "2.5": {
+            "n": 1201,
+            "brier": 0.23967255414714464,
+            "qualified": 189,
+            "correct": 131
+          },
+          "3.5": {
+            "n": 1201,
+            "brier": 0.22968503431443932,
+            "qualified": 0,
+            "correct": 0
+          },
+          "4.5": {
+            "n": 1201,
+            "brier": 0.15187960524769292,
+            "qualified": 0,
+            "correct": 0
+          },
+          "5.5": {
+            "n": 1201,
+            "brier": 0.07922808061556014,
+            "qualified": 0,
+            "correct": 0
+          },
+          "6.5": {
+            "n": 1201,
+            "brier": 0.03647838280899918,
+            "qualified": 0,
+            "correct": 0
+          }
+        },
+        "FORM_BLEND": {
+          "1.5": {
+            "n": 1201,
+            "brier": 0.15876555803479486,
+            "qualified": 797,
+            "correct": 656
+          },
+          "2.5": {
+            "n": 1201,
+            "brier": 0.23963843386065803,
+            "qualified": 235,
+            "correct": 165
+          },
+          "3.5": {
+            "n": 1201,
+            "brier": 0.22971626369514642,
+            "qualified": 14,
+            "correct": 8
+          },
+          "4.5": {
+            "n": 1201,
+            "brier": 0.15212702797391006,
+            "qualified": 0,
+            "correct": 0
+          },
+          "5.5": {
+            "n": 1201,
+            "brier": 0.07935242714903497,
+            "qualified": 0,
+            "correct": 0
+          },
+          "6.5": {
+            "n": 1201,
+            "brier": 0.03675663403432682,
+            "qualified": 0,
+            "correct": 0
+          }
+        },
+        "ROBUST_FORM": {
+          "1.5": {
+            "n": 1201,
+            "brier": 0.15904795977659544,
+            "qualified": 769,
+            "correct": 634
+          },
+          "2.5": {
+            "n": 1201,
+            "brier": 0.240125094507887,
+            "qualified": 199,
+            "correct": 140
+          },
+          "3.5": {
+            "n": 1201,
+            "brier": 0.22987776036505292,
+            "qualified": 6,
+            "correct": 4
+          },
+          "4.5": {
+            "n": 1201,
+            "brier": 0.1520994722135577,
+            "qualified": 0,
+            "correct": 0
+          },
+          "5.5": {
+            "n": 1201,
+            "brier": 0.07910639529076745,
+            "qualified": 0,
+            "correct": 0
+          },
+          "6.5": {
+            "n": 1201,
+            "brier": 0.03665010388148691,
+            "qualified": 0,
+            "correct": 0
+          }
+        },
+        "ROBUST_VENUE": {
+          "1.5": {
+            "n": 1201,
+            "brier": 0.15926749153873354,
+            "qualified": 776,
+            "correct": 641
+          },
+          "2.5": {
+            "n": 1201,
+            "brier": 0.2406954797757772,
+            "qualified": 199,
+            "correct": 140
+          },
+          "3.5": {
+            "n": 1201,
+            "brier": 0.2303134361320854,
+            "qualified": 5,
+            "correct": 3
+          },
+          "4.5": {
+            "n": 1201,
+            "brier": 0.1523315607473309,
+            "qualified": 0,
+            "correct": 0
+          },
+          "5.5": {
+            "n": 1201,
+            "brier": 0.07920711860427027,
+            "qualified": 0,
+            "correct": 0
+          },
+          "6.5": {
+            "n": 1201,
+            "brier": 0.03665012014646056,
+            "qualified": 0,
+            "correct": 0
+          }
+        },
+        "ROBUST_NB": {
+          "1.5": {
+            "n": 1201,
+            "brier": 0.15970994065259467,
+            "qualified": 749,
+            "correct": 615
+          },
+          "2.5": {
+            "n": 1201,
+            "brier": 0.2409740935616081,
+            "qualified": 188,
+            "correct": 132
+          },
+          "3.5": {
+            "n": 1201,
+            "brier": 0.23022230134772426,
+            "qualified": 4,
+            "correct": 2
+          },
+          "4.5": {
+            "n": 1201,
+            "brier": 0.1522185830976126,
+            "qualified": 0,
+            "correct": 0
+          },
+          "5.5": {
+            "n": 1201,
+            "brier": 0.07912957336927716,
+            "qualified": 0,
+            "correct": 0
+          },
+          "6.5": {
+            "n": 1201,
+            "brier": 0.0366786336495184,
+            "qualified": 0,
+            "correct": 0
+          }
+        }
+      }
+    }
+  },
+  "paired": [
+    {
+      "model": "FORM_BLEND",
+      "line": 1.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": -0.0005735380444078449,
+      "exploratory_interval95": [
+        -0.0028196957876381427,
+        0.001298335345164923
+      ]
+    },
+    {
+      "model": "FORM_BLEND",
+      "line": 2.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": -3.4120286486919134e-05,
+      "exploratory_interval95": [
+        -0.002358576670791505,
+        0.0035848678242284145
+      ]
+    },
+    {
+      "model": "FORM_BLEND",
+      "line": 3.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 3.122938070685406e-05,
+      "exploratory_interval95": [
+        -0.0015240585480512752,
+        0.002187171899903472
+      ]
+    },
+    {
+      "model": "FORM_BLEND",
+      "line": 4.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.0002474227262168652,
+      "exploratory_interval95": [
+        -0.0024905747933723953,
+        0.0023133456244525687
+      ]
+    },
+    {
+      "model": "FORM_BLEND",
+      "line": 5.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.00012434653347493258,
+      "exploratory_interval95": [
+        -0.0009945246602402228,
+        0.0009915029280243575
+      ]
+    },
+    {
+      "model": "FORM_BLEND",
+      "line": 6.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.0002782512253276324,
+      "exploratory_interval95": [
+        -0.00011386184895030266,
+        0.0005590214838489922
+      ]
+    },
+    {
+      "model": "ROBUST_FORM",
+      "line": 1.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": -0.00029113630260730645,
+      "exploratory_interval95": [
+        -0.0023723646408335946,
+        0.001361313913843829
+      ]
+    },
+    {
+      "model": "ROBUST_FORM",
+      "line": 2.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.00045254036074212847,
+      "exploratory_interval95": [
+        -0.0019050070454129406,
+        0.003982000321643678
+      ]
+    },
+    {
+      "model": "ROBUST_FORM",
+      "line": 3.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.00019272605061362969,
+      "exploratory_interval95": [
+        -0.001105636258182676,
+        0.002033840033639068
+      ]
+    },
+    {
+      "model": "ROBUST_FORM",
+      "line": 4.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.00021986696586466493,
+      "exploratory_interval95": [
+        -0.0018963391182069754,
+        0.0018419696459793904
+      ]
+    },
+    {
+      "model": "ROBUST_FORM",
+      "line": 5.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": -0.00012168532479260194,
+      "exploratory_interval95": [
+        -0.0011179794040989536,
+        0.0006668455260471046
+      ]
+    },
+    {
+      "model": "ROBUST_FORM",
+      "line": 6.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.00017172107248766667,
+      "exploratory_interval95": [
+        -0.00015024317992990972,
+        0.00043028081515643433
+      ]
+    },
+    {
+      "model": "ROBUST_VENUE",
+      "line": 1.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": -7.160454046930289e-05,
+      "exploratory_interval95": [
+        -0.0015092438875071166,
+        0.0010690194255791007
+      ]
+    },
+    {
+      "model": "ROBUST_VENUE",
+      "line": 2.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.0010229256286321817,
+      "exploratory_interval95": [
+        -0.0006296739348198544,
+        0.0033280078384654425
+      ]
+    },
+    {
+      "model": "ROBUST_VENUE",
+      "line": 3.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.0006284018176459292,
+      "exploratory_interval95": [
+        -0.00023737760597889384,
+        0.0017243750664523436
+      ]
+    },
+    {
+      "model": "ROBUST_VENUE",
+      "line": 4.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.00045195549963799095,
+      "exploratory_interval95": [
+        -0.0011976079383437502,
+        0.0018885269386117384
+      ]
+    },
+    {
+      "model": "ROBUST_VENUE",
+      "line": 5.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": -2.096201128979436e-05,
+      "exploratory_interval95": [
+        -0.0008868494168815416,
+        0.0007374463150735744
+      ]
+    },
+    {
+      "model": "ROBUST_VENUE",
+      "line": 6.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.0001717373374613251,
+      "exploratory_interval95": [
+        -0.00012053732846690786,
+        0.0003655466984831907
+      ]
+    },
+    {
+      "model": "ROBUST_NB",
+      "line": 1.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.00037084457339199876,
+      "exploratory_interval95": [
+        -0.0011502226197041257,
+        0.0015269976239387741
+      ]
+    },
+    {
+      "model": "ROBUST_NB",
+      "line": 2.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.0013015394144632283,
+      "exploratory_interval95": [
+        -0.0003717112604911289,
+        0.003625130124410011
+      ]
+    },
+    {
+      "model": "ROBUST_NB",
+      "line": 3.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.0005372670332847232,
+      "exploratory_interval95": [
+        -0.00038455630489571695,
+        0.0015538522692694916
+      ]
+    },
+    {
+      "model": "ROBUST_NB",
+      "line": 4.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.00033897784991976046,
+      "exploratory_interval95": [
+        -0.0012571295546895212,
+        0.0017378104180612493
+      ]
+    },
+    {
+      "model": "ROBUST_NB",
+      "line": 5.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": -9.850724628290874e-05,
+      "exploratory_interval95": [
+        -0.0008999358559598876,
+        0.0006683102150814128
+      ]
+    },
+    {
+      "model": "ROBUST_NB",
+      "line": 6.5,
+      "n": 1201,
+      "weeks": 14,
+      "brier_delta": 0.00020025084051921943,
+      "exploratory_interval95": [
+        -0.00010676970112807185,
+        0.0003968628382143623
+      ]
+    }
+  ],
+  "limitations": "Calendar-week bootstrap; exploratory, not adjusted for multiple comparisons or repeated model selection; no promotion decision."
+}
