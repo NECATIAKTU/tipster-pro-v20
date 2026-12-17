@@ -97,42 +97,76 @@ def safe_file(path, root=None):
             raise ValueError('Unsafe static path: '+str(path))
     return path
 
-def stage(state_path, feed_path, destination, now=None, root=ROOT):
+def stage(state_path, feed_path, destination, now=None, root=ROOT, *, daily_research=False):
     guard(root)
     root = Path(root)
     destination = Path(destination)
+
     if destination.exists() or destination.is_symlink():
         raise ValueError('Publication staging destination must not exist')
+
     now = now or datetime.now(timezone.utc)
+
     if now.tzinfo is None:
         raise ValueError('Timezone required')
+
     state = load_state(safe_file(state_path))
     feed_file = safe_file(feed_path)
     feed = json.loads(feed_file.read_text(encoding='utf-8'))
+
     expected = build_panel(state['receipt'], verify_calculation(state['receipt']))
+
     if feed != expected:
         raise ValueError('Panel differs from independently recalculated durable state')
+
     if not utc(feed['as_of']) <= now < utc(feed['valid_until']):
         raise ValueError('Read-only panel data is stale or future dated')
+
     files = {rel: safe_file(root/rel, root) for rel in FILES}
     files[FEED] = feed_file
-    # The publish switch is for read-only research pages, not live authorization.
+
     live = json.loads(files['v20_data/live180.json'].read_text(encoding='utf-8'))
+
     if live.get('connected') is not False or live.get('predictions') != []:
         raise ValueError('Unexpected live data; read-only publication refused')
+
     destination.parent.mkdir(parents=True,exist_ok=True)
+
     with tempfile.TemporaryDirectory(dir=destination.parent) as tmp:
-        site = Path(tmp)/'site'; site.mkdir()
+        site = Path(tmp)/'site'
+        site.mkdir()
+
         for rel, path in files.items():
-            target = site/rel; target.parent.mkdir(parents=True,exist_ok=True)
+            target = site/rel
+            target.parent.mkdir(parents=True,exist_ok=True)
             shutil.copyfile(path,target)
+
+        if daily_research:
+            from v20_daily_research203 import build_daily
+            report = json.loads(files['v20_data/fixture_binding185_report.json'].read_text(encoding='utf-8'))
+            daily = build_daily(state['receipt'], report, now)
+            (site/'v20_data/daily_research203.json').write_text(json.dumps(daily, ensure_ascii=False), encoding='utf-8')
+
         (site/'.nojekyll').touch()
+
         if destination.exists() or destination.is_symlink():
             raise ValueError('Publication staging destination changed')
-        site.rename(destination)
-    return {'files':len(files)+1,'fixture_count':feed['fixture_count'],'as_of':feed['as_of'],'receipt_sha256':feed['receipt_sha256'],'production':False,'publication_blocked':True}
 
-if __name__ == '__main__':
+        site.rename(destination)
+
+    return {
+        'files':len(files)+1+int(daily_research),
+        'fixture_count':feed['fixture_count'],
+        'as_of':feed['as_of'],
+        'receipt_sha256':feed['receipt_sha256'],
+        'production':False,
+        'publication_blocked':True
+    }
+
+if __name__=='__main__':
     p=argparse.ArgumentParser()
-    p.add_argument('--state',required=True); p.add_argument('--feed',required=True); p.add_argument('--output',required=True)
-    args=p.parse_args(); print(json.dumps(stage(args.state,args.feed,args.output),indent=2))
+    p.add_argument('--state',required=True)
+    p.add_argument('--feed',required=True)
+    p.add_argument('--output',required=True)
+    args=p.parse_args()
+    print(json.dumps(stage(args.state,args.feed,args.output,daily_research=True),indent=2))
