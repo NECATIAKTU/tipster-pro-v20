@@ -10,17 +10,58 @@ const when=g=>g.kickoff?new Date(g.kickoff).toLocaleString('tr-TR',{dateStyle:'s
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n};
 const status=$('status');
 status.textContent=(errors.length?'Bazı kaynaklar okunamadı: '+errors.length+'. ':'')+ (d.current?'Güncel araştırma: '+new Date(d.current.as_of).toLocaleString('tr-TR')+' · '+CurrentPanel193.coverageLabel(d.current)+'. ':'Güncel araştırma henüz hazır değil. ')+'Araştırma ve arşiv kayıtları ayrı etiketlenir. Canlı kaynak '+(d.live?.connected===true?'bağlı bildiriliyor.':'bağlı değil.');
-let page=0,liveTimer;const size=8;
+let page=0,liveTimer;
+const size=8;
+$('phase').value='current';
+
 function listing(){
  clearTimeout(liveTimer);
- $('detail').hidden=true;$('searchArea').hidden=false;const query=$('search').value.trim().toLocaleLowerCase('tr'),type=$('phase').value;
- const list=data.groups.filter(g=>(type==='all'||type==='current'&&g.refs.some(r=>r.source==='current')||type==='live'&&g.live||type==='archive'&&!g.live)&&[name(g),g.league,g.kickoff,...g.refs.map(r=>r.id)].join(' ').toLocaleLowerCase('tr').includes(query)).sort((a,b)=>Number(b.live)-Number(a.live)||b.kickoff.localeCompare(a.kickoff));
- const max=Math.max(0,Math.ceil(list.length/size)-1);page=Math.min(page,max);$('matches').replaceChildren();
+ $('detail').hidden=true;
+ $('searchArea').hidden=false;
+
+ const query=$('search').value.trim().toLocaleLowerCase('tr');
+ const type=$('phase').value;
+ const current=g=>g.refs.some(r=>r.source==='current');
+
+ const list=data.groups.filter(g=>
+  (type==='all' ||
+   type==='current' && current(g) ||
+   type==='live' && g.live ||
+   type==='archive' && !g.live && !current(g))
+  && [name(g),g.league,g.kickoff,...g.refs.map(r=>r.id)]
+  .join(' ').toLocaleLowerCase('tr').includes(query)
+ ).sort((a,b)=>
+  Number(b.live)-Number(a.live) ||
+  Number(current(b))-Number(current(a)) ||
+  (current(a) && current(b)
+   ? a.kickoff.localeCompare(b.kickoff)
+   : b.kickoff.localeCompare(a.kickoff))
+ );
+
+ const max=Math.max(0,Math.ceil(list.length/size)-1);
+ page=Math.min(page,max);
+ $('matches').replaceChildren();
+
  for(const g of list.slice(page*size,(page+1)*size)){
-  const a=el('button','', 'matchcard');a.append(el('small',g.league+' · '+when(g)),el('strong',name(g)),el('span',new Set(g.records.map(r=>r.motor)).size+' motor kaydı · '+(g.live?'Canlı':'Maç öncesi / arşiv')));a.onclick=()=>detail(g,type==='current');$('matches').append(a);
+  const a=el('button','','matchcard');
+  const records=type==='current'
+   ? g.records.filter(r=>r.source.startsWith('V20 güncel araştırma'))
+   : g.records;
+
+  a.append(
+   el('small',g.league+' · '+when(g)),
+   el('strong',name(g)),
+   el('span',new Set(records.map(r=>r.motor)).size+
+    ' motor kaydı · '+(g.live?'Canlı':current(g)?'Güncel analiz':'Arşiv'))
+  );
+  a.onclick=()=>detail(g,type==='current');
+  $('matches').append(a);
  }
+
  if(!list.length)$('matches').append(el('p','Eşleşen maç kaydı yok.'));
- $('page').textContent=(page+1)+' / '+(max+1)+' · '+list.length+' maç';$('prev').disabled=page===0;$('next').disabled=page===max;
+ $('page').textContent=(page+1)+' / '+(max+1)+' · '+list.length+' maç';
+ $('prev').disabled=page===0;
+ $('next').disabled=page===max;
 }
 function detail(g,currentOnly=false){
  clearTimeout(liveTimer);
