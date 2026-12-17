@@ -55,8 +55,8 @@ def main():
     import argparse
     p=argparse.ArgumentParser(); p.add_argument('mode',choices=['restore','publish']); p.add_argument('path',type=Path); p.add_argument('--bootstrap',action='store_true'); p.add_argument('--expected-parent'); a=p.parse_args()
     guard()
-    if os.environ.get('GITHUB_ACTIONS')!='true' or os.environ.get('GITHUB_REPOSITORY')!=EXPECTED_REPO: raise ValueError('Dedicated V20 workflow required')
-    if git('remote','get-url','origin')not in (f'https://github.com/{EXPECTED_REPO}',f'https://github.com/{EXPECTED_REPO}.git'): raise ValueError('Unexpected origin')
+    if os.environ.get('GITHUB_ACTIONS')!='true' or os.environ.get('GITHUB_REPOSITORY','').lower()!=EXPECTED_REPO: raise ValueError('Dedicated V20 workflow required')
+    if git('remote','get-url','origin').lower() not in (f'https://github.com/{EXPECTED_REPO}',f'https://github.com/{EXPECTED_REPO}.git'): raise ValueError('Unexpected origin')
     if a.mode=='restore':
         oid=remote_head('origin')
         if not oid: raise ValueError('Missing durable branch')
