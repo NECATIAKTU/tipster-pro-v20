@@ -28,3 +28,121 @@ async function load(kind){
 }
 const api={merge,load};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.Coupon183=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
+if(typeof document!=='undefined'){
+ document.addEventListener('DOMContentLoaded',async()=>{
+  if(!/v20_(banko171|power172|foryou173)\.html$/.test(location.pathname))return;
+
+  const day=document.getElementById('day');
+  const stats=document.getElementById('stats');
+
+  if(!day||!stats)return;
+
+  const card=document.createElement('section');
+  card.className='card';
+
+  const el=(tag,text)=>{
+   const n=document.createElement(tag);
+   n.textContent=text;
+   return n;
+  };
+
+  stats.before(card);
+
+  card.append(
+   el('h2','Güncel motor analizleri'),
+   el('p','Veriler yükleniyor...')
+  );
+
+  try{
+   const res=await fetch('v20_data/daily_research203.json',{cache:'no-store'});
+
+   if(!res.ok)throw Error('Veri bulunamadı');
+
+   const d=await res.json();
+   const at=Date.parse(d.as_of);
+
+   if(d.schema!==203||d.production!==false||
+      d.publication_blocked!==true||
+      d.locked!==false||!Array.isArray(d.rows)||
+      !Number.isFinite(at)||at>Date.now()||
+      Date.now()-at>=86400000)
+    throw Error('Geçersiz veri');
+
+   function draw(){
+    const rows=d.rows.filter(r=>
+     r&&typeof r.engine==='string'&&
+     /^\d{1,20}$/.test(r.id)&&
+     typeof r.home==='string'&&
+     typeof r.away==='string'&&
+     Number.isFinite(Date.parse(r.kickoff))&&
+     Date.parse(r.kickoff)>Date.now()&&
+     /^[2-6]\.5 UST$/.test(r.market)
+    );
+
+    if(Date.now()-at>=86400000){
+     card.replaceChildren(el('p','Analiz süresi doldu. Action çalıştırılmalı.'));
+     return;
+    }
+
+    const date=r=>new Date(r.kickoff).toISOString().slice(0,10);
+    const selected=rows.filter(r=>date(r)===day.value);
+
+    card.replaceChildren(
+     el('h2','Güncel motor analizleri'),
+     el('p','Araştırma adayları · Kilitli kupon değil'),
+     el('p',selected.length+' uygun motor kaydı · UTC')
+    );
+
+    if(!selected.length){
+     card.append(el('p','Seçilen tarihte doğrulanmış uygun aday yok.'));
+
+     const next=[...new Set(rows.map(date))]
+      .sort().find(x=>x>=day.value);
+
+     if(next){
+      const btn=el('button','İlk uygun gün: '+next);
+      btn.type='button';
+      btn.onclick=()=>{
+       day.value=next;
+       day.dispatchEvent(new Event('change'));
+      };
+      card.append(btn);
+     }
+    }
+
+    for(const engine of [...new Set(selected.map(r=>r.engine))].sort()){
+     const group=document.createElement('details');
+     const matches=selected.filter(r=>r.engine===engine);
+
+     group.append(el('summary',engine+' · '+matches.length+' kayıt'));
+
+     for(const r of matches){
+      const p=el('p',r.home+' – '+r.away+' · '+r.market.replace('UST','ÜST')+' · ');
+
+      const a=el('a','Analizi gör');
+
+      a.href='v20_match181.html?'+new URLSearchParams({
+       source:'current',
+       id:r.id,
+       kickoff:r.kickoff
+      });
+
+      p.append(a);
+      group.append(p);
+     }
+
+     card.append(group);
+    }
+   }
+
+   day.addEventListener('change',draw);
+   draw();
+
+  }catch(e){
+   card.replaceChildren(
+    el('h2','Güncel motor analizleri'),
+    el('p','Doğrulanmış güncel veri henüz hazır değil.')
+   );
+  }
+ });
+}
