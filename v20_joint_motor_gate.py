@@ -38,7 +38,7 @@ def validate(gate, inputs, motors, aslan, legacy, special, history_hash):
         for name, count in m['engine_outputs'].items():
             limit = {'ATLAS X': atlas, 'TEMPO X': tempo}.get(name, shared)
             if type(count) is not int or not 0 <= count <= limit:
-            raise ValueError('Motor counts mismatch: ' + name)
+                raise ValueError('Motor counts mismatch: ' + name)
         if type(m['radar_outputs']) is not int or not 0 <= m['radar_outputs'] <= radar:
             raise ValueError('Radar counts mismatch')
         if l['engine_outputs'].get('V18 GOL MODELI',0)!=eligible or any(not 0<=v<=n for v in l['engine_outputs'].values()): raise ValueError('Legacy counts mismatch')
