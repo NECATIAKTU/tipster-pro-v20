@@ -192,6 +192,7 @@ jobs:
       - run: python v20_security.py
         timeout-minutes: 10
       - run: python -m compileall -q .
+      - run: python -m pip install openplay==0.1.0 pandas pyarrow
       - run: python -m unittest discover -v
         timeout-minutes: 15
       - run: python -m unittest -v test_lab
