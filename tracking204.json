@@ -1946,7 +1946,29 @@
         }
       }
     },
-    "results": {},
+    "results": {
+      "espn:ita.1:401875016": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ita.1:401875016",
+        "provider": "ESPN",
+        "event_id": "401875016",
+        "league": "ita.1",
+        "home": "Frosinone",
+        "away": "Lazio",
+        "kickoff": "2026-12-18T17:30:00+00:00",
+        "verified_at": "2026-12-18T20:26:24.066800+00:00",
+        "score": [
+          2,
+          6
+        ],
+        "home_team_id": "4057",
+        "away_team_id": "112",
+        "proof_sha256": "658c81484d91a7cdc5586fa23495a346c48304b2627580e6760ff548e93d659b",
+        "binding_sha256": "bb4d04a6cd0546e43f814001e6b864eb16323d5dc421ee1c7e0ecd0564cf009f",
+        "regulation_time": true
+      }
+    },
     "coupons": {
       "schema_version": 1,
       "production": false,
@@ -2353,5 +2375,5 @@
       }
     }
   },
-  "sha256": "20f6f92c4e0480e10642fa22fc6a4d0f8d6f87be07bc3ff79f4914becb1f4ef8"
+  "sha256": "d98d0269b93121773194ba4f9692fc73438ed6ceac9a546af6471c4ecd486bd7"
 }
