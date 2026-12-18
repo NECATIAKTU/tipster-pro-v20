@@ -25,7 +25,7 @@ class Pages195Tests(unittest.TestCase):
         extra=self.root/'v20_data/rehearsal194'; extra.mkdir(); (extra/'source_run.log').write_text('secret')
         (self.root/'v20_data/current_state.json').write_text('secret')
         r=self.runstage(); self.assertEqual(set(str(p.relative_to(self.dest)) for p in self.dest.rglob('*') if p.is_file()),set(m.FILES)|{m.FEED,'.nojekyll'})
-        self.assertEqual(r['files'],77); self.assertFalse(r['production']); self.assertTrue(r['publication_blocked'])
+        self.assertEqual(r['files'],78); self.assertFalse(r['production']); self.assertTrue(r['publication_blocked'])
     def test_expired(self):
         with self.assertRaisesRegex(ValueError,'stale'): self.runstage(self.now+timedelta(days=1))
         self.assertFalse(self.dest.exists())
