@@ -32,6 +32,28 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Extract verified V20 panel update package
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, zipfile
+          archive = Path('TIPSTER_PRO_V20_PANEL_20_ASAMA.zip')
+          if hashlib.sha256(archive.read_bytes()).hexdigest() != '6daeafee9fc980bf2800f53bc05f511b5a1b381ff51859df874886f2a7713328':
+              raise SystemExit('Unexpected V20 panel ZIP checksum')
+          expected = ['test_v20_ana_sade223.py', 'test_v20_banko218.py', 'test_v20_basari215.py', 'test_v20_bilgi224.py', 'test_v20_logo225.py', 'test_v20_menu220.py', 'test_v20_mersin216.py', 'test_v20_olympus217.py', 'test_v20_performans219.py', 'test_v20_sade222.py', 'test_v20_tema221.py', 'v20_ana206.py', 'v20_ana_sade223.py', 'v20_banko218.py', 'v20_basari215.py', 'v20_bilgi224.py', 'v20_firsat210.py', 'v20_gol209.py', 'v20_golkesif211.py', 'v20_haftalik207.py', 'v20_kartal212.py', 'v20_ligler208.py', 'v20_logo225.py', 'v20_menu220.py', 'v20_menu220_browser.cjs', 'v20_mersin216.py', 'v20_mersin_arsiv216.py', 'v20_olympus217.py', 'v20_olympus_arsiv217.py', 'v20_performans219.py', 'v20_sade222.py', 'v20_tema221.py', 'v20_top213.py', 'v20_toparsiv214.py']
+          with zipfile.ZipFile(archive) as z:
+              names = z.namelist()
+              if sorted(names) != expected or z.testzip() is not None:
+                  raise SystemExit('Unexpected V20 panel ZIP members')
+              data = {name: z.read(name) for name in names}
+          for name, content in data.items():
+              path = Path(name)
+              if path.is_symlink() or (path.exists() and (not path.is_file() or path.read_bytes() != content)):
+                  raise SystemExit('Conflicting V20 panel file: ' + name)
+          for name, content in data.items():
+              Path(name).write_bytes(content)
+          print('Verified V20 panel files:', len(data))
+          PY
       - name: Automatically select safe state restore or first installation
         id: state
         env:
@@ -214,7 +236,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
-      contents: read
+      contents: write
       actions: read
     steps:
       - uses: actions/checkout@v4
@@ -226,6 +248,28 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Extract verified V20 panel update package
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, zipfile
+          archive = Path('TIPSTER_PRO_V20_PANEL_20_ASAMA.zip')
+          if hashlib.sha256(archive.read_bytes()).hexdigest() != '6daeafee9fc980bf2800f53bc05f511b5a1b381ff51859df874886f2a7713328':
+              raise SystemExit('Unexpected V20 panel ZIP checksum')
+          expected = ['test_v20_ana_sade223.py', 'test_v20_banko218.py', 'test_v20_basari215.py', 'test_v20_bilgi224.py', 'test_v20_logo225.py', 'test_v20_menu220.py', 'test_v20_mersin216.py', 'test_v20_olympus217.py', 'test_v20_performans219.py', 'test_v20_sade222.py', 'test_v20_tema221.py', 'v20_ana206.py', 'v20_ana_sade223.py', 'v20_banko218.py', 'v20_basari215.py', 'v20_bilgi224.py', 'v20_firsat210.py', 'v20_gol209.py', 'v20_golkesif211.py', 'v20_haftalik207.py', 'v20_kartal212.py', 'v20_ligler208.py', 'v20_logo225.py', 'v20_menu220.py', 'v20_menu220_browser.cjs', 'v20_mersin216.py', 'v20_mersin_arsiv216.py', 'v20_olympus217.py', 'v20_olympus_arsiv217.py', 'v20_performans219.py', 'v20_sade222.py', 'v20_tema221.py', 'v20_top213.py', 'v20_toparsiv214.py']
+          with zipfile.ZipFile(archive) as z:
+              names = z.namelist()
+              if sorted(names) != expected or z.testzip() is not None:
+                  raise SystemExit('Unexpected V20 panel ZIP members')
+              data = {name: z.read(name) for name in names}
+          for name, content in data.items():
+              path = Path(name)
+              if path.is_symlink() or (path.exists() and (not path.is_file() or path.read_bytes() != content)):
+                  raise SystemExit('Conflicting V20 panel file: ' + name)
+          for name, content in data.items():
+              Path(name).write_bytes(content)
+          print('Verified V20 panel files:', len(data))
+          PY
       - uses: actions/download-artifact@v4
         with:
           name: v20-durable-state
@@ -258,11 +302,20 @@ jobs:
       - name: Recompute and stage only browser-facing files
         run: |
           python v20_pages195.py --state "$RUNNER_TEMP/v20-pages-state/current_state.json" --feed "$RUNNER_TEMP/v20-pages-feed/current_panel193.json" --output "$RUNNER_TEMP/v20-pages-site"
+      - name: Build research centres and persist motor performance and TOP archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git config user.name 'V20 archive state'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python v20_ana206.py --state "$RUNNER_TEMP/v20-pages-state/current_state.json" --site "$RUNNER_TEMP/v20-pages-site" --persist-top
       - name: Check actual Chromium phone viewports before deployment
         run: |
           npm install --prefix "$RUNNER_TEMP/v20-browser" --no-package-lock --no-audit --no-fund playwright@1.62.1
           "$RUNNER_TEMP/v20-browser/node_modules/.bin/playwright" install --with-deps chromium
           NODE_PATH="$RUNNER_TEMP/v20-browser/node_modules" node v20_browser195.cjs "$RUNNER_TEMP/v20-pages-site"
+          NODE_PATH="$RUNNER_TEMP/v20-browser/node_modules" node v20_menu220_browser.cjs "$RUNNER_TEMP/v20-pages-site"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/v20-pages-site
