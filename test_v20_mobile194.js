@@ -18,10 +18,39 @@ function feed(){
  return C.validate({schema:193,mode:'current_offline_research',production:false,live_verified:false,publication_blocked:true,scope_version:192,daily_route_count:30,as_of:'2026-12-17T10:00:00Z',valid_until:'2026-12-18T10:00:00Z',receipt_sha256:'a'.repeat(64),calculation_sha256:'b'.repeat(64),fixture_coverage:{requested:scope,verified:scope.filter(l=>!['ger.3','pol.1'].includes(l)),held:{'ger.3':'HTTP_400','pol.1':'HTTP_400'}},fixture_count:1,counts:{'PUSULA X':1,'MERSIN':1},rows:[{id:'194001',owner:'PUSULA X',fixture:{lig:'eng.1',ev:'Test Home',dep:'Test Away',tarih:kickoff},source_identity:{event_id:'194001',home_team_id:'1',away_team_id:'2'},predictions:{'PUSULA X':p,'MERSIN':p}}]},ownerMap,now)
 }
 function harness(html,js,search='',load=async()=>feed(),more={}){
- const ids=Object.fromEntries([...fs.readFileSync(html,'utf8').matchAll(/id="([^"]+)"/g)].map(x=>[x[1],new Element()]));
- const context={document:{getElementById:id=>ids[id],createElement:t=>new Element(t)},CurrentPanel193:{load,coverageLabel:C.coverageLabel},URLSearchParams,location:{search},Date:Clock,window:{scrollTo:()=>{}},clearTimeout,setTimeout,...more};
- const result=vm.runInNewContext(fs.readFileSync(js,'utf8'),context);
- return {ids,result};
+  const ids=Object.fromEntries(
+    [...fs.readFileSync(html,'utf8').matchAll(/id="([^"]+)"/g)]
+    .map(x=>[x[1],new Element()])
+  );
+
+  const links=[...fs.readFileSync(html,'utf8')
+    .matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(x=>{
+      const a=new Element('a');
+      a.href=new URL(x[1],'https://local.invalid/').href;
+      a.after=node=>links.push(node);
+      return a;
+    });
+
+  const context={
+    document:{
+      getElementById:id=>ids[id],
+      createElement:t=>new Element(t),
+      querySelectorAll:()=>links.slice(),
+      querySelector:selector=>
+        selector==='a[href="v20_banko171.html"]'
+        ? links.find(a=>a.href.endsWith('/v20_banko171.html'))||null
+        : null
+    },
+    CurrentPanel193:{load,coverageLabel:C.coverageLabel},
+    URL,URLSearchParams,
+    location:{search},
+    Date:Clock,
+    window:{scrollTo:()=>{}},
+    clearTimeout,setTimeout,...more
+  };
+
+  const result=vm.runInNewContext(fs.readFileSync(js,'utf8'),context);
+  return {ids,result,links};
 }
 async function tick(){await new Promise(r=>setImmediate(r))}
 test('mobile error path clears results and displays source failure, no ReferenceError',async()=>{
