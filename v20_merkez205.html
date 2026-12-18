@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V20 Tahmin Merkezi</title>
+<link rel="stylesheet" href="v20_mobile168.css">
+<style>
+button,select,input{font:inherit;color:inherit;background:#172337;border:1px solid #53637a;border-radius:9px;padding:10px;min-height:44px;max-width:100%}
+select,input{width:100%}button[aria-pressed=true]{border-color:#72e5a0;color:#72e5a0}
+article{padding:12px;background:#172337;border:1px solid #34435a;border-radius:12px;margin:10px 0;overflow-wrap:anywhere}
+summary{cursor:pointer;padding:10px 0}small{color:#b8c5d7}.green{color:#72e5a0}.red{color:#ff8490}.yellow{color:#facc69}
+</style>
+<main>
+<a href="index.html">‹ Ana panel</a>
+<h1 id="title">V20 Tahmin Merkezi</h1>
+<p id="status" role="status">Veriler okunuyor…</p>
+<label>Merkez<select id="group"></select></label>
+<label id="motorLabel">Motor<select id="motor"></select></label>
+<p><label>Başlangıç tarihi (UTC)<input id="day" type="date"></label></p>
+<div id="menu" class="grid"></div>
+<p><label>Takım / lig ara<input id="search" type="search"></label></p>
+<label>Durum<select id="filter"><option>Tümü</option><option>Doğru</option><option>Yanlış</option><option>Bekleyen</option></select></label>
+<p id="count"></p><div id="out"></div>
+<div class="grid"><button id="prev">Önceki</button><button id="next">Sonraki</button></div>
+</main>
+<script src="v20_current_panel193.js"></script>
+<script src="v20_result184.js"></script>
+<script src="v20_coupon_source183.js"></script>
+<script src="v20_match181.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const make=(tag,t)=>{const e=document.createElement(tag);e.textContent=t;return e};
+const lines=Match181.lines;
+const engines={
+ V20:['PUSULA X','ATLAS X','TEMPO X','MATRIX X','ASLAN','ZEUS X','ATHENA X','APOLLO X','ODIN X','HADES X'],
+ OLYMPUS:['ZEUS X','ATHENA X','APOLLO X','ODIN X','HADES X','CHAOS X'],
+ MERSIN:['PUSULA X','ATLAS X','RADAR X','TEMPO X','MATRIX X','MERSIN']
+};
+const menu=['Günlük tahminler','Haftalık tahminler',...lines.map(l=>l+' ÜST'),'TOP 5 • Günlük','TOP 10 • Günlük','TOP 20 • Haftalık','TOP 20 MIX • 7 gün','BANKO 2 • Günlük','Performans','Geçmiş sonuçlar','Kalıcı arşiv','Detaylı model analizi'];
+const sourceGroup=r=>r.source.startsWith('Olympus Lab')?'OLYMPUS':r.source.startsWith('Mersin Lab')?'MERSIN':'V20';
+const result=r=>['Doğru','Yanlış','Bekleyen'].includes(r.state)?r.state:'';
+const selected=r=>/^([1-6]\.5) ÜST$/.test(r.choice||'');
+const confidence=r=>r.probabilities?.[String(parseFloat(r.choice))]??-1;
+const date=x=>x.slice(0,10);
+const fmt=x=>new Date(x).toLocaleString('tr-TR',{timeZone:'UTC'});
+let data={},groups=[],mode=menu[0],page=0;
+const params=new URLSearchParams(location.search);
+const addOption=(el,value,label=value)=>el.add(new Option(label,value));
+for(const [v,t] of [['V20','V20 ana motorları'],['OLYMPUS','OLYMPUS LAB'],['MERSIN','MERSİN LAB'],['ALL','CANLI TAHMİN MERKEZİ'],['STAR','★ YILDIZ TAHMİNLER']])addOption($('group'),v,t);
+$('group').value=Object.hasOwn(engines,params.get('group'))||['ALL','STAR'].includes(params.get('group'))?params.get('group'):'V20';
+$('day').value=new Date().toISOString().slice(0,10);
+function selectMotor(){
+ $('motor').replaceChildren();
+ for(const m of engines[$('group').value]||[])addOption($('motor'),m);
+ if(engines[$('group').value]?.includes(params.get('motor')))$('motor').value=params.get('motor');
+ $('motorLabel').hidden=['ALL','STAR'].includes($('group').value);
+}
+selectMotor();
+function researchChoices(d,g,r){
+ const x=d.daily;
+ if(!x||x.schema!==203||x.production!==false||x.publication_blocked!==true||x.locked!==false||x.as_of!==d.current?.as_of||!Array.isArray(x.rows))return r;
+ if(!r.source.startsWith('V20 güncel araştırma'))return r;
+ const id=g.refs.find(z=>z.source==='current')?.id;
+ const p=lines.slice(1).reverse().find(l=>r.probabilities?.[l]>=65);
+ if(!p)return r;
+ const row=x.rows.find(z=>z.id===id&&z.engine===r.motor&&z.market===p+' UST'&&Match181.exact(z.league,z.home,z.away,z.kickoff)===g.key);
+ return row?{...r,choice:p+' ÜST',state:'Doğrulanmış araştırma adayı • kilitli değil'}:r;
+}
+function buildMenu(){
+ $('menu').replaceChildren();
+ const names=$('group').value==='ALL'?['Yaklaşan maçlar','Haftalık tahminler','Kalıcı arşiv']:$('group').value==='STAR'?['Günlük tahminler','Haftalık tahminler']:menu;
+ if(!names.includes(mode))mode=names[0];
+ for(const m of names){const b=make('button',m);b.setAttribute('aria-pressed',String(mode===m));b.onclick=()=>{mode=m;page=0;render()};$('menu').append(b)}
+}
+function records(g){
+ const type=$('group').value,motor=$('motor').value;
+ let rs=g.records.map(r=>researchChoices(data,g,r)).filter(r=>type==='ALL'||type==='STAR'&&r.source==='V20 • kilitli seçim'&&selected(r)&&parseFloat(r.choice)>=2.5||sourceGroup(r)===type&&r.motor===motor);
+ // Same-named engines from separate LABs remain separate.
+ if(mode==='BANKO 2 • Günlük'){
+  rs=rs.filter(r=>type==='OLYMPUS'?r.state.startsWith('BANKO2 •'):type==='V20'&&r.source==='V20 • kilitli seçim'&&Object.values(data.banko||{}).some(c=>(c.rows||[]).some(x=>x.engine===r.motor&&x.choice.replace('UST','ÜST')===r.choice&&x.locked_at===r.locked&&g.refs.some(z=>z.source==='lock'&&z.id===x.id))));
+ }
+ if(mode==='Geçmiş sonuçlar'||mode==='Performans')rs=rs.filter(r=>r.source==='V20 • kilitli seçim'&&(['Doğru','Yanlış'].includes(r.state)||mode==='Performans'&&r.state==='Bekleyen')||r.source==='Mersin Lab • deneysel performans'&&/^(Doğru|Yanlış) \(deneysel\)$/.test(r.state));
+ if(lines.some(l=>mode===l+' ÜST')){const l=mode.split(' ')[0];rs=rs.filter(r=>r.choice===mode||!r.choice&&Number.isFinite(r.probabilities?.[l]));}
+ if(['Günlük tahminler','Haftalık tahminler','TOP 5 • Günlük','TOP 10 • Günlük','TOP 20 • Haftalık','TOP 20 MIX • 7 gün'].includes(mode)&&!['ALL','STAR'].includes(type))rs=rs.filter(selected);
+ // Prefer an original recorded selection; omit repeated display copies.
+ const best=new Map();
+ for(const r of rs){const k=sourceGroup(r)+'|'+r.motor+'|'+(r.choice||'analiz');const old=best.get(k);
+  const rank=x=>x.source==='V20 • kilitli seçim'?4:x.state.includes('deneysel)')?3:selected(x)?2:1;
+  if(!old||rank(r)>rank(old))best.set(k,r);
+ }
+ return [...best.values()];
+}
+function lineText(r){
+ const l=lines.find(l=>mode===l+' ÜST')||String(parseFloat(r.choice));
+ const p=r.probabilities?.[l];
+ return (r.choice|| (lines.includes(l)?l+' ÜST • model olasılığı':'Model analizi'))+
+ (sourceGroup(r)!=='OLYMPUS'&&Number.isFinite(p)?' · %'+p.toFixed(1):'');
+}
+function render(){
+ buildMenu();
+ const type=$('group').value;
+ $('title').textContent=type==='ALL'?'CANLI TAHMİN MERKEZİ':type==='STAR'?'★ YILDIZ TAHMİNLER':$('motor').value+' — TAHMİN MERKEZİ';
+ const from=$('day').value||new Date().toISOString().slice(0,10),stop=new Date(Date.parse(from)+7*86400000).toISOString().slice(0,10);
+ const query=$('search').value.toLocaleLowerCase('tr');
+ const filt=$('filter').value;
+ const archive=['Kalıcı arşiv','Geçmiş sonuçlar','Performans','Detaylı model analizi'].includes(mode);
+ const weekly=/Haftalık|7 gün/.test(mode);
+ let list=groups.filter(g=>g.kickoff&&[g.home,g.away,g.league].join(' ').toLocaleLowerCase('tr').includes(query)&&
+ (archive|| (weekly?date(g.kickoff)>=from&&date(g.kickoff)<stop:date(g.kickoff)===from||type==='ALL'&&mode==='Yaklaşan maçlar'&&date(g.kickoff)>=from)))
+ .map(g=>({g,rs:records(g).filter(r=>filt==='Tümü'||result(r)===filt||r.state===filt+' (deneysel)')})).filter(x=>x.rs.length);
+ const top=type==='STAR'?20:({'TOP 5 • Günlük':5,'TOP 10 • Günlük':10,'TOP 20 • Haftalık':20,'TOP 20 MIX • 7 gün':20})[mode];
+ if(top){list.sort((a,b)=>Math.max(...b.rs.map(confidence))-Math.max(...a.rs.map(confidence))||a.g.kickoff.localeCompare(b.g.kickoff));list=list.slice(0,top);if(type==='STAR')list.sort((a,b)=>a.g.kickoff.localeCompare(b.g.kickoff));}
+ else list.sort((a,b)=>archive?b.g.kickoff.localeCompare(a.g.kickoff):a.g.kickoff.localeCompare(b.g.kickoff));
+ const out=$('out');out.replaceChildren();
+ if(mode==='Performans'&&type==='OLYMPUS'){
+  const cats=data.olympusPerf?.engines?.[$('motor').value]?.categories||{};
+  for(const l of lines){const v=cats[l];if(v)out.append(make('p',l+' ÜST · Sonuçlanan '+v.matches+' · Üst '+v.over_count+' · Alt '+v.under_count+' (kaynak istatistiği; seçim başarı oranı değil)'))}
+ }
+ if(mode==='Performans'&&type!=='OLYMPUS')for(const l of ['2.5','3.5']){
+  const x=list.flatMap(z=>z.rs).filter(r=>r.choice===l+' ÜST'),c=x.filter(r=>r.state.startsWith('Doğru')).length,w=x.filter(r=>r.state.startsWith('Yanlış')).length;
+  out.append(make('p',l+' ÜST · '+c+' doğru · '+w+' yanlış · '+(c+w?'%'+(100*c/(c+w)).toFixed(1):'Sonuç yok')));
+ }
+ if(type==='STAR')out.append(make('p','En yüksek model yüzdesine sahip, maç öncesi kaydedilmiş 2.5 ÜST ve üzeri V20 seçimleri. Araştırma adayları dahil edilmez.'));
+ if(type==='MERSIN'&&$('motor').value==='RADAR X')out.append(make('p','RADAR X mevcut haliyle sapma analiz modelidir; doğrulanmış gol marketi seçimi yok.'));
+ const a=list.flatMap(x=>x.rs);
+ const c=a.filter(r=>r.state==='Doğru'||r.state==='Doğru (deneysel)').length,w=a.filter(r=>r.state==='Yanlış'||r.state==='Yanlış (deneysel)').length;
+ $('count').textContent=list.length+' maç · '+a.length+' motor kaydı'+(mode==='Performans'?' · '+c+' doğru · '+w+' yanlış'+(type!=='OLYMPUS'&&c+w?' · %'+(100*c/(c+w)).toFixed(1):''):'');
+ const max=Math.max(0,Math.ceil(list.length/10)-1);page=Math.min(page,max);
+ for(const {g,rs} of list.slice(page*10,page*10+10)){
+  const card=make('article','');card.append(make('small',fmt(g.kickoff)+' UTC · '+g.league),make('h2',g.home+' – '+g.away));
+  const box=make('details','');box.open=type!=='ALL';box.append(make('summary',rs.length+' kayıt – tüm tahminler'));
+  for(const r of rs){
+   const p=make('p',sourceGroup(r)+' / '+r.motor+' · '+lineText(r)+' · '+r.state+(r.actual?' · MS '+r.actual.join('–'):''));
+   if(mode==='Detaylı model analizi'&&sourceGroup(r)!=='OLYMPUS'){
+    const values=lines.filter(l=>Number.isFinite(r.probabilities?.[l])).map(l=>l+' ÜST %'+r.probabilities[l].toFixed(1));
+    if(values.length)p.append(make('small',' | '+values.join(' · ')));
+   }
+   p.className=r.state.startsWith('Doğru')?'green':r.state.startsWith('Yanlış')?'red':'yellow';
+   box.append(p);
+  }
+  card.append(box);out.append(card);
+ }
+ if(!list.length)out.append(make('p','Bu bölümde uygun kayıt yok. Eksik veri tahmin olarak üretilmez.'));
+ $('prev').disabled=page===0;$('next').disabled=page===max;
+}
+$('group').onchange=()=>{selectMotor();page=0;render()};
+$('motor').onchange=$('day').onchange=$('filter').onchange=$('search').oninput=()=>{page=0;render()};
+$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};
+async function load(){
+ const files={daily:'v20_data/daily_research203.json',locks:'v20_data/locks.json',results:'v20_data/verified_results170.json',bindings:'v20_data/result_fixture_bindings184.json',olympus:'v20_data/olympus_panel_archive179.json',olympusTop:'olympus_lab/reports/top_lists.json',olympusPerf:'olympus_lab/reports/performance.json',mersin:'mersin_lab/mersin_panel.json',mersinArchive:'mersin_lab/mersin_tahmin_arsivi.json',mersinPerf:'mersin_lab/mersin_performans.json'};
+ const errors=[];
+ await Promise.all([...Object.entries(files).map(async ([k,v])=>{try{const r=await fetch(v,{cache:'no-store'});if(!r.ok)throw Error();data[k]=await r.json()}catch{errors.push(k)}}),CurrentPanel193.load().then(x=>data.current=x).catch(()=>errors.push('current')),Coupon183.load('banko').then(x=>data.banko=x).catch(()=>errors.push('banko'))]);
+ groups=Match181.build(data).groups;
+ $('status').textContent='Araştırma ve kaynak arşivi • canlı kaynak bağlı değil. '+(errors.length?'Okunamayan kaynak: '+errors.join(', '):'Kaynaklar okundu.');
+ render();
+}
+render();load();
+</script>
+</html>
