@@ -328,6 +328,263 @@ jobs:
           a3d724a57a86c13ec3c1c8fac11243d79027b9c7f43dbbd169f57337b76d9d49  v20_ana206.py
           2ad114a418634880728f4d101f5dcb30ba8573ac0f671825d00ada4b8e68862f  test_v20_scan226.py
           V20_HASH_226
+      - name: Expose verified LAB model analyses separately from selections
+        run: |
+          patch --batch --forward -p0 <<'V20_PATCH_227'
+          --- v20_mersin216.py
+          +++ v20_mersin216.py
+          @@ -4,6 +4,8 @@
+           from math import isfinite
+           from html import escape
+           import json
+          +import re
+          +from pathlib import Path
+           from mersin_lab import motorlar as mm
+           from motor_ulke_filtresi import DAGILIM,sahip
+           from v20_kabul import utc,norm
+          @@ -32,7 +34,7 @@
+               l,x=(safe or eligible)[-1]
+               return dict(line=l,p=x,high=not bool(safe))
+           
+          -def forecasts(fixtures,history,now,end):
+          +def forecasts(fixtures,history,now,end,*,analyses=None):
+               result={m:[] for m in MENU}; misses={m:Counter() for m in MENU}
+               indexed=defaultdict(list)
+               for r in history:
+          @@ -59,6 +61,8 @@
+                   robust=len(past)>=60 and min(hn,an)>=8 and min(len(h),len(a))>=5
+                   for m in (owner,'MERSIN'):
+                       v=values[m];pick=selection(v,robust)
+          +            if analyses is not None and valid_vector(v):
+          +                record_analysis(analyses,m,f,v,now,len(past))
+                       if not pick:
+                           misses[m]['2.5+ eşiği veya model verisi yetersiz']+=1
+                           continue
+          @@ -86,7 +90,56 @@
+           def as_row(r,catalog):
+               return dict(r,kickoff=r['kickoff'].isoformat(),label=catalog.get(r['league'],r['league']))
+           
+          -def render_lab(forecast,archive,misses,catalog,now,end,ready,failures=None,*,lab_name='MERSİN LAB',engines=MENU,owners=OWNERS,archive_reader=None,combined='MERSIN',description='Orijinal Mersin modelleri',central_banko=False,over25=None):
+          +def record_analysis(analyses,engine,fixture,vector,now,history_n):
+          +    row={k:fixture[k] for k in ('id','league','home','away','home_id','away_id','kickoff') if k in fixture}
+          +    analyses.setdefault(engine,[]).append(dict(row,probabilities=list(vector),history_n=history_n,
+          +        analysis_only=True,analysis_valid_until=(now+timedelta(hours=24)).isoformat(),
+          +        analysis_source='Orijinal LAB model analizi'))
+          +
+          +def supplement_analyses(primary,secondary):
+          +    for engine,rows in secondary.items():
+          +        target=primary.setdefault(engine,[])
+          +        keys={(r['league'],r['id']) for r in target}
+          +        target.extend(r for r in rows if (r['league'],r['id']) not in keys)
+          +    return primary
+          +
+          +def verified_analyses(site,now,end,owners,combined):
+          +    """Read only the independently recalculated current feed staged by pages195.
+          +    These probabilities are never added to the forecasts or archive ledgers.
+          +    """
+          +    path=Path(site)/'v20_data/current_panel193.json'
+          +    result={}
+          +    if not path.is_file() or path.is_symlink():return result
+          +    try:
+          +        feed=json.loads(path.read_text(encoding='utf-8'))
+          +        if (feed['schema']!=193 or feed['production'] is not False
+          +            or feed['publication_blocked'] is not True
+          +            or not utc(feed['as_of'])<=now<utc(feed['valid_until'])
+          +            or not all(re.fullmatch(r'[0-9a-f]{64}',feed[k]) for k in ('receipt_sha256','calculation_sha256'))
+          +            or feed['fixture_count']!=len(feed['rows'])):return result
+          +        counts=Counter(r['id'] for r in feed['rows'])
+          +        for r in feed['rows']:
+          +            f=r['fixture'];identity=r['source_identity'];league=f['lig']
+          +            owner=sahip(league);kickoff=utc(f['tarih'])
+          +            if (counts[r['id']]!=1 or owner not in owners or r['owner']!=owner
+          +                or not now<kickoff<end or r['id']!=identity['event_id']
+          +                or not all(re.fullmatch(r'[0-9]{1,20}',str(identity[k])) for k in ('event_id','home_team_id','away_team_id'))
+          +                or identity['home_team_id']==identity['away_team_id']):continue
+          +            for m in (owner,combined):
+          +                v=r['predictions'].get(m)
+          +                if not v or v.get('publish') is not False:continue
+          +                nums=[v['probabilities'][str(l)] for l in LINES]
+          +                if any(type(v) not in (float,int) for v in nums):continue
+          +                probs=[x/100 for x in nums]
+          +                if not valid_vector(probs):continue
+          +                result.setdefault(m,[]).append(dict(id=r['id'],league=league,home=f['ev'],away=f['dep'],kickoff=kickoff,
+          +                    home_id=identity['home_team_id'],away_id=identity['away_team_id'],probabilities=probs,
+          +                    analysis_only=True,analysis_valid_until=feed['valid_until'],analysis_source='V20 doğrulanmış maç verisi · model analizi'))
+          +    except (ValueError,TypeError,KeyError,AttributeError,OSError):return {}
+          +    return result
+          +
+          +
+          +def render_lab(forecast,archive,misses,catalog,now,end,ready,failures=None,*,lab_name='MERSİN LAB',engines=MENU,owners=OWNERS,archive_reader=None,combined='MERSIN',description='Orijinal Mersin modelleri',central_banko=False,over25=None,analyses=None):
+               from v20_mersin_arsiv216 import archive_rows
+               stored=(archive_reader or archive_rows)(archive,catalog)
+               raw={m:[as_row(r,catalog) for r in forecast[m]] for m in engines}
+          @@ -97,14 +150,15 @@
+                   rs=(over25 or {}).get(m,[])
+                   correct=sum(r['status']=='Doğru' for r in rs);wrong=sum(r['status']=='Yanlış' for r in rs)
+                   performance[m]=dict(correct=correct,wrong=wrong,pending=len(rs)-correct-wrong,pct=100*correct/(correct+wrong) if correct+wrong else None)
+          -    payload=json.dumps(dict(forecast=raw,stored=stored,scope=scope,banko=banko,misses=misses,today=now.date().isoformat(),end=end.isoformat(),weekEnd=(now.date()+timedelta(days=(1-now.weekday())%7 or 7)).isoformat(),ready=ready,failures=failures or {},combined=combined,centralBanko=central_banko,over25=performance),ensure_ascii=False,allow_nan=False).replace('<',r'\u003c')
+          +    raw_analysis={m:[as_row(r,catalog) for r in (analyses or {}).get(m,[])] for m in engines}
+          +    payload=json.dumps(dict(analyses=raw_analysis,forecast=raw,stored=stored,scope=scope,banko=banko,misses=misses,today=now.date().isoformat(),end=end.isoformat(),weekEnd=(now.date()+timedelta(days=(1-now.weekday())%7 or 7)).isoformat(),ready=ready,failures=failures or {},combined=combined,centralBanko=central_banko,over25=performance),ensure_ascii=False,allow_nan=False).replace('<',r'\u003c')
+               return '''<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'''+escape(lab_name)+'''</title>
+           <style>*{box-sizing:border-box}body{background:#0e1421;color:#edf2fb;font:16px system-ui,sans-serif;margin:0}main{max-width:760px;margin:auto;padding:14px}a{color:#8fcaff}h1{font-size:26px}h2{font-size:21px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}button{min-height:52px;padding:8px;font:inherit;font-weight:700;background:#172235;color:inherit;border:1px solid #40516a;border-radius:12px;cursor:pointer;overflow-wrap:anywhere}button[aria-pressed=true]{border-color:#7be5a7;color:#7be5a7}small{color:#b4c1d5;display:block;overflow-wrap:anywhere}section{background:#172235;border:1px solid #34455d;border-radius:12px;padding:12px;margin:12px 0}.match{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;border-bottom:1px solid #40516a;padding:13px 0;overflow-wrap:anywhere}.match:last-child{border:0}.teams{font-weight:600;line-height:1.6}.right{text-align:right;white-space:normal;max-width:120px}.good{color:#7be5a7}.wrong{color:#ff8490}.pending{color:#ffd278}details{margin:7px 0}input{max-width:100%;background:#172235;color:#edf2fb;border:1px solid #40516a;border-radius:8px;font:inherit;padding:8px;width:100%}.over25{text-align:center;padding:12px 0}#ring25{width:110px;height:110px;margin:12px auto;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#72e59e var(--pct,0%),#34455d 0)}#ring25 b{display:grid;place-items:center;background:#172235;border-radius:50%;width:88px;height:88px;color:#72e59e;font-size:24px}</style></head><body><main><a href="index.html">← Ana panel</a><h1>'''+escape(lab_name)+'''</h1><small>'''+escape(description)+'''</small><div id="engines" class="grid"></div><section><h2 id="title"></h2><details><summary>Sorumlu ülkeler</summary><p id="scope"></p></details><div class="over25"><small>2.5 ÜST GERÇEK BAŞARI</small><div id="ring25"><b id="pct25">—</b></div><small id="stats25"></small><a id="detail25">Performans detayları →</a></div><div id="menu" class="grid"></div><p id="info"></p><details><summary>Veri ve kapsam durumu</summary><p id="coverage"></p></details><label for="search">Takım / lig ara</label><input id="search" placeholder="Takım veya lig"><div id="rows"></div></section></main><script type="application/json" id="data">'''+payload+'''</script>
+           <script>const $=id=>document.getElementById(id),d=JSON.parse($("data").textContent),make=(tag,t)=>{const e=document.createElement(tag);e.textContent=t;return e};const requested=new URLSearchParams(location.search).get("motor");let engine=Object.hasOwn(d.forecast,requested)?requested:Object.keys(d.forecast)[0],mode="day";
+           const modes=[["day","Günlük tahminler"],["week","Haftalık tahminler"],["1.5","1.5 ÜST · analiz"],["2.5","2.5 ÜST"],["3.5","3.5 ÜST"],["4.5","4.5 ÜST"],["5.5","5.5 ÜST"],["6.5","6.5 ÜST"],["top5","TOP 5 · Günlük"],["top10","TOP 10 · Günlük"],["top20","TOP 20 · Haftalık"],["mix","TOP 20 MIX · 7 gün"],["banko","BANKO 2 · Günlük"],["bankoweek","BANKO 2 · Haftalık"],["perf","Performans"],["past","Geçmiş sonuçlar"],["archive","Kalıcı arşiv"],["detail","Detaylı model analizi"]];
+           const day=r=>r.kickoff.slice(0,10),key=r=>r.league+"|"+r.id,up=r=>Date.parse(r.kickoff)>Date.now(),rank=(a,b)=>b.pick.p-a.pick.p||b.pick.line-a.pick.line||a.kickoff.localeCompare(b.kickoff),chron=(a,b)=>a.kickoff.localeCompare(b.kickoff);
+           function buttons(){const e=$("engines");e.replaceChildren();for(const m of Object.keys(d.forecast)){const b=make("button",m);b.setAttribute("aria-pressed",String(m===engine));b.onclick=()=>{engine=m;mode="day";buttons();render()};e.append(b)}$("title").textContent=engine+" — TAHMİN MERKEZİ";$("scope").textContent=d.scope[engine].join(", ");const t=d.over25[engine];$("pct25").textContent=t.pct===null?"—":"%"+t.pct.toFixed(1);$("ring25").style.setProperty("--pct",(t.pct||0)+"%");$("stats25").textContent=engine==="RADAR X"?"Gol olasılığı üretmez":t.correct+" doğru · "+t.wrong+" yanlış · "+t.pending+" bekleyen"+(d.ready?"":" · Test modu");$("detail25").href="v20_performans219.html?"+new URLSearchParams({motor:engine});const menu=$("menu");menu.replaceChildren();for(const [v,t] of (engine==="RADAR X"?modes.filter(x=>["day","week","detail"].includes(x[0])):modes)){const b=make("button",t);b.setAttribute("aria-pressed",String(v===mode));b.onclick=()=>{if(d.centralBanko&&(v==="banko"||v==="bankoweek")){location.href="v20_banko218.html?"+new URLSearchParams({motor:engine,kind:v==="bankoweek"?"week":"day"});return}mode=v;buttons();render()};if(v!=="bankoweek"||d.centralBanko)menu.append(b)}}
+          -function render(){const out=$("rows");out.replaceChildren();const arch=d.stored[engine]||[],nowDay=new Date().toISOString().slice(0,10),future=(d.forecast[engine]||[]).filter(up),today=future.filter(r=>day(r)===d.today&&nowDay===d.today),savedToday=arch.filter(r=>day(r)===d.today),active=d.ready?today.map(r=>savedToday.find(x=>key(x)===key(r))||null).filter(Boolean):today,rolling=active.concat(future.filter(r=>day(r)>d.today)),week=rolling.filter(r=>day(r)<d.weekEnd);$("coverage").textContent=Object.entries(d.misses[engine]||{}).filter(x=>x[1]).map(x=>x.join(": ")).join(" · ")+" | Kaynak hatası: "+Object.keys(d.failures).filter(k=>engine===d.combined||engine==="RADAR X"||d.failures[k].owner===engine).length;let list=[],info="";
+          +function render(){const out=$("rows");out.replaceChildren();const arch=d.stored[engine]||[],nowDay=new Date().toISOString().slice(0,10),future=(d.forecast[engine]||[]).filter(up),today=future.filter(r=>day(r)===d.today&&nowDay===d.today),savedToday=arch.filter(r=>day(r)===d.today),active=d.ready?today.map(r=>savedToday.find(x=>key(x)===key(r))||null).filter(Boolean):today,rolling=active.concat(future.filter(r=>day(r)>d.today)),week=rolling.filter(r=>day(r)<d.weekEnd);$("coverage").textContent=Object.entries(d.misses[engine]||{}).filter(x=>x[1]).map(x=>x.join(": ")).join(" · ")+" | Kaynak hatası: "+Object.keys(d.failures).filter(k=>engine===d.combined||engine==="RADAR X"||d.failures[k].owner===engine).length;let list=[],info="";const analysis=(d.analyses[engine]||[]).filter(r=>up(r)&&Date.parse(r.analysis_valid_until)>Date.now()),analysisToday=analysis.filter(r=>day(r)===d.today&&nowDay===d.today),analysisWeek=analysis.filter(r=>day(r)<d.weekEnd);const merge=(selected,extra)=>{const keys=new Set(selected.map(key));return selected.concat(extra.filter(r=>!keys.has(key(r))))};
+           if(engine==="RADAR X"){list=mode==="week"?future.filter(r=>day(r)<d.weekEnd):today;info="Radar yalnızca gol sapması analizi yapar; gol olasılığı veya banko üretmez."}
+           else if(mode==="perf"){const exact=arch.filter(r=>r.pick.line===2.5);const good=exact.filter(r=>r.status==="Doğru").length,bad=exact.filter(r=>r.status==="Yanlış").length;out.append(make("p",good+" doğru · "+bad+" yanlış · "+(exact.length-good-bad)+" bekleyen · Başarı "+(good+bad?"%"+(100*good/(good+bad)).toFixed(1):"—")));for(let l=2.5;l<=2.5;l++){const a=arch.filter(r=>r.pick.line===l),g=a.filter(r=>r.status==="Doğru").length,w=a.filter(r=>r.status==="Yanlış").length;out.append(make("p",l.toFixed(1)+" ÜST · "+g+" doğru / "+w+" yanlış · "+(g+w?"%"+(100*g/(g+w)).toFixed(1):"—")))}$("info").textContent="Sadece doğrulanmış normal süre sonuçları";return}
+           else if(mode==="archive")list=arch;
+          @@ -112,13 +166,14 @@
+           else if(mode==="banko"){const ids=d.banko[engine+"|"+d.today]||[];list=d.ready?ids.map(id=>arch.find(r=>r.mid===id)).filter(Boolean):active.filter(r=>!r.pick.high&&r.pick.p>=.80).sort(rank).slice(0,2);info=list.length+"/2 güçlü seçim · garanti değil";}
+           else if(mode==="top5"||mode==="top10")list=[...active].sort(rank).slice(0,mode==="top5"?5:10);
+           else if(mode==="top20"||mode==="mix"){list=[...(mode==="mix"?rolling:week)].sort(rank).slice(0,20);if(mode==="mix")info="7 günlük farklı gol marketlerinin en yüksek model olasılıkları."}
+          -else if(mode==="week")list=week;
+          -else if(mode==="1.5"){list=active;info="1.5 ÜST sadece model analizi; seçim değildir."}
+          -else if(["2.5","3.5","4.5","5.5","6.5"].includes(mode))list=active.filter(r=>r.pick.line===Number(mode));
+          -else list=active;
+          +else if(mode==="week"){list=merge(week,analysisWeek);info="Haftalık seçimler ve ayrı model analizleri"}
+          +else if(mode==="1.5"){list=merge([],analysis.concat(future.filter(r=>r.probabilities)).filter((r,i,a)=>a.findIndex(x=>key(x)===key(r))===i).map(r=>({...r,analysis_only:true})));info="1.5 ÜST · 7 günlük model analizi; seçim değildir."}
+          +else if(["2.5","3.5","4.5","5.5","6.5"].includes(mode)){const chosen=rolling.filter(r=>r.pick.line===Number(mode));const extra=merge(analysis,future.filter(r=>r.probabilities)).map(r=>({...r,analysis_only:true}));list=merge(chosen,extra);info="7 günlük gol olasılıkları · seçilmeyen maçlar analiz olarak gösterilir"}
+          +else if(mode==="detail"){list=merge(rolling,analysis);info="Detaylı model analizi"}
+          +else {list=merge(active,analysisToday);info=active.length+" günlük seçim · "+analysisToday.length+" günlük model analizi · "+analysisWeek.length+" haftalık analiz"}
+           const q=$("search").value.toLocaleLowerCase("tr");list=list.filter(r=>(r.home+" "+r.away+" "+r.label).toLocaleLowerCase("tr").includes(q));if(!mode.startsWith("top")&&mode!=="mix")list.sort(chron);$("info").textContent=(info?info+" · ":"")+list.length+" kayıt · "+(d.ready?"Kalıcı arşiv bağlı":"Test modu")+" · UTC";
+           for(const r of list){const row=make("article","");row.className="match";const left=make("div","");left.append(make("small",r.kickoff.slice(0,16).replace("T"," ")+" UTC · "+r.label));const teams=make("div","");teams.className="teams";teams.append(make("div",r.home),make("div",r.away));left.append(teams);const right=make("div","");right.className="right";
+           if(r.radar){right.append(make("strong","Sapma "+r.radar.sapma));left.append(make("small","Lig gol ort. "+r.radar.lig_ortalama.toFixed(2)+" · Takım "+r.radar.takim_ortalama.toFixed(2)))}
+          -else{const line=mode==="1.5"?1.5:r.pick.line,p=mode==="1.5"?r.probabilities[0]:r.pick.p;const title=make("strong",line.toFixed(1)+" ÜST");title.className="good";const prob=make("div","%"+(100*p).toFixed(1));prob.className="good";const status=make("div",mode==="1.5"?"Analiz":(r.status||"Bekleyen")+(r.score?" · "+r.score.join("–"):""));status.className=r.status==="Doğru"?"good":r.status==="Yanlış"?"wrong":"pending";right.append(title,prob,status);if(mode==="detail"){const detail=make("small",r.probabilities.map((x,i)=>(i+1.5).toFixed(1)+" ÜST %"+(x*100).toFixed(1)).join(" · "));left.append(detail,make("small","Geçmiş maç: "+r.history_n))}}
+          +else{const isAnalysis=r.analysis_only===true||mode==="1.5";const line=isAnalysis?((["1.5","2.5","3.5","4.5","5.5","6.5"].includes(mode))?Number(mode):2.5):r.pick.line,p=isAnalysis?r.probabilities[Math.round(line-1.5)]:r.pick.p;const title=make("strong",line.toFixed(1)+" ÜST");title.className=isAnalysis?"":"good";const prob=make("div","%"+(100*p).toFixed(1));prob.className=isAnalysis?"":"good";const status=make("div",isAnalysis?"Model analizi · seçim değil":(r.status||"Bekleyen")+(r.score?" · "+r.score.join("–"):""));status.className=r.status==="Doğru"?"good":r.status==="Yanlış"?"wrong":"pending";right.append(title,prob,status);if(mode==="detail"||isAnalysis){const detail=make("small",r.probabilities.map((x,i)=>(i+1.5).toFixed(1)+" ÜST %"+(x*100).toFixed(1)).join(" · "));left.append(detail);if(r.history_n!=null)left.append(make("small","Geçmiş maç: "+r.history_n));if(isAnalysis)left.append(make("small",r.analysis_source||"Orijinal model olasılığı · seçim değil"))}}
+           row.append(left,right);out.append(row)}if(!list.length)out.append(make("p","Uygun kayıt yok; eksik tahmin üretilmez."));}
+           $("search").oninput=render;buttons();render();</script></body></html>'''
+          --- v20_olympus217.py
+          +++ v20_olympus217.py
+          @@ -8,7 +8,7 @@
+           from v20_kabul import utc,norm
+           from v20_team_identity import canonical
+           from v20_replay import adapter
+          -from v20_mersin216 import selection,valid_vector,BANKO_MIN,render_lab
+          +from v20_mersin216 import selection,valid_vector,BANKO_MIN,render_lab,record_analysis
+           
+           PAGE='v20_olympus217.html'
+           OWNERS=tuple(m for m in ENGINES if m!='CHAOS X')
+          @@ -18,7 +18,7 @@
+               owner=sahip(league)
+               return owner in OWNERS and (engine==owner or engine=='CHAOS X')
+           
+          -def forecasts(fixtures,history,now,end):
+          +def forecasts(fixtures,history,now,end,*,analyses=None):
+               result={m:[] for m in ENGINES}
+               misses={m:Counter() for m in ENGINES}
+               indexed=defaultdict(list)
+          @@ -58,6 +58,8 @@
+                               v=[model['predictions'][m]['probabilities'][str(l)] for l in LINES]
+                               if not valid_vector(v):raise ValueError('invalid vector')
+                               pick=selection(v,robust and model['engine_health'][m]=='OK')
+          +                    if analyses is not None:
+          +                        record_analysis(analyses,m,f,v,now,len(past))
+                           except (KeyError,TypeError,ValueError):
+                               misses[m]['Motor çıktısı yok veya geçersiz']+=1;continue
+                           if not pick:
+          @@ -77,8 +79,8 @@
+                   result[m]=sorted(out,key=lambda r:(r['kickoff'],r['id']))
+               return result,misses
+           
+          -def render_olympus(forecast,archive,misses,catalog,now,end,ready,failures=None,*,central_banko=False,over25=None):
+          +def render_olympus(forecast,archive,misses,catalog,now,end,ready,failures=None,*,central_banko=False,over25=None,analyses=None):
+               from v20_olympus_arsiv217 import archive_rows
+               return render_lab(forecast,archive,misses,catalog,now,end,ready,failures,
+                                 lab_name='OLYMPUS LAB',engines=ENGINES,owners=OWNERS,archive_reader=archive_rows,
+          -                      combined='CHAOS X',central_banko=central_banko,over25=over25,description='Orijinal Olympus modelleri · doğrulanmış geçmiş · harici öğrenme ve xG bağlı değil')
+          +                      combined='CHAOS X',central_banko=central_banko,over25=over25,analyses=analyses,description='Orijinal Olympus modelleri · doğrulanmış geçmiş · harici öğrenme ve xG bağlı değil')
+          --- v20_ana206.py
+          +++ v20_ana206.py
+          @@ -336,7 +336,7 @@
+                   top_error='Test modu: kalıcı TOP arşivi bağlı değil'
+               top_page = render_top(top_rows,catalog,updated,end,top_error)
+               top_archive_page=render_archive(top_state,updated)
+          -    from v20_mersin216 import forecasts as mersin_forecasts, render_lab, PAGE as MERSIN_PAGE
+          +    from v20_mersin216 import forecasts as mersin_forecasts, render_lab, verified_analyses, supplement_analyses, PAGE as MERSIN_PAGE
+               from v20_mersin_arsiv216 import initial as empty_mersin, persist as persist_mersin, project_daily as project_mersin
+               # Additional rolling seven-day coverage is scoped to the LAB, not other motors.
+               from v20_mersin216 import OWNERS
+          @@ -354,14 +354,16 @@
+                       if error:
+                           previous=lab_failures.get(code,{}).get("error")
+                           lab_failures[code]=dict(owner=sahip(code),error=(previous+"; " if previous else "")+error)
+          -    lab_forecast,lab_misses=mersin_forecasts(lab_raw,history,updated,lab_end)
+          +    mersin_analyses={}
+          +    lab_forecast,lab_misses=mersin_forecasts(lab_raw,history,updated,lab_end,analyses=mersin_analyses)
+               lab_archive=empty_mersin()
+               if args.persist_top:
+                   lab_archive,lab_report=persist_mersin(lab_raw,lab_forecast,updated,allocate_banko=False)
+                   lab_forecast=project_mersin(lab_raw,lab_forecast,lab_archive,updated,end)
+                   print(json.dumps(dict(mersin_archive=lab_report),ensure_ascii=False))
+               lab_page=render_lab(lab_forecast,lab_archive,lab_misses,catalog,updated,lab_end,args.persist_top,{k:v for k,v in lab_failures.items() if sahip(k) in OWNERS},central_banko=True)
+          -    olympus_forecast,olympus_misses=olympus_forecasts(lab_raw,history,updated,lab_end)
+          +    olympus_analyses={}
+          +    olympus_forecast,olympus_misses=olympus_forecasts(lab_raw,history,updated,lab_end,analyses=olympus_analyses)
+               olympus_archive=empty_olympus()
+               if args.persist_top:
+                   olympus_archive,olympus_report=persist_olympus(lab_raw,olympus_forecast,updated,allocate_banko=False)
+          @@ -406,8 +408,11 @@
+               aslan_page=attach(render_stars(aslan,catalog,updated,0).replace('YILDIZ TAHMİNLER','ASLAN MODU').replace('Orijinal Yıldız / ELİT sıralaması','Orijinal V20 ASLAN modeli').replace('<title>Yıldız Tahminler</title>','<title>ASLAN MODU</title>'),'ASLAN',over25['ASLAN'],args.persist_top)
+               top_indicators=''.join('<div data-perf-limit="'+str(n)+'"'+(' hidden' if n!=5 else '')+'>'+indicator('TOP '+str(n),over25['TOP '+str(n)],args.persist_top)+'</div>' for n in (5,10,20))
+               top_page=top_page.replace('</h1>','</h1>'+top_indicators,1).replace('function show(n){','function show(n){document.querySelectorAll("[data-perf-limit]").forEach(e=>e.hidden=Number(e.dataset.perfLimit)!==n);',1)
+          -    lab_page=render_lab(lab_forecast,lab_archive,lab_misses,catalog,updated,lab_end,args.persist_top,{k:v for k,v in lab_failures.items() if sahip(k) in OWNERS},central_banko=True,over25=over25)
+          -    olympus_page=render_olympus(olympus_forecast,olympus_archive,olympus_misses,catalog,updated,lab_end,args.persist_top,{k:v for k,v in lab_failures.items() if sahip(k) in OLYMPUS_OWNERS},central_banko=True,over25=over25)
+          +    supplement_analyses(mersin_analyses,verified_analyses(site,updated,lab_end,OWNERS,'MERSIN'))
+          +    supplement_analyses(olympus_analyses,verified_analyses(site,updated,lab_end,OLYMPUS_OWNERS,'CHAOS X'))
+          +    print(json.dumps(dict(lab_analysis_counts={m:len(rs) for m,rs in {**mersin_analyses,**olympus_analyses}.items()}),ensure_ascii=False))
+          +    lab_page=render_lab(lab_forecast,lab_archive,lab_misses,catalog,updated,lab_end,args.persist_top,{k:v for k,v in lab_failures.items() if sahip(k) in OWNERS},central_banko=True,over25=over25,analyses=mersin_analyses)
+          +    olympus_page=render_olympus(olympus_forecast,olympus_archive,olympus_misses,catalog,updated,lab_end,args.persist_top,{k:v for k,v in lab_failures.items() if sahip(k) in OLYMPUS_OWNERS},central_banko=True,over25=over25,analyses=olympus_analyses)
+               index = site / 'index.html'
+               original = index.read_text(encoding='utf-8')
+               marker = '<h2>Günlük merkez</h2>'
+          --- /dev/null
+          +++ test_v20_lab_analysis227.py
+          @@ -0,0 +1,35 @@
+          +import json, tempfile, unittest
+          +from datetime import datetime,timedelta,timezone
+          +from pathlib import Path
+          +from v20_mersin216 import verified_analyses,render_lab,MENU,OWNERS
+          +from v20_mersin_arsiv216 import initial
+          +from v20_olympus217 import OWNERS as OLYMPUS
+          +
+          +class LabAnalysisTests(unittest.TestCase):
+          +    def test_verified_feed_not_promoted_to_selection(self):
+          +        now=datetime(2026,12,18,12,tzinfo=timezone.utc)
+          +        def row(ident,league,owner):
+          +            v={'publish':False,'probabilities':dict(zip(('1.5','2.5','3.5','4.5','5.5','6.5'),(85,60,42,20,10,5)))}
+          +            return dict(id=ident,fixture=dict(lig=league,ev='Alpha',dep='Beta',tarih=(now+timedelta(hours=4)).isoformat()),
+          +                        owner=owner,source_identity=dict(event_id=ident,home_team_id='1',away_team_id='2'),
+          +                        predictions={owner:v,'MERSIN':v,'CHAOS X':v})
+          +        rows=[row('11','eng.1','PUSULA X'),row('12','fra.1','ZEUS X')]
+          +        feed=dict(schema=193,production=False,publication_blocked=True,as_of=now.isoformat(),valid_until=(now+timedelta(hours=24)).isoformat(),receipt_sha256='a'*64,calculation_sha256='b'*64,fixture_count=len(rows),rows=rows)
+          +        with tempfile.TemporaryDirectory() as temp:
+          +            root=Path(temp);d=root/'v20_data';d.mkdir();f=d/'current_panel193.json';f.write_text(json.dumps(feed))
+          +            a=verified_analyses(root,now,now+timedelta(days=7),OWNERS,'MERSIN')
+          +            self.assertEqual(set(a),{'PUSULA X','MERSIN'})
+          +            self.assertEqual(a['PUSULA X'][0]['probabilities'][1],.60)
+          +            self.assertTrue(a['PUSULA X'][0]['analysis_only'])
+          +            self.assertNotIn('pick',a['PUSULA X'][0])
+          +            o=verified_analyses(root,now,now+timedelta(days=7),OLYMPUS,'CHAOS X')
+          +            self.assertEqual(set(o),{'ZEUS X','CHAOS X'})
+          +            page=render_lab({m:[] for m in MENU},initial(),{},{},now,now+timedelta(days=7),True,analyses=a)
+          +            payload=json.loads(page.split('id="data">',1)[1].split('</script>',1)[0])
+          +            self.assertEqual(len(payload['analyses']['PUSULA X']),1)
+          +            self.assertEqual(payload['forecast']['PUSULA X'],[])
+          +            self.assertFalse(payload['stored']['PUSULA X'])
+          +            self.assertEqual(verified_analyses(root,now+timedelta(days=1),now+timedelta(days=7),OWNERS,'MERSIN'),{})
+          +            rows[0]['owner']='ATLAS X';f.write_text(json.dumps(feed))
+          +            self.assertEqual(verified_analyses(root,now,now+timedelta(days=7),OWNERS,'MERSIN'),{})
+          +if __name__=='__main__':unittest.main()
+          V20_PATCH_227
+          sha256sum -c <<'V20_HASH_227'
+          b0b73dc47a74de2e2a1b1c12542b579ee4cbf67ee3e70c8accaf486677cb0021  v20_mersin216.py
+          949441400377b9845a9cc548904b8ffc3aa0bdbf9ee7df8210a9f7a38e2fbd18  v20_olympus217.py
+          545aae8629308da105e778afcc176d2344c8347e88f576f6b8c4b2f368835c11  v20_ana206.py
+          6294253acb831d7addf07bfd60c2cdcb24eaca4890ef99a06e0d2ac1de6f260f  test_v20_lab_analysis227.py
+          V20_HASH_227
       - name: Automatically select safe state restore or first installation
         id: state
         env:
@@ -818,6 +1075,263 @@ jobs:
           a3d724a57a86c13ec3c1c8fac11243d79027b9c7f43dbbd169f57337b76d9d49  v20_ana206.py
           2ad114a418634880728f4d101f5dcb30ba8573ac0f671825d00ada4b8e68862f  test_v20_scan226.py
           V20_HASH_226
+      - name: Expose verified LAB model analyses separately from selections
+        run: |
+          patch --batch --forward -p0 <<'V20_PATCH_227'
+          --- v20_mersin216.py
+          +++ v20_mersin216.py
+          @@ -4,6 +4,8 @@
+           from math import isfinite
+           from html import escape
+           import json
+          +import re
+          +from pathlib import Path
+           from mersin_lab import motorlar as mm
+           from motor_ulke_filtresi import DAGILIM,sahip
+           from v20_kabul import utc,norm
+          @@ -32,7 +34,7 @@
+               l,x=(safe or eligible)[-1]
+               return dict(line=l,p=x,high=not bool(safe))
+           
+          -def forecasts(fixtures,history,now,end):
+          +def forecasts(fixtures,history,now,end,*,analyses=None):
+               result={m:[] for m in MENU}; misses={m:Counter() for m in MENU}
+               indexed=defaultdict(list)
+               for r in history:
+          @@ -59,6 +61,8 @@
+                   robust=len(past)>=60 and min(hn,an)>=8 and min(len(h),len(a))>=5
+                   for m in (owner,'MERSIN'):
+                       v=values[m];pick=selection(v,robust)
+          +            if analyses is not None and valid_vector(v):
+          +                record_analysis(analyses,m,f,v,now,len(past))
+                       if not pick:
+                           misses[m]['2.5+ eşiği veya model verisi yetersiz']+=1
+                           continue
+          @@ -86,7 +90,56 @@
+           def as_row(r,catalog):
+               return dict(r,kickoff=r['kickoff'].isoformat(),label=catalog.get(r['league'],r['league']))
+           
+          -def render_lab(forecast,archive,misses,catalog,now,end,ready,failures=None,*,lab_name='MERSİN LAB',engines=MENU,owners=OWNERS,archive_reader=None,combined='MERSIN',description='Orijinal Mersin modelleri',central_banko=False,over25=None):
+          +def record_analysis(analyses,engine,fixture,vector,now,history_n):
+          +    row={k:fixture[k] for k in ('id','league','home','away','home_id','away_id','kickoff') if k in fixture}
+          +    analyses.setdefault(engine,[]).append(dict(row,probabilities=list(vector),history_n=history_n,
+          +        analysis_only=True,analysis_valid_until=(now+timedelta(hours=24)).isoformat(),
+          +        analysis_source='Orijinal LAB model analizi'))
+          +
+          +def supplement_analyses(primary,secondary):
+          +    for engine,rows in secondary.items():
+          +        target=primary.setdefault(engine,[])
+          +        keys={(r['league'],r['id']) for r in target}
+          +        target.extend(r for r in rows if (r['league'],r['id']) not in keys)
+          +    return primary
+          +
+          +def verified_analyses(site,now,end,owners,combined):
+          +    """Read only the independently recalculated current feed staged by pages195.
+          +    These probabilities are never added to the forecasts or archive ledgers.
+          +    """
+          +    path=Path(site)/'v20_data/current_panel193.json'
+          +    result={}
+          +    if not path.is_file() or path.is_symlink():return result
+          +    try:
+          +        feed=json.loads(path.read_text(encoding='utf-8'))
+          +        if (feed['schema']!=193 or feed['production'] is not False
+          +            or feed['publication_blocked'] is not True
+          +            or not utc(feed['as_of'])<=now<utc(feed['valid_until'])
+          +            or not all(re.fullmatch(r'[0-9a-f]{64}',feed[k]) for k in ('receipt_sha256','calculation_sha256'))
+          +            or feed['fixture_count']!=len(feed['rows'])):return result
+          +        counts=Counter(r['id'] for r in feed['rows'])
+          +        for r in feed['rows']:
+          +            f=r['fixture'];identity=r['source_identity'];league=f['lig']
+          +            owner=sahip(league);kickoff=utc(f['tarih'])
+          +            if (counts[r['id']]!=1 or owner not in owners or r['owner']!=owner
+          +                or not now<kickoff<end or r['id']!=identity['event_id']
+          +                or not all(re.fullmatch(r'[0-9]{1,20}',str(identity[k])) for k in ('event_id','home_team_id','away_team_id'))
+          +                or identity['home_team_id']==identity['away_team_id']):continue
+          +            for m in (owner,combined):
+          +                v=r['predictions'].get(m)
+          +                if not v or v.get('publish') is not False:continue
+          +                nums=[v['probabilities'][str(l)] for l in LINES]
+          +                if any(type(v) not in (float,int) for v in nums):continue
+          +                probs=[x/100 for x in nums]
+          +                if not valid_vector(probs):continue
+          +                result.setdefault(m,[]).append(dict(id=r['id'],league=league,home=f['ev'],away=f['dep'],kickoff=kickoff,
+          +                    home_id=identity['home_team_id'],away_id=identity['away_team_id'],probabilities=probs,
+          +                    analysis_only=True,analysis_valid_until=feed['valid_until'],analysis_source='V20 doğrulanmış maç verisi · model analizi'))
+          +    except (ValueError,TypeError,KeyError,AttributeError,OSError):return {}
+          +    return result
+          +
+          +
+          +def render_lab(forecast,archive,misses,catalog,now,end,ready,failures=None,*,lab_name='MERSİN LAB',engines=MENU,owners=OWNERS,archive_reader=None,combined='MERSIN',description='Orijinal Mersin modelleri',central_banko=False,over25=None,analyses=None):
+               from v20_mersin_arsiv216 import archive_rows
+               stored=(archive_reader or archive_rows)(archive,catalog)
+               raw={m:[as_row(r,catalog) for r in forecast[m]] for m in engines}
+          @@ -97,14 +150,15 @@
+                   rs=(over25 or {}).get(m,[])
+                   correct=sum(r['status']=='Doğru' for r in rs);wrong=sum(r['status']=='Yanlış' for r in rs)
+                   performance[m]=dict(correct=correct,wrong=wrong,pending=len(rs)-correct-wrong,pct=100*correct/(correct+wrong) if correct+wrong else None)
+          -    payload=json.dumps(dict(forecast=raw,stored=stored,scope=scope,banko=banko,misses=misses,today=now.date().isoformat(),end=end.isoformat(),weekEnd=(now.date()+timedelta(days=(1-now.weekday())%7 or 7)).isoformat(),ready=ready,failures=failures or {},combined=combined,centralBanko=central_banko,over25=performance),ensure_ascii=False,allow_nan=False).replace('<',r'\u003c')
+          +    raw_analysis={m:[as_row(r,catalog) for r in (analyses or {}).get(m,[])] for m in engines}
+          +    payload=json.dumps(dict(analyses=raw_analysis,forecast=raw,stored=stored,scope=scope,banko=banko,misses=misses,today=now.date().isoformat(),end=end.isoformat(),weekEnd=(now.date()+timedelta(days=(1-now.weekday())%7 or 7)).isoformat(),ready=ready,failures=failures or {},combined=combined,centralBanko=central_banko,over25=performance),ensure_ascii=False,allow_nan=False).replace('<',r'\u003c')
+               return '''<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'''+escape(lab_name)+'''</title>
+           <style>*{box-sizing:border-box}body{background:#0e1421;color:#edf2fb;font:16px system-ui,sans-serif;margin:0}main{max-width:760px;margin:auto;padding:14px}a{color:#8fcaff}h1{font-size:26px}h2{font-size:21px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}button{min-height:52px;padding:8px;font:inherit;font-weight:700;background:#172235;color:inherit;border:1px solid #40516a;border-radius:12px;cursor:pointer;overflow-wrap:anywhere}button[aria-pressed=true]{border-color:#7be5a7;color:#7be5a7}small{color:#b4c1d5;display:block;overflow-wrap:anywhere}section{background:#172235;border:1px solid #34455d;border-radius:12px;padding:12px;margin:12px 0}.match{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;border-bottom:1px solid #40516a;padding:13px 0;overflow-wrap:anywhere}.match:last-child{border:0}.teams{font-weight:600;line-height:1.6}.right{text-align:right;white-space:normal;max-width:120px}.good{color:#7be5a7}.wrong{color:#ff8490}.pending{color:#ffd278}details{margin:7px 0}input{max-width:100%;background:#172235;color:#edf2fb;border:1px solid #40516a;border-radius:8px;font:inherit;padding:8px;width:100%}.over25{text-align:center;padding:12px 0}#ring25{width:110px;height:110px;margin:12px auto;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#72e59e var(--pct,0%),#34455d 0)}#ring25 b{display:grid;place-items:center;background:#172235;border-radius:50%;width:88px;height:88px;color:#72e59e;font-size:24px}</style></head><body><main><a href="index.html">← Ana panel</a><h1>'''+escape(lab_name)+'''</h1><small>'''+escape(description)+'''</small><div id="engines" class="grid"></div><section><h2 id="title"></h2><details><summary>Sorumlu ülkeler</summary><p id="scope"></p></details><div class="over25"><small>2.5 ÜST GERÇEK BAŞARI</small><div id="ring25"><b id="pct25">—</b></div><small id="stats25"></small><a id="detail25">Performans detayları →</a></div><div id="menu" class="grid"></div><p id="info"></p><details><summary>Veri ve kapsam durumu</summary><p id="coverage"></p></details><label for="search">Takım / lig ara</label><input id="search" placeholder="Takım veya lig"><div id="rows"></div></section></main><script type="application/json" id="data">'''+payload+'''</script>
+           <script>const $=id=>document.getElementById(id),d=JSON.parse($("data").textContent),make=(tag,t)=>{const e=document.createElement(tag);e.textContent=t;return e};const requested=new URLSearchParams(location.search).get("motor");let engine=Object.hasOwn(d.forecast,requested)?requested:Object.keys(d.forecast)[0],mode="day";
+           const modes=[["day","Günlük tahminler"],["week","Haftalık tahminler"],["1.5","1.5 ÜST · analiz"],["2.5","2.5 ÜST"],["3.5","3.5 ÜST"],["4.5","4.5 ÜST"],["5.5","5.5 ÜST"],["6.5","6.5 ÜST"],["top5","TOP 5 · Günlük"],["top10","TOP 10 · Günlük"],["top20","TOP 20 · Haftalık"],["mix","TOP 20 MIX · 7 gün"],["banko","BANKO 2 · Günlük"],["bankoweek","BANKO 2 · Haftalık"],["perf","Performans"],["past","Geçmiş sonuçlar"],["archive","Kalıcı arşiv"],["detail","Detaylı model analizi"]];
+           const day=r=>r.kickoff.slice(0,10),key=r=>r.league+"|"+r.id,up=r=>Date.parse(r.kickoff)>Date.now(),rank=(a,b)=>b.pick.p-a.pick.p||b.pick.line-a.pick.line||a.kickoff.localeCompare(b.kickoff),chron=(a,b)=>a.kickoff.localeCompare(b.kickoff);
+           function buttons(){const e=$("engines");e.replaceChildren();for(const m of Object.keys(d.forecast)){const b=make("button",m);b.setAttribute("aria-pressed",String(m===engine));b.onclick=()=>{engine=m;mode="day";buttons();render()};e.append(b)}$("title").textContent=engine+" — TAHMİN MERKEZİ";$("scope").textContent=d.scope[engine].join(", ");const t=d.over25[engine];$("pct25").textContent=t.pct===null?"—":"%"+t.pct.toFixed(1);$("ring25").style.setProperty("--pct",(t.pct||0)+"%");$("stats25").textContent=engine==="RADAR X"?"Gol olasılığı üretmez":t.correct+" doğru · "+t.wrong+" yanlış · "+t.pending+" bekleyen"+(d.ready?"":" · Test modu");$("detail25").href="v20_performans219.html?"+new URLSearchParams({motor:engine});const menu=$("menu");menu.replaceChildren();for(const [v,t] of (engine==="RADAR X"?modes.filter(x=>["day","week","detail"].includes(x[0])):modes)){const b=make("button",t);b.setAttribute("aria-pressed",String(v===mode));b.onclick=()=>{if(d.centralBanko&&(v==="banko"||v==="bankoweek")){location.href="v20_banko218.html?"+new URLSearchParams({motor:engine,kind:v==="bankoweek"?"week":"day"});return}mode=v;buttons();render()};if(v!=="bankoweek"||d.centralBanko)menu.append(b)}}
+          -function render(){const out=$("rows");out.replaceChildren();const arch=d.stored[engine]||[],nowDay=new Date().toISOString().slice(0,10),future=(d.forecast[engine]||[]).filter(up),today=future.filter(r=>day(r)===d.today&&nowDay===d.today),savedToday=arch.filter(r=>day(r)===d.today),active=d.ready?today.map(r=>savedToday.find(x=>key(x)===key(r))||null).filter(Boolean):today,rolling=active.concat(future.filter(r=>day(r)>d.today)),week=rolling.filter(r=>day(r)<d.weekEnd);$("coverage").textContent=Object.entries(d.misses[engine]||{}).filter(x=>x[1]).map(x=>x.join(": ")).join(" · ")+" | Kaynak hatası: "+Object.keys(d.failures).filter(k=>engine===d.combined||engine==="RADAR X"||d.failures[k].owner===engine).length;let list=[],info="";
+          +function render(){const out=$("rows");out.replaceChildren();const arch=d.stored[engine]||[],nowDay=new Date().toISOString().slice(0,10),future=(d.forecast[engine]||[]).filter(up),today=future.filter(r=>day(r)===d.today&&nowDay===d.today),savedToday=arch.filter(r=>day(r)===d.today),active=d.ready?today.map(r=>savedToday.find(x=>key(x)===key(r))||null).filter(Boolean):today,rolling=active.concat(future.filter(r=>day(r)>d.today)),week=rolling.filter(r=>day(r)<d.weekEnd);$("coverage").textContent=Object.entries(d.misses[engine]||{}).filter(x=>x[1]).map(x=>x.join(": ")).join(" · ")+" | Kaynak hatası: "+Object.keys(d.failures).filter(k=>engine===d.combined||engine==="RADAR X"||d.failures[k].owner===engine).length;let list=[],info="";const analysis=(d.analyses[engine]||[]).filter(r=>up(r)&&Date.parse(r.analysis_valid_until)>Date.now()),analysisToday=analysis.filter(r=>day(r)===d.today&&nowDay===d.today),analysisWeek=analysis.filter(r=>day(r)<d.weekEnd);const merge=(selected,extra)=>{const keys=new Set(selected.map(key));return selected.concat(extra.filter(r=>!keys.has(key(r))))};
+           if(engine==="RADAR X"){list=mode==="week"?future.filter(r=>day(r)<d.weekEnd):today;info="Radar yalnızca gol sapması analizi yapar; gol olasılığı veya banko üretmez."}
+           else if(mode==="perf"){const exact=arch.filter(r=>r.pick.line===2.5);const good=exact.filter(r=>r.status==="Doğru").length,bad=exact.filter(r=>r.status==="Yanlış").length;out.append(make("p",good+" doğru · "+bad+" yanlış · "+(exact.length-good-bad)+" bekleyen · Başarı "+(good+bad?"%"+(100*good/(good+bad)).toFixed(1):"—")));for(let l=2.5;l<=2.5;l++){const a=arch.filter(r=>r.pick.line===l),g=a.filter(r=>r.status==="Doğru").length,w=a.filter(r=>r.status==="Yanlış").length;out.append(make("p",l.toFixed(1)+" ÜST · "+g+" doğru / "+w+" yanlış · "+(g+w?"%"+(100*g/(g+w)).toFixed(1):"—")))}$("info").textContent="Sadece doğrulanmış normal süre sonuçları";return}
+           else if(mode==="archive")list=arch;
+          @@ -112,13 +166,14 @@
+           else if(mode==="banko"){const ids=d.banko[engine+"|"+d.today]||[];list=d.ready?ids.map(id=>arch.find(r=>r.mid===id)).filter(Boolean):active.filter(r=>!r.pick.high&&r.pick.p>=.80).sort(rank).slice(0,2);info=list.length+"/2 güçlü seçim · garanti değil";}
+           else if(mode==="top5"||mode==="top10")list=[...active].sort(rank).slice(0,mode==="top5"?5:10);
+           else if(mode==="top20"||mode==="mix"){list=[...(mode==="mix"?rolling:week)].sort(rank).slice(0,20);if(mode==="mix")info="7 günlük farklı gol marketlerinin en yüksek model olasılıkları."}
+          -else if(mode==="week")list=week;
+          -else if(mode==="1.5"){list=active;info="1.5 ÜST sadece model analizi; seçim değildir."}
+          -else if(["2.5","3.5","4.5","5.5","6.5"].includes(mode))list=active.filter(r=>r.pick.line===Number(mode));
+          -else list=active;
+          +else if(mode==="week"){list=merge(week,analysisWeek);info="Haftalık seçimler ve ayrı model analizleri"}
+          +else if(mode==="1.5"){list=merge([],analysis.concat(future.filter(r=>r.probabilities)).filter((r,i,a)=>a.findIndex(x=>key(x)===key(r))===i).map(r=>({...r,analysis_only:true})));info="1.5 ÜST · 7 günlük model analizi; seçim değildir."}
+          +else if(["2.5","3.5","4.5","5.5","6.5"].includes(mode)){const chosen=rolling.filter(r=>r.pick.line===Number(mode));const extra=merge(analysis,future.filter(r=>r.probabilities)).map(r=>({...r,analysis_only:true}));list=merge(chosen,extra);info="7 günlük gol olasılıkları · seçilmeyen maçlar analiz olarak gösterilir"}
+          +else if(mode==="detail"){list=merge(rolling,analysis);info="Detaylı model analizi"}
+          +else {list=merge(active,analysisToday);info=active.length+" günlük seçim · "+analysisToday.length+" günlük model analizi · "+analysisWeek.length+" haftalık analiz"}
+           const q=$("search").value.toLocaleLowerCase("tr");list=list.filter(r=>(r.home+" "+r.away+" "+r.label).toLocaleLowerCase("tr").includes(q));if(!mode.startsWith("top")&&mode!=="mix")list.sort(chron);$("info").textContent=(info?info+" · ":"")+list.length+" kayıt · "+(d.ready?"Kalıcı arşiv bağlı":"Test modu")+" · UTC";
+           for(const r of list){const row=make("article","");row.className="match";const left=make("div","");left.append(make("small",r.kickoff.slice(0,16).replace("T"," ")+" UTC · "+r.label));const teams=make("div","");teams.className="teams";teams.append(make("div",r.home),make("div",r.away));left.append(teams);const right=make("div","");right.className="right";
+           if(r.radar){right.append(make("strong","Sapma "+r.radar.sapma));left.append(make("small","Lig gol ort. "+r.radar.lig_ortalama.toFixed(2)+" · Takım "+r.radar.takim_ortalama.toFixed(2)))}
+          -else{const line=mode==="1.5"?1.5:r.pick.line,p=mode==="1.5"?r.probabilities[0]:r.pick.p;const title=make("strong",line.toFixed(1)+" ÜST");title.className="good";const prob=make("div","%"+(100*p).toFixed(1));prob.className="good";const status=make("div",mode==="1.5"?"Analiz":(r.status||"Bekleyen")+(r.score?" · "+r.score.join("–"):""));status.className=r.status==="Doğru"?"good":r.status==="Yanlış"?"wrong":"pending";right.append(title,prob,status);if(mode==="detail"){const detail=make("small",r.probabilities.map((x,i)=>(i+1.5).toFixed(1)+" ÜST %"+(x*100).toFixed(1)).join(" · "));left.append(detail,make("small","Geçmiş maç: "+r.history_n))}}
+          +else{const isAnalysis=r.analysis_only===true||mode==="1.5";const line=isAnalysis?((["1.5","2.5","3.5","4.5","5.5","6.5"].includes(mode))?Number(mode):2.5):r.pick.line,p=isAnalysis?r.probabilities[Math.round(line-1.5)]:r.pick.p;const title=make("strong",line.toFixed(1)+" ÜST");title.className=isAnalysis?"":"good";const prob=make("div","%"+(100*p).toFixed(1));prob.className=isAnalysis?"":"good";const status=make("div",isAnalysis?"Model analizi · seçim değil":(r.status||"Bekleyen")+(r.score?" · "+r.score.join("–"):""));status.className=r.status==="Doğru"?"good":r.status==="Yanlış"?"wrong":"pending";right.append(title,prob,status);if(mode==="detail"||isAnalysis){const detail=make("small",r.probabilities.map((x,i)=>(i+1.5).toFixed(1)+" ÜST %"+(x*100).toFixed(1)).join(" · "));left.append(detail);if(r.history_n!=null)left.append(make("small","Geçmiş maç: "+r.history_n));if(isAnalysis)left.append(make("small",r.analysis_source||"Orijinal model olasılığı · seçim değil"))}}
+           row.append(left,right);out.append(row)}if(!list.length)out.append(make("p","Uygun kayıt yok; eksik tahmin üretilmez."));}
+           $("search").oninput=render;buttons();render();</script></body></html>'''
+          --- v20_olympus217.py
+          +++ v20_olympus217.py
+          @@ -8,7 +8,7 @@
+           from v20_kabul import utc,norm
+           from v20_team_identity import canonical
+           from v20_replay import adapter
+          -from v20_mersin216 import selection,valid_vector,BANKO_MIN,render_lab
+          +from v20_mersin216 import selection,valid_vector,BANKO_MIN,render_lab,record_analysis
+           
+           PAGE='v20_olympus217.html'
+           OWNERS=tuple(m for m in ENGINES if m!='CHAOS X')
+          @@ -18,7 +18,7 @@
+               owner=sahip(league)
+               return owner in OWNERS and (engine==owner or engine=='CHAOS X')
+           
+          -def forecasts(fixtures,history,now,end):
+          +def forecasts(fixtures,history,now,end,*,analyses=None):
+               result={m:[] for m in ENGINES}
+               misses={m:Counter() for m in ENGINES}
+               indexed=defaultdict(list)
+          @@ -58,6 +58,8 @@
+                               v=[model['predictions'][m]['probabilities'][str(l)] for l in LINES]
+                               if not valid_vector(v):raise ValueError('invalid vector')
+                               pick=selection(v,robust and model['engine_health'][m]=='OK')
+          +                    if analyses is not None:
+          +                        record_analysis(analyses,m,f,v,now,len(past))
+                           except (KeyError,TypeError,ValueError):
+                               misses[m]['Motor çıktısı yok veya geçersiz']+=1;continue
+                           if not pick:
+          @@ -77,8 +79,8 @@
+                   result[m]=sorted(out,key=lambda r:(r['kickoff'],r['id']))
+               return result,misses
+           
+          -def render_olympus(forecast,archive,misses,catalog,now,end,ready,failures=None,*,central_banko=False,over25=None):
+          +def render_olympus(forecast,archive,misses,catalog,now,end,ready,failures=None,*,central_banko=False,over25=None,analyses=None):
+               from v20_olympus_arsiv217 import archive_rows
+               return render_lab(forecast,archive,misses,catalog,now,end,ready,failures,
+                                 lab_name='OLYMPUS LAB',engines=ENGINES,owners=OWNERS,archive_reader=archive_rows,
+          -                      combined='CHAOS X',central_banko=central_banko,over25=over25,description='Orijinal Olympus modelleri · doğrulanmış geçmiş · harici öğrenme ve xG bağlı değil')
+          +                      combined='CHAOS X',central_banko=central_banko,over25=over25,analyses=analyses,description='Orijinal Olympus modelleri · doğrulanmış geçmiş · harici öğrenme ve xG bağlı değil')
+          --- v20_ana206.py
+          +++ v20_ana206.py
+          @@ -336,7 +336,7 @@
+                   top_error='Test modu: kalıcı TOP arşivi bağlı değil'
+               top_page = render_top(top_rows,catalog,updated,end,top_error)
+               top_archive_page=render_archive(top_state,updated)
+          -    from v20_mersin216 import forecasts as mersin_forecasts, render_lab, PAGE as MERSIN_PAGE
+          +    from v20_mersin216 import forecasts as mersin_forecasts, render_lab, verified_analyses, supplement_analyses, PAGE as MERSIN_PAGE
+               from v20_mersin_arsiv216 import initial as empty_mersin, persist as persist_mersin, project_daily as project_mersin
+               # Additional rolling seven-day coverage is scoped to the LAB, not other motors.
+               from v20_mersin216 import OWNERS
+          @@ -354,14 +354,16 @@
+                       if error:
+                           previous=lab_failures.get(code,{}).get("error")
+                           lab_failures[code]=dict(owner=sahip(code),error=(previous+"; " if previous else "")+error)
+          -    lab_forecast,lab_misses=mersin_forecasts(lab_raw,history,updated,lab_end)
+          +    mersin_analyses={}
+          +    lab_forecast,lab_misses=mersin_forecasts(lab_raw,history,updated,lab_end,analyses=mersin_analyses)
+               lab_archive=empty_mersin()
+               if args.persist_top:
+                   lab_archive,lab_report=persist_mersin(lab_raw,lab_forecast,updated,allocate_banko=False)
+                   lab_forecast=project_mersin(lab_raw,lab_forecast,lab_archive,updated,end)
+                   print(json.dumps(dict(mersin_archive=lab_report),ensure_ascii=False))
+               lab_page=render_lab(lab_forecast,lab_archive,lab_misses,catalog,updated,lab_end,args.persist_top,{k:v for k,v in lab_failures.items() if sahip(k) in OWNERS},central_banko=True)
+          -    olympus_forecast,olympus_misses=olympus_forecasts(lab_raw,history,updated,lab_end)
+          +    olympus_analyses={}
+          +    olympus_forecast,olympus_misses=olympus_forecasts(lab_raw,history,updated,lab_end,analyses=olympus_analyses)
+               olympus_archive=empty_olympus()
+               if args.persist_top:
+                   olympus_archive,olympus_report=persist_olympus(lab_raw,olympus_forecast,updated,allocate_banko=False)
+          @@ -406,8 +408,11 @@
+               aslan_page=attach(render_stars(aslan,catalog,updated,0).replace('YILDIZ TAHMİNLER','ASLAN MODU').replace('Orijinal Yıldız / ELİT sıralaması','Orijinal V20 ASLAN modeli').replace('<title>Yıldız Tahminler</title>','<title>ASLAN MODU</title>'),'ASLAN',over25['ASLAN'],args.persist_top)
+               top_indicators=''.join('<div data-perf-limit="'+str(n)+'"'+(' hidden' if n!=5 else '')+'>'+indicator('TOP '+str(n),over25['TOP '+str(n)],args.persist_top)+'</div>' for n in (5,10,20))
+               top_page=top_page.replace('</h1>','</h1>'+top_indicators,1).replace('function show(n){','function show(n){document.querySelectorAll("[data-perf-limit]").forEach(e=>e.hidden=Number(e.dataset.perfLimit)!==n);',1)
+          -    lab_page=render_lab(lab_forecast,lab_archive,lab_misses,catalog,updated,lab_end,args.persist_top,{k:v for k,v in lab_failures.items() if sahip(k) in OWNERS},central_banko=True,over25=over25)
+          -    olympus_page=render_olympus(olympus_forecast,olympus_archive,olympus_misses,catalog,updated,lab_end,args.persist_top,{k:v for k,v in lab_failures.items() if sahip(k) in OLYMPUS_OWNERS},central_banko=True,over25=over25)
+          +    supplement_analyses(mersin_analyses,verified_analyses(site,updated,lab_end,OWNERS,'MERSIN'))
+          +    supplement_analyses(olympus_analyses,verified_analyses(site,updated,lab_end,OLYMPUS_OWNERS,'CHAOS X'))
+          +    print(json.dumps(dict(lab_analysis_counts={m:len(rs) for m,rs in {**mersin_analyses,**olympus_analyses}.items()}),ensure_ascii=False))
+          +    lab_page=render_lab(lab_forecast,lab_archive,lab_misses,catalog,updated,lab_end,args.persist_top,{k:v for k,v in lab_failures.items() if sahip(k) in OWNERS},central_banko=True,over25=over25,analyses=mersin_analyses)
+          +    olympus_page=render_olympus(olympus_forecast,olympus_archive,olympus_misses,catalog,updated,lab_end,args.persist_top,{k:v for k,v in lab_failures.items() if sahip(k) in OLYMPUS_OWNERS},central_banko=True,over25=over25,analyses=olympus_analyses)
+               index = site / 'index.html'
+               original = index.read_text(encoding='utf-8')
+               marker = '<h2>Günlük merkez</h2>'
+          --- /dev/null
+          +++ test_v20_lab_analysis227.py
+          @@ -0,0 +1,35 @@
+          +import json, tempfile, unittest
+          +from datetime import datetime,timedelta,timezone
+          +from pathlib import Path
+          +from v20_mersin216 import verified_analyses,render_lab,MENU,OWNERS
+          +from v20_mersin_arsiv216 import initial
+          +from v20_olympus217 import OWNERS as OLYMPUS
+          +
+          +class LabAnalysisTests(unittest.TestCase):
+          +    def test_verified_feed_not_promoted_to_selection(self):
+          +        now=datetime(2026,12,18,12,tzinfo=timezone.utc)
+          +        def row(ident,league,owner):
+          +            v={'publish':False,'probabilities':dict(zip(('1.5','2.5','3.5','4.5','5.5','6.5'),(85,60,42,20,10,5)))}
+          +            return dict(id=ident,fixture=dict(lig=league,ev='Alpha',dep='Beta',tarih=(now+timedelta(hours=4)).isoformat()),
+          +                        owner=owner,source_identity=dict(event_id=ident,home_team_id='1',away_team_id='2'),
+          +                        predictions={owner:v,'MERSIN':v,'CHAOS X':v})
+          +        rows=[row('11','eng.1','PUSULA X'),row('12','fra.1','ZEUS X')]
+          +        feed=dict(schema=193,production=False,publication_blocked=True,as_of=now.isoformat(),valid_until=(now+timedelta(hours=24)).isoformat(),receipt_sha256='a'*64,calculation_sha256='b'*64,fixture_count=len(rows),rows=rows)
+          +        with tempfile.TemporaryDirectory() as temp:
+          +            root=Path(temp);d=root/'v20_data';d.mkdir();f=d/'current_panel193.json';f.write_text(json.dumps(feed))
+          +            a=verified_analyses(root,now,now+timedelta(days=7),OWNERS,'MERSIN')
+          +            self.assertEqual(set(a),{'PUSULA X','MERSIN'})
+          +            self.assertEqual(a['PUSULA X'][0]['probabilities'][1],.60)
+          +            self.assertTrue(a['PUSULA X'][0]['analysis_only'])
+          +            self.assertNotIn('pick',a['PUSULA X'][0])
+          +            o=verified_analyses(root,now,now+timedelta(days=7),OLYMPUS,'CHAOS X')
+          +            self.assertEqual(set(o),{'ZEUS X','CHAOS X'})
+          +            page=render_lab({m:[] for m in MENU},initial(),{},{},now,now+timedelta(days=7),True,analyses=a)
+          +            payload=json.loads(page.split('id="data">',1)[1].split('</script>',1)[0])
+          +            self.assertEqual(len(payload['analyses']['PUSULA X']),1)
+          +            self.assertEqual(payload['forecast']['PUSULA X'],[])
+          +            self.assertFalse(payload['stored']['PUSULA X'])
+          +            self.assertEqual(verified_analyses(root,now+timedelta(days=1),now+timedelta(days=7),OWNERS,'MERSIN'),{})
+          +            rows[0]['owner']='ATLAS X';f.write_text(json.dumps(feed))
+          +            self.assertEqual(verified_analyses(root,now,now+timedelta(days=7),OWNERS,'MERSIN'),{})
+          +if __name__=='__main__':unittest.main()
+          V20_PATCH_227
+          sha256sum -c <<'V20_HASH_227'
+          b0b73dc47a74de2e2a1b1c12542b579ee4cbf67ee3e70c8accaf486677cb0021  v20_mersin216.py
+          949441400377b9845a9cc548904b8ffc3aa0bdbf9ee7df8210a9f7a38e2fbd18  v20_olympus217.py
+          545aae8629308da105e778afcc176d2344c8347e88f576f6b8c4b2f368835c11  v20_ana206.py
+          6294253acb831d7addf07bfd60c2cdcb24eaca4890ef99a06e0d2ac1de6f260f  test_v20_lab_analysis227.py
+          V20_HASH_227
       - uses: actions/download-artifact@v4
         with:
           name: v20-durable-state
