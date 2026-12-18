@@ -36,6 +36,36 @@ const server=http.createServer((req,res)=>{
    checked++;
   }
   for(const route of pages)await open(route);
+  for(const [group,count] of [
+  ['V20',10],
+  ['OLYMPUS',6],
+  ['MERSIN',6]
+]){
+  await open('v20_merkez205.html?group='+group);
+
+  assert.equal(
+    await page.locator('#motor option').count(),
+    count
+  );
+
+  assert.equal(
+    await page.locator('#menu button').count(),
+    17
+  );
+
+  for(let i=0;i<17;i++){
+    await page.locator('#menu button').nth(i).click();
+  }
+
+  assert.deepEqual(errors,[]);
+
+  assert.ok(await page.evaluate(
+    ()=>document.documentElement.scrollWidth<=innerWidth+1
+  ));
+}
+
+await open('v20_merkez205.html?group=ALL');
+await open('v20_merkez205.html?group=STAR');
   const active=feed.rows.find(r=>Date.parse(r.fixture.tarih)>Date.now()&&Object.hasOwn(r.predictions,r.owner));
   if(active){
    await open('v20_motor_mobile169.html?motor='+encodeURIComponent(active.owner));
