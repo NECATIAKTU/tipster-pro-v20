@@ -54,6 +54,280 @@ jobs:
               Path(name).write_bytes(content)
           print('Verified V20 panel files:', len(data))
           PY
+      - name: Repair daily fixture queries without altering model formulas
+        run: |
+          patch --batch --forward -p0 <<'V20_PATCH_226'
+          --- v20_ana206.py
+          +++ v20_ana206.py
+          @@ -40,62 +40,80 @@
+                       if re.fullmatch(r'[a-z0-9]+(?:[._-][a-z0-9]+)+', c)}
+           
+           
+          +def _scan_day(code, day, start, end, get):
+          +    rows = {}
+          +    url = ('https://site.api.espn.com/apis/site/v2/sports/soccer/'
+          +           + code + '/scoreboard?dates=' + day + '&limit=500')
+          +    raw = get(url)
+          +    checked_at = datetime.now(timezone.utc).isoformat()
+          +    source_sha = hashlib.sha256(raw).hexdigest()
+          +    if len(raw) > LIMIT:
+          +        raise ValueError('Yanıt boyutu')
+          +    obj = json.loads(raw)
+          +    if not any(x.get('slug') == code for x in obj['leagues']):
+          +        raise ValueError('Lig kaynağı doğrulanamadı')
+          +    events = obj['events']
+          +    if not isinstance(events, list) or len(events) >= 500:
+          +        raise ValueError('Eksik kaynak yanıtı')
+          +    for e in events:
+          +        comps = e['competitions']
+          +        if len(comps) != 1:
+          +            raise ValueError('Maç kimliği belirsiz')
+          +        c = comps[0]
+          +        kickoff = utc(c['date'])
+          +        if utc(e['date']) != kickoff:
+          +            raise ValueError('Maç saati uyuşmuyor')
+          +        if not start < kickoff < end:
+          +            continue
+          +        status = c['status']['type']
+          +        if status.get('name') != 'STATUS_SCHEDULED' or status.get('completed') is not False:
+          +            continue
+          +        ident = str(e['id'])
+          +        if not re.fullmatch(r'[0-9]{1,20}', ident) or str(c['id']) != ident:
+          +            raise ValueError('Maç kimliği')
+          +        teams = c['competitors']
+          +        if len(teams) != 2 or {x['homeAway'] for x in teams} != {'home', 'away'}:
+          +            raise ValueError('Takım kimliği')
+          +        by = {x['homeAway']: x['team'] for x in teams}
+          +        home, away = [by[k]['displayName'] for k in ('home', 'away')]
+          +        ids = [str(by[k]['id']) for k in ('home', 'away')]
+          +        if (not home.strip() or not away.strip() or norm(home) == norm(away)
+          +                or ids[0] == ids[1] or any(not re.fullmatch(r'[0-9]{1,20}', x) for x in ids)):
+          +            raise ValueError('Takım eşleşmesi')
+          +        row = dict(id=ident, league=code, home=home, away=away,
+          +                   kickoff=kickoff, home_id=ids[0], away_id=ids[1])
+          +        if ident in rows and any(rows[ident][k] != v for k,v in row.items()):
+          +            raise ValueError('Çelişkili maç kaydı')
+          +        if ident not in rows:
+          +            rows[ident] = dict(row, source_checked_at=checked_at, source_sha256=source_sha)
+          +    return rows
+          +
+          +
+           def scan(code, start, end, get=fetch, *, use_range=False):
+          -    """Query both provider calendar days if needed; fail closed on ambiguous IDs."""
+          -    rows = {}
+          -    try:
+          -        days = provider_days(start, end - timedelta(microseconds=1))
+          -        dates = [d.strftime('%Y%m%d') for d in days]
+          -        if use_range and len(dates) > 1:
+          -            dates = [dates[0] + '-' + dates[-1]]
+          -        for day in dates:
+          -            url = ('https://site.api.espn.com/apis/site/v2/sports/soccer/'
+          -                   + code + '/scoreboard?dates=' + day + '&limit=500')
+          -            raw = get(url)
+          -            checked_at = datetime.now(timezone.utc).isoformat()
+          -            source_sha = hashlib.sha256(raw).hexdigest()
+          -            if len(raw) > LIMIT:
+          -                raise ValueError('Yanıt boyutu')
+          -            obj = json.loads(raw)
+          -            if not any(x.get('slug') == code for x in obj['leagues']):
+          -                raise ValueError('Lig kaynağı doğrulanamadı')
+          -            events = obj['events']
+          -            if not isinstance(events, list) or len(events) >= 500:
+          -                raise ValueError('Eksik kaynak yanıtı')
+          -            for e in events:
+          -                comps = e['competitions']
+          -                if len(comps) != 1:
+          -                    raise ValueError('Maç kimliği belirsiz')
+          -                c = comps[0]
+          -                kickoff = utc(c['date'])
+          -                if utc(e['date']) != kickoff:
+          -                    raise ValueError('Maç saati uyuşmuyor')
+          -                if not start < kickoff < end:
+          -                    continue
+          -                status = c['status']['type']
+          -                if status.get('name') != 'STATUS_SCHEDULED' or status.get('completed') is not False:
+          -                    continue
+          -                ident = str(e['id'])
+          -                if not re.fullmatch(r'[0-9]{1,20}', ident) or str(c['id']) != ident:
+          -                    raise ValueError('Maç kimliği')
+          -                teams = c['competitors']
+          -                if len(teams) != 2 or {x['homeAway'] for x in teams} != {'home', 'away'}:
+          -                    raise ValueError('Takım kimliği')
+          -                by = {x['homeAway']: x['team'] for x in teams}
+          -                home, away = [by[k]['displayName'] for k in ('home', 'away')]
+          -                ids = [str(by[k]['id']) for k in ('home', 'away')]
+          -                if (not home.strip() or not away.strip() or norm(home) == norm(away)
+          -                        or ids[0] == ids[1] or any(not re.fullmatch(r'[0-9]{1,20}', x) for x in ids)):
+          -                    raise ValueError('Takım eşleşmesi')
+          -                row = dict(id=ident, league=code, home=home, away=away,
+          -                           kickoff=kickoff, home_id=ids[0], away_id=ids[1])
+          -                if ident in rows and any(rows[ident][k] != v for k,v in row.items()):
+          -                    raise ValueError('Çelişkili maç kaydı')
+          -                if ident not in rows:
+          -                    rows[ident] = dict(row, source_checked_at=checked_at, source_sha256=source_sha)
+          -        return list(rows.values()), None
+          -    except Exception as exc:
+          -        return [], str(exc)[:160]
+          +    """ESPN single-date queries, preserving independently validated dates.
+          +
+          +    The provider rejected every multi-day range with HTTP 400. Never send a
+          +    date range; isolate unavailable days and exclude conflicting event IDs.
+          +    """
+          +    rows, errors, conflicts = {}, [], set()
+          +    for date in provider_days(start, end - timedelta(microseconds=1)):
+          +        day = date.strftime('%Y%m%d')
+          +        try:
+          +            day_rows = _scan_day(code, day, start, end, get)
+          +        except Exception as exc:
+          +            errors.append(day + ': ' + str(exc)[:110])
+          +            continue
+          +        for ident, row in day_rows.items():
+          +            if ident in conflicts:
+          +                continue
+          +            if ident in rows and any(rows[ident][k] != row[k] for k in
+          +                                     ('league','home','away','kickoff','home_id','away_id')):
+          +                conflicts.add(ident)
+          +                rows.pop(ident)
+          +                errors.append(day + ': Çelişkili maç kimliği ' + ident)
+          +            elif ident not in rows:
+          +                rows[ident] = row
+          +    return list(rows.values()), '; '.join(errors) if errors else None
+           
+           
+           def estimate(fixture, history, as_of):
+          @@ -150,16 +168,15 @@
+               return sum(r.get('pick') is not None for r in rows), min(allowed, len(high))
+           
+           
+          -def collect(history, catalog, start, end, get=fetch, clock=None, *, apply_quota=True, range_scan=False):
+          +def collect(history, catalog, start, end, get=fetch, clock=None, *, apply_quota=True, range_scan=False, analysis_time=None):
+               with ThreadPoolExecutor(max_workers=8) as pool:
+                   results = list(pool.map(lambda code: scan(code, start, end, get, use_range=range_scan), catalog))
+               rows, failures = [], {}
+               for code, (fixtures, error) in zip(catalog, results):
+                   if error:
+                       failures[code] = error
+          -            continue
+                   for r in fixtures:
+          -            pick, reason = estimate(r, history, start)
+          +            pick, reason = estimate(r, history, analysis_time or start)
+                       rows.append(dict(r, pick=pick, reason=reason))
+               # Any ID returned under multiple league routes is ambiguous, not two picks.
+               groups = defaultdict(list)
+          @@ -236,24 +253,23 @@
+               catalog = league_labels(league_catalog(history), ROOT)
+               from v20_haftalik207 import week_bounds, select_weekly, render_weekly, PAGE as WEEK_PAGE
+               week_start, week_end = week_bounds(start)
+          -    # One joint forecast pass, no weekly recalculation or lifted daily quota.
+          -    rows, failures, _, _ = collect(history, catalog, start, week_end,
+          -                                   clock=lambda: datetime.now(timezone.utc),
+          -                                   apply_quota=False, range_scan=True)
+          -    # If a weekly range fails, retry only today's interval, not seven separate days.
+          -    # The missed weekly route remains explicitly marked in the weekly report.
+          -    daily_failures = dict(failures)
+          -    if failures:
+          -        retry_catalog = {k: catalog[k] for k in failures}
+          -        retry_rows, retry_failures, _, _ = collect(
+          -            history, retry_catalog, start, end,
+          -            clock=lambda: datetime.now(timezone.utc), apply_quota=False)
+          -        rows.extend(retry_rows)
+          -        daily_failures = retry_failures
+          +    # Today and later dates are independent. A failed later date cannot erase
+          +    # today's fixtures, and no duplicate daily retry is needed.
+          +    rows, daily_failures, _, _ = collect(history, catalog, start, end,
+          +                                   clock=lambda: datetime.now(timezone.utc), apply_quota=False)
+          +    failures = dict(daily_failures)
+          +    if end < week_end:
+          +        future_rows, future_failures, _, _ = collect(
+          +            history, catalog, end-timedelta(microseconds=1), week_end,
+          +            clock=lambda: datetime.now(timezone.utc), apply_quota=False,
+          +            range_scan=False, analysis_time=start)
+          +        rows.extend(future_rows)
+          +        for code,error in future_failures.items():
+          +            failures[code] = (failures[code]+'; ' if code in failures else '')+error
+               updated = datetime.now(timezone.utc)
+               if updated >= end:
+                   raise SystemExit('UTC günü tarama sırasında değişti; yeniden çalıştırın.')
+          -    # Also reject cross-route duplicates introduced during retry.
+          +    # Reject conflicting cross-route event IDs.
+               groups = defaultdict(list)
+               for row in rows:
+                   groups[row['id']].append(row)
+          @@ -334,8 +350,10 @@
+                   with ThreadPoolExecutor(max_workers=8) as pool:
+                       extra_results=list(pool.map(lambda code:scan(code,week_end-timedelta(microseconds=1),lab_end,use_range=True),extra_catalog))
+                   for code,(extra_rows,error) in zip(extra_catalog,extra_results):
+          -            if not error:lab_raw=lab_raw+extra_rows
+          -            else:lab_failures[code]=dict(owner=sahip(code),error=error)
+          +            lab_raw=lab_raw+extra_rows
+          +            if error:
+          +                previous=lab_failures.get(code,{}).get("error")
+          +                lab_failures[code]=dict(owner=sahip(code),error=(previous+"; " if previous else "")+error)
+               lab_forecast,lab_misses=mersin_forecasts(lab_raw,history,updated,lab_end)
+               lab_archive=empty_mersin()
+               if args.persist_top:
+          --- /dev/null
+          +++ test_v20_scan226.py
+          @@ -0,0 +1,54 @@
+          +"""Regression checks for failed multi-date scoreboard requests."""
+          +import json
+          +import unittest
+          +from datetime import datetime, timezone
+          +from urllib.error import HTTPError
+          +from urllib.parse import parse_qs,urlparse
+          +from unittest.mock import patch
+          +import v20_ana206 as a
+          +
+          +def ts(day,hour=18):
+          +    return datetime(2026,12,day,hour,tzinfo=timezone.utc)
+          +
+          +def payload(day,ident='123',home='Home'):
+          +    stamp=ts(day).isoformat()
+          +    return json.dumps({'leagues':[{'slug':'eng.1'}],'events':[
+          +        {'id':ident,'date':stamp,'competitions':[{'id':ident,'date':stamp,
+          +         'status':{'type':{'name':'STATUS_SCHEDULED','completed':False}},
+          +         'competitors':[{'homeAway':'home','team':{'id':'10','displayName':home}},
+          +                        {'homeAway':'away','team':{'id':'20','displayName':'Away'}}]}]}
+          +    ]}).encode()
+          +
+          +class SourceTests(unittest.TestCase):
+          +    def test_no_range_and_partial_coverage(self):
+          +        seen=[]
+          +        def get(url):
+          +            day=parse_qs(urlparse(url).query)['dates'][0]
+          +            seen.append(day)
+          +            self.assertNotIn('-',day)
+          +            if day=='20261219':raise HTTPError(url,400,'Bad Request',None,None)
+          +            return payload(int(day[-2:]),day)
+          +        rows,error=a.scan('eng.1',ts(18,12),ts(20,23),get,use_range=True)
+          +        self.assertEqual(seen,['20261218','20261219','20261220'])
+          +        self.assertEqual([r['id'] for r in rows],['20261218','20261220'])
+          +        self.assertIn('20261219',error)
+          +    def test_dedup_and_conflict(self):
+          +        def duplicate(url):return payload(19)
+          +        rows,error=a.scan('eng.1',ts(18,12),ts(20,23),duplicate)
+          +        self.assertEqual(len(rows),1);self.assertIsNone(error)
+          +        def conflict(url):return payload(19,home='Other' if '20261219' in url else 'Home')
+          +        rows,error=a.scan('eng.1',ts(18,12),ts(20,23),conflict)
+          +        self.assertEqual(rows,[]);self.assertIn('Çelişkili',error)
+          +    def test_collect_keeps_valid_partial_matches(self):
+          +        def get(url):
+          +            if '20261219' in url:raise HTTPError(url,400,'Bad Request',None,None)
+          +            return payload(18)
+          +        with patch.object(a,'estimate',return_value=({'line':2.5,'p':.8,'high':False},None)):
+          +            rows,failures,total,risky=a.collect([],{'eng.1':'Premier'},ts(18,12),ts(19,23),get)
+          +        self.assertEqual((len(rows),total,risky),(1,1,0))
+          +        self.assertIn('eng.1',failures)
+          +    def test_wrong_league_not_accepted(self):
+          +        rows,error=a.scan('ger.1',ts(18,12),ts(18,23),lambda url:payload(18))
+          +        self.assertEqual(rows,[]);self.assertIn('Lig kaynağı doğrulanamadı',error)
+          +
+          +if __name__=='__main__':unittest.main()
+          V20_PATCH_226
+          sha256sum -c <<'V20_HASH_226'
+          a3d724a57a86c13ec3c1c8fac11243d79027b9c7f43dbbd169f57337b76d9d49  v20_ana206.py
+          2ad114a418634880728f4d101f5dcb30ba8573ac0f671825d00ada4b8e68862f  test_v20_scan226.py
+          V20_HASH_226
       - name: Automatically select safe state restore or first installation
         id: state
         env:
@@ -234,7 +508,7 @@ jobs:
     needs: [test, persist-state]
     if: success() && github.repository == 'necatiaktu/tipster-pro-v20' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     permissions:
       contents: write
       actions: read
@@ -270,6 +544,280 @@ jobs:
               Path(name).write_bytes(content)
           print('Verified V20 panel files:', len(data))
           PY
+      - name: Repair daily fixture queries without altering model formulas
+        run: |
+          patch --batch --forward -p0 <<'V20_PATCH_226'
+          --- v20_ana206.py
+          +++ v20_ana206.py
+          @@ -40,62 +40,80 @@
+                       if re.fullmatch(r'[a-z0-9]+(?:[._-][a-z0-9]+)+', c)}
+           
+           
+          +def _scan_day(code, day, start, end, get):
+          +    rows = {}
+          +    url = ('https://site.api.espn.com/apis/site/v2/sports/soccer/'
+          +           + code + '/scoreboard?dates=' + day + '&limit=500')
+          +    raw = get(url)
+          +    checked_at = datetime.now(timezone.utc).isoformat()
+          +    source_sha = hashlib.sha256(raw).hexdigest()
+          +    if len(raw) > LIMIT:
+          +        raise ValueError('Yanıt boyutu')
+          +    obj = json.loads(raw)
+          +    if not any(x.get('slug') == code for x in obj['leagues']):
+          +        raise ValueError('Lig kaynağı doğrulanamadı')
+          +    events = obj['events']
+          +    if not isinstance(events, list) or len(events) >= 500:
+          +        raise ValueError('Eksik kaynak yanıtı')
+          +    for e in events:
+          +        comps = e['competitions']
+          +        if len(comps) != 1:
+          +            raise ValueError('Maç kimliği belirsiz')
+          +        c = comps[0]
+          +        kickoff = utc(c['date'])
+          +        if utc(e['date']) != kickoff:
+          +            raise ValueError('Maç saati uyuşmuyor')
+          +        if not start < kickoff < end:
+          +            continue
+          +        status = c['status']['type']
+          +        if status.get('name') != 'STATUS_SCHEDULED' or status.get('completed') is not False:
+          +            continue
+          +        ident = str(e['id'])
+          +        if not re.fullmatch(r'[0-9]{1,20}', ident) or str(c['id']) != ident:
+          +            raise ValueError('Maç kimliği')
+          +        teams = c['competitors']
+          +        if len(teams) != 2 or {x['homeAway'] for x in teams} != {'home', 'away'}:
+          +            raise ValueError('Takım kimliği')
+          +        by = {x['homeAway']: x['team'] for x in teams}
+          +        home, away = [by[k]['displayName'] for k in ('home', 'away')]
+          +        ids = [str(by[k]['id']) for k in ('home', 'away')]
+          +        if (not home.strip() or not away.strip() or norm(home) == norm(away)
+          +                or ids[0] == ids[1] or any(not re.fullmatch(r'[0-9]{1,20}', x) for x in ids)):
+          +            raise ValueError('Takım eşleşmesi')
+          +        row = dict(id=ident, league=code, home=home, away=away,
+          +                   kickoff=kickoff, home_id=ids[0], away_id=ids[1])
+          +        if ident in rows and any(rows[ident][k] != v for k,v in row.items()):
+          +            raise ValueError('Çelişkili maç kaydı')
+          +        if ident not in rows:
+          +            rows[ident] = dict(row, source_checked_at=checked_at, source_sha256=source_sha)
+          +    return rows
+          +
+          +
+           def scan(code, start, end, get=fetch, *, use_range=False):
+          -    """Query both provider calendar days if needed; fail closed on ambiguous IDs."""
+          -    rows = {}
+          -    try:
+          -        days = provider_days(start, end - timedelta(microseconds=1))
+          -        dates = [d.strftime('%Y%m%d') for d in days]
+          -        if use_range and len(dates) > 1:
+          -            dates = [dates[0] + '-' + dates[-1]]
+          -        for day in dates:
+          -            url = ('https://site.api.espn.com/apis/site/v2/sports/soccer/'
+          -                   + code + '/scoreboard?dates=' + day + '&limit=500')
+          -            raw = get(url)
+          -            checked_at = datetime.now(timezone.utc).isoformat()
+          -            source_sha = hashlib.sha256(raw).hexdigest()
+          -            if len(raw) > LIMIT:
+          -                raise ValueError('Yanıt boyutu')
+          -            obj = json.loads(raw)
+          -            if not any(x.get('slug') == code for x in obj['leagues']):
+          -                raise ValueError('Lig kaynağı doğrulanamadı')
+          -            events = obj['events']
+          -            if not isinstance(events, list) or len(events) >= 500:
+          -                raise ValueError('Eksik kaynak yanıtı')
+          -            for e in events:
+          -                comps = e['competitions']
+          -                if len(comps) != 1:
+          -                    raise ValueError('Maç kimliği belirsiz')
+          -                c = comps[0]
+          -                kickoff = utc(c['date'])
+          -                if utc(e['date']) != kickoff:
+          -                    raise ValueError('Maç saati uyuşmuyor')
+          -                if not start < kickoff < end:
+          -                    continue
+          -                status = c['status']['type']
+          -                if status.get('name') != 'STATUS_SCHEDULED' or status.get('completed') is not False:
+          -                    continue
+          -                ident = str(e['id'])
+          -                if not re.fullmatch(r'[0-9]{1,20}', ident) or str(c['id']) != ident:
+          -                    raise ValueError('Maç kimliği')
+          -                teams = c['competitors']
+          -                if len(teams) != 2 or {x['homeAway'] for x in teams} != {'home', 'away'}:
+          -                    raise ValueError('Takım kimliği')
+          -                by = {x['homeAway']: x['team'] for x in teams}
+          -                home, away = [by[k]['displayName'] for k in ('home', 'away')]
+          -                ids = [str(by[k]['id']) for k in ('home', 'away')]
+          -                if (not home.strip() or not away.strip() or norm(home) == norm(away)
+          -                        or ids[0] == ids[1] or any(not re.fullmatch(r'[0-9]{1,20}', x) for x in ids)):
+          -                    raise ValueError('Takım eşleşmesi')
+          -                row = dict(id=ident, league=code, home=home, away=away,
+          -                           kickoff=kickoff, home_id=ids[0], away_id=ids[1])
+          -                if ident in rows and any(rows[ident][k] != v for k,v in row.items()):
+          -                    raise ValueError('Çelişkili maç kaydı')
+          -                if ident not in rows:
+          -                    rows[ident] = dict(row, source_checked_at=checked_at, source_sha256=source_sha)
+          -        return list(rows.values()), None
+          -    except Exception as exc:
+          -        return [], str(exc)[:160]
+          +    """ESPN single-date queries, preserving independently validated dates.
+          +
+          +    The provider rejected every multi-day range with HTTP 400. Never send a
+          +    date range; isolate unavailable days and exclude conflicting event IDs.
+          +    """
+          +    rows, errors, conflicts = {}, [], set()
+          +    for date in provider_days(start, end - timedelta(microseconds=1)):
+          +        day = date.strftime('%Y%m%d')
+          +        try:
+          +            day_rows = _scan_day(code, day, start, end, get)
+          +        except Exception as exc:
+          +            errors.append(day + ': ' + str(exc)[:110])
+          +            continue
+          +        for ident, row in day_rows.items():
+          +            if ident in conflicts:
+          +                continue
+          +            if ident in rows and any(rows[ident][k] != row[k] for k in
+          +                                     ('league','home','away','kickoff','home_id','away_id')):
+          +                conflicts.add(ident)
+          +                rows.pop(ident)
+          +                errors.append(day + ': Çelişkili maç kimliği ' + ident)
+          +            elif ident not in rows:
+          +                rows[ident] = row
+          +    return list(rows.values()), '; '.join(errors) if errors else None
+           
+           
+           def estimate(fixture, history, as_of):
+          @@ -150,16 +168,15 @@
+               return sum(r.get('pick') is not None for r in rows), min(allowed, len(high))
+           
+           
+          -def collect(history, catalog, start, end, get=fetch, clock=None, *, apply_quota=True, range_scan=False):
+          +def collect(history, catalog, start, end, get=fetch, clock=None, *, apply_quota=True, range_scan=False, analysis_time=None):
+               with ThreadPoolExecutor(max_workers=8) as pool:
+                   results = list(pool.map(lambda code: scan(code, start, end, get, use_range=range_scan), catalog))
+               rows, failures = [], {}
+               for code, (fixtures, error) in zip(catalog, results):
+                   if error:
+                       failures[code] = error
+          -            continue
+                   for r in fixtures:
+          -            pick, reason = estimate(r, history, start)
+          +            pick, reason = estimate(r, history, analysis_time or start)
+                       rows.append(dict(r, pick=pick, reason=reason))
+               # Any ID returned under multiple league routes is ambiguous, not two picks.
+               groups = defaultdict(list)
+          @@ -236,24 +253,23 @@
+               catalog = league_labels(league_catalog(history), ROOT)
+               from v20_haftalik207 import week_bounds, select_weekly, render_weekly, PAGE as WEEK_PAGE
+               week_start, week_end = week_bounds(start)
+          -    # One joint forecast pass, no weekly recalculation or lifted daily quota.
+          -    rows, failures, _, _ = collect(history, catalog, start, week_end,
+          -                                   clock=lambda: datetime.now(timezone.utc),
+          -                                   apply_quota=False, range_scan=True)
+          -    # If a weekly range fails, retry only today's interval, not seven separate days.
+          -    # The missed weekly route remains explicitly marked in the weekly report.
+          -    daily_failures = dict(failures)
+          -    if failures:
+          -        retry_catalog = {k: catalog[k] for k in failures}
+          -        retry_rows, retry_failures, _, _ = collect(
+          -            history, retry_catalog, start, end,
+          -            clock=lambda: datetime.now(timezone.utc), apply_quota=False)
+          -        rows.extend(retry_rows)
+          -        daily_failures = retry_failures
+          +    # Today and later dates are independent. A failed later date cannot erase
+          +    # today's fixtures, and no duplicate daily retry is needed.
+          +    rows, daily_failures, _, _ = collect(history, catalog, start, end,
+          +                                   clock=lambda: datetime.now(timezone.utc), apply_quota=False)
+          +    failures = dict(daily_failures)
+          +    if end < week_end:
+          +        future_rows, future_failures, _, _ = collect(
+          +            history, catalog, end-timedelta(microseconds=1), week_end,
+          +            clock=lambda: datetime.now(timezone.utc), apply_quota=False,
+          +            range_scan=False, analysis_time=start)
+          +        rows.extend(future_rows)
+          +        for code,error in future_failures.items():
+          +            failures[code] = (failures[code]+'; ' if code in failures else '')+error
+               updated = datetime.now(timezone.utc)
+               if updated >= end:
+                   raise SystemExit('UTC günü tarama sırasında değişti; yeniden çalıştırın.')
+          -    # Also reject cross-route duplicates introduced during retry.
+          +    # Reject conflicting cross-route event IDs.
+               groups = defaultdict(list)
+               for row in rows:
+                   groups[row['id']].append(row)
+          @@ -334,8 +350,10 @@
+                   with ThreadPoolExecutor(max_workers=8) as pool:
+                       extra_results=list(pool.map(lambda code:scan(code,week_end-timedelta(microseconds=1),lab_end,use_range=True),extra_catalog))
+                   for code,(extra_rows,error) in zip(extra_catalog,extra_results):
+          -            if not error:lab_raw=lab_raw+extra_rows
+          -            else:lab_failures[code]=dict(owner=sahip(code),error=error)
+          +            lab_raw=lab_raw+extra_rows
+          +            if error:
+          +                previous=lab_failures.get(code,{}).get("error")
+          +                lab_failures[code]=dict(owner=sahip(code),error=(previous+"; " if previous else "")+error)
+               lab_forecast,lab_misses=mersin_forecasts(lab_raw,history,updated,lab_end)
+               lab_archive=empty_mersin()
+               if args.persist_top:
+          --- /dev/null
+          +++ test_v20_scan226.py
+          @@ -0,0 +1,54 @@
+          +"""Regression checks for failed multi-date scoreboard requests."""
+          +import json
+          +import unittest
+          +from datetime import datetime, timezone
+          +from urllib.error import HTTPError
+          +from urllib.parse import parse_qs,urlparse
+          +from unittest.mock import patch
+          +import v20_ana206 as a
+          +
+          +def ts(day,hour=18):
+          +    return datetime(2026,12,day,hour,tzinfo=timezone.utc)
+          +
+          +def payload(day,ident='123',home='Home'):
+          +    stamp=ts(day).isoformat()
+          +    return json.dumps({'leagues':[{'slug':'eng.1'}],'events':[
+          +        {'id':ident,'date':stamp,'competitions':[{'id':ident,'date':stamp,
+          +         'status':{'type':{'name':'STATUS_SCHEDULED','completed':False}},
+          +         'competitors':[{'homeAway':'home','team':{'id':'10','displayName':home}},
+          +                        {'homeAway':'away','team':{'id':'20','displayName':'Away'}}]}]}
+          +    ]}).encode()
+          +
+          +class SourceTests(unittest.TestCase):
+          +    def test_no_range_and_partial_coverage(self):
+          +        seen=[]
+          +        def get(url):
+          +            day=parse_qs(urlparse(url).query)['dates'][0]
+          +            seen.append(day)
+          +            self.assertNotIn('-',day)
+          +            if day=='20261219':raise HTTPError(url,400,'Bad Request',None,None)
+          +            return payload(int(day[-2:]),day)
+          +        rows,error=a.scan('eng.1',ts(18,12),ts(20,23),get,use_range=True)
+          +        self.assertEqual(seen,['20261218','20261219','20261220'])
+          +        self.assertEqual([r['id'] for r in rows],['20261218','20261220'])
+          +        self.assertIn('20261219',error)
+          +    def test_dedup_and_conflict(self):
+          +        def duplicate(url):return payload(19)
+          +        rows,error=a.scan('eng.1',ts(18,12),ts(20,23),duplicate)
+          +        self.assertEqual(len(rows),1);self.assertIsNone(error)
+          +        def conflict(url):return payload(19,home='Other' if '20261219' in url else 'Home')
+          +        rows,error=a.scan('eng.1',ts(18,12),ts(20,23),conflict)
+          +        self.assertEqual(rows,[]);self.assertIn('Çelişkili',error)
+          +    def test_collect_keeps_valid_partial_matches(self):
+          +        def get(url):
+          +            if '20261219' in url:raise HTTPError(url,400,'Bad Request',None,None)
+          +            return payload(18)
+          +        with patch.object(a,'estimate',return_value=({'line':2.5,'p':.8,'high':False},None)):
+          +            rows,failures,total,risky=a.collect([],{'eng.1':'Premier'},ts(18,12),ts(19,23),get)
+          +        self.assertEqual((len(rows),total,risky),(1,1,0))
+          +        self.assertIn('eng.1',failures)
+          +    def test_wrong_league_not_accepted(self):
+          +        rows,error=a.scan('ger.1',ts(18,12),ts(18,23),lambda url:payload(18))
+          +        self.assertEqual(rows,[]);self.assertIn('Lig kaynağı doğrulanamadı',error)
+          +
+          +if __name__=='__main__':unittest.main()
+          V20_PATCH_226
+          sha256sum -c <<'V20_HASH_226'
+          a3d724a57a86c13ec3c1c8fac11243d79027b9c7f43dbbd169f57337b76d9d49  v20_ana206.py
+          2ad114a418634880728f4d101f5dcb30ba8573ac0f671825d00ada4b8e68862f  test_v20_scan226.py
+          V20_HASH_226
       - uses: actions/download-artifact@v4
         with:
           name: v20-durable-state
