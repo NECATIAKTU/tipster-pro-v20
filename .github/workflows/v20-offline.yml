@@ -793,6 +793,162 @@ jobs:
           ccfb382734a098644f5433b1872b0107ca578316bd2a17804bf96b33317e64d1  v20_distribution228.py
           c3ab0e058e7c5ef45e8098d7ace433aed0e09ac5ca32180430fdeb3090eb7790  test_v20_distribution228.py
           V20_HASH_228
+          patch --batch --forward -p0 <<'V20_PATCH_229'
+          --- v20_ana206.py
+          +++ v20_ana206.py
+          @@ -9,11 +9,12 @@
+           from datetime import datetime, timedelta, timezone
+           from html import escape
+           from pathlib import Path
+          +from urllib.error import HTTPError
+           
+           from v20_kabul import utc, norm
+           from v20_team_identity import canonical
+           from v20_provider_probe import fetch, LIMIT
+          -from v20_provider_calendar188 import provider_days
+          +from v20_provider_calendar188 import provider_days, provider_day
+           from v20_fixture_coverage import scope
+           from v18_lig_kapsam_denetimi import read_league_registry
+           from v20_durable_state import load_state
+          @@ -40,11 +41,36 @@
+                       if re.fullmatch(r'[a-z0-9]+(?:[._-][a-z0-9]+)+', c)}
+           
+           
+          +# Routes rejected for every requested day in FULL UPDATE #16.
+          +# Try alternate ESPN transport for these leagues only; preserve the league,
+          +# provider event ID and all existing downstream identity checks.
+          +RECOVERY_229 = frozenset("alb.1 and.1 arm.1 aze.1 bih.1 blr.1 bul.1 can.1 cro.1 est.1 fro.1 geo.1 ger.3 gib.1 hun.1 isl.1 kaz.1 kor.1 kos.1 ltu.1 lux.1 lva.1 mda.1 mkd.1 mne.1 pol.1 pol.2 smr.1 srb.1 svk.1 svn.1 ukr.1".split())
+          +
+          +
+           def _scan_day(code, day, start, end, get):
+               rows = {}
+               url = ('https://site.api.espn.com/apis/site/v2/sports/soccer/'
+                      + code + '/scoreboard?dates=' + day + '&limit=500')
+          -    raw = get(url)
+          +    mode, limit = 'primary', 500
+          +    try:
+          +        raw = get(url)
+          +    except HTTPError as original:
+          +        if original.code != 400 or code not in RECOVERY_229:
+          +            raise
+          +        attempts = ['primary: HTTP 400']
+          +        # Alternate host preserves provider identity, unlike merging other
+          +        # providers' IDs. The date-only request has unknown default capacity.
+          +        for alternate, mode, limit in (
+          +            (url.replace('site.api.espn.com', 'site.web.api.espn.com'), 'alternate_host', 500),
+          +            (url.removesuffix('&limit=500'), 'date_only', 25),
+          +        ):
+          +            try:
+          +                raw = get(alternate)
+          +                break
+          +            except Exception as exc:
+          +                attempts.append(mode + ': ' + str(exc)[:90])
+          +        else:
+          +            raise ValueError(' | '.join(attempts)) from original
+               checked_at = datetime.now(timezone.utc).isoformat()
+               source_sha = hashlib.sha256(raw).hexdigest()
+               if len(raw) > LIMIT:
+          @@ -53,8 +79,12 @@
+               if not any(x.get('slug') == code for x in obj['leagues']):
+                   raise ValueError('Lig kaynağı doğrulanamadı')
+               events = obj['events']
+          -    if not isinstance(events, list) or len(events) >= 500:
+          +    if not isinstance(events, list) or len(events) >= limit:
+                   raise ValueError('Eksik kaynak yanıtı')
+          +    if mode != 'primary':
+          +        # A fallback is useful only if it really answers the requested day.
+          +        if any(provider_day(e['date']).strftime('%Y%m%d') != day for e in events):
+          +            raise ValueError('Alternatif kaynak tarih uyuşmazlığı')
+               for e in events:
+                   comps = e['competitions']
+                   if len(comps) != 1:
+          @@ -85,8 +115,10 @@
+                   if ident in rows and any(rows[ident][k] != v for k,v in row.items()):
+                       raise ValueError('Çelişkili maç kaydı')
+                   if ident not in rows:
+          -            rows[ident] = dict(row, source_checked_at=checked_at, source_sha256=source_sha)
+          -    return rows
+          +            rows[ident] = dict(row, source_checked_at=checked_at, source_sha256=source_sha, source_route=mode)
+          +    if mode != 'primary':
+          +        print('SOURCE_RECOVERY_229', code, day, mode, 'events=', len(events), 'validated=', len(rows))
+          +    return rows, mode
+           
+           
+           def scan(code, start, end, get=fetch, *, use_range=False):
+          @@ -99,9 +131,11 @@
+               for date in provider_days(start, end - timedelta(microseconds=1)):
+                   day = date.strftime('%Y%m%d')
+                   try:
+          -            day_rows = _scan_day(code, day, start, end, get)
+          +            day_rows, mode = _scan_day(code, day, start, end, get)
+          +            if mode == "date_only":
+          +                errors.append(day + ": Alternatif tarihten maç alındı; tam kapsam doğrulanmadı")
+                   except Exception as exc:
+          -            errors.append(day + ': ' + str(exc)[:110])
+          +            errors.append(day + ': ' + str(exc)[:280])
+                       continue
+                   for ident, row in day_rows.items():
+                       if ident in conflicts:
+          --- /dev/null
+          +++ test_v20_source229.py
+          @@ -0,0 +1,52 @@
+          +import json
+          +import unittest
+          +from urllib.error import HTTPError
+          +from test_v20_scan226 import ts,payload
+          +import v20_ana206 as a
+          +
+          +def error(url): return HTTPError(url,400,'Bad Request',None,None)
+          +def data(code='pol.1',day=19):
+          +    obj=json.loads(payload(day));obj['leagues'][0]['slug']=code
+          +    return obj
+          +
+          +class SourceRecoveryTests(unittest.TestCase):
+          +    def run_scan(self,get,code='pol.1'):
+          +        return a.scan(code,ts(19,12),ts(19,23),get)
+          +    def test_alternate_host_verified(self):
+          +        def get(url):
+          +            if 'site.web.api' in url:return json.dumps(data()).encode()
+          +            raise error(url)
+          +        rows,err=self.run_scan(get)
+          +        self.assertIsNone(err);self.assertEqual(rows[0]['id'],'123')
+          +        self.assertEqual(rows[0]['source_route'],'alternate_host')
+          +    def test_date_only_and_no_truncation(self):
+          +        def get(url):
+          +            if 'limit=' in url:raise error(url)
+          +            return json.dumps(data()).encode()
+          +        rows,err=self.run_scan(get)
+          +        self.assertIn('tam kapsam',err);self.assertEqual(rows[0]['source_route'],'date_only')
+          +        def many(url):
+          +            if 'limit=' in url:raise error(url)
+          +            d=data();d['events']*=25;return json.dumps(d).encode()
+          +        rows,err=self.run_scan(many)
+          +        self.assertFalse(rows);self.assertIn('Eksik',err)
+          +    def test_wrong_league_and_date(self):
+          +        for d in (data('eng.1'),data(day=18)):
+          +            def get(url):
+          +                if 'site.web.api' in url:return json.dumps(d).encode()
+          +                raise error(url)
+          +            rows,err=self.run_scan(get)
+          +            self.assertFalse(rows);self.assertIsNotNone(err)
+          +    def test_total_failure_never_passes(self):
+          +        seen=[]
+          +        def get(url):seen.append(url);raise error(url)
+          +        rows,err=self.run_scan(get)
+          +        self.assertFalse(rows);self.assertEqual(len(seen),3)
+          +        self.assertIn('date_only',err)
+          +    def test_working_leagues_not_retried(self):
+          +        seen=[]
+          +        def get(url):seen.append(url);raise error(url)
+          +        rows,err=self.run_scan(get,'eng.1')
+          +        self.assertFalse(rows);self.assertEqual(len(seen),1)
+          +
+          +if __name__=='__main__':unittest.main()
+          V20_PATCH_229
+          sha256sum -c <<'V20_HASH_229'
+          d57c994906998414b68c49bc85ef7a19a81374c1f30542c2048d28d402d8d0ad  v20_ana206.py
+          6170504f74c32897f581313bff6fb1f175413a61bea585f50f4666ca11bcfcec  test_v20_source229.py
+          V20_HASH_229
       - name: Automatically select safe state restore or first installation
         id: state
         env:
@@ -1748,6 +1904,162 @@ jobs:
           ccfb382734a098644f5433b1872b0107ca578316bd2a17804bf96b33317e64d1  v20_distribution228.py
           c3ab0e058e7c5ef45e8098d7ace433aed0e09ac5ca32180430fdeb3090eb7790  test_v20_distribution228.py
           V20_HASH_228
+          patch --batch --forward -p0 <<'V20_PATCH_229'
+          --- v20_ana206.py
+          +++ v20_ana206.py
+          @@ -9,11 +9,12 @@
+           from datetime import datetime, timedelta, timezone
+           from html import escape
+           from pathlib import Path
+          +from urllib.error import HTTPError
+           
+           from v20_kabul import utc, norm
+           from v20_team_identity import canonical
+           from v20_provider_probe import fetch, LIMIT
+          -from v20_provider_calendar188 import provider_days
+          +from v20_provider_calendar188 import provider_days, provider_day
+           from v20_fixture_coverage import scope
+           from v18_lig_kapsam_denetimi import read_league_registry
+           from v20_durable_state import load_state
+          @@ -40,11 +41,36 @@
+                       if re.fullmatch(r'[a-z0-9]+(?:[._-][a-z0-9]+)+', c)}
+           
+           
+          +# Routes rejected for every requested day in FULL UPDATE #16.
+          +# Try alternate ESPN transport for these leagues only; preserve the league,
+          +# provider event ID and all existing downstream identity checks.
+          +RECOVERY_229 = frozenset("alb.1 and.1 arm.1 aze.1 bih.1 blr.1 bul.1 can.1 cro.1 est.1 fro.1 geo.1 ger.3 gib.1 hun.1 isl.1 kaz.1 kor.1 kos.1 ltu.1 lux.1 lva.1 mda.1 mkd.1 mne.1 pol.1 pol.2 smr.1 srb.1 svk.1 svn.1 ukr.1".split())
+          +
+          +
+           def _scan_day(code, day, start, end, get):
+               rows = {}
+               url = ('https://site.api.espn.com/apis/site/v2/sports/soccer/'
+                      + code + '/scoreboard?dates=' + day + '&limit=500')
+          -    raw = get(url)
+          +    mode, limit = 'primary', 500
+          +    try:
+          +        raw = get(url)
+          +    except HTTPError as original:
+          +        if original.code != 400 or code not in RECOVERY_229:
+          +            raise
+          +        attempts = ['primary: HTTP 400']
+          +        # Alternate host preserves provider identity, unlike merging other
+          +        # providers' IDs. The date-only request has unknown default capacity.
+          +        for alternate, mode, limit in (
+          +            (url.replace('site.api.espn.com', 'site.web.api.espn.com'), 'alternate_host', 500),
+          +            (url.removesuffix('&limit=500'), 'date_only', 25),
+          +        ):
+          +            try:
+          +                raw = get(alternate)
+          +                break
+          +            except Exception as exc:
+          +                attempts.append(mode + ': ' + str(exc)[:90])
+          +        else:
+          +            raise ValueError(' | '.join(attempts)) from original
+               checked_at = datetime.now(timezone.utc).isoformat()
+               source_sha = hashlib.sha256(raw).hexdigest()
+               if len(raw) > LIMIT:
+          @@ -53,8 +79,12 @@
+               if not any(x.get('slug') == code for x in obj['leagues']):
+                   raise ValueError('Lig kaynağı doğrulanamadı')
+               events = obj['events']
+          -    if not isinstance(events, list) or len(events) >= 500:
+          +    if not isinstance(events, list) or len(events) >= limit:
+                   raise ValueError('Eksik kaynak yanıtı')
+          +    if mode != 'primary':
+          +        # A fallback is useful only if it really answers the requested day.
+          +        if any(provider_day(e['date']).strftime('%Y%m%d') != day for e in events):
+          +            raise ValueError('Alternatif kaynak tarih uyuşmazlığı')
+               for e in events:
+                   comps = e['competitions']
+                   if len(comps) != 1:
+          @@ -85,8 +115,10 @@
+                   if ident in rows and any(rows[ident][k] != v for k,v in row.items()):
+                       raise ValueError('Çelişkili maç kaydı')
+                   if ident not in rows:
+          -            rows[ident] = dict(row, source_checked_at=checked_at, source_sha256=source_sha)
+          -    return rows
+          +            rows[ident] = dict(row, source_checked_at=checked_at, source_sha256=source_sha, source_route=mode)
+          +    if mode != 'primary':
+          +        print('SOURCE_RECOVERY_229', code, day, mode, 'events=', len(events), 'validated=', len(rows))
+          +    return rows, mode
+           
+           
+           def scan(code, start, end, get=fetch, *, use_range=False):
+          @@ -99,9 +131,11 @@
+               for date in provider_days(start, end - timedelta(microseconds=1)):
+                   day = date.strftime('%Y%m%d')
+                   try:
+          -            day_rows = _scan_day(code, day, start, end, get)
+          +            day_rows, mode = _scan_day(code, day, start, end, get)
+          +            if mode == "date_only":
+          +                errors.append(day + ": Alternatif tarihten maç alındı; tam kapsam doğrulanmadı")
+                   except Exception as exc:
+          -            errors.append(day + ': ' + str(exc)[:110])
+          +            errors.append(day + ': ' + str(exc)[:280])
+                       continue
+                   for ident, row in day_rows.items():
+                       if ident in conflicts:
+          --- /dev/null
+          +++ test_v20_source229.py
+          @@ -0,0 +1,52 @@
+          +import json
+          +import unittest
+          +from urllib.error import HTTPError
+          +from test_v20_scan226 import ts,payload
+          +import v20_ana206 as a
+          +
+          +def error(url): return HTTPError(url,400,'Bad Request',None,None)
+          +def data(code='pol.1',day=19):
+          +    obj=json.loads(payload(day));obj['leagues'][0]['slug']=code
+          +    return obj
+          +
+          +class SourceRecoveryTests(unittest.TestCase):
+          +    def run_scan(self,get,code='pol.1'):
+          +        return a.scan(code,ts(19,12),ts(19,23),get)
+          +    def test_alternate_host_verified(self):
+          +        def get(url):
+          +            if 'site.web.api' in url:return json.dumps(data()).encode()
+          +            raise error(url)
+          +        rows,err=self.run_scan(get)
+          +        self.assertIsNone(err);self.assertEqual(rows[0]['id'],'123')
+          +        self.assertEqual(rows[0]['source_route'],'alternate_host')
+          +    def test_date_only_and_no_truncation(self):
+          +        def get(url):
+          +            if 'limit=' in url:raise error(url)
+          +            return json.dumps(data()).encode()
+          +        rows,err=self.run_scan(get)
+          +        self.assertIn('tam kapsam',err);self.assertEqual(rows[0]['source_route'],'date_only')
+          +        def many(url):
+          +            if 'limit=' in url:raise error(url)
+          +            d=data();d['events']*=25;return json.dumps(d).encode()
+          +        rows,err=self.run_scan(many)
+          +        self.assertFalse(rows);self.assertIn('Eksik',err)
+          +    def test_wrong_league_and_date(self):
+          +        for d in (data('eng.1'),data(day=18)):
+          +            def get(url):
+          +                if 'site.web.api' in url:return json.dumps(d).encode()
+          +                raise error(url)
+          +            rows,err=self.run_scan(get)
+          +            self.assertFalse(rows);self.assertIsNotNone(err)
+          +    def test_total_failure_never_passes(self):
+          +        seen=[]
+          +        def get(url):seen.append(url);raise error(url)
+          +        rows,err=self.run_scan(get)
+          +        self.assertFalse(rows);self.assertEqual(len(seen),3)
+          +        self.assertIn('date_only',err)
+          +    def test_working_leagues_not_retried(self):
+          +        seen=[]
+          +        def get(url):seen.append(url);raise error(url)
+          +        rows,err=self.run_scan(get,'eng.1')
+          +        self.assertFalse(rows);self.assertEqual(len(seen),1)
+          +
+          +if __name__=='__main__':unittest.main()
+          V20_PATCH_229
+          sha256sum -c <<'V20_HASH_229'
+          d57c994906998414b68c49bc85ef7a19a81374c1f30542c2048d28d402d8d0ad  v20_ana206.py
+          6170504f74c32897f581313bff6fb1f175413a61bea585f50f4666ca11bcfcec  test_v20_source229.py
+          V20_HASH_229
       - uses: actions/download-artifact@v4
         with:
           name: v20-durable-state
