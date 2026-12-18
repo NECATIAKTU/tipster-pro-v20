@@ -72,7 +72,28 @@ test('percent page reads same current match and suppresses Olympus percentages',
  const o=harness('v20_percent176.html','v20_percent176.js','?motor=OLYMPUS%20LAB');assert.match(o.ids.out.text,/yüzde gösterilmez/);
 });
 test('home and prematch display fresh research, not live picks',async()=>{
- const h=harness('index.html','v20_home193.js');await h.result;assert.match(h.ids.currentStatus.text,/1 yaklaşan maç/);assert.match(h.ids.currentStatus.text,/Canlı yayın kapalı/);
+ const h=harness('index.html','v20_home193.js');
+await tick();
+
+assert.match(h.ids.currentStatus.text,/1 yaklaşan maç/);
+assert.match(h.ids.currentStatus.text,/Canlı yayın kapalı/);
+
+const links=h.links.map(a=>new URL(a.href,'https://local.invalid/'));
+
+for(const [group,n] of [
+  ['V20',10],
+  ['OLYMPUS',1],
+  ['MERSIN',1],
+  ['ALL',1],
+  ['STAR',1]
+]){
+  assert.equal(
+    links.filter(a=>
+      a.pathname.endsWith('/v20_merkez205.html') &&
+      a.searchParams.get('group')===group
+    ).length,n
+  );
+}
  const l=harness('v20_live180.html','v20_prematch193.js');await l.result;assert.match(l.ids.prematchRows.text,/Test Home – Test Away/);assert.match(l.ids.prematchStatus.text,/Resmî tahmin değil/);
 });
 test('one match groups both actual current model outputs, without archive research',async()=>{
