@@ -585,6 +585,214 @@ jobs:
           545aae8629308da105e778afcc176d2344c8347e88f576f6b8c4b2f368835c11  v20_ana206.py
           6294253acb831d7addf07bfd60c2cdcb24eaca4890ef99a06e0d2ac1de6f260f  test_v20_lab_analysis227.py
           V20_HASH_227
+      - name: Connect current archive projections and TOP engine sources
+        run: |
+          patch --batch --forward -p0 <<'V20_PATCH_228'
+          --- v20_ana206.py
+          +++ v20_ana206.py
+          @@ -323,19 +323,6 @@
+               site = args.site
+               from v20_top213 import verified_source, rank_top, render_top, PAGE as TOP_PAGE
+               top_verified, top_error = verified_source(site, daily_rows, updated, end)
+          -    top_rows = rank_top([('ANA MOTOR',daily_rows),('KARTAL',kartal_daily),
+          -                         ('GOL KEŞİF',discovery_daily),('FIRSAT',chance_daily)],
+          -                        top_verified, updated, end)
+          -    from v20_toparsiv214 import persist as persist_top, initial as empty_top, day_rows as saved_top_rows, render_archive, PAGE as TOP_ARCHIVE
+          -    if args.persist_top:
+          -        top_state,top_report=persist_top(top_rows,updated)
+          -        top_rows=saved_top_rows(top_state,updated.date().isoformat())
+          -        print(json.dumps(dict(top_archive=top_report),ensure_ascii=False))
+          -    else:
+          -        top_state=empty_top()
+          -        top_error='Test modu: kalıcı TOP arşivi bağlı değil'
+          -    top_page = render_top(top_rows,catalog,updated,end,top_error)
+          -    top_archive_page=render_archive(top_state,updated)
+               from v20_mersin216 import forecasts as mersin_forecasts, render_lab, verified_analyses, supplement_analyses, PAGE as MERSIN_PAGE
+               from v20_mersin_arsiv216 import initial as empty_mersin, persist as persist_mersin, project_daily as project_mersin
+               # Additional rolling seven-day coverage is scoped to the LAB, not other motors.
+          @@ -385,6 +372,18 @@
+               banko_day={m:[r for r in rr if r['kickoff']<end] for m,rr in banko_week.items()}
+               banko_day.update({'ANA MOTOR':daily_rows,'KARTAL':kartal_daily,'FIRSAT':chance_daily,'GOL KEŞİF':discovery_daily})
+               banko_sources={'day':banko_day,'week':banko_week}
+          +    top_rows = rank_top(list(banko_day.items()),
+          +                        top_verified, updated, end)
+          +    from v20_toparsiv214 import persist as persist_top, initial as empty_top, day_rows as saved_top_rows, render_archive, PAGE as TOP_ARCHIVE
+          +    if args.persist_top:
+          +        top_state,top_report=persist_top(top_rows,updated)
+          +        top_rows=saved_top_rows(top_state,updated.date().isoformat())
+          +        print(json.dumps(dict(top_archive=top_report),ensure_ascii=False))
+          +    else:
+          +        top_state=empty_top()
+          +        top_error='Test modu: kalıcı TOP arşivi bağlı değil'
+          +    top_page = render_top(top_rows,catalog,updated,end,top_error)
+          +    top_archive_page=render_archive(top_state,updated)
+               if args.persist_top:
+                   banko_state,banko_report=persist_banko(lab_raw,banko_sources,updated)
+                   print(json.dumps(dict(global_banko=banko_report),ensure_ascii=False))
+          @@ -470,6 +469,11 @@
+               print('Siyah / canlı kırmızı / fosforlu mavi tema eklendi:', install_theme(site))
+               from v20_logo225 import install as install_logo
+               print("TIPSTER PRO V20 logosu eklendi:", install_logo(site))
+          +    from v20_distribution228 import install as install_distribution
+          +    from v20_banko218 import display_rows, ENGINES as BANKO_ENGINES
+          +    if args.persist_top:
+          +        print('Güncel dağıtım:', install_distribution(site,display_rows(banko_state,catalog),BANKO_ENGINES,updated))
+          +    print(json.dumps(dict(weekly_source_diagnostics=failures),ensure_ascii=False))
+               print(json.dumps(dict(league_count=len(catalog), failed=len(failures),
+                                     fixtures=len(daily_rows), predictions=count, high_risk=risk, weekly_predictions=len(weekly), discovery_predictions=len(discovered), discovery_rejections=dict(discovery_reasons), kartal_predictions=len(kartal_daily), kartal_weekly=len(kartal_weekly)),
+                                ensure_ascii=False))
+          --- v20_menu220.py
+          +++ v20_menu220.py
+          @@ -9,7 +9,7 @@
+            ('Tahmin motorları',(('Kartal modu','v20_kartal212.html'),('Aslan modu','v20_aslan219.html'),('Yıldız tahminleri','v20_yildiz219.html'),('Fırsat tahminleri','v20_firsat210.html'),('Gol keşif','v20_golkesif211.html'))),
+            ('MERSİN LAB',(('Laboratuvar merkezi','v20_mersin216.html'),*((m,'v20_mersin216.html?'+urlencode({'motor':m})) for m in ('PUSULA X','ATLAS X','TEMPO X','MATRIX X','MERSIN','RADAR X')))),
+            ('OLYMPUS LAB',(('Laboratuvar merkezi','v20_olympus217.html'),*((m,'v20_olympus217.html?'+urlencode({'motor':m})) for m in ('ZEUS X','ATHENA X','APOLLO X','ODIN X','HADES X','CHAOS X')))),
+          - ('Listeler ve arşivler',(('Banko merkezi','v20_banko218.html'),('TOP 5 / 10 / 20','v20_top213.html'),('TOP arşivi','v20_toparsiv214.html'),('2.5 ÜST performans','v20_performans219.html'),('Ülke ve lig başarı analizi','v20_basari215.html'),('FOR YOU','v20_foryou173.html'),('POWER X','v20_power172.html'),('Ortak maç analizi','v20_match181.html'),('Canlı tahmin merkezi','v20_live180.html'),('Eski arşiv','v20_archive182.html'))),
+          + ('Listeler ve arşivler',(('Banko merkezi','v20_banko218.html'),('TOP 5 / 10 / 20','v20_top213.html'),('TOP arşivi','v20_toparsiv214.html'),('Hazır paketler','v20_audit193.html#paketler'),('2.5 ÜST performans','v20_performans219.html'),('Ülke ve lig başarı analizi','v20_basari215.html'),('FOR YOU','v20_foryou173.html'),('POWER X','v20_power172.html'),('Ortak maç analizi','v20_match181.html'),('Canlı tahmin merkezi','v20_live180.html'),('Eski arşiv','v20_archive182.html'))),
+           )
+           TARGETS=tuple(dict.fromkeys(urlsplit(url).path for _,rows in GROUPS for _,url in rows))
+           NEW_PAGES=('index.html','v20_ana206.html','v20_haftalik207.html','v20_ligler208.html','v20_gol209.html','v20_firsat210.html','v20_golkesif211.html','v20_kartal212.html','v20_top213.html','v20_toparsiv214.html','v20_basari215.html','v20_mersin216.html','v20_olympus217.html','v20_banko218.html','v20_performans219.html','v20_yildiz219.html','v20_aslan219.html')
+          --- v20_menu220_browser.cjs
+          +++ v20_menu220_browser.cjs
+          @@ -45,6 +45,17 @@
+            assert.ok(await page.locator("#paketler").isVisible());
+            assert.equal(await page.locator("#packageLists").count(),1);
+            assert.ok(await page.locator("#top-listeler").isVisible());
+          + assert.ok(await page.locator('#distribution-data').count()===1);
+          + assert.ok(await page.locator('#packageLists > section').count()===4);
+          + for(const path of ["v20_foryou173.html","v20_power172.html"]){
+          +  await page.goto(base+path);
+          +  const d=await page.locator('#distribution-data').textContent().then(JSON.parse);
+          +  assert.equal(await page.locator('#list > section').count(),d.engines.length);
+          +  assert.ok(await page.locator('#stats').isVisible());
+          +  await page.locator('#status').selectOption('Doğru');
+          +  assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth+1));
+          + }
+          +
+            await page.close();console.log("Menu and simplified panel OK:",width);
+           }
+           }finally{if(browser)await browser.close();server.close()}})().catch(e=>{console.error(e);process.exitCode=1});
+          --- /dev/null
+          +++ v20_distribution228.py
+          @@ -0,0 +1,75 @@
+          +"""Read-only projections of validated, append-only Banko selections.
+          +No analysis-only rows, altered probability, new lock or package guarantee.
+          +"""
+          +from datetime import timedelta
+          +from html import escape
+          +import json
+          +from pathlib import Path
+          +
+          +PACKAGES=((4,48),(8,72),(12,168),(15,168))
+          +STYLE="""<style>*{box-sizing:border-box}body{margin:0;background:#050507;color:#29b6ff;font:16px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:14px}a{color:inherit}section,article{border:1px solid #ff1538;border-radius:12px;padding:12px;margin:12px 0;background:#111116}article{overflow-wrap:anywhere}h1{font-size:25px}h2{font-size:20px}input,select{font:inherit;color:inherit;background:#111116;border:1px solid #ff1538;padding:8px;max-width:100%;min-height:44px;border-radius:8px}nav.shortcuts{display:flex;flex-wrap:wrap;gap:12px}small{display:block}p{overflow-wrap:anywhere}</style>"""
+          +
+          +def package_rows(rows,now,hours,limit):
+          +    from datetime import datetime
+          +    until=now+timedelta(hours=hours)
+          +    selected=[r for r in rows if r['status']=='Bekleyen' and now<datetime.fromisoformat(r['kickoff'].replace('Z','+00:00'))<until]
+          +    best={}
+          +    for r in sorted(selected,key=lambda r:(-r['p'],-r['line'],r['kickoff'],r['mid'])):
+          +        best.setdefault(r['mid'],r)
+          +    return list(best.values())[:limit]
+          +
+          +def page(title,body,script=''):
+          +    return '<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escape(title)+'</title>'+STYLE+'</head><body><main><a href="index.html">← Ana panel</a><h1>'+escape(title)+'</h1>'+body+'</main>'+script+'</body></html>'
+          +
+          +def payload(data):
+          +    return '<script type="application/json" id="distribution-data">'+json.dumps(data,ensure_ascii=False,allow_nan=False).replace('<',r'\u003c')+'</script>'
+          +
+          +# Shared browser rendering uses textContent, and score derives exclusively from the archive.
+          +JS="""<script>
+          +const $=id=>document.getElementById(id),d=JSON.parse($('distribution-data').textContent);
+          +function e(t,s){const x=document.createElement(t);x.textContent=s;return x}
+          +function card(r){const a=e('article','');a.append(e('strong',r.engine),e('small',r.league+' · '+r.kickoff.slice(0,16).replace('T',' ')+' UTC'),e('h3',r.home+' – '+r.away),e('b',r.line.toFixed(1)+' ÜST · %'+(r.p*100).toFixed(1)),e('p',r.status+(r.score?' · '+r.score.join('–'):'')));return a}
+          +function dateShift(day,n){return new Date(Date.parse(day+'T00:00:00Z')+n*86400000).toISOString().slice(0,10)}
+          +function range(day){const w=new Date(day+'T00:00:00Z').getUTCDay();return [dateShift(day,w===0||w===6?0:w<=3?1-w:4-w),dateShift(day,w===0||w===6?0:w<=3?3-w:5-w)]}
+          +"""
+          +def render_foryou(rows,engines,now,*,power=False):
+          +    body='<p>Her dönem motor başına iki seçim hedefi · yalnızca 2.5 ÜST ve üzeri kayıtlı Banko seçimleri. Yetersiz seçim zorla tamamlanmaz.</p><p><a href="v20_foryou173_legacy.html">Önceki FOR YOU arşivi</a> · <a href="v20_banko218.html">Banko kalıcı arşivi</a></p><label>Dönem tarihi (UTC) <input type="date" id="day"></label><p id="period"></p><label>Durum <select id="status"><option>Tümü</option><option>Doğru</option><option>Yanlış</option><option>Bekleyen</option></select></label><p id="stats"></p><div id="list"></div>'
+          +    if power:
+          +        body=body.replace('Her dönem motor başına iki seçim hedefi','Her gün motor başına bir seçim hedefi').replace('v20_foryou173_legacy.html','v20_power172_legacy.html').replace('Önceki FOR YOU arşivi','Önceki POWER X arşivi')
+          +    script=payload(dict(rows=rows,engines=engines,today=now.date().isoformat(),power=power))+JS+"""
+          +$('day').value=d.today;
+          +function render(){if(!$('day').value)return;const [start,end]=d.power?[$('day').value,$('day').value]:range($('day').value);$('period').textContent=start+' – '+end;
+          +const selected=d.engines.flatMap(m=>d.rows.filter(r=>r.engine===m&&r.kickoff.slice(0,10)>=start&&r.kickoff.slice(0,10)<=end).sort((a,b)=>(d.power?b.p-a.p:0)||a.recorded_at.localeCompare(b.recorded_at)||a.mid.localeCompare(b.mid)).slice(0,d.power?1:2));
+          +$('stats').textContent=selected.length+'/'+(d.engines.length*(d.power?1:2))+' kayıt · '+selected.filter(r=>r.status==='Doğru').length+' doğru · '+selected.filter(r=>r.status==='Yanlış').length+' yanlış · '+selected.filter(r=>r.status==='Bekleyen').length+' bekleyen';
+          +$('list').replaceChildren();for(const m of d.engines){const rs=selected.filter(r=>r.engine===m),s=e('section','');s.append(e('h2',m+' · '+rs.length+'/'+(d.power?1:2)));const show=rs.filter(r=>$('status').value==='Tümü'||r.status===$('status').value);for(const r of show)s.append(card(r));if(!show.length)s.append(e('p',rs.length?'Bu filtrede kayıt yok':'Kilitli seçim yok'));$('list').append(s)}}
+          +$('day').onchange=$('status').onchange=render;render();</script>"""
+          +    return page('POWER X' if power else 'FOR YOU',body,script)
+          +
+          +def render_packages(rows,now):
+          +    body='<nav class="shortcuts"><a href="v20_top213.html">TOP listeleri</a><a href="#paketler">Hazır paketler</a><a href="v20_power172.html">POWER X</a><a href="v20_ligler208.html">Ülkeler ve ligler</a></nav><section id="top-listeler"><h2>Güncel TOP listeleri</h2><div id="topLists"><a href="v20_top213.html">TOP 5 / 10 / 20</a> · <a href="v20_toparsiv214.html">Kalıcı TOP arşivi</a></div><p>Eski KALE20 ve TOP20 MIX verileri <a href="v20_audit193_legacy.html#top-listeler">eski arşivde</a>.</p></section><section id="paketler"><h2>Güncel paketler</h2><p>Kalıcı Banko kayıtlarından derlenir. Paketler güncel görünümdür; ayrı sabit kupon arşivi değildir. Yeterli seçim yoksa eksik kalır.</p><div id="packageLists"></div></section><section id="power"><h2>POWER X</h2><a href="v20_power172.html">Mevcut POWER X arşivi</a></section>'
+          +    # Packages are ranked from originally locked picks only. Drop started matches on each view.
+          +    data=dict(rows=rows,now=now.isoformat(),specs=PACKAGES)
+          +    script=payload(data)+JS+"""
+          +const out=$('packageLists'),now=Math.max(Date.now(),Date.parse(d.now));
+          +const sorted=d.rows.filter(r=>r.status==='Bekleyen'&&Date.parse(r.kickoff)>now).sort((a,b)=>b.p-a.p||b.line-a.line||a.kickoff.localeCompare(b.kickoff)||a.mid.localeCompare(b.mid));
+          +for(const [n,h] of d.specs){const rows=sorted.filter(r=>Date.parse(r.kickoff)<now+h*3600000).slice(0,n),s=e('section','');s.append(e('h2',n+'’li paket · '+rows.length+'/'+n),e('small',h+' saat · Başlamamış maçlar'));for(const r of rows)s.append(card(r));if(!rows.length)s.append(e('p','Uygun kayıt yok'));out.append(s)}
+          +</script>"""
+          +    return page('TAHMİN PAKETLERİ',body,script)
+          +
+          +def install(site,rows,engines,now):
+          +    from v20_menu220 import inject as menu
+          +    from v20_tema221 import inject as theme
+          +    from v20_logo225 import inject as logo
+          +    root=Path(site)
+          +    docs={'v20_foryou173.html':render_foryou(rows,engines,now),'v20_audit193.html':render_packages(rows,now),'v20_power172.html':render_foryou(rows,engines,now,power=True)}
+          +    for name,html in docs.items():
+          +        path=root/name
+          +        old=path.read_text(encoding='utf-8')
+          +        legacy=root/(path.stem+'_legacy.html')
+          +        if not legacy.exists():legacy.write_text(old,encoding='utf-8')
+          +        path.write_text(logo(theme(menu(html))),encoding='utf-8')
+          +    for name in ('index.html','v20_mobile168.html'):
+          +        path=root/name
+          +        html=path.read_text(encoding='utf-8')
+          +        path.write_text(html.replace('href="v20_audit193.html#top-listeler"','href="v20_top213.html"'),encoding='utf-8')
+          +    return {'archive_records':len(rows),'packages':{n:len(package_rows(rows,now,h,n)) for n,h in PACKAGES}}
+          --- /dev/null
+          +++ test_v20_distribution228.py
+          @@ -0,0 +1,32 @@
+          +import unittest,tempfile,json,re
+          +from datetime import datetime,timezone,timedelta
+          +from pathlib import Path
+          +from v20_distribution228 import package_rows,render_foryou,render_packages,install
+          +class DistributionTests(unittest.TestCase):
+          +    def setUp(self):
+          +        self.now=datetime(2026,12,18,17,tzinfo=timezone.utc)
+          +        self.r=dict(mid='espn:eng.1:1',engine='PUSULA X',kind='week',period='2026-12-15',line=2.5,p=.84,league='England',home='A < B',away='C',kickoff=(self.now+timedelta(hours=24)).isoformat(),recorded_at=self.now.isoformat(),score=None,status='Bekleyen')
+          +    def test_packages(self):
+          +        r=self.r
+          +        self.assertEqual(package_rows([r,r,dict(r,mid='past',kickoff=self.now.isoformat()),dict(r,mid='late',kickoff=(self.now+timedelta(hours=50)).isoformat()),dict(r,mid='done',status='Doğru')],self.now,48,4),[r])
+          +        self.assertEqual(package_rows([],self.now,48,4),[])
+          +    def test_projection_keeps_original(self):
+          +        for power in (False,True):
+          +            h=render_foryou([self.r],['PUSULA X','ATLAS X'],self.now,power=power)
+          +            d=json.loads(h.split('id="distribution-data">')[1].split('</script>')[0])
+          +            self.assertEqual(d['rows'],[self.r])
+          +            self.assertEqual(d['power'],power)
+          +            self.assertIn('ATLAS X',h)
+          +        self.assertNotIn('A < B',h)
+          +    def test_install_preserves_legacy(self):
+          +        with tempfile.TemporaryDirectory() as t:
+          +            p=Path(t)
+          +            for name in ('v20_foryou173.html','v20_audit193.html','v20_power172.html','index.html','v20_mobile168.html'):(p/name).write_text('<a href="v20_audit193.html#top-listeler">TOP 5</a>')
+          +            report=install(p,[self.r],['PUSULA X'],self.now)
+          +            self.assertEqual(report['packages'][4],1)
+          +            for name in ('v20_foryou173','v20_audit193','v20_power172'):
+          +                self.assertTrue((p/(name+'_legacy.html')).is_file())
+          +                self.assertIn('v20-menu220-bar',(p/(name+'.html')).read_text())
+          +            self.assertIn('v20_top213.html',(p/'index.html').read_text())
+          +            self.assertIn('id="packageLists"',(p/'v20_audit193.html').read_text())
+          +if __name__=='__main__':unittest.main()
+          V20_PATCH_228
+          sha256sum -c <<'V20_HASH_228'
+          521f3d661df7d18168fedb65f5e78db0643f469663c78bc8489fbebf694fff9c  v20_ana206.py
+          8b98e3034a9f67202209aa2b09e1a6f992027362382ccb9bcc877c17b29cf414  v20_menu220.py
+          87017fa672f48dc00875205859ec91ae5b995a8525f99f8f291476dc73016e98  v20_menu220_browser.cjs
+          ccfb382734a098644f5433b1872b0107ca578316bd2a17804bf96b33317e64d1  v20_distribution228.py
+          c3ab0e058e7c5ef45e8098d7ace433aed0e09ac5ca32180430fdeb3090eb7790  test_v20_distribution228.py
+          V20_HASH_228
       - name: Automatically select safe state restore or first installation
         id: state
         env:
@@ -1332,6 +1540,214 @@ jobs:
           545aae8629308da105e778afcc176d2344c8347e88f576f6b8c4b2f368835c11  v20_ana206.py
           6294253acb831d7addf07bfd60c2cdcb24eaca4890ef99a06e0d2ac1de6f260f  test_v20_lab_analysis227.py
           V20_HASH_227
+      - name: Connect current archive projections and TOP engine sources
+        run: |
+          patch --batch --forward -p0 <<'V20_PATCH_228'
+          --- v20_ana206.py
+          +++ v20_ana206.py
+          @@ -323,19 +323,6 @@
+               site = args.site
+               from v20_top213 import verified_source, rank_top, render_top, PAGE as TOP_PAGE
+               top_verified, top_error = verified_source(site, daily_rows, updated, end)
+          -    top_rows = rank_top([('ANA MOTOR',daily_rows),('KARTAL',kartal_daily),
+          -                         ('GOL KEŞİF',discovery_daily),('FIRSAT',chance_daily)],
+          -                        top_verified, updated, end)
+          -    from v20_toparsiv214 import persist as persist_top, initial as empty_top, day_rows as saved_top_rows, render_archive, PAGE as TOP_ARCHIVE
+          -    if args.persist_top:
+          -        top_state,top_report=persist_top(top_rows,updated)
+          -        top_rows=saved_top_rows(top_state,updated.date().isoformat())
+          -        print(json.dumps(dict(top_archive=top_report),ensure_ascii=False))
+          -    else:
+          -        top_state=empty_top()
+          -        top_error='Test modu: kalıcı TOP arşivi bağlı değil'
+          -    top_page = render_top(top_rows,catalog,updated,end,top_error)
+          -    top_archive_page=render_archive(top_state,updated)
+               from v20_mersin216 import forecasts as mersin_forecasts, render_lab, verified_analyses, supplement_analyses, PAGE as MERSIN_PAGE
+               from v20_mersin_arsiv216 import initial as empty_mersin, persist as persist_mersin, project_daily as project_mersin
+               # Additional rolling seven-day coverage is scoped to the LAB, not other motors.
+          @@ -385,6 +372,18 @@
+               banko_day={m:[r for r in rr if r['kickoff']<end] for m,rr in banko_week.items()}
+               banko_day.update({'ANA MOTOR':daily_rows,'KARTAL':kartal_daily,'FIRSAT':chance_daily,'GOL KEŞİF':discovery_daily})
+               banko_sources={'day':banko_day,'week':banko_week}
+          +    top_rows = rank_top(list(banko_day.items()),
+          +                        top_verified, updated, end)
+          +    from v20_toparsiv214 import persist as persist_top, initial as empty_top, day_rows as saved_top_rows, render_archive, PAGE as TOP_ARCHIVE
+          +    if args.persist_top:
+          +        top_state,top_report=persist_top(top_rows,updated)
+          +        top_rows=saved_top_rows(top_state,updated.date().isoformat())
+          +        print(json.dumps(dict(top_archive=top_report),ensure_ascii=False))
+          +    else:
+          +        top_state=empty_top()
+          +        top_error='Test modu: kalıcı TOP arşivi bağlı değil'
+          +    top_page = render_top(top_rows,catalog,updated,end,top_error)
+          +    top_archive_page=render_archive(top_state,updated)
+               if args.persist_top:
+                   banko_state,banko_report=persist_banko(lab_raw,banko_sources,updated)
+                   print(json.dumps(dict(global_banko=banko_report),ensure_ascii=False))
+          @@ -470,6 +469,11 @@
+               print('Siyah / canlı kırmızı / fosforlu mavi tema eklendi:', install_theme(site))
+               from v20_logo225 import install as install_logo
+               print("TIPSTER PRO V20 logosu eklendi:", install_logo(site))
+          +    from v20_distribution228 import install as install_distribution
+          +    from v20_banko218 import display_rows, ENGINES as BANKO_ENGINES
+          +    if args.persist_top:
+          +        print('Güncel dağıtım:', install_distribution(site,display_rows(banko_state,catalog),BANKO_ENGINES,updated))
+          +    print(json.dumps(dict(weekly_source_diagnostics=failures),ensure_ascii=False))
+               print(json.dumps(dict(league_count=len(catalog), failed=len(failures),
+                                     fixtures=len(daily_rows), predictions=count, high_risk=risk, weekly_predictions=len(weekly), discovery_predictions=len(discovered), discovery_rejections=dict(discovery_reasons), kartal_predictions=len(kartal_daily), kartal_weekly=len(kartal_weekly)),
+                                ensure_ascii=False))
+          --- v20_menu220.py
+          +++ v20_menu220.py
+          @@ -9,7 +9,7 @@
+            ('Tahmin motorları',(('Kartal modu','v20_kartal212.html'),('Aslan modu','v20_aslan219.html'),('Yıldız tahminleri','v20_yildiz219.html'),('Fırsat tahminleri','v20_firsat210.html'),('Gol keşif','v20_golkesif211.html'))),
+            ('MERSİN LAB',(('Laboratuvar merkezi','v20_mersin216.html'),*((m,'v20_mersin216.html?'+urlencode({'motor':m})) for m in ('PUSULA X','ATLAS X','TEMPO X','MATRIX X','MERSIN','RADAR X')))),
+            ('OLYMPUS LAB',(('Laboratuvar merkezi','v20_olympus217.html'),*((m,'v20_olympus217.html?'+urlencode({'motor':m})) for m in ('ZEUS X','ATHENA X','APOLLO X','ODIN X','HADES X','CHAOS X')))),
+          - ('Listeler ve arşivler',(('Banko merkezi','v20_banko218.html'),('TOP 5 / 10 / 20','v20_top213.html'),('TOP arşivi','v20_toparsiv214.html'),('2.5 ÜST performans','v20_performans219.html'),('Ülke ve lig başarı analizi','v20_basari215.html'),('FOR YOU','v20_foryou173.html'),('POWER X','v20_power172.html'),('Ortak maç analizi','v20_match181.html'),('Canlı tahmin merkezi','v20_live180.html'),('Eski arşiv','v20_archive182.html'))),
+          + ('Listeler ve arşivler',(('Banko merkezi','v20_banko218.html'),('TOP 5 / 10 / 20','v20_top213.html'),('TOP arşivi','v20_toparsiv214.html'),('Hazır paketler','v20_audit193.html#paketler'),('2.5 ÜST performans','v20_performans219.html'),('Ülke ve lig başarı analizi','v20_basari215.html'),('FOR YOU','v20_foryou173.html'),('POWER X','v20_power172.html'),('Ortak maç analizi','v20_match181.html'),('Canlı tahmin merkezi','v20_live180.html'),('Eski arşiv','v20_archive182.html'))),
+           )
+           TARGETS=tuple(dict.fromkeys(urlsplit(url).path for _,rows in GROUPS for _,url in rows))
+           NEW_PAGES=('index.html','v20_ana206.html','v20_haftalik207.html','v20_ligler208.html','v20_gol209.html','v20_firsat210.html','v20_golkesif211.html','v20_kartal212.html','v20_top213.html','v20_toparsiv214.html','v20_basari215.html','v20_mersin216.html','v20_olympus217.html','v20_banko218.html','v20_performans219.html','v20_yildiz219.html','v20_aslan219.html')
+          --- v20_menu220_browser.cjs
+          +++ v20_menu220_browser.cjs
+          @@ -45,6 +45,17 @@
+            assert.ok(await page.locator("#paketler").isVisible());
+            assert.equal(await page.locator("#packageLists").count(),1);
+            assert.ok(await page.locator("#top-listeler").isVisible());
+          + assert.ok(await page.locator('#distribution-data').count()===1);
+          + assert.ok(await page.locator('#packageLists > section').count()===4);
+          + for(const path of ["v20_foryou173.html","v20_power172.html"]){
+          +  await page.goto(base+path);
+          +  const d=await page.locator('#distribution-data').textContent().then(JSON.parse);
+          +  assert.equal(await page.locator('#list > section').count(),d.engines.length);
+          +  assert.ok(await page.locator('#stats').isVisible());
+          +  await page.locator('#status').selectOption('Doğru');
+          +  assert.ok(await page.evaluate(()=>document.body.scrollWidth<=innerWidth+1));
+          + }
+          +
+            await page.close();console.log("Menu and simplified panel OK:",width);
+           }
+           }finally{if(browser)await browser.close();server.close()}})().catch(e=>{console.error(e);process.exitCode=1});
+          --- /dev/null
+          +++ v20_distribution228.py
+          @@ -0,0 +1,75 @@
+          +"""Read-only projections of validated, append-only Banko selections.
+          +No analysis-only rows, altered probability, new lock or package guarantee.
+          +"""
+          +from datetime import timedelta
+          +from html import escape
+          +import json
+          +from pathlib import Path
+          +
+          +PACKAGES=((4,48),(8,72),(12,168),(15,168))
+          +STYLE="""<style>*{box-sizing:border-box}body{margin:0;background:#050507;color:#29b6ff;font:16px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:14px}a{color:inherit}section,article{border:1px solid #ff1538;border-radius:12px;padding:12px;margin:12px 0;background:#111116}article{overflow-wrap:anywhere}h1{font-size:25px}h2{font-size:20px}input,select{font:inherit;color:inherit;background:#111116;border:1px solid #ff1538;padding:8px;max-width:100%;min-height:44px;border-radius:8px}nav.shortcuts{display:flex;flex-wrap:wrap;gap:12px}small{display:block}p{overflow-wrap:anywhere}</style>"""
+          +
+          +def package_rows(rows,now,hours,limit):
+          +    from datetime import datetime
+          +    until=now+timedelta(hours=hours)
+          +    selected=[r for r in rows if r['status']=='Bekleyen' and now<datetime.fromisoformat(r['kickoff'].replace('Z','+00:00'))<until]
+          +    best={}
+          +    for r in sorted(selected,key=lambda r:(-r['p'],-r['line'],r['kickoff'],r['mid'])):
+          +        best.setdefault(r['mid'],r)
+          +    return list(best.values())[:limit]
+          +
+          +def page(title,body,script=''):
+          +    return '<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escape(title)+'</title>'+STYLE+'</head><body><main><a href="index.html">← Ana panel</a><h1>'+escape(title)+'</h1>'+body+'</main>'+script+'</body></html>'
+          +
+          +def payload(data):
+          +    return '<script type="application/json" id="distribution-data">'+json.dumps(data,ensure_ascii=False,allow_nan=False).replace('<',r'\u003c')+'</script>'
+          +
+          +# Shared browser rendering uses textContent, and score derives exclusively from the archive.
+          +JS="""<script>
+          +const $=id=>document.getElementById(id),d=JSON.parse($('distribution-data').textContent);
+          +function e(t,s){const x=document.createElement(t);x.textContent=s;return x}
+          +function card(r){const a=e('article','');a.append(e('strong',r.engine),e('small',r.league+' · '+r.kickoff.slice(0,16).replace('T',' ')+' UTC'),e('h3',r.home+' – '+r.away),e('b',r.line.toFixed(1)+' ÜST · %'+(r.p*100).toFixed(1)),e('p',r.status+(r.score?' · '+r.score.join('–'):'')));return a}
+          +function dateShift(day,n){return new Date(Date.parse(day+'T00:00:00Z')+n*86400000).toISOString().slice(0,10)}
+          +function range(day){const w=new Date(day+'T00:00:00Z').getUTCDay();return [dateShift(day,w===0||w===6?0:w<=3?1-w:4-w),dateShift(day,w===0||w===6?0:w<=3?3-w:5-w)]}
+          +"""
+          +def render_foryou(rows,engines,now,*,power=False):
+          +    body='<p>Her dönem motor başına iki seçim hedefi · yalnızca 2.5 ÜST ve üzeri kayıtlı Banko seçimleri. Yetersiz seçim zorla tamamlanmaz.</p><p><a href="v20_foryou173_legacy.html">Önceki FOR YOU arşivi</a> · <a href="v20_banko218.html">Banko kalıcı arşivi</a></p><label>Dönem tarihi (UTC) <input type="date" id="day"></label><p id="period"></p><label>Durum <select id="status"><option>Tümü</option><option>Doğru</option><option>Yanlış</option><option>Bekleyen</option></select></label><p id="stats"></p><div id="list"></div>'
+          +    if power:
+          +        body=body.replace('Her dönem motor başına iki seçim hedefi','Her gün motor başına bir seçim hedefi').replace('v20_foryou173_legacy.html','v20_power172_legacy.html').replace('Önceki FOR YOU arşivi','Önceki POWER X arşivi')
+          +    script=payload(dict(rows=rows,engines=engines,today=now.date().isoformat(),power=power))+JS+"""
+          +$('day').value=d.today;
+          +function render(){if(!$('day').value)return;const [start,end]=d.power?[$('day').value,$('day').value]:range($('day').value);$('period').textContent=start+' – '+end;
+          +const selected=d.engines.flatMap(m=>d.rows.filter(r=>r.engine===m&&r.kickoff.slice(0,10)>=start&&r.kickoff.slice(0,10)<=end).sort((a,b)=>(d.power?b.p-a.p:0)||a.recorded_at.localeCompare(b.recorded_at)||a.mid.localeCompare(b.mid)).slice(0,d.power?1:2));
+          +$('stats').textContent=selected.length+'/'+(d.engines.length*(d.power?1:2))+' kayıt · '+selected.filter(r=>r.status==='Doğru').length+' doğru · '+selected.filter(r=>r.status==='Yanlış').length+' yanlış · '+selected.filter(r=>r.status==='Bekleyen').length+' bekleyen';
+          +$('list').replaceChildren();for(const m of d.engines){const rs=selected.filter(r=>r.engine===m),s=e('section','');s.append(e('h2',m+' · '+rs.length+'/'+(d.power?1:2)));const show=rs.filter(r=>$('status').value==='Tümü'||r.status===$('status').value);for(const r of show)s.append(card(r));if(!show.length)s.append(e('p',rs.length?'Bu filtrede kayıt yok':'Kilitli seçim yok'));$('list').append(s)}}
+          +$('day').onchange=$('status').onchange=render;render();</script>"""
+          +    return page('POWER X' if power else 'FOR YOU',body,script)
+          +
+          +def render_packages(rows,now):
+          +    body='<nav class="shortcuts"><a href="v20_top213.html">TOP listeleri</a><a href="#paketler">Hazır paketler</a><a href="v20_power172.html">POWER X</a><a href="v20_ligler208.html">Ülkeler ve ligler</a></nav><section id="top-listeler"><h2>Güncel TOP listeleri</h2><div id="topLists"><a href="v20_top213.html">TOP 5 / 10 / 20</a> · <a href="v20_toparsiv214.html">Kalıcı TOP arşivi</a></div><p>Eski KALE20 ve TOP20 MIX verileri <a href="v20_audit193_legacy.html#top-listeler">eski arşivde</a>.</p></section><section id="paketler"><h2>Güncel paketler</h2><p>Kalıcı Banko kayıtlarından derlenir. Paketler güncel görünümdür; ayrı sabit kupon arşivi değildir. Yeterli seçim yoksa eksik kalır.</p><div id="packageLists"></div></section><section id="power"><h2>POWER X</h2><a href="v20_power172.html">Mevcut POWER X arşivi</a></section>'
+          +    # Packages are ranked from originally locked picks only. Drop started matches on each view.
+          +    data=dict(rows=rows,now=now.isoformat(),specs=PACKAGES)
+          +    script=payload(data)+JS+"""
+          +const out=$('packageLists'),now=Math.max(Date.now(),Date.parse(d.now));
+          +const sorted=d.rows.filter(r=>r.status==='Bekleyen'&&Date.parse(r.kickoff)>now).sort((a,b)=>b.p-a.p||b.line-a.line||a.kickoff.localeCompare(b.kickoff)||a.mid.localeCompare(b.mid));
+          +for(const [n,h] of d.specs){const rows=sorted.filter(r=>Date.parse(r.kickoff)<now+h*3600000).slice(0,n),s=e('section','');s.append(e('h2',n+'’li paket · '+rows.length+'/'+n),e('small',h+' saat · Başlamamış maçlar'));for(const r of rows)s.append(card(r));if(!rows.length)s.append(e('p','Uygun kayıt yok'));out.append(s)}
+          +</script>"""
+          +    return page('TAHMİN PAKETLERİ',body,script)
+          +
+          +def install(site,rows,engines,now):
+          +    from v20_menu220 import inject as menu
+          +    from v20_tema221 import inject as theme
+          +    from v20_logo225 import inject as logo
+          +    root=Path(site)
+          +    docs={'v20_foryou173.html':render_foryou(rows,engines,now),'v20_audit193.html':render_packages(rows,now),'v20_power172.html':render_foryou(rows,engines,now,power=True)}
+          +    for name,html in docs.items():
+          +        path=root/name
+          +        old=path.read_text(encoding='utf-8')
+          +        legacy=root/(path.stem+'_legacy.html')
+          +        if not legacy.exists():legacy.write_text(old,encoding='utf-8')
+          +        path.write_text(logo(theme(menu(html))),encoding='utf-8')
+          +    for name in ('index.html','v20_mobile168.html'):
+          +        path=root/name
+          +        html=path.read_text(encoding='utf-8')
+          +        path.write_text(html.replace('href="v20_audit193.html#top-listeler"','href="v20_top213.html"'),encoding='utf-8')
+          +    return {'archive_records':len(rows),'packages':{n:len(package_rows(rows,now,h,n)) for n,h in PACKAGES}}
+          --- /dev/null
+          +++ test_v20_distribution228.py
+          @@ -0,0 +1,32 @@
+          +import unittest,tempfile,json,re
+          +from datetime import datetime,timezone,timedelta
+          +from pathlib import Path
+          +from v20_distribution228 import package_rows,render_foryou,render_packages,install
+          +class DistributionTests(unittest.TestCase):
+          +    def setUp(self):
+          +        self.now=datetime(2026,12,18,17,tzinfo=timezone.utc)
+          +        self.r=dict(mid='espn:eng.1:1',engine='PUSULA X',kind='week',period='2026-12-15',line=2.5,p=.84,league='England',home='A < B',away='C',kickoff=(self.now+timedelta(hours=24)).isoformat(),recorded_at=self.now.isoformat(),score=None,status='Bekleyen')
+          +    def test_packages(self):
+          +        r=self.r
+          +        self.assertEqual(package_rows([r,r,dict(r,mid='past',kickoff=self.now.isoformat()),dict(r,mid='late',kickoff=(self.now+timedelta(hours=50)).isoformat()),dict(r,mid='done',status='Doğru')],self.now,48,4),[r])
+          +        self.assertEqual(package_rows([],self.now,48,4),[])
+          +    def test_projection_keeps_original(self):
+          +        for power in (False,True):
+          +            h=render_foryou([self.r],['PUSULA X','ATLAS X'],self.now,power=power)
+          +            d=json.loads(h.split('id="distribution-data">')[1].split('</script>')[0])
+          +            self.assertEqual(d['rows'],[self.r])
+          +            self.assertEqual(d['power'],power)
+          +            self.assertIn('ATLAS X',h)
+          +        self.assertNotIn('A < B',h)
+          +    def test_install_preserves_legacy(self):
+          +        with tempfile.TemporaryDirectory() as t:
+          +            p=Path(t)
+          +            for name in ('v20_foryou173.html','v20_audit193.html','v20_power172.html','index.html','v20_mobile168.html'):(p/name).write_text('<a href="v20_audit193.html#top-listeler">TOP 5</a>')
+          +            report=install(p,[self.r],['PUSULA X'],self.now)
+          +            self.assertEqual(report['packages'][4],1)
+          +            for name in ('v20_foryou173','v20_audit193','v20_power172'):
+          +                self.assertTrue((p/(name+'_legacy.html')).is_file())
+          +                self.assertIn('v20-menu220-bar',(p/(name+'.html')).read_text())
+          +            self.assertIn('v20_top213.html',(p/'index.html').read_text())
+          +            self.assertIn('id="packageLists"',(p/'v20_audit193.html').read_text())
+          +if __name__=='__main__':unittest.main()
+          V20_PATCH_228
+          sha256sum -c <<'V20_HASH_228'
+          521f3d661df7d18168fedb65f5e78db0643f469663c78bc8489fbebf694fff9c  v20_ana206.py
+          8b98e3034a9f67202209aa2b09e1a6f992027362382ccb9bcc877c17b29cf414  v20_menu220.py
+          87017fa672f48dc00875205859ec91ae5b995a8525f99f8f291476dc73016e98  v20_menu220_browser.cjs
+          ccfb382734a098644f5433b1872b0107ca578316bd2a17804bf96b33317e64d1  v20_distribution228.py
+          c3ab0e058e7c5ef45e8098d7ace433aed0e09ac5ca32180430fdeb3090eb7790  test_v20_distribution228.py
+          V20_HASH_228
       - uses: actions/download-artifact@v4
         with:
           name: v20-durable-state
