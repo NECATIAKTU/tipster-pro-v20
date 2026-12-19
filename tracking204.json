@@ -1967,6 +1967,237 @@
         "proof_sha256": "658c81484d91a7cdc5586fa23495a346c48304b2627580e6760ff548e93d659b",
         "binding_sha256": "bb4d04a6cd0546e43f814001e6b864eb16323d5dc421ee1c7e0ecd0564cf009f",
         "regulation_time": true
+      },
+      "espn:ned.1:401875503": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.1:401875503",
+        "provider": "ESPN",
+        "event_id": "401875503",
+        "league": "ned.1",
+        "home": "Telstar",
+        "away": "Willem II",
+        "kickoff": "2026-12-18T19:00:00+00:00",
+        "verified_at": "2026-12-19T04:27:51.909338+00:00",
+        "score": [
+          2,
+          0
+        ],
+        "home_team_id": "3735",
+        "away_team_id": "156",
+        "proof_sha256": "b09ab964c9db023464d1f1834ee565148dc8e652ce1b8a947b8b2d09fc1a04aa",
+        "binding_sha256": "dbe8b8480c01ba559fe49f01037b46f7c6c4d2b56d43fbd255a94c1dce874970",
+        "regulation_time": true
+      },
+      "espn:ned.2:401875478": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.2:401875478",
+        "provider": "ESPN",
+        "event_id": "401875478",
+        "league": "ned.2",
+        "home": "Helmond Sport",
+        "away": "Jong AZ",
+        "kickoff": "2026-12-18T19:00:00+00:00",
+        "verified_at": "2026-12-19T04:27:51.909338+00:00",
+        "score": [
+          1,
+          0
+        ],
+        "home_team_id": "3775",
+        "away_team_id": "18748",
+        "proof_sha256": "3ab82220e148b67f8e1fa9db566f4ea1192a272f20ad59d1df9ea4ba30a15567",
+        "binding_sha256": "ae32d59ed419adbeba328534ba1ca00420ee40c21935242473575ae0dc60c53a",
+        "regulation_time": true
+      },
+      "espn:ned.2:401875479": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.2:401875479",
+        "provider": "ESPN",
+        "event_id": "401875479",
+        "league": "ned.2",
+        "home": "FC Dordrecht",
+        "away": "FC Den Bosch",
+        "kickoff": "2026-12-18T19:00:00+00:00",
+        "verified_at": "2026-12-19T04:27:51.909338+00:00",
+        "score": [
+          2,
+          2
+        ],
+        "home_team_id": "4426",
+        "away_team_id": "271",
+        "proof_sha256": "87d109ff68016dd10eeca5d4c361f984753987ad72f024034c42a20a228c911f",
+        "binding_sha256": "7e7e700fd44762cd11d577c3709e12f4dbfbbea922c5794d8eb1cf344203c40f",
+        "regulation_time": true
+      },
+      "espn:ned.2:401875480": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.2:401875480",
+        "provider": "ESPN",
+        "event_id": "401875480",
+        "league": "ned.2",
+        "home": "De Graafschap",
+        "away": "Heracles Almelo",
+        "kickoff": "2026-12-18T19:00:00+00:00",
+        "verified_at": "2026-12-19T04:27:51.909338+00:00",
+        "score": [
+          0,
+          3
+        ],
+        "home_team_id": "144",
+        "away_team_id": "3708",
+        "proof_sha256": "43e00391205040059f504300efe9044b7df232eee7dd87fa127ddf39eb05fca7",
+        "binding_sha256": "0612ab6425130c3737b06d8eb9f78977aabf073bafe1030a2fe831a8220e309d",
+        "regulation_time": true
+      },
+      "espn:ned.2:401876073": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.2:401876073",
+        "provider": "ESPN",
+        "event_id": "401876073",
+        "league": "ned.2",
+        "home": "FC Volendam",
+        "away": "FC Emmen",
+        "kickoff": "2026-12-18T19:00:00+00:00",
+        "verified_at": "2026-12-19T04:27:51.909338+00:00",
+        "score": [
+          1,
+          1
+        ],
+        "home_team_id": "2727",
+        "away_team_id": "3707",
+        "proof_sha256": "44ec19e247e195127f705c825ac9118e82f020a18389ebd8e85e3afa3249b847",
+        "binding_sha256": "2152400d135fef4adfc28cdeb675608d50ebac59b61a554be07182f1e5a684a0",
+        "regulation_time": true
+      },
+      "espn:ned.2:401876074": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.2:401876074",
+        "provider": "ESPN",
+        "event_id": "401876074",
+        "league": "ned.2",
+        "home": "MVV Maastricht",
+        "away": "TOP Oss",
+        "kickoff": "2026-12-18T19:00:00+00:00",
+        "verified_at": "2026-12-19T04:27:51.909338+00:00",
+        "score": [
+          1,
+          6
+        ],
+        "home_team_id": "3730",
+        "away_team_id": "3728",
+        "proof_sha256": "c7b2e0847bd3d645f7a8416453a56200be4be242fc4500990375dd7acbd7e9ac",
+        "binding_sha256": "9c262b74fae3c7ef48c70790665d14f9bec121c0369797f7f30d2f334fb4e986",
+        "regulation_time": true
+      },
+      "espn:ned.2:401876075": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.2:401876075",
+        "provider": "ESPN",
+        "event_id": "401876075",
+        "league": "ned.2",
+        "home": "NAC Breda",
+        "away": "Roda JC Kerkrade",
+        "kickoff": "2026-12-18T19:00:00+00:00",
+        "verified_at": "2026-12-19T04:27:51.909338+00:00",
+        "score": [
+          2,
+          0
+        ],
+        "home_team_id": "141",
+        "away_team_id": "149",
+        "proof_sha256": "38eb450f172a5a31052ce9f48572335ccf80b6a6675894f1cfa276e825ca9516",
+        "binding_sha256": "88550e45c656001d1bdd226a0ee0ba4d5a4f2602044f8bbb6370a8e7fa5ce77e",
+        "regulation_time": true
+      },
+      "espn:ned.2:401876076": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.2:401876076",
+        "provider": "ESPN",
+        "event_id": "401876076",
+        "league": "ned.2",
+        "home": "RKC Waalwijk",
+        "away": "Jong Ajax",
+        "kickoff": "2026-12-18T19:00:00+00:00",
+        "verified_at": "2026-12-19T04:27:51.909338+00:00",
+        "score": [
+          6,
+          1
+        ],
+        "home_team_id": "155",
+        "away_team_id": "10597",
+        "proof_sha256": "e0da641d2c881733283d3c17b64438d26c8226907ab4b05ddb92108107956212",
+        "binding_sha256": "b09ccf77611c45e282702530bc214bfa3dc449115783df1faf4455eba4053e78",
+        "regulation_time": true
+      },
+      "espn:ned.2:401876078": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.2:401876078",
+        "provider": "ESPN",
+        "event_id": "401876078",
+        "league": "ned.2",
+        "home": "Jong PSV",
+        "away": "FC Eindhoven",
+        "kickoff": "2026-12-18T19:00:00+00:00",
+        "verified_at": "2026-12-19T04:27:51.909338+00:00",
+        "score": [
+          1,
+          2
+        ],
+        "home_team_id": "9983",
+        "away_team_id": "3732",
+        "proof_sha256": "4b2a2550dcdb13bbc1422452af5685d36651783cd43c176a790b4a0065d0be4c",
+        "binding_sha256": "3a4cb867f8c7dd00a0be3e01a85967e3e0508d26f6dff3d19307d113531770a3",
+        "regulation_time": true
+      },
+      "espn:ger.1:401884700": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ger.1:401884700",
+        "provider": "ESPN",
+        "event_id": "401884700",
+        "league": "ger.1",
+        "home": "Bayern Munich",
+        "away": "Werder Bremen",
+        "kickoff": "2026-12-18T19:30:00+00:00",
+        "verified_at": "2026-12-19T04:27:51.909338+00:00",
+        "score": [
+          2,
+          0
+        ],
+        "home_team_id": "132",
+        "away_team_id": "137",
+        "proof_sha256": "a81af9e88cace0d05b7a8b4b44a54b51d8341677068f86d65d256922ed3ff6ae",
+        "binding_sha256": "d929dd204cd79a6622b349b39abd603289e8e84bff34e51ead59b98fe648525c",
+        "regulation_time": true
+      },
+      "espn:ita.1:401874996": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ita.1:401874996",
+        "provider": "ESPN",
+        "event_id": "401874996",
+        "league": "ita.1",
+        "home": "Lecce",
+        "away": "Internazionale",
+        "kickoff": "2026-12-18T19:45:00+00:00",
+        "verified_at": "2026-12-19T04:27:51.909338+00:00",
+        "score": [
+          1,
+          5
+        ],
+        "home_team_id": "113",
+        "away_team_id": "110",
+        "proof_sha256": "0ac462827c82487f7b47ae6bb859d07b1d5210eabadfff0ac56f8df15a97d76e",
+        "binding_sha256": "20b5f74c1c74d2d0db2abbb58c122de9a8ec4af5e3de38e5ead8048af03038f6",
+        "regulation_time": true
       }
     },
     "coupons": {
@@ -2121,6 +2352,184 @@
                 "score": null
               }
             ]
+          },
+          "2026-12-19": {
+            "coupon_id": "BANKO:2026-12-19",
+            "created_at": "2026-12-19T04:27:51.909338+00:00",
+            "period_end": "2026-12-19",
+            "expected_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN",
+              "CHAOS X"
+            ],
+            "target_per_motor": 2,
+            "missing_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "MATRIX X",
+              "ASLAN",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X"
+            ],
+            "production": false,
+            "publication_blocked": true,
+            "rows": [
+              {
+                "engine": "ATLAS X",
+                "id": "espn:esp.1:401882762",
+                "kickoff": "2026-12-19T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 89.78593576361533,
+                  "2.5": 74.11395136642845,
+                  "3.5": 53.933264221202194,
+                  "4.5": 34.443383903624,
+                  "5.5": 19.385207457600394,
+                  "6.5": 9.690061644114111
+                },
+                "score": null
+              },
+              {
+                "engine": "TEMPO X",
+                "id": "espn:ger.1:401884692",
+                "kickoff": "2026-12-19T14:30:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 85.1520658810598,
+                  "2.5": 66.72074826331948,
+                  "3.5": 46.04925725126863,
+                  "4.5": 28.153370338660988,
+                  "5.5": 15.407209913706632,
+                  "6.5": 7.633146250286494
+                },
+                "score": null
+              },
+              {
+                "engine": "TEMPO X",
+                "id": "espn:ger.1:401884695",
+                "kickoff": "2026-12-19T14:30:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 85.1520658810598,
+                  "2.5": 66.72074826331948,
+                  "3.5": 46.04925725126863,
+                  "4.5": 28.153370338660988,
+                  "5.5": 15.407209913706632,
+                  "6.5": 7.633146250286494
+                },
+                "score": null
+              },
+              {
+                "engine": "ZEUS X",
+                "id": "espn:ned.2:401876077",
+                "kickoff": "2026-12-19T15:30:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 89.02079033470088,
+                  "2.5": 72.6536774766391,
+                  "3.5": 52.07522862150494,
+                  "4.5": 32.670192393255896,
+                  "5.5": 18.031365777295086,
+                  "6.5": 8.828632606571405
+                },
+                "score": null
+              },
+              {
+                "engine": "ZEUS X",
+                "id": "espn:ned.1:401875510",
+                "kickoff": "2026-12-19T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 88.93153562671426,
+                  "2.5": 72.48557583646108,
+                  "3.5": 51.86416092180001,
+                  "4.5": 32.47143049563343,
+                  "5.5": 17.881626840033096,
+                  "6.5": 8.73462664841516
+                },
+                "score": null
+              },
+              {
+                "engine": "MERSIN",
+                "id": "espn:ned.1:401875510",
+                "kickoff": "2026-12-19T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 87.0807744842553,
+                  "2.5": 70.7381348031867,
+                  "3.5": 52.79198849964269,
+                  "4.5": 32.63441432598086,
+                  "5.5": 18.049366831255064,
+                  "6.5": 9.982132127540272
+                },
+                "score": null
+              },
+              {
+                "engine": "MERSIN",
+                "id": "espn:ned.2:401876077",
+                "kickoff": "2026-12-19T15:30:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 87.63461715221914,
+                  "2.5": 69.99440497097133,
+                  "3.5": 47.85344356136053,
+                  "4.5": 29.49015275923756,
+                  "5.5": 15.412494047104536,
+                  "6.5": 7.882387311191533
+                },
+                "score": null
+              },
+              {
+                "engine": "CHAOS X",
+                "id": "espn:esp.1:401882762",
+                "kickoff": "2026-12-19T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 91.92341510050441,
+                  "2.5": 78.66371020443594,
+                  "3.5": 60.42071898313862,
+                  "4.5": 41.416630100276016,
+                  "5.5": 25.413684162027188,
+                  "6.5": 14.057360963784745
+                },
+                "score": null
+              },
+              {
+                "engine": "CHAOS X",
+                "id": "espn:ned.1:401875510",
+                "kickoff": "2026-12-19T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 90.03015936655227,
+                  "2.5": 74.67760912771311,
+                  "3.5": 54.777798149235835,
+                  "4.5": 35.3752661020459,
+                  "5.5": 20.197255446136108,
+                  "6.5": 10.274283135801527
+                },
+                "score": null
+              }
+            ]
           }
         },
         "power": {
@@ -2217,6 +2626,119 @@
                   "4.5": 34.04644334461132,
                   "5.5": 19.252821535107284,
                   "6.5": 9.714085802333553
+                },
+                "score": null
+              }
+            ]
+          },
+          "2026-12-19": {
+            "coupon_id": "POWER:2026-12-19",
+            "created_at": "2026-12-19T04:27:51.909338+00:00",
+            "period_end": "2026-12-19",
+            "expected_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN",
+              "CHAOS X"
+            ],
+            "target_per_motor": 1,
+            "missing_engines": [
+              "PUSULA X",
+              "MATRIX X",
+              "ASLAN",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X"
+            ],
+            "production": false,
+            "publication_blocked": true,
+            "rows": [
+              {
+                "engine": "ATLAS X",
+                "id": "espn:esp.1:401882762",
+                "kickoff": "2026-12-19T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 89.78593576361533,
+                  "2.5": 74.11395136642845,
+                  "3.5": 53.933264221202194,
+                  "4.5": 34.443383903624,
+                  "5.5": 19.385207457600394,
+                  "6.5": 9.690061644114111
+                },
+                "score": null
+              },
+              {
+                "engine": "TEMPO X",
+                "id": "espn:ger.1:401884692",
+                "kickoff": "2026-12-19T14:30:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 85.1520658810598,
+                  "2.5": 66.72074826331948,
+                  "3.5": 46.04925725126863,
+                  "4.5": 28.153370338660988,
+                  "5.5": 15.407209913706632,
+                  "6.5": 7.633146250286494
+                },
+                "score": null
+              },
+              {
+                "engine": "ZEUS X",
+                "id": "espn:ned.2:401876077",
+                "kickoff": "2026-12-19T15:30:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 89.02079033470088,
+                  "2.5": 72.6536774766391,
+                  "3.5": 52.07522862150494,
+                  "4.5": 32.670192393255896,
+                  "5.5": 18.031365777295086,
+                  "6.5": 8.828632606571405
+                },
+                "score": null
+              },
+              {
+                "engine": "MERSIN",
+                "id": "espn:ned.1:401875510",
+                "kickoff": "2026-12-19T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 87.0807744842553,
+                  "2.5": 70.7381348031867,
+                  "3.5": 52.79198849964269,
+                  "4.5": 32.63441432598086,
+                  "5.5": 18.049366831255064,
+                  "6.5": 9.982132127540272
+                },
+                "score": null
+              },
+              {
+                "engine": "CHAOS X",
+                "id": "espn:ger.1:401884698",
+                "kickoff": "2026-12-19T14:30:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 88.2888558037237,
+                  "2.5": 71.36140239770337,
+                  "3.5": 50.55706635058487,
+                  "4.5": 31.33623998166375,
+                  "5.5": 17.097253568050917,
+                  "6.5": 8.286305922700988
                 },
                 "score": null
               }
@@ -2370,10 +2892,188 @@
                 "score": null
               }
             ]
+          },
+          "2026-12-19": {
+            "coupon_id": "FORYOU:2026-12-19",
+            "created_at": "2026-12-19T04:27:51.909338+00:00",
+            "period_end": "2026-12-19",
+            "expected_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN",
+              "CHAOS X"
+            ],
+            "target_per_motor": 2,
+            "missing_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "MATRIX X",
+              "ASLAN",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X"
+            ],
+            "production": false,
+            "publication_blocked": true,
+            "rows": [
+              {
+                "engine": "ATLAS X",
+                "id": "espn:esp.1:401882762",
+                "kickoff": "2026-12-19T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 89.78593576361533,
+                  "2.5": 74.11395136642845,
+                  "3.5": 53.933264221202194,
+                  "4.5": 34.443383903624,
+                  "5.5": 19.385207457600394,
+                  "6.5": 9.690061644114111
+                },
+                "score": null
+              },
+              {
+                "engine": "TEMPO X",
+                "id": "espn:ger.1:401884692",
+                "kickoff": "2026-12-19T14:30:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 85.1520658810598,
+                  "2.5": 66.72074826331948,
+                  "3.5": 46.04925725126863,
+                  "4.5": 28.153370338660988,
+                  "5.5": 15.407209913706632,
+                  "6.5": 7.633146250286494
+                },
+                "score": null
+              },
+              {
+                "engine": "TEMPO X",
+                "id": "espn:ger.1:401884695",
+                "kickoff": "2026-12-19T14:30:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 85.1520658810598,
+                  "2.5": 66.72074826331948,
+                  "3.5": 46.04925725126863,
+                  "4.5": 28.153370338660988,
+                  "5.5": 15.407209913706632,
+                  "6.5": 7.633146250286494
+                },
+                "score": null
+              },
+              {
+                "engine": "ZEUS X",
+                "id": "espn:ned.2:401876077",
+                "kickoff": "2026-12-19T15:30:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 89.02079033470088,
+                  "2.5": 72.6536774766391,
+                  "3.5": 52.07522862150494,
+                  "4.5": 32.670192393255896,
+                  "5.5": 18.031365777295086,
+                  "6.5": 8.828632606571405
+                },
+                "score": null
+              },
+              {
+                "engine": "ZEUS X",
+                "id": "espn:ned.1:401875510",
+                "kickoff": "2026-12-19T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 88.93153562671426,
+                  "2.5": 72.48557583646108,
+                  "3.5": 51.86416092180001,
+                  "4.5": 32.47143049563343,
+                  "5.5": 17.881626840033096,
+                  "6.5": 8.73462664841516
+                },
+                "score": null
+              },
+              {
+                "engine": "MERSIN",
+                "id": "espn:ned.1:401875510",
+                "kickoff": "2026-12-19T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 87.0807744842553,
+                  "2.5": 70.7381348031867,
+                  "3.5": 52.79198849964269,
+                  "4.5": 32.63441432598086,
+                  "5.5": 18.049366831255064,
+                  "6.5": 9.982132127540272
+                },
+                "score": null
+              },
+              {
+                "engine": "MERSIN",
+                "id": "espn:ned.2:401876077",
+                "kickoff": "2026-12-19T15:30:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 87.63461715221914,
+                  "2.5": 69.99440497097133,
+                  "3.5": 47.85344356136053,
+                  "4.5": 29.49015275923756,
+                  "5.5": 15.412494047104536,
+                  "6.5": 7.882387311191533
+                },
+                "score": null
+              },
+              {
+                "engine": "CHAOS X",
+                "id": "espn:esp.1:401882762",
+                "kickoff": "2026-12-19T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 91.92341510050441,
+                  "2.5": 78.66371020443594,
+                  "3.5": 60.42071898313862,
+                  "4.5": 41.416630100276016,
+                  "5.5": 25.413684162027188,
+                  "6.5": 14.057360963784745
+                },
+                "score": null
+              },
+              {
+                "engine": "CHAOS X",
+                "id": "espn:ned.1:401875510",
+                "kickoff": "2026-12-19T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 90.03015936655227,
+                  "2.5": 74.67760912771311,
+                  "3.5": 54.777798149235835,
+                  "4.5": 35.3752661020459,
+                  "5.5": 20.197255446136108,
+                  "6.5": 10.274283135801527
+                },
+                "score": null
+              }
+            ]
           }
         }
       }
     }
   },
-  "sha256": "d98d0269b93121773194ba4f9692fc73438ed6ceac9a546af6471c4ecd486bd7"
+  "sha256": "1ede0c719b0d08bd672a0f4ba7f52b34194dcb5914202177b25392e4a9103df2"
 }
