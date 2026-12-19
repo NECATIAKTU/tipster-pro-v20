@@ -949,6 +949,174 @@ jobs:
           d57c994906998414b68c49bc85ef7a19a81374c1f30542c2048d28d402d8d0ad  v20_ana206.py
           6170504f74c32897f581313bff6fb1f175413a61bea585f50f4666ca11bcfcec  test_v20_source229.py
           V20_HASH_229
+          patch --batch --forward -p0 <<'V20_PATCH_230'
+          --- v20_review_merge189.py
+          +++ v20_review_merge189.py
+          @@ -12,15 +12,34 @@
+           from v20_security import guard
+           from v20_run_lock import workspace_lock
+           
+          -def merge(previous,incoming,history,bank,now,get=fetch):
+          +def merge(previous,incoming,history,bank,now,get=fetch,*,held=None):
+               validate(previous);validate(incoming)
+               if any(utc(x['checked_at'])>now for x in (previous,incoming)):
+                   raise ValueError('Future review')
+               if any(r['kind']!='matches' for r in incoming['records']):raise ValueError('Only historical results allowed')
+               def source(r):
+          -        return f"{BASE}/{r['lig']}/summary?event={r['event_id']}",independent(r,now,get)
+          +        url=f"{BASE}/{r['lig']}/summary?event={r['event_id']}"
+          +        try:
+          +            return r,url,independent(r,now,get)
+          +        except ValueError as exc:
+          +            # Only newly supplied rows may be held, and only this precise
+          +            # verification failure. All other errors remain transaction-fatal.
+          +            if held is None or str(exc)!='Team mismatch':
+          +                raise
+          +            return r,url,None
+               with ThreadPoolExecutor(max_workers=4) as pool:
+          -        cached=dict(pool.map(source,incoming['records']))
+          +        checked=list(pool.map(source,incoming['records']))
+          +    cached={}
+          +    verified=[]
+          +    for r,url,raw in checked:
+          +        if raw is None:
+          +            held.append(r)
+          +            print('SOURCE_HOLD_230',r['lig'],r['event_id'],r['ev'],r['dep'],'Team mismatch')
+          +        else:
+          +            cached[url]=raw
+          +            verified.append(r)
+          +    if len(verified)!=len(incoming['records']):
+          +        incoming=review_bank(verified,now)
+               candidate=build(incoming,history,bank,now,lambda url:cached[url])
+               if candidate['rejected']:raise ValueError('Result verification rejected')
+               old={identity(r):r for r in previous['records']}
+          --- v20_daily_ingest190.py
+          +++ v20_daily_ingest190.py
+          @@ -1,6 +1,6 @@
+           """Fresh, bounded verified-result ingestion for the 21 reviewed leagues.
+           
+          -Prepare in memory. Any source failure or ambiguous result blocks the transaction.
+          +Prepare in memory. Unverified new team mismatches are held for retry; other failures block the transaction.
+           Never write source history, original motors, or production picks.
+           """
+           from concurrent.futures import ThreadPoolExecutor
+          @@ -25,8 +25,8 @@
+               if len(set(routes))!=len(routes) or any(sahip(l) is None for l in routes):raise ValueError('Invalid daily owner routes')
+               return dict(countries=len(countries),motors=len(DAGILIM),routes={l:sahip(l) for l in routes})
+           
+          -def update(previous,seed,history,bank,now,start,get=fetch,*,owner_feed191=False,hades_feed192=False,previous_routes=None):
+          -    """All required days queried with overlap. No partial commits."""
+          +def update(previous,seed,history,bank,now,start,get=fetch,*,owner_feed191=False,hades_feed192=False,previous_routes=None,previous_held=None):
+          +    """All required days queried with overlap; only verified results committed."""
+               validate(previous);validate(seed)
+               if start>now or now-start>timedelta(days=7):raise ValueError('Daily recovery gap exceeds seven days')
+               checked=utc(seed['checked_at'])
+          @@ -89,9 +89,27 @@
+                   if exact and not cur:known+=1;continue
+                   if cur and not valid_transition(cur,rr):raise ValueError('Existing fixture changed')
+                   pending.append(rr)
+          -    additions=review_bank(pending,now)
+          -    result=merge(merged,additions,base,bank,now,get)
+          +    # Persist every unresolved team mismatch outside the calculation bank,
+          +    # so even after the overlap window closes it is retried, not discarded.
+          +    prior_held=[] if previous_held is None else previous_held
+          +    if not isinstance(prior_held,list):
+          +        raise ValueError('Invalid pending team review')
+          +    review_bank(prior_held,now)
+          +    current={identity(r):r for r in pending}
+          +    for r in prior_held:
+          +        if r['kind']!='matches' or r['lig'] not in routes or utc(r['tarih'])>=now:
+          +            raise ValueError('Invalid pending team review scope')
+          +        ident=identity(r)
+          +        if ident in current and current[ident]!=r:
+          +            # Keep the original unresolved evidence. Do not silently replace
+          +            # its team labels with a different scoreboard record.
+          +            print('SOURCE_HOLD_230_CHANGED',r['lig'],r['event_id'])
+          +        current[ident]=r
+          +    additions=review_bank(list(current.values()),now)
+          +    held=[]
+          +    result=merge(merged,additions,base,bank,now,get,held=held)
+               check_review_continuity(previous,result)
+          -    info=dict(schema=1,production=False,publication_blocked=True,live_verified=False,checked_at=now.isoformat(),window_start=start.isoformat(),league_count=len(routes),day_queries=sum(map(len,windows.values())),source_rows=len(seen),already_known=known,new_daily_results=len(pending),review_before=len(previous['records']),review_after=len(result['records']),review_sha256=result['sha256'],seed_sha256=seed['sha256'],owner_audit=audit)
+          +    info=dict(schema=1,production=False,publication_blocked=True,live_verified=False,checked_at=now.isoformat(),window_start=start.isoformat(),league_count=len(routes),day_queries=sum(map(len,windows.values())),source_rows=len(seen),already_known=known,new_daily_results=len(current)-len(held),review_before=len(previous['records']),review_after=len(result['records']),review_sha256=result['sha256'],seed_sha256=seed['sha256'],owner_audit=audit)
+          +    info.update(held_team_mismatch=held, held_team_mismatch_count=len(held))
+               if owner_feed191 or hades_feed192:info.update(scope_version=192 if hades_feed192 else 191,route_windows={l:{'start':route_starts[l].isoformat(),'days':[d.isoformat() for d in windows[l]]} for l in routes})
+               return result,info
+          --- v20_current_execution.py
+          +++ v20_current_execution.py
+          @@ -257,7 +257,7 @@
+                       from v20_daily_ingest190 import update
+                       seed=read('v20_data/verified_review192.json' if hades else 'v20_data/verified_review191.json' if all_owners else 'v20_data/verified_review189.json')
+                       start=utc(previous['output']['current_input']['daily_feed190']['checked_at']) if previous and 'daily_feed190' in previous['output']['current_input'] else utc(seed['checked_at'])
+          -            review,daily=update(review,seed,data['history.json'],bank,now,start,owner_feed191=all_owners,hades_feed192=hades,previous_routes=previous_daily.get('owner_audit',{}).get('routes'))
+          +            review,daily=update(review,seed,data['history.json'],bank,now,start,owner_feed191=all_owners,hades_feed192=hades,previous_routes=previous_daily.get('owner_audit',{}).get('routes'),previous_held=previous_daily.get('held_team_mismatch'))
+                       # Calculation time must follow completed source verification.
+                       now=datetime.now(timezone.utc)
+                   scope={'leagues':review_scope(args.owner_review)} if args.owner_review else {'leagues': __import__('v20_fixture_coverage').scope(), 'expanded': True} if args.expanded_leagues else {}
+          --- /dev/null
+          +++ test_v20_team_hold230.py
+          @@ -0,0 +1,54 @@
+          +import copy, unittest
+          +from datetime import datetime,timedelta,timezone
+          +from unittest.mock import patch
+          +from v20_review_merge189 import merge
+          +from v20_daily_ingest190 import update
+          +from v20_transfer189 import review_bank, OLD, RETAIN
+          +from v20_ingest_commit import payload_hash
+          +
+          +NOW=datetime(2026,12,19,tzinfo=timezone.utc)
+          +BANK={'gecmis':{},'fikstur':{},'karantina':{}}
+          +BAD=dict(lig='ita.1',ev='A',dep='B',tarih='2026-12-18T20:00:00+00:00',ev_gol=1,dep_gol=1,event_id='111',kaynaklar=['ESPN'],publish=False,home_team_id='1',away_team_id='2',kind='matches')
+          +GOOD=dict(BAD,event_id='222',ev='C',dep='D',home_team_id='3',away_team_id='4')
+          +HISTORY=[copy.deepcopy(OLD),copy.deepcopy(RETAIN)]
+          +PROOF=dict(event_id='401937487',league='arg.1',isolated_only=True,excluded=OLD,retained=RETAIN,excluded_sha256=payload_hash(OLD),retained_sha256=payload_hash(RETAIN),scoreboard_sha256='a'*64,summary_sha256='b'*64)
+          +MARKER=dict(schema=1,production=False,publication_blocked=True,proof=PROOF,base_sha256=payload_hash(HISTORY),effective_sha256=payload_hash([RETAIN]))
+          +
+          +def check(r,*args):
+          +    if r['event_id']=='111':raise ValueError('Team mismatch')
+          +    return b'verified'
+          +
+          +class TeamHold230(unittest.TestCase):
+          +    def test_only_new_team_mismatch_is_held(self):
+          +        prior=review_bank([],NOW)
+          +        incoming=review_bank([BAD,GOOD],NOW)
+          +        held=[]
+          +        with patch('v20_review_merge189.independent',side_effect=check),patch('v20_review_merge189.build',return_value={'rejected':[]}) as build:
+          +            result=merge(prior,incoming,[],BANK,NOW,held=held)
+          +            self.assertEqual(held,[BAD])
+          +            self.assertEqual(result['records'],[GOOD])
+          +            self.assertEqual(build.call_args.args[0]['records'],[GOOD])
+          +            with self.assertRaisesRegex(ValueError,'Team mismatch'):
+          +                merge(prior,incoming,[],BANK,NOW)
+          +        self.assertEqual(incoming['records'],[BAD,GOOD])
+          +    def test_other_error_still_blocks(self):
+          +        with patch('v20_review_merge189.independent',side_effect=ValueError('Score mismatch')):
+          +            with self.assertRaisesRegex(ValueError,'Score mismatch'):
+          +                merge(review_bank([],NOW),review_bank([BAD],NOW),[],BANK,NOW,held=[])
+          +    def test_daily_hold_then_recovery_outside_overlap(self):
+          +        prior=review_bank([],NOW-timedelta(hours=1))
+          +        def entries(l,d,*_):
+          +            return ([BAD,GOOD],2) if l=='ita.1' and d.isoformat()=='2026-12-18' else ([],0)
+          +        with patch('v20_daily_ingest190.make_view',return_value=MARKER),patch('v20_daily_ingest190.entries',side_effect=entries),patch('v20_review_merge189.independent',side_effect=check),patch('v20_review_merge189.build',return_value={'rejected':[]}):
+          +            result,info=update(prior,prior,HISTORY,BANK,NOW,NOW-timedelta(hours=1))
+          +        self.assertEqual(result['records'],[GOOD])
+          +        self.assertEqual(info['held_team_mismatch'],[BAD])
+          +        self.assertEqual(info['new_daily_results'],1)
+          +        later=NOW+timedelta(days=3)
+          +        with patch('v20_daily_ingest190.make_view',return_value=MARKER),patch('v20_daily_ingest190.entries',return_value=([],0)),patch('v20_review_merge189.independent',return_value=b'verified'),patch('v20_review_merge189.build',return_value={'rejected':[]}):
+          +            restored,report=update(result,prior,HISTORY,BANK,later,NOW,previous_held=info['held_team_mismatch'])
+          +        self.assertEqual({x['event_id'] for x in restored['records']},{'111','222'})
+          +        self.assertEqual(report['held_team_mismatch'],[])
+          +        self.assertEqual(report['new_daily_results'],1)
+          +
+          +if __name__=='__main__':unittest.main()
+          V20_PATCH_230
+          sha256sum -c <<'V20_HASH_230'
+          a119ea2fc45f1386577eff3453c4706b4cd35c163d0c66e9a0306e0f21fe7a07  v20_review_merge189.py
+          7b2ddbce35a3230c6db3d5a7e5be3ac37f7016a733007f03305221e2d5b1645a  v20_daily_ingest190.py
+          7d5bf7914b795d21eb5fef09272dd8ad536871686dcf0d2db05eddf8b8fdf069  v20_current_execution.py
+          a2dae8caf012cf817348ff9513bec7051560dd8c91719abd9f02b9377169d9d6  test_v20_team_hold230.py
+          V20_HASH_230
       - name: Automatically select safe state restore or first installation
         id: state
         env:
@@ -2060,6 +2228,174 @@ jobs:
           d57c994906998414b68c49bc85ef7a19a81374c1f30542c2048d28d402d8d0ad  v20_ana206.py
           6170504f74c32897f581313bff6fb1f175413a61bea585f50f4666ca11bcfcec  test_v20_source229.py
           V20_HASH_229
+          patch --batch --forward -p0 <<'V20_PATCH_230'
+          --- v20_review_merge189.py
+          +++ v20_review_merge189.py
+          @@ -12,15 +12,34 @@
+           from v20_security import guard
+           from v20_run_lock import workspace_lock
+           
+          -def merge(previous,incoming,history,bank,now,get=fetch):
+          +def merge(previous,incoming,history,bank,now,get=fetch,*,held=None):
+               validate(previous);validate(incoming)
+               if any(utc(x['checked_at'])>now for x in (previous,incoming)):
+                   raise ValueError('Future review')
+               if any(r['kind']!='matches' for r in incoming['records']):raise ValueError('Only historical results allowed')
+               def source(r):
+          -        return f"{BASE}/{r['lig']}/summary?event={r['event_id']}",independent(r,now,get)
+          +        url=f"{BASE}/{r['lig']}/summary?event={r['event_id']}"
+          +        try:
+          +            return r,url,independent(r,now,get)
+          +        except ValueError as exc:
+          +            # Only newly supplied rows may be held, and only this precise
+          +            # verification failure. All other errors remain transaction-fatal.
+          +            if held is None or str(exc)!='Team mismatch':
+          +                raise
+          +            return r,url,None
+               with ThreadPoolExecutor(max_workers=4) as pool:
+          -        cached=dict(pool.map(source,incoming['records']))
+          +        checked=list(pool.map(source,incoming['records']))
+          +    cached={}
+          +    verified=[]
+          +    for r,url,raw in checked:
+          +        if raw is None:
+          +            held.append(r)
+          +            print('SOURCE_HOLD_230',r['lig'],r['event_id'],r['ev'],r['dep'],'Team mismatch')
+          +        else:
+          +            cached[url]=raw
+          +            verified.append(r)
+          +    if len(verified)!=len(incoming['records']):
+          +        incoming=review_bank(verified,now)
+               candidate=build(incoming,history,bank,now,lambda url:cached[url])
+               if candidate['rejected']:raise ValueError('Result verification rejected')
+               old={identity(r):r for r in previous['records']}
+          --- v20_daily_ingest190.py
+          +++ v20_daily_ingest190.py
+          @@ -1,6 +1,6 @@
+           """Fresh, bounded verified-result ingestion for the 21 reviewed leagues.
+           
+          -Prepare in memory. Any source failure or ambiguous result blocks the transaction.
+          +Prepare in memory. Unverified new team mismatches are held for retry; other failures block the transaction.
+           Never write source history, original motors, or production picks.
+           """
+           from concurrent.futures import ThreadPoolExecutor
+          @@ -25,8 +25,8 @@
+               if len(set(routes))!=len(routes) or any(sahip(l) is None for l in routes):raise ValueError('Invalid daily owner routes')
+               return dict(countries=len(countries),motors=len(DAGILIM),routes={l:sahip(l) for l in routes})
+           
+          -def update(previous,seed,history,bank,now,start,get=fetch,*,owner_feed191=False,hades_feed192=False,previous_routes=None):
+          -    """All required days queried with overlap. No partial commits."""
+          +def update(previous,seed,history,bank,now,start,get=fetch,*,owner_feed191=False,hades_feed192=False,previous_routes=None,previous_held=None):
+          +    """All required days queried with overlap; only verified results committed."""
+               validate(previous);validate(seed)
+               if start>now or now-start>timedelta(days=7):raise ValueError('Daily recovery gap exceeds seven days')
+               checked=utc(seed['checked_at'])
+          @@ -89,9 +89,27 @@
+                   if exact and not cur:known+=1;continue
+                   if cur and not valid_transition(cur,rr):raise ValueError('Existing fixture changed')
+                   pending.append(rr)
+          -    additions=review_bank(pending,now)
+          -    result=merge(merged,additions,base,bank,now,get)
+          +    # Persist every unresolved team mismatch outside the calculation bank,
+          +    # so even after the overlap window closes it is retried, not discarded.
+          +    prior_held=[] if previous_held is None else previous_held
+          +    if not isinstance(prior_held,list):
+          +        raise ValueError('Invalid pending team review')
+          +    review_bank(prior_held,now)
+          +    current={identity(r):r for r in pending}
+          +    for r in prior_held:
+          +        if r['kind']!='matches' or r['lig'] not in routes or utc(r['tarih'])>=now:
+          +            raise ValueError('Invalid pending team review scope')
+          +        ident=identity(r)
+          +        if ident in current and current[ident]!=r:
+          +            # Keep the original unresolved evidence. Do not silently replace
+          +            # its team labels with a different scoreboard record.
+          +            print('SOURCE_HOLD_230_CHANGED',r['lig'],r['event_id'])
+          +        current[ident]=r
+          +    additions=review_bank(list(current.values()),now)
+          +    held=[]
+          +    result=merge(merged,additions,base,bank,now,get,held=held)
+               check_review_continuity(previous,result)
+          -    info=dict(schema=1,production=False,publication_blocked=True,live_verified=False,checked_at=now.isoformat(),window_start=start.isoformat(),league_count=len(routes),day_queries=sum(map(len,windows.values())),source_rows=len(seen),already_known=known,new_daily_results=len(pending),review_before=len(previous['records']),review_after=len(result['records']),review_sha256=result['sha256'],seed_sha256=seed['sha256'],owner_audit=audit)
+          +    info=dict(schema=1,production=False,publication_blocked=True,live_verified=False,checked_at=now.isoformat(),window_start=start.isoformat(),league_count=len(routes),day_queries=sum(map(len,windows.values())),source_rows=len(seen),already_known=known,new_daily_results=len(current)-len(held),review_before=len(previous['records']),review_after=len(result['records']),review_sha256=result['sha256'],seed_sha256=seed['sha256'],owner_audit=audit)
+          +    info.update(held_team_mismatch=held, held_team_mismatch_count=len(held))
+               if owner_feed191 or hades_feed192:info.update(scope_version=192 if hades_feed192 else 191,route_windows={l:{'start':route_starts[l].isoformat(),'days':[d.isoformat() for d in windows[l]]} for l in routes})
+               return result,info
+          --- v20_current_execution.py
+          +++ v20_current_execution.py
+          @@ -257,7 +257,7 @@
+                       from v20_daily_ingest190 import update
+                       seed=read('v20_data/verified_review192.json' if hades else 'v20_data/verified_review191.json' if all_owners else 'v20_data/verified_review189.json')
+                       start=utc(previous['output']['current_input']['daily_feed190']['checked_at']) if previous and 'daily_feed190' in previous['output']['current_input'] else utc(seed['checked_at'])
+          -            review,daily=update(review,seed,data['history.json'],bank,now,start,owner_feed191=all_owners,hades_feed192=hades,previous_routes=previous_daily.get('owner_audit',{}).get('routes'))
+          +            review,daily=update(review,seed,data['history.json'],bank,now,start,owner_feed191=all_owners,hades_feed192=hades,previous_routes=previous_daily.get('owner_audit',{}).get('routes'),previous_held=previous_daily.get('held_team_mismatch'))
+                       # Calculation time must follow completed source verification.
+                       now=datetime.now(timezone.utc)
+                   scope={'leagues':review_scope(args.owner_review)} if args.owner_review else {'leagues': __import__('v20_fixture_coverage').scope(), 'expanded': True} if args.expanded_leagues else {}
+          --- /dev/null
+          +++ test_v20_team_hold230.py
+          @@ -0,0 +1,54 @@
+          +import copy, unittest
+          +from datetime import datetime,timedelta,timezone
+          +from unittest.mock import patch
+          +from v20_review_merge189 import merge
+          +from v20_daily_ingest190 import update
+          +from v20_transfer189 import review_bank, OLD, RETAIN
+          +from v20_ingest_commit import payload_hash
+          +
+          +NOW=datetime(2026,12,19,tzinfo=timezone.utc)
+          +BANK={'gecmis':{},'fikstur':{},'karantina':{}}
+          +BAD=dict(lig='ita.1',ev='A',dep='B',tarih='2026-12-18T20:00:00+00:00',ev_gol=1,dep_gol=1,event_id='111',kaynaklar=['ESPN'],publish=False,home_team_id='1',away_team_id='2',kind='matches')
+          +GOOD=dict(BAD,event_id='222',ev='C',dep='D',home_team_id='3',away_team_id='4')
+          +HISTORY=[copy.deepcopy(OLD),copy.deepcopy(RETAIN)]
+          +PROOF=dict(event_id='401937487',league='arg.1',isolated_only=True,excluded=OLD,retained=RETAIN,excluded_sha256=payload_hash(OLD),retained_sha256=payload_hash(RETAIN),scoreboard_sha256='a'*64,summary_sha256='b'*64)
+          +MARKER=dict(schema=1,production=False,publication_blocked=True,proof=PROOF,base_sha256=payload_hash(HISTORY),effective_sha256=payload_hash([RETAIN]))
+          +
+          +def check(r,*args):
+          +    if r['event_id']=='111':raise ValueError('Team mismatch')
+          +    return b'verified'
+          +
+          +class TeamHold230(unittest.TestCase):
+          +    def test_only_new_team_mismatch_is_held(self):
+          +        prior=review_bank([],NOW)
+          +        incoming=review_bank([BAD,GOOD],NOW)
+          +        held=[]
+          +        with patch('v20_review_merge189.independent',side_effect=check),patch('v20_review_merge189.build',return_value={'rejected':[]}) as build:
+          +            result=merge(prior,incoming,[],BANK,NOW,held=held)
+          +            self.assertEqual(held,[BAD])
+          +            self.assertEqual(result['records'],[GOOD])
+          +            self.assertEqual(build.call_args.args[0]['records'],[GOOD])
+          +            with self.assertRaisesRegex(ValueError,'Team mismatch'):
+          +                merge(prior,incoming,[],BANK,NOW)
+          +        self.assertEqual(incoming['records'],[BAD,GOOD])
+          +    def test_other_error_still_blocks(self):
+          +        with patch('v20_review_merge189.independent',side_effect=ValueError('Score mismatch')):
+          +            with self.assertRaisesRegex(ValueError,'Score mismatch'):
+          +                merge(review_bank([],NOW),review_bank([BAD],NOW),[],BANK,NOW,held=[])
+          +    def test_daily_hold_then_recovery_outside_overlap(self):
+          +        prior=review_bank([],NOW-timedelta(hours=1))
+          +        def entries(l,d,*_):
+          +            return ([BAD,GOOD],2) if l=='ita.1' and d.isoformat()=='2026-12-18' else ([],0)
+          +        with patch('v20_daily_ingest190.make_view',return_value=MARKER),patch('v20_daily_ingest190.entries',side_effect=entries),patch('v20_review_merge189.independent',side_effect=check),patch('v20_review_merge189.build',return_value={'rejected':[]}):
+          +            result,info=update(prior,prior,HISTORY,BANK,NOW,NOW-timedelta(hours=1))
+          +        self.assertEqual(result['records'],[GOOD])
+          +        self.assertEqual(info['held_team_mismatch'],[BAD])
+          +        self.assertEqual(info['new_daily_results'],1)
+          +        later=NOW+timedelta(days=3)
+          +        with patch('v20_daily_ingest190.make_view',return_value=MARKER),patch('v20_daily_ingest190.entries',return_value=([],0)),patch('v20_review_merge189.independent',return_value=b'verified'),patch('v20_review_merge189.build',return_value={'rejected':[]}):
+          +            restored,report=update(result,prior,HISTORY,BANK,later,NOW,previous_held=info['held_team_mismatch'])
+          +        self.assertEqual({x['event_id'] for x in restored['records']},{'111','222'})
+          +        self.assertEqual(report['held_team_mismatch'],[])
+          +        self.assertEqual(report['new_daily_results'],1)
+          +
+          +if __name__=='__main__':unittest.main()
+          V20_PATCH_230
+          sha256sum -c <<'V20_HASH_230'
+          a119ea2fc45f1386577eff3453c4706b4cd35c163d0c66e9a0306e0f21fe7a07  v20_review_merge189.py
+          7b2ddbce35a3230c6db3d5a7e5be3ac37f7016a733007f03305221e2d5b1645a  v20_daily_ingest190.py
+          7d5bf7914b795d21eb5fef09272dd8ad536871686dcf0d2db05eddf8b8fdf069  v20_current_execution.py
+          a2dae8caf012cf817348ff9513bec7051560dd8c91719abd9f02b9377169d9d6  test_v20_team_hold230.py
+          V20_HASH_230
       - uses: actions/download-artifact@v4
         with:
           name: v20-durable-state
