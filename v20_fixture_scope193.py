@@ -16,7 +16,12 @@ def partition(report):
         if row['status']=='REVIEW_REQUIRED':good.append(row)
         elif l in HELD and row.get('error')==ERROR and row.get('fixtures')==[]:
             held[l]='HTTP_400'
-        else:raise ValueError('Fixture source verification incomplete: '+l)
+        else:
+            raise ValueError(
+                f"Fixture verification failed: {l}, "
+                f"status={row.get('status')}, "
+                f"error={row.get('error')}"
+            )
     proof=dict(requested=list(requested),verified=[r['league'] for r in good],held=held)
     validate_scope(proof)
     return dict(report,leagues=good),proof
