@@ -1117,349 +1117,223 @@ jobs:
           7d5bf7914b795d21eb5fef09272dd8ad536871686dcf0d2db05eddf8b8fdf069  v20_current_execution.py
           a2dae8caf012cf817348ff9513bec7051560dd8c91719abd9f02b9377169d9d6  test_v20_team_hold230.py
           V20_HASH_230
-          patch --batch --forward -p0 <<'V20_PATCH_231'
-          --- test_v20_banko218.py
-          +++ test_v20_banko218.py
-          @@ -39,7 +39,8 @@
-                   a=self.row(1,p=.79);b=self.row(2,high=True);c=self.row(3,'fra.1');d=self.row(4)
-                   e=dict(self.row(5),source_sha256='bad')
-                   s,_=advance(initial(),[a,b,c,d,d,e],self.sources({'PUSULA X':[a,b,c,d,e]},{}),self.n)
-          -        self.assertFalse(s['records'])
-          +        self.assertEqual(set(s['records']),{'espn:eng.1:1'})
-          +        self.assertEqual(s['records']['espn:eng.1:1']['p'],.79)
-               def test_verified_result(self):
-                   a=self.row(1)
-                   s,_=advance(initial(),[a],self.sources({'ANA MOTOR':[a]},{}),self.n)
-          --- test_v20_mersin216.py
-          +++ test_v20_mersin216.py
-          @@ -19,7 +19,13 @@
-                       self.assertTrue(all(r['pick']['line']>=2.5 for r in out[m]))
-                   self.assertNotIn('fra.1',{r['league'] for r in out['MERSIN']})
-                   self.assertTrue(all('pick' not in r for r in out['RADAR X']))
-          -        self.assertIsNone(selection([.99,.60,.50,.40,.30,.20],True))
-          +        original=[.99,.60,.50,.40,.30,.20]
-          +        pick=selection(original,True)
-          +        self.assertEqual(pick['p'],original[int(pick['line']-1.5)])
-          +        self.assertGreaterEqual(pick['line'],2.5)
-          +        self.assertFalse(pick['high'])
-          +        self.assertTrue(selection(original,False)['high'])
-          +        self.assertIsNone(selection([1,0,0,0,0,0],True))
-               def test_archive_banko_and_results(self):
-                   out,misses=forecasts(self.fixtures,self.history,self.now,self.now+timedelta(days=1))
-                   s,_=advance(initial(),self.fixtures,out,self.now)
-          --- /dev/null
-          +++ test_v20_rank231.py
-          @@ -0,0 +1,31 @@
-          +import unittest
-          +from datetime import datetime,timedelta,timezone
-          +from v20_mersin216 import selection
-          +from v20_haftalik207 import select_weekly,week_bounds
-          +from v20_firsat210 import choose_opportunities
-          +from v20_top213 import rank_top
-          +
-          +class RankTests(unittest.TestCase):
-          +    def test_native_vector(self):
-          +        v=[.96,.70,.69,.65,.42,.30]
-          +        x=selection(v,True)
-          +        self.assertGreaterEqual(x['line'],2.5)
-          +        self.assertEqual(x['p'],v[int(x['line']-1.5)])
-          +        self.assertLess(x['p'],.8)
-          +        self.assertFalse(x['high'])
-          +        self.assertTrue(selection(v,False)['high'])
-          +        self.assertIsNone(selection([1,0,0,0,0,0],True))
-          +        self.assertIsNone(selection([.5,1,0,0,0,0],True))
-          +    def test_downstream_preserves_probability(self):
-          +        now=datetime(2026,12,19,4,tzinfo=timezone.utc)
-          +        _,end=week_bounds(now)
-          +        def row(i,p,high=False,line=2.5):
-          +            return dict(id=str(i),league='eng.1',home_id=str(i*2),away_id=str(i*2+1),kickoff=now+timedelta(hours=2),pick=dict(line=line,p=p,high=high))
-          +        a,b,c,d=row(1,.72),row(2,.77),row(3,.95,True),row(4,.99,line=1.5)
-          +        rows=[a,b,c,d]
-          +        self.assertEqual(select_weekly(rows,now,end),[b,a])
-          +        self.assertEqual(choose_opportunities(rows,now,end,1),[b])
-          +        top=rank_top([('MOTOR',rows)],[],now,end)
-          +        self.assertEqual([r['pick']['p'] for r in top],[.77,.72])
-          +
-          +if __name__=='__main__':unittest.main()
-          --- v20_banko218.py
-          +++ v20_banko218.py
-          @@ -21,7 +21,7 @@
-           FILE='banko218.json'
-           ENGINES=('ANA MOTOR','KARTAL','ASLAN','YILDIZ','FIRSAT','GOL KEŞİF',*MERSIN,*OLYMPUS)
-           LINES=(2.5,3.5,4.5,5.5,6.5)
-          -MIN=.80
-          +MIN=0.0  # no fixed confidence floor
-           
-           def allowed(engine,league):
-               if engine in MERSIN:return mersin_allowed(engine,league)
-          @@ -64,7 +64,7 @@
-                   if mid!='espn:'+b['league']+':'+b['event_id'] or not hex64(b.get('binding_sha256')) or not all(b.get(k) for k in ('home_team_id','away_team_id')) or b['event_id'] in event_ids:
-                       raise ValueError('Duplicate or unverified fixture')
-                   event_ids.add(b['event_id'])
-          -        if r['engine'] not in ENGINES or not allowed(r['engine'],b['league']) or r['kind'] not in ('day','week') or r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not MIN<=r['p']<=1:
-          +        if r['engine'] not in ENGINES or not allowed(r['engine'],b['league']) or r['kind'] not in ('day','week') or r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not MIN<r['p']<=1:
-                       raise ValueError('Invalid banko selection')
-                   at=utc(r['recorded_at']);kick=utc(b['kickoff'])
-                   if not utc(b['bound_at'])<=at<kick:raise ValueError('Late banko')
-          @@ -97,7 +97,7 @@
-                       try:
-                           mid=identity(r);f=fs[mid];p=r['pick'];b=binding(f)
-                           if b['event_id'] in used or not same(b,r) or not allowed(m,b['league']) or not now<r['kickoff']<end:continue
-          -                if not p or p['high'] is not False or p['line'] not in LINES or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not MIN<=p['p']<=1:continue
-          +                if not p or p['high'] is not False or p['line'] not in LINES or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not MIN<p['p']<=1:continue
-                           valid_binding(mid,b)
-                           if not hex64(b['binding_sha256']) or utc(b['bound_at'])>now:continue
-                           item=dict(binding=b,engine=m,line=p['line'],p=p['p'])
-          @@ -204,7 +204,7 @@
-               data=json.dumps(dict(rows=display_rows(s,catalog),engines=ENGINES,day=now.date().isoformat(),week=w0.date().isoformat(),ready=ready),ensure_ascii=False,allow_nan=False).replace('<',r'\u003c')
-               return '''<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Banko Merkezi</title><style>
-           *{box-sizing:border-box}body{margin:0;background:#0e1421;color:#edf2fb;font:15px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:12px}a{color:#8fcaff}h1{font-size:25px}small{color:#b4c1d5;display:block}button,select{min-height:44px;border:1px solid #40516a;border-radius:9px;background:#172235;color:inherit;font:inherit;padding:8px;width:100%}button[aria-pressed=true]{color:#7be5a7;border-color:#7be5a7}.tabs,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stat{background:#172235;border:1px solid #34455d;border-radius:9px;padding:7px 2px;text-align:center;font-size:clamp(10px,2.8vw,14px)}.stat b{display:block;font-size:20px}.good{color:#7be5a7}.bad{color:#ff8490}.pending{color:#ffd278}.motor{color:#ffd278;font-weight:700}article{border-bottom:1px solid #40516a;padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(64px,auto);gap:8px;overflow-wrap:anywhere}.right{text-align:right;align-self:center}.team{font-weight:700}.list{background:#172235;border:1px solid #34455d;border-radius:12px;padding:11px}label{display:block;margin:10px 0 5px}summary{cursor:pointer}p{overflow-wrap:anywhere}
-          -</style></head><body><main><a href="index.html">← Ana panel</a><h1>BANKO MERKEZİ</h1><div class="tabs"><button id="day">Günlük · 2/motor</button><button id="week">Haftalık · 2/motor</button></div><small>2.5 ÜST ve üzeri · yüksek riskli seçim yok · %80 model eşiği · aynı maç sadece bir kez. Garanti değildir.</small><label for="period">Dönem (UTC)</label><select id="period"></select><label for="engine">Motor</label><select id="engine"><option value="">Tüm motorlar</option></select><div class="stats" id="stats"></div><p id="count"></p><details><summary>Motor bazında 2 seçim hedefi</summary><div id="coverage"></div></details><label for="status">Durum</label><select id="status"><option>Tümü</option><option>Doğru</option><option>Yanlış</option><option>Bekleyen</option></select><div class="list" id="rows"></div></main><script type="application/json" id="data">'''+data+'''</script><script>
-          +</style></head><body><main><a href="index.html">← Ana panel</a><h1>BANKO MERKEZİ</h1><div class="tabs"><button id="day">Günlük · 2/motor</button><button id="week">Haftalık · 2/motor</button></div><small>2.5 ÜST ve üzeri · yüksek riskli seçim yok · orijinal model olasılığına göre sıralama; sabit yüzde barajı yok · aynı maç sadece bir kez. Garanti değildir.</small><label for="period">Dönem (UTC)</label><select id="period"></select><label for="engine">Motor</label><select id="engine"><option value="">Tüm motorlar</option></select><div class="stats" id="stats"></div><p id="count"></p><details><summary>Motor bazında 2 seçim hedefi</summary><div id="coverage"></div></details><label for="status">Durum</label><select id="status"><option>Tümü</option><option>Doğru</option><option>Yanlış</option><option>Bekleyen</option></select><div class="list" id="rows"></div></main><script type="application/json" id="data">'''+data+'''</script><script>
-           const $=id=>document.getElementById(id),d=JSON.parse($("data").textContent),el=(t,s)=>{const e=document.createElement(t);e.textContent=s;return e};let kind="day";
-           for(const m of d.engines)$("engine").append(new Option(m,m));const query=new URLSearchParams(location.search);if(d.engines.includes(query.get("motor")))$("engine").value=query.get("motor");
-           function tabs(k){kind=k;for(const x of ["day","week"])$(x).setAttribute("aria-pressed",String(x===k));const sel=$("period");sel.replaceChildren();for(const p of [...new Set([d[k],...d.rows.filter(r=>r.kind===k).map(r=>r.period)])].sort().reverse())sel.append(new Option(p,p));sel.value=d[k];render()}
-          --- v20_firsat210.py
-          +++ v20_firsat210.py
-          @@ -4,7 +4,7 @@
-           from math import isfinite
-           
-           PAGE = 'v20_firsat210.html'
-          -MIN_CONFIDENCE = .85
-          +MIN_CONFIDENCE = 0.0
-           DAILY_LIMIT = 3
-           WEEKLY_LIMIT = 7
-           LINES = (2.5, 3.5, 4.5, 5.5, 6.5)
-          @@ -23,7 +23,7 @@
-                   p = pick.get('p')
-                   if (pick.get('high') is not False or pick.get('line') not in LINES
-                           or type(p) not in (int,float) or not isfinite(p)
-          -                or not MIN_CONFIDENCE <= p <= 1):
-          +                or not MIN_CONFIDENCE < p <= 1):
-                       continue
-                   eligible.append(dict(row, pick=dict(pick)))
-               ranked = sorted(eligible, key=lambda r: (-r['pick']['line'],
-          @@ -53,7 +53,7 @@
-           </style></head><body><main><a href="index.html">← Ana panel</a><h1>FIRSAT TAHMİNLERİ</h1>
-           <div class="tabs"><button id="dailyTab" aria-pressed="true">Günlük · {len(daily)}/{DAILY_LIMIT}</button>
-           <button id="weeklyTab" aria-pressed="false">Haftalık · {len(weekly)}/{WEEKLY_LIMIT}</button></div>
-          -<section><b>2.5 ÜST ve üzeri · En az %85 model olasılığı</b>
-          +<section><b>2.5 ÜST ve üzeri · Sabit yüzde barajı yok; model sıralaması</b>
-           <p>Yüksek risk sınıfı yok. Yeterli aday bulunamazsa liste eksik kalabilir.</p>
-           <small>Güncelleme: {updated:%d.%m.%Y %H:%M} UTC · Kaynak model olasılığıdır, gerçek başarı garantisi değildir.</small></section>
-           <div id="daily"><p>{updated:%d.%m.%Y} · Günlük</p><div id="dailyExpired" hidden>Bu günlük liste sona erdi.</div><div id="dailyRows">{cards(daily)}</div></div>
-          --- v20_haftalik207.py
-          +++ v20_haftalik207.py
-          @@ -4,7 +4,7 @@
-           from math import isfinite
-           
-           PAGE = 'v20_haftalik207.html'
-          -MIN_CONFIDENCE = 0.80
-          +MIN_CONFIDENCE = 0.0
-           DAYS = ('Salı','Çarşamba','Perşembe','Cuma','Cumartesi','Pazar','Pazartesi')
-           LINES = (2.5, 3.5, 4.5, 5.5, 6.5)
-           
-          @@ -35,7 +35,7 @@
-                   if p.get('high') is not False or p.get('line') not in LINES:
-                       continue
-                   confidence = p.get('p')
-          -        if type(confidence) not in (int, float) or not isfinite(confidence) or not MIN_CONFIDENCE <= confidence <= 1:
-          +        if type(confidence) not in (int, float) or not isfinite(confidence) or not MIN_CONFIDENCE < confidence <= 1:
-                       continue
-                   selected.append(dict(row, pick=dict(p)))
-               return sorted(selected, key=lambda row: (row['kickoff'], -row['pick']['p'], row['id']))
-          @@ -72,7 +72,7 @@
-           </style></head><body><main><a href="index.html">← Ana panel</a>
-           <h1>HAFTALIK TAHMİN MERKEZİ</h1>
-           <p>{start:%d.%m.%Y} – {end-timedelta(days=1):%d.%m.%Y} · UTC</p>
-          -<section><b>{len(rows)} yaklaşan tahmin · 0 yüksek riskli seçim</b><p>2.5 ÜST ve üzeri · Model olasılığı en az %80</p>
-          +<section><b>{len(rows)} yaklaşan tahmin · 0 yüksek riskli seçim</b><p>2.5 ÜST ve üzeri · Sabit yüzde barajı yok; ana motorun özgün seçimleri</p>
-           <small>Ana motorun seçtiği tahminler. Yüksek riskli sınıf hariç; sonuç garantisi veya doğrulanmış başarı oranı değildir. Güncelleme: {updated:%d.%m.%Y %H:%M} UTC.</small></section>
-           <details><summary>Haftalık kaynak hataları: {len(failures)}</summary><ul>{errors or '<li>Yok</li>'}</ul></details>
-           <div id="expired" hidden>Bu hafta sona erdi. Yeni Action çalıştırılmalı.</div>
-          --- v20_mersin216.py
-          +++ v20_mersin216.py
-          @@ -17,7 +17,7 @@
-           ENGINES=(*OWNERS,'MERSIN')
-           MENU=(*ENGINES,'RADAR X')
-           LINES=mm.LINES
-          -BANKO_MIN=.80
-          +BANKO_MIN=0.0  # retained import compatibility; no probability floor
-           
-           def allowed(engine,league):
-               owner=sahip(league)
-          @@ -28,11 +28,12 @@
-           
-           def selection(p,robust):
-               if not valid_vector(p):return None
-          -    eligible=[(l,x) for l,x in zip(LINES,p) if l>=2.5 and x>=.65]
-          -    safe=[(l,x) for l,x in eligible if x>=.75] if robust else []
-          -    if not eligible:return None
-          -    l,x=(safe or eligible)[-1]
-          -    return dict(line=l,p=x,high=not bool(safe))
-          +    # The original Olympus TOP20_MIX ranking balances market and probability.
-          +    # Neither the probabilities nor any underlying LAB formulas are changed.
-          +    eligible=[(l,x) for l,x in zip(LINES,p) if l>=2.5]
-          +    l,x=max(eligible,key=lambda z:(z[1]*(z[0]/2.5)**.35,z[1],-z[0]))
-          +    if x==0:return None  # structurally impossible event, not a confidence floor
-          +    return dict(line=l,p=x,high=not robust)
-           
-           def forecasts(fixtures,history,now,end,*,analyses=None):
-               result={m:[] for m in MENU}; misses={m:Counter() for m in MENU}
-          @@ -64,7 +65,7 @@
-                       if analyses is not None and valid_vector(v):
-                           record_analysis(analyses,m,f,v,now,len(past))
-                       if not pick:
-          -                misses[m]['2.5+ eşiği veya model verisi yetersiz']+=1
-          +                misses[m]['Geçerli 2.5+ model çıktısı yok']+=1
-                           continue
-                       # Never copy ANA/KARTAL selection or a foreign fixture.
-                       row={k:f[k] for k in ('id','league','home','away','home_id','away_id','kickoff') if k in f}
-          @@ -163,7 +164,7 @@
-           else if(mode==="perf"){const exact=arch.filter(r=>r.pick.line===2.5);const good=exact.filter(r=>r.status==="Doğru").length,bad=exact.filter(r=>r.status==="Yanlış").length;out.append(make("p",good+" doğru · "+bad+" yanlış · "+(exact.length-good-bad)+" bekleyen · Başarı "+(good+bad?"%"+(100*good/(good+bad)).toFixed(1):"—")));for(let l=2.5;l<=2.5;l++){const a=arch.filter(r=>r.pick.line===l),g=a.filter(r=>r.status==="Doğru").length,w=a.filter(r=>r.status==="Yanlış").length;out.append(make("p",l.toFixed(1)+" ÜST · "+g+" doğru / "+w+" yanlış · "+(g+w?"%"+(100*g/(g+w)).toFixed(1):"—")))}$("info").textContent="Sadece doğrulanmış normal süre sonuçları";return}
-           else if(mode==="archive")list=arch;
-           else if(mode==="past")list=arch.filter(r=>r.status!=="Bekleyen");
-          -else if(mode==="banko"){const ids=d.banko[engine+"|"+d.today]||[];list=d.ready?ids.map(id=>arch.find(r=>r.mid===id)).filter(Boolean):active.filter(r=>!r.pick.high&&r.pick.p>=.80).sort(rank).slice(0,2);info=list.length+"/2 güçlü seçim · garanti değil";}
-          +else if(mode==="banko"){const ids=d.banko[engine+"|"+d.today]||[];list=d.ready?ids.map(id=>arch.find(r=>r.mid===id)).filter(Boolean):active.filter(r=>!r.pick.high&&r.pick.p>0).sort(rank).slice(0,2);info=list.length+"/2 güçlü seçim · garanti değil";}
-           else if(mode==="top5"||mode==="top10")list=[...active].sort(rank).slice(0,mode==="top5"?5:10);
-           else if(mode==="top20"||mode==="mix"){list=[...(mode==="mix"?rolling:week)].sort(rank).slice(0,20);if(mode==="mix")info="7 günlük farklı gol marketlerinin en yüksek model olasılıkları."}
-           else if(mode==="week"){list=merge(week,analysisWeek);info="Haftalık seçimler ve ayrı model analizleri"}
-          --- v20_mersin_arsiv216.py
-          +++ v20_mersin_arsiv216.py
-          @@ -56,7 +56,7 @@
-                       raise ValueError('Invalid scoped vector')
-                   if not utc(b['bound_at'])<=utc(p['recorded_at'])<utc(b['kickoff']) or utc(p['recorded_at']).date()!=utc(b['kickoff']).date():
-                       raise ValueError('Late or out-of-day pick')
-          -        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not .65<=p['p']<=1 or type(p['high']) is not bool:
-          +        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not 0<p['p']<=1 or type(p['high']) is not bool:
-                       raise ValueError('Invalid pick')
-                   group=(p['engine'],utc(b['kickoff']).date())
-                   totals[group]+=1; risks[group]+=p['high']
-          @@ -108,7 +108,7 @@
-                           valid_binding(mid,b)
-                           if not same(b,r) or not same(b,f) or not hex64(b['binding_sha256']) or utc(b['bound_at'])>at:
-                               raise ValueError('Source identity')
-          -                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not .65<=p['p']<=1 or type(p['high']) is not bool:
-          +                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not 0<p['p']<=1 or type(p['high']) is not bool:
-                               raise ValueError('Pick')
-                       except (ValueError,KeyError,TypeError):
-                           report['binding_failed']+=1;continue
-          --- v20_olympus217.py
-          +++ v20_olympus217.py
-          @@ -63,7 +63,7 @@
-                           except (KeyError,TypeError,ValueError):
-                               misses[m]['Motor çıktısı yok veya geçersiz']+=1;continue
-                           if not pick:
-          -                    misses[m]['2.5+ eşiği sağlanmadı']+=1;continue
-          +                    misses[m]['Geçerli 2.5+ model çıktısı yok']+=1;continue
-                           row={k:f[k] for k in ('id','league','home','away','home_id','away_id','kickoff') if k in f}
-                           result[m].append(dict(row,pick=pick,probabilities=v,history_n=len(past)))
-               for m in ENGINES:
-          --- v20_olympus_arsiv217.py
-          +++ v20_olympus_arsiv217.py
-          @@ -56,7 +56,7 @@
-                       raise ValueError('Invalid scoped vector')
-                   if not utc(b['bound_at'])<=utc(p['recorded_at'])<utc(b['kickoff']) or utc(p['recorded_at']).date()!=utc(b['kickoff']).date():
-                       raise ValueError('Late or out-of-day pick')
-          -        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not .65<=p['p']<=1 or type(p['high']) is not bool:
-          +        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not 0<p['p']<=1 or type(p['high']) is not bool:
-                       raise ValueError('Invalid pick')
-                   group=(p['engine'],utc(b['kickoff']).date())
-                   totals[group]+=1; risks[group]+=p['high']
-          @@ -108,7 +108,7 @@
-                           valid_binding(mid,b)
-                           if not same(b,r) or not same(b,f) or not hex64(b['binding_sha256']) or utc(b['bound_at'])>at:
-                               raise ValueError('Source identity')
-          -                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not .65<=p['p']<=1 or type(p['high']) is not bool:
-          +                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not 0<p['p']<=1 or type(p['high']) is not bool:
-                               raise ValueError('Pick')
-                       except (ValueError,KeyError,TypeError):
-                           report['binding_failed']+=1;continue
-          --- v20_performans219.py
-          +++ v20_performans219.py
-          @@ -68,7 +68,7 @@
-                   valid_binding(mid,b)
-                   if mid!='espn:'+b['league']+':'+b['event_id'] or not hex64(b.get('binding_sha256')) or not all(b.get(k) for k in ('home_team_id','away_team_id')):raise ValueError('Invalid identity')
-               for key,p in s['picks'].items():
-          -        if set(p)!={'engine','mid','line','p','recorded_at'} or p['engine'] not in EXTRA or key!=p['engine']+'|'+p['mid'] or p['line']!=2.5 or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not .65<=p['p']<=1:raise ValueError('Invalid selection')
-          +        if set(p)!={'engine','mid','line','p','recorded_at'} or p['engine'] not in EXTRA or key!=p['engine']+'|'+p['mid'] or p['line']!=2.5 or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not 0<p['p']<=1:raise ValueError('Invalid selection')
-                   b=s['bindings'][p['mid']];used.add(p['mid'])
-                   if not utc(b['bound_at'])<=utc(p['recorded_at'])<utc(b['kickoff']):raise ValueError('Late selection')
-               if used!=set(s['bindings']):raise ValueError('Unused binding')
-          @@ -99,7 +99,7 @@
-                       try:
-                           b=s['bindings'].get(mid) or binding(fixtures[mid])
-                           valid_binding(mid,b)
-          -                if not same(b,r) or not same(b,fixtures[mid]) or not hex64(b['binding_sha256']) or not utc(b['bound_at'])<=at<utc(b['kickoff']) or not now<r['kickoff'] or not .65<=p['p']<=1:continue
-          +                if not same(b,r) or not same(b,fixtures[mid]) or not hex64(b['binding_sha256']) or not utc(b['bound_at'])<=at<utc(b['kickoff']) or not now<r['kickoff'] or not 0<p['p']<=1:continue
-                       except (KeyError,TypeError,ValueError):continue
-                       s['bindings'][mid]=b;s['picks'][key]=dict(engine=engine,mid=mid,line=2.5,p=p['p'],recorded_at=at.isoformat())
-               pending=sorted((b for mid,b in s['bindings'].items() if mid not in s['results'] and utc(b['kickoff'])+timedelta(minutes=90)<=now),key=lambda b:(utc(b['kickoff']),b['match_id']))
-          --- v20_top213.py
-          +++ v20_top213.py
-          @@ -10,7 +10,7 @@
-           from v20_results184 import validate_bindings, matches_lock
-           
-           PAGE='v20_top213.html'
-          -MIN_CONFIDENCE=.80
-          +MIN_CONFIDENCE=0.0
-           MARKETS=(2.5,3.5,4.5,5.5,6.5)
-           LIMITS=(5,10,20)
-           
-          @@ -42,7 +42,7 @@
-                       continue
-                   line=float(r['choice'].split()[0])
-                   pct=r['probabilities'].get(str(line))
-          -        if type(pct) not in (int,float) or not isfinite(pct) or not 80<=pct<=100:
-          +        if type(pct) not in (int,float) or not isfinite(pct) or not 0<pct<=100:
-                       continue
-                   selected.append(dict(f,pick=dict(line=line,p=pct/100,high=None),
-                                        source='V20 / '+r['engine'],locked=True))
-          @@ -65,7 +65,7 @@
-                   if not p or p.get('line') not in MARKETS or not now<r['kickoff']<end:
-                       continue
-                   v=p.get('p')
-          -        if type(v) not in (int,float) or not isfinite(v) or not MIN_CONFIDENCE<=v<=1 or p.get('high') is True:
-          +        if type(v) not in (int,float) or not isfinite(v) or not MIN_CONFIDENCE<v<=1 or p.get('high') is True:
-                       continue
-                   if not r.get('id') or not r.get('league') or not r.get('home_id') or not r.get('away_id'):
-                       continue
-          @@ -104,7 +104,7 @@
-           article,section{{background:#172235;border:1px solid #34455d;border-radius:12px;padding:14px;margin:10px 0;overflow-wrap:anywhere}}
-           h2{{font-size:18px}}strong{{color:#7be5a7}}[hidden]{{display:none!important}}
-           </style></head><body><main><a href="index.html">← Ana panel</a> · <a href="v20_toparsiv214.html">TOP arşivi</a><h1>GÜNLÜK TOP TAHMİNLER</h1><div id="tabs">{tabs}</div>
-          -<section><b>{updated:%d.%m.%Y} · UTC</b><p>2.5 ÜST ve üzeri · En az %80 model olasılığı · Aynı maça tek seçim</p>
-          +<section><b>{updated:%d.%m.%Y} · UTC</b><p>2.5 ÜST ve üzeri · Model olasılığına göre sıralama; sabit yüzde barajı yok · Aynı maça tek seçim</p>
-           <small>Farklı modellerin olasılıkları kalibre edilmiş ortak başarı ölçeği değildir. Eksik liste zorla tamamlanmaz.</small>{status}</section>
-           <p id="count" role="status"></p><p id="expired" hidden>Gün sona erdi. Action yenilenmeli.</p>
-           <div id="rows">{''.join(cards) or '<p>Bugün uygun seçim bulunamadı.</p>'}</div></main>
-          --- v20_toparsiv214.py
-          +++ v20_toparsiv214.py
-          @@ -54,7 +54,7 @@
-                           raise ValueError('Duplicate or out-of-day selection')
-                       if not utc(b['bound_at'])<=utc(r['recorded_at'])<utc(b['kickoff']):
-                           raise ValueError('Late TOP record')
-          -            if r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not .8<=r['p']<=1:
-          +            if r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not 0<r['p']<=1:
-                           raise ValueError('Invalid TOP pick')
-                       if not isinstance(r['source'],str) or not r['source'] or r['high'] not in (False,None) or type(r['locked']) is not bool:
-                           raise ValueError('Invalid TOP source')
-          V20_PATCH_231
-          sha256sum -c <<'V20_HASH_231'
+          base64 -d <<'V20_PATCH_232' | gzip -d | patch --batch --forward -p0
+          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
+          V20_PATCH_232
+          sha256sum -c <<'V20_HASH_232'
           6ca74db8455c2423a0e15394684815bd6be90291cac919f5300459ca5ee7a7f3  test_v20_banko218.py
           35effe944bf3dcd4a6dd39019c991d5b6d42ad2be429ffdcfaec87d4483d7b47  test_v20_mersin216.py
           453f6c9ea179dc3c46695493f3b91462bdb361b0ea699fddfcc8d0c898c9de65  test_v20_rank231.py
+          901585676285b81dea5667a0dd0054f332cc3422afe8bdef369c54a191f1bf6a  test_v20_source232.py
+          f72210dd49170312a17545993be540247f850762fd1454ec526225e58323a546  v20_ana206.py
           9e1fa02189508b4a6ded680319d1a80b5f65b28af13f218fbe4480bc75dd5cfa  v20_banko218.py
           071e1f17b390a23ab588d2b6554f3373650647c1897dd26a7cc079f3ffb38ca5  v20_firsat210.py
+          9e2bf16c6c9ef0fbdd08410da56d2c64d7631446f5a342dd42a803e38655af01  v20_golkesif211.py
           c314a169487f655e698974b73ddca97d038ff4406078fbe8ec52e9f2803bf0e0  v20_haftalik207.py
           f3e27dfd99a9b7dd0f4f003af51baf7c0bd1ba2359ffb9bae86f99cc66a9fae9  v20_mersin216.py
           311a9e13d908899429e0c4beadf58ec7473351052e4e0bcfdc7fbf3a7e843f89  v20_mersin_arsiv216.py
-          b8f943a2fb5e805894c08537fe09fa21fbee9047c098c4e6740e400853d76380  v20_olympus217.py
+          1774c2b5ba8f6358f3b19ce95c7c2db8f6c1885f88f97c5cef5037a7d7424dde  v20_olympus217.py
           4e882e2c46d693d7ff6d85a7a2121a778bdb37b7d74f5835ce3a5f8b50b3847c  v20_olympus_arsiv217.py
           0753ea13937f1558505155a3fd775dd9c149f091b5f6d45fd8e9b945f92e64b0  v20_performans219.py
           90efb176ab0bd257212ecf7783d9910badf280f3c494ec7ea94f55b2ff11dc43  v20_top213.py
           ebcf6f2567656fe033747bfc2eee219b577b8d74c8f1476d68db3fb74c3365bb  v20_toparsiv214.py
-          V20_HASH_231
+          8bb5385868f2e93cf416d4dd58bb58bee46a9d1585390d63f67f3a3a002522c5  v20_xg232.py
+          V20_HASH_232
       - name: Automatically select safe state restore or first installation
         id: state
         env:
@@ -2739,349 +2613,223 @@ jobs:
           7d5bf7914b795d21eb5fef09272dd8ad536871686dcf0d2db05eddf8b8fdf069  v20_current_execution.py
           a2dae8caf012cf817348ff9513bec7051560dd8c91719abd9f02b9377169d9d6  test_v20_team_hold230.py
           V20_HASH_230
-          patch --batch --forward -p0 <<'V20_PATCH_231'
-          --- test_v20_banko218.py
-          +++ test_v20_banko218.py
-          @@ -39,7 +39,8 @@
-                   a=self.row(1,p=.79);b=self.row(2,high=True);c=self.row(3,'fra.1');d=self.row(4)
-                   e=dict(self.row(5),source_sha256='bad')
-                   s,_=advance(initial(),[a,b,c,d,d,e],self.sources({'PUSULA X':[a,b,c,d,e]},{}),self.n)
-          -        self.assertFalse(s['records'])
-          +        self.assertEqual(set(s['records']),{'espn:eng.1:1'})
-          +        self.assertEqual(s['records']['espn:eng.1:1']['p'],.79)
-               def test_verified_result(self):
-                   a=self.row(1)
-                   s,_=advance(initial(),[a],self.sources({'ANA MOTOR':[a]},{}),self.n)
-          --- test_v20_mersin216.py
-          +++ test_v20_mersin216.py
-          @@ -19,7 +19,13 @@
-                       self.assertTrue(all(r['pick']['line']>=2.5 for r in out[m]))
-                   self.assertNotIn('fra.1',{r['league'] for r in out['MERSIN']})
-                   self.assertTrue(all('pick' not in r for r in out['RADAR X']))
-          -        self.assertIsNone(selection([.99,.60,.50,.40,.30,.20],True))
-          +        original=[.99,.60,.50,.40,.30,.20]
-          +        pick=selection(original,True)
-          +        self.assertEqual(pick['p'],original[int(pick['line']-1.5)])
-          +        self.assertGreaterEqual(pick['line'],2.5)
-          +        self.assertFalse(pick['high'])
-          +        self.assertTrue(selection(original,False)['high'])
-          +        self.assertIsNone(selection([1,0,0,0,0,0],True))
-               def test_archive_banko_and_results(self):
-                   out,misses=forecasts(self.fixtures,self.history,self.now,self.now+timedelta(days=1))
-                   s,_=advance(initial(),self.fixtures,out,self.now)
-          --- /dev/null
-          +++ test_v20_rank231.py
-          @@ -0,0 +1,31 @@
-          +import unittest
-          +from datetime import datetime,timedelta,timezone
-          +from v20_mersin216 import selection
-          +from v20_haftalik207 import select_weekly,week_bounds
-          +from v20_firsat210 import choose_opportunities
-          +from v20_top213 import rank_top
-          +
-          +class RankTests(unittest.TestCase):
-          +    def test_native_vector(self):
-          +        v=[.96,.70,.69,.65,.42,.30]
-          +        x=selection(v,True)
-          +        self.assertGreaterEqual(x['line'],2.5)
-          +        self.assertEqual(x['p'],v[int(x['line']-1.5)])
-          +        self.assertLess(x['p'],.8)
-          +        self.assertFalse(x['high'])
-          +        self.assertTrue(selection(v,False)['high'])
-          +        self.assertIsNone(selection([1,0,0,0,0,0],True))
-          +        self.assertIsNone(selection([.5,1,0,0,0,0],True))
-          +    def test_downstream_preserves_probability(self):
-          +        now=datetime(2026,12,19,4,tzinfo=timezone.utc)
-          +        _,end=week_bounds(now)
-          +        def row(i,p,high=False,line=2.5):
-          +            return dict(id=str(i),league='eng.1',home_id=str(i*2),away_id=str(i*2+1),kickoff=now+timedelta(hours=2),pick=dict(line=line,p=p,high=high))
-          +        a,b,c,d=row(1,.72),row(2,.77),row(3,.95,True),row(4,.99,line=1.5)
-          +        rows=[a,b,c,d]
-          +        self.assertEqual(select_weekly(rows,now,end),[b,a])
-          +        self.assertEqual(choose_opportunities(rows,now,end,1),[b])
-          +        top=rank_top([('MOTOR',rows)],[],now,end)
-          +        self.assertEqual([r['pick']['p'] for r in top],[.77,.72])
-          +
-          +if __name__=='__main__':unittest.main()
-          --- v20_banko218.py
-          +++ v20_banko218.py
-          @@ -21,7 +21,7 @@
-           FILE='banko218.json'
-           ENGINES=('ANA MOTOR','KARTAL','ASLAN','YILDIZ','FIRSAT','GOL KEŞİF',*MERSIN,*OLYMPUS)
-           LINES=(2.5,3.5,4.5,5.5,6.5)
-          -MIN=.80
-          +MIN=0.0  # no fixed confidence floor
-           
-           def allowed(engine,league):
-               if engine in MERSIN:return mersin_allowed(engine,league)
-          @@ -64,7 +64,7 @@
-                   if mid!='espn:'+b['league']+':'+b['event_id'] or not hex64(b.get('binding_sha256')) or not all(b.get(k) for k in ('home_team_id','away_team_id')) or b['event_id'] in event_ids:
-                       raise ValueError('Duplicate or unverified fixture')
-                   event_ids.add(b['event_id'])
-          -        if r['engine'] not in ENGINES or not allowed(r['engine'],b['league']) or r['kind'] not in ('day','week') or r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not MIN<=r['p']<=1:
-          +        if r['engine'] not in ENGINES or not allowed(r['engine'],b['league']) or r['kind'] not in ('day','week') or r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not MIN<r['p']<=1:
-                       raise ValueError('Invalid banko selection')
-                   at=utc(r['recorded_at']);kick=utc(b['kickoff'])
-                   if not utc(b['bound_at'])<=at<kick:raise ValueError('Late banko')
-          @@ -97,7 +97,7 @@
-                       try:
-                           mid=identity(r);f=fs[mid];p=r['pick'];b=binding(f)
-                           if b['event_id'] in used or not same(b,r) or not allowed(m,b['league']) or not now<r['kickoff']<end:continue
-          -                if not p or p['high'] is not False or p['line'] not in LINES or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not MIN<=p['p']<=1:continue
-          +                if not p or p['high'] is not False or p['line'] not in LINES or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not MIN<p['p']<=1:continue
-                           valid_binding(mid,b)
-                           if not hex64(b['binding_sha256']) or utc(b['bound_at'])>now:continue
-                           item=dict(binding=b,engine=m,line=p['line'],p=p['p'])
-          @@ -204,7 +204,7 @@
-               data=json.dumps(dict(rows=display_rows(s,catalog),engines=ENGINES,day=now.date().isoformat(),week=w0.date().isoformat(),ready=ready),ensure_ascii=False,allow_nan=False).replace('<',r'\u003c')
-               return '''<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Banko Merkezi</title><style>
-           *{box-sizing:border-box}body{margin:0;background:#0e1421;color:#edf2fb;font:15px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:12px}a{color:#8fcaff}h1{font-size:25px}small{color:#b4c1d5;display:block}button,select{min-height:44px;border:1px solid #40516a;border-radius:9px;background:#172235;color:inherit;font:inherit;padding:8px;width:100%}button[aria-pressed=true]{color:#7be5a7;border-color:#7be5a7}.tabs,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stat{background:#172235;border:1px solid #34455d;border-radius:9px;padding:7px 2px;text-align:center;font-size:clamp(10px,2.8vw,14px)}.stat b{display:block;font-size:20px}.good{color:#7be5a7}.bad{color:#ff8490}.pending{color:#ffd278}.motor{color:#ffd278;font-weight:700}article{border-bottom:1px solid #40516a;padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(64px,auto);gap:8px;overflow-wrap:anywhere}.right{text-align:right;align-self:center}.team{font-weight:700}.list{background:#172235;border:1px solid #34455d;border-radius:12px;padding:11px}label{display:block;margin:10px 0 5px}summary{cursor:pointer}p{overflow-wrap:anywhere}
-          -</style></head><body><main><a href="index.html">← Ana panel</a><h1>BANKO MERKEZİ</h1><div class="tabs"><button id="day">Günlük · 2/motor</button><button id="week">Haftalık · 2/motor</button></div><small>2.5 ÜST ve üzeri · yüksek riskli seçim yok · %80 model eşiği · aynı maç sadece bir kez. Garanti değildir.</small><label for="period">Dönem (UTC)</label><select id="period"></select><label for="engine">Motor</label><select id="engine"><option value="">Tüm motorlar</option></select><div class="stats" id="stats"></div><p id="count"></p><details><summary>Motor bazında 2 seçim hedefi</summary><div id="coverage"></div></details><label for="status">Durum</label><select id="status"><option>Tümü</option><option>Doğru</option><option>Yanlış</option><option>Bekleyen</option></select><div class="list" id="rows"></div></main><script type="application/json" id="data">'''+data+'''</script><script>
-          +</style></head><body><main><a href="index.html">← Ana panel</a><h1>BANKO MERKEZİ</h1><div class="tabs"><button id="day">Günlük · 2/motor</button><button id="week">Haftalık · 2/motor</button></div><small>2.5 ÜST ve üzeri · yüksek riskli seçim yok · orijinal model olasılığına göre sıralama; sabit yüzde barajı yok · aynı maç sadece bir kez. Garanti değildir.</small><label for="period">Dönem (UTC)</label><select id="period"></select><label for="engine">Motor</label><select id="engine"><option value="">Tüm motorlar</option></select><div class="stats" id="stats"></div><p id="count"></p><details><summary>Motor bazında 2 seçim hedefi</summary><div id="coverage"></div></details><label for="status">Durum</label><select id="status"><option>Tümü</option><option>Doğru</option><option>Yanlış</option><option>Bekleyen</option></select><div class="list" id="rows"></div></main><script type="application/json" id="data">'''+data+'''</script><script>
-           const $=id=>document.getElementById(id),d=JSON.parse($("data").textContent),el=(t,s)=>{const e=document.createElement(t);e.textContent=s;return e};let kind="day";
-           for(const m of d.engines)$("engine").append(new Option(m,m));const query=new URLSearchParams(location.search);if(d.engines.includes(query.get("motor")))$("engine").value=query.get("motor");
-           function tabs(k){kind=k;for(const x of ["day","week"])$(x).setAttribute("aria-pressed",String(x===k));const sel=$("period");sel.replaceChildren();for(const p of [...new Set([d[k],...d.rows.filter(r=>r.kind===k).map(r=>r.period)])].sort().reverse())sel.append(new Option(p,p));sel.value=d[k];render()}
-          --- v20_firsat210.py
-          +++ v20_firsat210.py
-          @@ -4,7 +4,7 @@
-           from math import isfinite
-           
-           PAGE = 'v20_firsat210.html'
-          -MIN_CONFIDENCE = .85
-          +MIN_CONFIDENCE = 0.0
-           DAILY_LIMIT = 3
-           WEEKLY_LIMIT = 7
-           LINES = (2.5, 3.5, 4.5, 5.5, 6.5)
-          @@ -23,7 +23,7 @@
-                   p = pick.get('p')
-                   if (pick.get('high') is not False or pick.get('line') not in LINES
-                           or type(p) not in (int,float) or not isfinite(p)
-          -                or not MIN_CONFIDENCE <= p <= 1):
-          +                or not MIN_CONFIDENCE < p <= 1):
-                       continue
-                   eligible.append(dict(row, pick=dict(pick)))
-               ranked = sorted(eligible, key=lambda r: (-r['pick']['line'],
-          @@ -53,7 +53,7 @@
-           </style></head><body><main><a href="index.html">← Ana panel</a><h1>FIRSAT TAHMİNLERİ</h1>
-           <div class="tabs"><button id="dailyTab" aria-pressed="true">Günlük · {len(daily)}/{DAILY_LIMIT}</button>
-           <button id="weeklyTab" aria-pressed="false">Haftalık · {len(weekly)}/{WEEKLY_LIMIT}</button></div>
-          -<section><b>2.5 ÜST ve üzeri · En az %85 model olasılığı</b>
-          +<section><b>2.5 ÜST ve üzeri · Sabit yüzde barajı yok; model sıralaması</b>
-           <p>Yüksek risk sınıfı yok. Yeterli aday bulunamazsa liste eksik kalabilir.</p>
-           <small>Güncelleme: {updated:%d.%m.%Y %H:%M} UTC · Kaynak model olasılığıdır, gerçek başarı garantisi değildir.</small></section>
-           <div id="daily"><p>{updated:%d.%m.%Y} · Günlük</p><div id="dailyExpired" hidden>Bu günlük liste sona erdi.</div><div id="dailyRows">{cards(daily)}</div></div>
-          --- v20_haftalik207.py
-          +++ v20_haftalik207.py
-          @@ -4,7 +4,7 @@
-           from math import isfinite
-           
-           PAGE = 'v20_haftalik207.html'
-          -MIN_CONFIDENCE = 0.80
-          +MIN_CONFIDENCE = 0.0
-           DAYS = ('Salı','Çarşamba','Perşembe','Cuma','Cumartesi','Pazar','Pazartesi')
-           LINES = (2.5, 3.5, 4.5, 5.5, 6.5)
-           
-          @@ -35,7 +35,7 @@
-                   if p.get('high') is not False or p.get('line') not in LINES:
-                       continue
-                   confidence = p.get('p')
-          -        if type(confidence) not in (int, float) or not isfinite(confidence) or not MIN_CONFIDENCE <= confidence <= 1:
-          +        if type(confidence) not in (int, float) or not isfinite(confidence) or not MIN_CONFIDENCE < confidence <= 1:
-                       continue
-                   selected.append(dict(row, pick=dict(p)))
-               return sorted(selected, key=lambda row: (row['kickoff'], -row['pick']['p'], row['id']))
-          @@ -72,7 +72,7 @@
-           </style></head><body><main><a href="index.html">← Ana panel</a>
-           <h1>HAFTALIK TAHMİN MERKEZİ</h1>
-           <p>{start:%d.%m.%Y} – {end-timedelta(days=1):%d.%m.%Y} · UTC</p>
-          -<section><b>{len(rows)} yaklaşan tahmin · 0 yüksek riskli seçim</b><p>2.5 ÜST ve üzeri · Model olasılığı en az %80</p>
-          +<section><b>{len(rows)} yaklaşan tahmin · 0 yüksek riskli seçim</b><p>2.5 ÜST ve üzeri · Sabit yüzde barajı yok; ana motorun özgün seçimleri</p>
-           <small>Ana motorun seçtiği tahminler. Yüksek riskli sınıf hariç; sonuç garantisi veya doğrulanmış başarı oranı değildir. Güncelleme: {updated:%d.%m.%Y %H:%M} UTC.</small></section>
-           <details><summary>Haftalık kaynak hataları: {len(failures)}</summary><ul>{errors or '<li>Yok</li>'}</ul></details>
-           <div id="expired" hidden>Bu hafta sona erdi. Yeni Action çalıştırılmalı.</div>
-          --- v20_mersin216.py
-          +++ v20_mersin216.py
-          @@ -17,7 +17,7 @@
-           ENGINES=(*OWNERS,'MERSIN')
-           MENU=(*ENGINES,'RADAR X')
-           LINES=mm.LINES
-          -BANKO_MIN=.80
-          +BANKO_MIN=0.0  # retained import compatibility; no probability floor
-           
-           def allowed(engine,league):
-               owner=sahip(league)
-          @@ -28,11 +28,12 @@
-           
-           def selection(p,robust):
-               if not valid_vector(p):return None
-          -    eligible=[(l,x) for l,x in zip(LINES,p) if l>=2.5 and x>=.65]
-          -    safe=[(l,x) for l,x in eligible if x>=.75] if robust else []
-          -    if not eligible:return None
-          -    l,x=(safe or eligible)[-1]
-          -    return dict(line=l,p=x,high=not bool(safe))
-          +    # The original Olympus TOP20_MIX ranking balances market and probability.
-          +    # Neither the probabilities nor any underlying LAB formulas are changed.
-          +    eligible=[(l,x) for l,x in zip(LINES,p) if l>=2.5]
-          +    l,x=max(eligible,key=lambda z:(z[1]*(z[0]/2.5)**.35,z[1],-z[0]))
-          +    if x==0:return None  # structurally impossible event, not a confidence floor
-          +    return dict(line=l,p=x,high=not robust)
-           
-           def forecasts(fixtures,history,now,end,*,analyses=None):
-               result={m:[] for m in MENU}; misses={m:Counter() for m in MENU}
-          @@ -64,7 +65,7 @@
-                       if analyses is not None and valid_vector(v):
-                           record_analysis(analyses,m,f,v,now,len(past))
-                       if not pick:
-          -                misses[m]['2.5+ eşiği veya model verisi yetersiz']+=1
-          +                misses[m]['Geçerli 2.5+ model çıktısı yok']+=1
-                           continue
-                       # Never copy ANA/KARTAL selection or a foreign fixture.
-                       row={k:f[k] for k in ('id','league','home','away','home_id','away_id','kickoff') if k in f}
-          @@ -163,7 +164,7 @@
-           else if(mode==="perf"){const exact=arch.filter(r=>r.pick.line===2.5);const good=exact.filter(r=>r.status==="Doğru").length,bad=exact.filter(r=>r.status==="Yanlış").length;out.append(make("p",good+" doğru · "+bad+" yanlış · "+(exact.length-good-bad)+" bekleyen · Başarı "+(good+bad?"%"+(100*good/(good+bad)).toFixed(1):"—")));for(let l=2.5;l<=2.5;l++){const a=arch.filter(r=>r.pick.line===l),g=a.filter(r=>r.status==="Doğru").length,w=a.filter(r=>r.status==="Yanlış").length;out.append(make("p",l.toFixed(1)+" ÜST · "+g+" doğru / "+w+" yanlış · "+(g+w?"%"+(100*g/(g+w)).toFixed(1):"—")))}$("info").textContent="Sadece doğrulanmış normal süre sonuçları";return}
-           else if(mode==="archive")list=arch;
-           else if(mode==="past")list=arch.filter(r=>r.status!=="Bekleyen");
-          -else if(mode==="banko"){const ids=d.banko[engine+"|"+d.today]||[];list=d.ready?ids.map(id=>arch.find(r=>r.mid===id)).filter(Boolean):active.filter(r=>!r.pick.high&&r.pick.p>=.80).sort(rank).slice(0,2);info=list.length+"/2 güçlü seçim · garanti değil";}
-          +else if(mode==="banko"){const ids=d.banko[engine+"|"+d.today]||[];list=d.ready?ids.map(id=>arch.find(r=>r.mid===id)).filter(Boolean):active.filter(r=>!r.pick.high&&r.pick.p>0).sort(rank).slice(0,2);info=list.length+"/2 güçlü seçim · garanti değil";}
-           else if(mode==="top5"||mode==="top10")list=[...active].sort(rank).slice(0,mode==="top5"?5:10);
-           else if(mode==="top20"||mode==="mix"){list=[...(mode==="mix"?rolling:week)].sort(rank).slice(0,20);if(mode==="mix")info="7 günlük farklı gol marketlerinin en yüksek model olasılıkları."}
-           else if(mode==="week"){list=merge(week,analysisWeek);info="Haftalık seçimler ve ayrı model analizleri"}
-          --- v20_mersin_arsiv216.py
-          +++ v20_mersin_arsiv216.py
-          @@ -56,7 +56,7 @@
-                       raise ValueError('Invalid scoped vector')
-                   if not utc(b['bound_at'])<=utc(p['recorded_at'])<utc(b['kickoff']) or utc(p['recorded_at']).date()!=utc(b['kickoff']).date():
-                       raise ValueError('Late or out-of-day pick')
-          -        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not .65<=p['p']<=1 or type(p['high']) is not bool:
-          +        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not 0<p['p']<=1 or type(p['high']) is not bool:
-                       raise ValueError('Invalid pick')
-                   group=(p['engine'],utc(b['kickoff']).date())
-                   totals[group]+=1; risks[group]+=p['high']
-          @@ -108,7 +108,7 @@
-                           valid_binding(mid,b)
-                           if not same(b,r) or not same(b,f) or not hex64(b['binding_sha256']) or utc(b['bound_at'])>at:
-                               raise ValueError('Source identity')
-          -                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not .65<=p['p']<=1 or type(p['high']) is not bool:
-          +                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not 0<p['p']<=1 or type(p['high']) is not bool:
-                               raise ValueError('Pick')
-                       except (ValueError,KeyError,TypeError):
-                           report['binding_failed']+=1;continue
-          --- v20_olympus217.py
-          +++ v20_olympus217.py
-          @@ -63,7 +63,7 @@
-                           except (KeyError,TypeError,ValueError):
-                               misses[m]['Motor çıktısı yok veya geçersiz']+=1;continue
-                           if not pick:
-          -                    misses[m]['2.5+ eşiği sağlanmadı']+=1;continue
-          +                    misses[m]['Geçerli 2.5+ model çıktısı yok']+=1;continue
-                           row={k:f[k] for k in ('id','league','home','away','home_id','away_id','kickoff') if k in f}
-                           result[m].append(dict(row,pick=pick,probabilities=v,history_n=len(past)))
-               for m in ENGINES:
-          --- v20_olympus_arsiv217.py
-          +++ v20_olympus_arsiv217.py
-          @@ -56,7 +56,7 @@
-                       raise ValueError('Invalid scoped vector')
-                   if not utc(b['bound_at'])<=utc(p['recorded_at'])<utc(b['kickoff']) or utc(p['recorded_at']).date()!=utc(b['kickoff']).date():
-                       raise ValueError('Late or out-of-day pick')
-          -        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not .65<=p['p']<=1 or type(p['high']) is not bool:
-          +        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not 0<p['p']<=1 or type(p['high']) is not bool:
-                       raise ValueError('Invalid pick')
-                   group=(p['engine'],utc(b['kickoff']).date())
-                   totals[group]+=1; risks[group]+=p['high']
-          @@ -108,7 +108,7 @@
-                           valid_binding(mid,b)
-                           if not same(b,r) or not same(b,f) or not hex64(b['binding_sha256']) or utc(b['bound_at'])>at:
-                               raise ValueError('Source identity')
-          -                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not .65<=p['p']<=1 or type(p['high']) is not bool:
-          +                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not 0<p['p']<=1 or type(p['high']) is not bool:
-                               raise ValueError('Pick')
-                       except (ValueError,KeyError,TypeError):
-                           report['binding_failed']+=1;continue
-          --- v20_performans219.py
-          +++ v20_performans219.py
-          @@ -68,7 +68,7 @@
-                   valid_binding(mid,b)
-                   if mid!='espn:'+b['league']+':'+b['event_id'] or not hex64(b.get('binding_sha256')) or not all(b.get(k) for k in ('home_team_id','away_team_id')):raise ValueError('Invalid identity')
-               for key,p in s['picks'].items():
-          -        if set(p)!={'engine','mid','line','p','recorded_at'} or p['engine'] not in EXTRA or key!=p['engine']+'|'+p['mid'] or p['line']!=2.5 or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not .65<=p['p']<=1:raise ValueError('Invalid selection')
-          +        if set(p)!={'engine','mid','line','p','recorded_at'} or p['engine'] not in EXTRA or key!=p['engine']+'|'+p['mid'] or p['line']!=2.5 or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not 0<p['p']<=1:raise ValueError('Invalid selection')
-                   b=s['bindings'][p['mid']];used.add(p['mid'])
-                   if not utc(b['bound_at'])<=utc(p['recorded_at'])<utc(b['kickoff']):raise ValueError('Late selection')
-               if used!=set(s['bindings']):raise ValueError('Unused binding')
-          @@ -99,7 +99,7 @@
-                       try:
-                           b=s['bindings'].get(mid) or binding(fixtures[mid])
-                           valid_binding(mid,b)
-          -                if not same(b,r) or not same(b,fixtures[mid]) or not hex64(b['binding_sha256']) or not utc(b['bound_at'])<=at<utc(b['kickoff']) or not now<r['kickoff'] or not .65<=p['p']<=1:continue
-          +                if not same(b,r) or not same(b,fixtures[mid]) or not hex64(b['binding_sha256']) or not utc(b['bound_at'])<=at<utc(b['kickoff']) or not now<r['kickoff'] or not 0<p['p']<=1:continue
-                       except (KeyError,TypeError,ValueError):continue
-                       s['bindings'][mid]=b;s['picks'][key]=dict(engine=engine,mid=mid,line=2.5,p=p['p'],recorded_at=at.isoformat())
-               pending=sorted((b for mid,b in s['bindings'].items() if mid not in s['results'] and utc(b['kickoff'])+timedelta(minutes=90)<=now),key=lambda b:(utc(b['kickoff']),b['match_id']))
-          --- v20_top213.py
-          +++ v20_top213.py
-          @@ -10,7 +10,7 @@
-           from v20_results184 import validate_bindings, matches_lock
-           
-           PAGE='v20_top213.html'
-          -MIN_CONFIDENCE=.80
-          +MIN_CONFIDENCE=0.0
-           MARKETS=(2.5,3.5,4.5,5.5,6.5)
-           LIMITS=(5,10,20)
-           
-          @@ -42,7 +42,7 @@
-                       continue
-                   line=float(r['choice'].split()[0])
-                   pct=r['probabilities'].get(str(line))
-          -        if type(pct) not in (int,float) or not isfinite(pct) or not 80<=pct<=100:
-          +        if type(pct) not in (int,float) or not isfinite(pct) or not 0<pct<=100:
-                       continue
-                   selected.append(dict(f,pick=dict(line=line,p=pct/100,high=None),
-                                        source='V20 / '+r['engine'],locked=True))
-          @@ -65,7 +65,7 @@
-                   if not p or p.get('line') not in MARKETS or not now<r['kickoff']<end:
-                       continue
-                   v=p.get('p')
-          -        if type(v) not in (int,float) or not isfinite(v) or not MIN_CONFIDENCE<=v<=1 or p.get('high') is True:
-          +        if type(v) not in (int,float) or not isfinite(v) or not MIN_CONFIDENCE<v<=1 or p.get('high') is True:
-                       continue
-                   if not r.get('id') or not r.get('league') or not r.get('home_id') or not r.get('away_id'):
-                       continue
-          @@ -104,7 +104,7 @@
-           article,section{{background:#172235;border:1px solid #34455d;border-radius:12px;padding:14px;margin:10px 0;overflow-wrap:anywhere}}
-           h2{{font-size:18px}}strong{{color:#7be5a7}}[hidden]{{display:none!important}}
-           </style></head><body><main><a href="index.html">← Ana panel</a> · <a href="v20_toparsiv214.html">TOP arşivi</a><h1>GÜNLÜK TOP TAHMİNLER</h1><div id="tabs">{tabs}</div>
-          -<section><b>{updated:%d.%m.%Y} · UTC</b><p>2.5 ÜST ve üzeri · En az %80 model olasılığı · Aynı maça tek seçim</p>
-          +<section><b>{updated:%d.%m.%Y} · UTC</b><p>2.5 ÜST ve üzeri · Model olasılığına göre sıralama; sabit yüzde barajı yok · Aynı maça tek seçim</p>
-           <small>Farklı modellerin olasılıkları kalibre edilmiş ortak başarı ölçeği değildir. Eksik liste zorla tamamlanmaz.</small>{status}</section>
-           <p id="count" role="status"></p><p id="expired" hidden>Gün sona erdi. Action yenilenmeli.</p>
-           <div id="rows">{''.join(cards) or '<p>Bugün uygun seçim bulunamadı.</p>'}</div></main>
-          --- v20_toparsiv214.py
-          +++ v20_toparsiv214.py
-          @@ -54,7 +54,7 @@
-                           raise ValueError('Duplicate or out-of-day selection')
-                       if not utc(b['bound_at'])<=utc(r['recorded_at'])<utc(b['kickoff']):
-                           raise ValueError('Late TOP record')
-          -            if r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not .8<=r['p']<=1:
-          +            if r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not 0<r['p']<=1:
-                           raise ValueError('Invalid TOP pick')
-                       if not isinstance(r['source'],str) or not r['source'] or r['high'] not in (False,None) or type(r['locked']) is not bool:
-                           raise ValueError('Invalid TOP source')
-          V20_PATCH_231
-          sha256sum -c <<'V20_HASH_231'
+          base64 -d <<'V20_PATCH_232' | gzip -d | patch --batch --forward -p0
+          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
+          V20_PATCH_232
+          sha256sum -c <<'V20_HASH_232'
           6ca74db8455c2423a0e15394684815bd6be90291cac919f5300459ca5ee7a7f3  test_v20_banko218.py
           35effe944bf3dcd4a6dd39019c991d5b6d42ad2be429ffdcfaec87d4483d7b47  test_v20_mersin216.py
           453f6c9ea179dc3c46695493f3b91462bdb361b0ea699fddfcc8d0c898c9de65  test_v20_rank231.py
+          901585676285b81dea5667a0dd0054f332cc3422afe8bdef369c54a191f1bf6a  test_v20_source232.py
+          f72210dd49170312a17545993be540247f850762fd1454ec526225e58323a546  v20_ana206.py
           9e1fa02189508b4a6ded680319d1a80b5f65b28af13f218fbe4480bc75dd5cfa  v20_banko218.py
           071e1f17b390a23ab588d2b6554f3373650647c1897dd26a7cc079f3ffb38ca5  v20_firsat210.py
+          9e2bf16c6c9ef0fbdd08410da56d2c64d7631446f5a342dd42a803e38655af01  v20_golkesif211.py
           c314a169487f655e698974b73ddca97d038ff4406078fbe8ec52e9f2803bf0e0  v20_haftalik207.py
           f3e27dfd99a9b7dd0f4f003af51baf7c0bd1ba2359ffb9bae86f99cc66a9fae9  v20_mersin216.py
           311a9e13d908899429e0c4beadf58ec7473351052e4e0bcfdc7fbf3a7e843f89  v20_mersin_arsiv216.py
-          b8f943a2fb5e805894c08537fe09fa21fbee9047c098c4e6740e400853d76380  v20_olympus217.py
+          1774c2b5ba8f6358f3b19ce95c7c2db8f6c1885f88f97c5cef5037a7d7424dde  v20_olympus217.py
           4e882e2c46d693d7ff6d85a7a2121a778bdb37b7d74f5835ce3a5f8b50b3847c  v20_olympus_arsiv217.py
           0753ea13937f1558505155a3fd775dd9c149f091b5f6d45fd8e9b945f92e64b0  v20_performans219.py
           90efb176ab0bd257212ecf7783d9910badf280f3c494ec7ea94f55b2ff11dc43  v20_top213.py
           ebcf6f2567656fe033747bfc2eee219b577b8d74c8f1476d68db3fb74c3365bb  v20_toparsiv214.py
-          V20_HASH_231
+          8bb5385868f2e93cf416d4dd58bb58bee46a9d1585390d63f67f3a3a002522c5  v20_xg232.py
+          V20_HASH_232
       - uses: actions/download-artifact@v4
         with:
           name: v20-durable-state
