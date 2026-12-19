@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "review": {
-    "checked_at": "2026-12-19T06:48:10.808554+00:00",
+    "checked_at": "2026-12-19T12:28:02.047001+00:00",
     "production": false,
     "publication_blocked": true,
     "live_verified": false,
@@ -21,6 +21,38 @@
         "publish": false,
         "home_team_id": "16",
         "away_team_id": "11",
+        "kind": "matches"
+      },
+      {
+        "lig": "aus.1",
+        "event_id": "401892119",
+        "ev": "Melbourne City FC",
+        "dep": "Melbourne Victory",
+        "tarih": "2026-12-19T08:40:00+00:00",
+        "ev_gol": 0,
+        "dep_gol": 0,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "11143",
+        "away_team_id": "5328",
+        "kind": "matches"
+      },
+      {
+        "lig": "aus.1",
+        "event_id": "401892120",
+        "ev": "Brisbane Roar FC",
+        "dep": "Western Sydney Wanderers FC",
+        "tarih": "2026-12-19T06:00:00+00:00",
+        "ev_gol": 0,
+        "dep_gol": 3,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "5326",
+        "away_team_id": "13696",
         "kind": "matches"
       },
       {
@@ -69,6 +101,38 @@
         "publish": false,
         "home_team_id": "5321",
         "away_team_id": "5326",
+        "kind": "matches"
+      },
+      {
+        "lig": "aus.w.1",
+        "event_id": "401913219",
+        "ev": "Canberra United ",
+        "dep": "Newcastle Jets ",
+        "tarih": "2026-12-19T06:00:00+00:00",
+        "ev_gol": 1,
+        "dep_gol": 0,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "20288",
+        "away_team_id": "20287",
+        "kind": "matches"
+      },
+      {
+        "lig": "aus.w.1",
+        "event_id": "401913220",
+        "ev": "Melbourne City",
+        "dep": "Melbourne Victory ",
+        "tarih": "2026-12-19T05:55:00+00:00",
+        "ev_gol": 0,
+        "dep_gol": 1,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "20280",
+        "away_team_id": "20284",
         "kind": "matches"
       },
       {
@@ -297,6 +361,70 @@
       },
       {
         "lig": "jpn.1",
+        "event_id": "401877492",
+        "ev": "Avispa Fukuoka",
+        "dep": "Shimizu S-Pulse",
+        "tarih": "2026-12-19T05:30:00+00:00",
+        "ev_gol": 1,
+        "dep_gol": 1,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "7107",
+        "away_team_id": "7104",
+        "kind": "matches"
+      },
+      {
+        "lig": "jpn.1",
+        "event_id": "401877493",
+        "ev": "Vissel Kobe",
+        "dep": "Yokohama F. Marinos",
+        "tarih": "2026-12-19T06:00:00+00:00",
+        "ev_gol": 2,
+        "dep_gol": 1,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "7477",
+        "away_team_id": "7116",
+        "kind": "matches"
+      },
+      {
+        "lig": "jpn.1",
+        "event_id": "401877494",
+        "ev": "Gamba Osaka",
+        "dep": "Machida Zelvia",
+        "tarih": "2026-12-19T07:00:00+00:00",
+        "ev_gol": 1,
+        "dep_gol": 0,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "7102",
+        "away_team_id": "22167",
+        "kind": "matches"
+      },
+      {
+        "lig": "jpn.1",
+        "event_id": "401877497",
+        "ev": "V-Varen Nagasaki",
+        "dep": "Urawa Red Diamonds",
+        "tarih": "2026-12-19T05:30:00+00:00",
+        "ev_gol": 1,
+        "dep_gol": 1,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "19001",
+        "away_team_id": "3385",
+        "kind": "matches"
+      },
+      {
+        "lig": "jpn.1",
         "event_id": "401877498",
         "ev": "Kyoto Sanga",
         "dep": "Fagiano Okayama",
@@ -313,6 +441,38 @@
       },
       {
         "lig": "jpn.1",
+        "event_id": "401877499",
+        "ev": "Nagoya Grampus",
+        "dep": "Sanfrecce Hiroshima",
+        "tarih": "2026-12-19T05:00:00+00:00",
+        "ev_gol": 0,
+        "dep_gol": 4,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "7108",
+        "away_team_id": "7114",
+        "kind": "matches"
+      },
+      {
+        "lig": "jpn.1",
+        "event_id": "401877500",
+        "ev": "Kawasaki Frontale",
+        "dep": "Kashiwa Reysol",
+        "tarih": "2026-12-19T07:00:00+00:00",
+        "ev_gol": 4,
+        "dep_gol": 0,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "7112",
+        "away_team_id": "7476",
+        "kind": "matches"
+      },
+      {
+        "lig": "jpn.1",
         "event_id": "401877501",
         "ev": "JEF United Ichihara-Chiba",
         "dep": "Cerezo Osaka",
@@ -325,6 +485,38 @@
         "publish": false,
         "home_team_id": "7111",
         "away_team_id": "7109",
+        "kind": "matches"
+      },
+      {
+        "lig": "jpn.1",
+        "event_id": "401877502",
+        "ev": "Mito Hollyhock",
+        "dep": "FC Tokyo",
+        "tarih": "2026-12-19T05:00:00+00:00",
+        "ev_gol": 0,
+        "dep_gol": 0,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "131701",
+        "away_team_id": "3384",
+        "kind": "matches"
+      },
+      {
+        "lig": "jpn.1",
+        "event_id": "401877503",
+        "ev": "Kashima Antlers",
+        "dep": "Tokyo Verdy 1969",
+        "tarih": "2026-12-19T06:00:00+00:00",
+        "ev_gol": 2,
+        "dep_gol": 1,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "7115",
+        "away_team_id": "3393",
         "kind": "matches"
       },
       {
@@ -1193,6 +1385,22 @@
       },
       {
         "lig": "tur.1",
+        "event_id": "401888217",
+        "ev": "Konyaspor",
+        "dep": "Eyupspor",
+        "tarih": "2026-12-19T10:30:00+00:00",
+        "ev_gol": 1,
+        "dep_gol": 0,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "7648",
+        "away_team_id": "20729",
+        "kind": "matches"
+      },
+      {
+        "lig": "tur.1",
         "event_id": "401888219",
         "ev": "Kasimpasa",
         "dep": "Fenerbahce",
@@ -1256,7 +1464,7 @@
         "kind": "matches"
       }
     ],
-    "sha256": "8ff443082c40c2d0046ed3336f5e73ca7dc7d6f400d1465583610ffb595e8689"
+    "sha256": "6d8ff13b10632057fa2b0b80d3ee8719aeaefc007cdb40a8e2d6620b8709ea70"
   },
   "receipt": {
     "schema": 1,
@@ -3927,6 +4135,28 @@
           ]
         },
         {
+          "lig": "aus.1",
+          "ev": "Brisbane Roar FC",
+          "dep": "Western Sydney Wanderers FC",
+          "tarih": "2026-12-19T06:00:00+00:00",
+          "ev_gol": 0,
+          "dep_gol": 3,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
+          "lig": "aus.1",
+          "ev": "Melbourne City FC",
+          "dep": "Melbourne Victory",
+          "tarih": "2026-12-19T08:40:00+00:00",
+          "ev_gol": 0,
+          "dep_gol": 0,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
           "lig": "aus.w.1",
           "ev": "Adelaide United",
           "dep": "Sydney FC",
@@ -3957,6 +4187,28 @@
           "dep_gol": 3,
           "kaynaklar": [
             "V18_ESPN"
+          ]
+        },
+        {
+          "lig": "aus.w.1",
+          "ev": "Melbourne City",
+          "dep": "Melbourne Victory ",
+          "tarih": "2026-12-19T05:55:00+00:00",
+          "ev_gol": 0,
+          "dep_gol": 1,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
+          "lig": "aus.w.1",
+          "ev": "Canberra United ",
+          "dep": "Newcastle Jets ",
+          "tarih": "2026-12-19T06:00:00+00:00",
+          "ev_gol": 1,
+          "dep_gol": 0,
+          "kaynaklar": [
+            "ESPN"
           ]
         },
         {
@@ -48244,6 +48496,94 @@
           ]
         },
         {
+          "lig": "jpn.1",
+          "ev": "Mito Hollyhock",
+          "dep": "FC Tokyo",
+          "tarih": "2026-12-19T05:00:00+00:00",
+          "ev_gol": 0,
+          "dep_gol": 0,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
+          "lig": "jpn.1",
+          "ev": "Nagoya Grampus",
+          "dep": "Sanfrecce Hiroshima",
+          "tarih": "2026-12-19T05:00:00+00:00",
+          "ev_gol": 0,
+          "dep_gol": 4,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
+          "lig": "jpn.1",
+          "ev": "Avispa Fukuoka",
+          "dep": "Shimizu S-Pulse",
+          "tarih": "2026-12-19T05:30:00+00:00",
+          "ev_gol": 1,
+          "dep_gol": 1,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
+          "lig": "jpn.1",
+          "ev": "V-Varen Nagasaki",
+          "dep": "Urawa Red Diamonds",
+          "tarih": "2026-12-19T05:30:00+00:00",
+          "ev_gol": 1,
+          "dep_gol": 1,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
+          "lig": "jpn.1",
+          "ev": "Kashima Antlers",
+          "dep": "Tokyo Verdy 1969",
+          "tarih": "2026-12-19T06:00:00+00:00",
+          "ev_gol": 2,
+          "dep_gol": 1,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
+          "lig": "jpn.1",
+          "ev": "Vissel Kobe",
+          "dep": "Yokohama F. Marinos",
+          "tarih": "2026-12-19T06:00:00+00:00",
+          "ev_gol": 2,
+          "dep_gol": 1,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
+          "lig": "jpn.1",
+          "ev": "Gamba Osaka",
+          "dep": "Machida Zelvia",
+          "tarih": "2026-12-19T07:00:00+00:00",
+          "ev_gol": 1,
+          "dep_gol": 0,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
+          "lig": "jpn.1",
+          "ev": "Kawasaki Frontale",
+          "dep": "Kashiwa Reysol",
+          "tarih": "2026-12-19T07:00:00+00:00",
+          "ev_gol": 4,
+          "dep_gol": 0,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
           "lig": "ksa.1",
           "ev": "Al Taawoun",
           "dep": "Al Ettifaq",
@@ -60326,6 +60666,17 @@
           ]
         },
         {
+          "lig": "tur.1",
+          "ev": "Konyaspor",
+          "dep": "Eyupspor",
+          "tarih": "2026-12-19T10:30:00+00:00",
+          "ev_gol": 1,
+          "dep_gol": 0,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
           "lig": "uru.1",
           "ev": "Racing (Montevideo)",
           "dep": "Cerro Largo",
@@ -61463,11 +61814,10 @@
         }
       ],
       "team_stage5.json": {
-        "as_of": "2026-12-19T06:48:13.780089+00:00",
+        "as_of": "2026-12-19T12:28:15.259568+00:00",
         "live_verified": false,
         "counts": {
-          "matched": 129,
-          "review": 1
+          "matched": 123
         },
         "leagues": {
           "ita.1": {
@@ -61478,9 +61828,6 @@
           },
           "ned.1": {
             "matched": 8
-          },
-          "jpn.1": {
-            "matched": 2
           },
           "sco.1": {
             "matched": 6
@@ -61504,10 +61851,10 @@
             "matched": 8
           },
           "ger.2": {
-            "matched": 7
+            "matched": 4
           },
           "tur.1": {
-            "matched": 7
+            "matched": 6
           },
           "aus.1": {
             "matched": 3
@@ -61522,8 +61869,7 @@
             "matched": 6
           },
           "aus.w.1": {
-            "matched": 2,
-            "review": 1
+            "matched": 2
           },
           "ind.1": {
             "matched": 5
@@ -61538,7 +61884,7 @@
             "matched": 1
           }
         },
-        "roster_teams": 963,
+        "roster_teams": 967,
         "rows": [
           {
             "id": "401874777",
@@ -62005,58 +62351,6 @@
             "team_ids": {
               "home": "4189658e9880bde33de39e56ad62ce8480acb36e8592da04ce5c941d5e3f931b",
               "away": "c9f632983c96f1b13b40c55db21be06793393b0a1de35385838710c262fc2c91"
-            },
-            "production_eligible": false
-          },
-          {
-            "id": "401877494",
-            "league": "jpn.1",
-            "kickoff": "2026-12-19T07:00:00+00:00",
-            "home": "Gamba Osaka",
-            "away": "Machida Zelvia",
-            "status": "matched",
-            "match": {
-              "status": "matched",
-              "home": {
-                "status": "matched",
-                "team": "Gamba Osaka",
-                "reason": "exact_normalized"
-              },
-              "away": {
-                "status": "matched",
-                "team": "Machida Zelvia",
-                "reason": "exact_normalized"
-              }
-            },
-            "team_ids": {
-              "home": "7a48277fd852780f2588a329f6d0f01a84e7fd7070fc94445920dda1199c1556",
-              "away": "1798e3f456a86343f37eacf2b81ab0678df71c86265d2c3717463d9541013f34"
-            },
-            "production_eligible": false
-          },
-          {
-            "id": "401877500",
-            "league": "jpn.1",
-            "kickoff": "2026-12-19T07:00:00+00:00",
-            "home": "Kawasaki Frontale",
-            "away": "Kashiwa Reysol",
-            "status": "matched",
-            "match": {
-              "status": "matched",
-              "home": {
-                "status": "matched",
-                "team": "Kawasaki Frontale",
-                "reason": "exact_normalized"
-              },
-              "away": {
-                "status": "matched",
-                "team": "Kashiwa Reysol",
-                "reason": "exact_normalized"
-              }
-            },
-            "team_ids": {
-              "home": "b881fcf9a5b725d04ef55ff9b37a4b3e683383c9131f59c292377a45732b3d78",
-              "away": "693f32211b34bc5d4972f1f765124818430416d39bdaa12b613bf90e5762d259"
             },
             "production_eligible": false
           },
@@ -63595,32 +63889,6 @@
             "production_eligible": false
           },
           {
-            "id": "401885013",
-            "league": "ger.2",
-            "kickoff": "2026-12-19T12:00:00+00:00",
-            "home": "Karlsruher SC",
-            "away": "Dynamo Dresden",
-            "status": "matched",
-            "match": {
-              "status": "matched",
-              "home": {
-                "status": "matched",
-                "team": "Karlsruher SC",
-                "reason": "exact_normalized"
-              },
-              "away": {
-                "status": "matched",
-                "team": "Dynamo Dresden",
-                "reason": "exact_normalized"
-              }
-            },
-            "team_ids": {
-              "home": "f0eb5691293e062d763305e2874491ba9eb8461430b879c0f87c56b3d8529670",
-              "away": "d6026d016d9fd013dca503370614c472b88a33123d6b42121635956d5940eb2e"
-            },
-            "production_eligible": false
-          },
-          {
             "id": "401885014",
             "league": "ger.2",
             "kickoff": "2026-12-19T19:30:00+00:00",
@@ -63725,58 +63993,6 @@
             "production_eligible": false
           },
           {
-            "id": "401885019",
-            "league": "ger.2",
-            "kickoff": "2026-12-19T12:00:00+00:00",
-            "home": "St. Pauli",
-            "away": "Hertha Berlin",
-            "status": "matched",
-            "match": {
-              "status": "matched",
-              "home": {
-                "status": "matched",
-                "team": "St. Pauli",
-                "reason": "exact_normalized"
-              },
-              "away": {
-                "status": "matched",
-                "team": "Hertha Berlin",
-                "reason": "exact_normalized"
-              }
-            },
-            "team_ids": {
-              "home": "f62e53ca877e5a9f3561780224eb98918e88806f7e405138cd6a0059084bec2a",
-              "away": "158558c5b25025267ffdad181851b51911c1fbc4fb387c98c558fa1a85ed1b2c"
-            },
-            "production_eligible": false
-          },
-          {
-            "id": "401885020",
-            "league": "ger.2",
-            "kickoff": "2026-12-19T12:00:00+00:00",
-            "home": "VfL Wolfsburg",
-            "away": "Arminia Bielefeld",
-            "status": "matched",
-            "match": {
-              "status": "matched",
-              "home": {
-                "status": "matched",
-                "team": "VfL Wolfsburg",
-                "reason": "exact_normalized"
-              },
-              "away": {
-                "status": "matched",
-                "team": "Arminia Bielefeld",
-                "reason": "exact_normalized"
-              }
-            },
-            "team_ids": {
-              "home": "33a39a9a44f9769ac6cccafcc0f87325ef582401deef02118cc502590ac0ea70",
-              "away": "c1c923dac30120e9b364742061a6d0b1afb83d642cdf360445fef49d9535c661"
-            },
-            "production_eligible": false
-          },
-          {
             "id": "401888214",
             "league": "tur.1",
             "kickoff": "2026-12-20T13:00:00+00:00",
@@ -63851,32 +64067,6 @@
             "team_ids": {
               "home": "877413bb290b6ad762156c6fe0566084fdce9dab57e90bae0a59915d46d989d6",
               "away": "11e7e59f5707a096ca852eba2b9350777fa8eead5ab283f13cfbe16d88ac1b22"
-            },
-            "production_eligible": false
-          },
-          {
-            "id": "401888217",
-            "league": "tur.1",
-            "kickoff": "2026-12-19T10:30:00+00:00",
-            "home": "Konyaspor",
-            "away": "Eyupspor",
-            "status": "matched",
-            "match": {
-              "status": "matched",
-              "home": {
-                "status": "matched",
-                "team": "Konyaspor",
-                "reason": "exact_normalized"
-              },
-              "away": {
-                "status": "matched",
-                "team": "Eyupspor",
-                "reason": "exact_normalized"
-              }
-            },
-            "team_ids": {
-              "home": "57cee2ea6cc11e808141f6642b5dc5c56f572df25e02115be41838a6bf7126f2",
-              "away": "fde362fc4db84d7a5db28d0e06471cbe4c86604b6d9b8bef9b04ee66b3932a5e"
             },
             "production_eligible": false
           },
@@ -63959,6 +64149,32 @@
             "production_eligible": false
           },
           {
+            "id": "401892116",
+            "league": "aus.1",
+            "kickoff": "2026-12-26T08:40:00+00:00",
+            "home": "Western Sydney Wanderers FC",
+            "away": "Newcastle Jets",
+            "status": "matched",
+            "match": {
+              "status": "matched",
+              "home": {
+                "status": "matched",
+                "team": "Western Sydney Wanderers FC",
+                "reason": "exact_normalized"
+              },
+              "away": {
+                "status": "matched",
+                "team": "Newcastle Jets",
+                "reason": "exact_normalized"
+              }
+            },
+            "team_ids": {
+              "home": "250331548696ed780c871d772bbcb94c9afbcd1eb2f345c6e96fe3ced5e35027",
+              "away": "42a9296a750c881ce39b026a2a0f77f76cfb4360f45002884148ce8ada471fed"
+            },
+            "production_eligible": false
+          },
+          {
             "id": "401892117",
             "league": "aus.1",
             "kickoff": "2026-12-21T08:00:00+00:00",
@@ -64007,32 +64223,6 @@
             "team_ids": {
               "home": "825451d8a8e7344bcded26b8034f2a721ba6c08e8584c1f3403f7f3468c3f573",
               "away": "42a9296a750c881ce39b026a2a0f77f76cfb4360f45002884148ce8ada471fed"
-            },
-            "production_eligible": false
-          },
-          {
-            "id": "401892119",
-            "league": "aus.1",
-            "kickoff": "2026-12-19T08:40:00+00:00",
-            "home": "Melbourne City FC",
-            "away": "Melbourne Victory",
-            "status": "matched",
-            "match": {
-              "status": "matched",
-              "home": {
-                "status": "matched",
-                "team": "Melbourne City FC",
-                "reason": "exact_normalized"
-              },
-              "away": {
-                "status": "matched",
-                "team": "Melbourne Victory",
-                "reason": "exact_normalized"
-              }
-            },
-            "team_ids": {
-              "home": "e990fb97946205710a8391610ed7e950be3821c4f06bfa98ceef35049dae6c2c",
-              "away": "5edee84bdc9a793cd3e27c3e9eec4a89c0d394901a023d0fbbad0d93204d794c"
             },
             "production_eligible": false
           },
@@ -64687,29 +64877,6 @@
             "production_eligible": false
           },
           {
-            "id": "401913218",
-            "league": "aus.w.1",
-            "kickoff": "2026-12-19T11:00:00+00:00",
-            "home": "Perth Glory",
-            "away": "Western Sydney ",
-            "status": "review",
-            "match": {
-              "status": "review",
-              "home": {
-                "status": "unmatched",
-                "team": null,
-                "reason": "no_approved_alias"
-              },
-              "away": {
-                "status": "unmatched",
-                "team": null,
-                "reason": "no_approved_alias"
-              }
-            },
-            "team_ids": null,
-            "production_eligible": false
-          },
-          {
             "id": "401925378",
             "league": "ind.1",
             "kickoff": "2026-12-22T14:00:00+00:00",
@@ -64950,17 +65117,17 @@
             "excluded_sha256": "32cf3b7e74976261249c7d178274136345c8314f1f83a3b47b1eb08d9818e601",
             "retained_sha256": "2cd950932346412fa34c99ef6b1276ea0176b6a86c6085fee085ed95aa3b556d",
             "scoreboard_sha256": "53d75d51039c23383d197ab0e87188f982d3a76d54c08a612cddbcafe39dc605",
-            "summary_sha256": "acfaf179771e84add6a7987f68523b37dd5d33e56409402092463607a013fd2a",
+            "summary_sha256": "dbae040c1f32c3834bd5782c9ce94b06d2390d8617d3580256eeb50e8e557b25",
             "reason": "Exact duplicate with Eastern wall time stored as UTC; independent source time agrees with retained row",
             "isolated_only": true
           },
-          "base_sha256": "b88a2558e2d3a07bc210b04f4351000b5e07d6c230b39990a1c3d439a58c8041",
-          "effective_sha256": "ddbcdf887bf158b0a8d9e97e27305e7097d45e852361f716f821a9fb9175166a"
+          "base_sha256": "33091c77b3b7d6d4330c5e8374921bea20ebd3c59a0960529b54162424b68dc2",
+          "effective_sha256": "7379dc0eac1e73ebed706d00db21a7c97738a222df431e615fc6d1e31a4a53b2"
         },
         "owner_scope190": true
       },
       "dvm_stage3.json": {
-        "as_of": "2026-12-19T06:48:13.780089+00:00",
+        "as_of": "2026-12-19T12:28:15.259568+00:00",
         "eligible_fixture_ids": [
           "401874777",
           "401874785",
@@ -64980,8 +65147,6 @@
           "401875510",
           "401875511",
           "401876077",
-          "401877494",
-          "401877500",
           "401878303",
           "401878304",
           "401878305",
@@ -65041,23 +65206,19 @@
           "401884697",
           "401884698",
           "401884699",
-          "401885013",
           "401885014",
           "401885016",
           "401885017",
           "401885018",
-          "401885019",
-          "401885020",
           "401888214",
           "401888215",
           "401888216",
-          "401888217",
           "401888218",
           "401888220",
           "401888362",
+          "401892116",
           "401892117",
           "401892118",
-          "401892119",
           "401896704",
           "401896705",
           "401896706",
@@ -65083,7 +65244,6 @@
           "401901984",
           "401913216",
           "401913217",
-          "401913218",
           "401925378",
           "401925379",
           "401925381",
@@ -65096,7 +65256,7 @@
         "live_verified": false
       },
       "league_stage4.json": {
-        "as_of": "2026-12-19T06:48:13.780089+00:00",
+        "as_of": "2026-12-19T12:28:15.259568+00:00",
         "eligible_fixture_ids": [
           "401874777",
           "401874785",
@@ -65116,8 +65276,6 @@
           "401875510",
           "401875511",
           "401876077",
-          "401877494",
-          "401877500",
           "401878303",
           "401878304",
           "401878305",
@@ -65177,23 +65335,19 @@
           "401884697",
           "401884698",
           "401884699",
-          "401885013",
           "401885014",
           "401885016",
           "401885017",
           "401885018",
-          "401885019",
-          "401885020",
           "401888214",
           "401888215",
           "401888216",
-          "401888217",
           "401888218",
           "401888220",
           "401888362",
+          "401892116",
           "401892117",
           "401892118",
-          "401892119",
           "401896704",
           "401896705",
           "401896706",
@@ -65219,7 +65373,6 @@
           "401901984",
           "401913216",
           "401913217",
-          "401913218",
           "401925378",
           "401925379",
           "401925381",
@@ -65233,8 +65386,8 @@
       }
     },
     "output": {
-      "run_id": "bd32951258dd41039d552c7a3f0a61e2",
-      "as_of": "2026-12-19T06:48:13.780089+00:00",
+      "run_id": "69a867c9db8d48269b397f07fb14c53e",
+      "as_of": "2026-12-19T12:28:15.259568+00:00",
       "window": 180,
       "production": false,
       "live_verified": false,
@@ -69746,17 +69899,16 @@
         ]
       },
       "counts": {
-        "CHAOS X": 116,
+        "CHAOS X": 111,
         "MATRIX X": 29,
-        "MERSIN": 116,
-        "V18 GOL MODELI": 116,
-        "V19": 110,
-        "ZEUS X": 22,
-        "APOLLO X": 2,
+        "MERSIN": 111,
+        "V18 GOL MODELI": 111,
+        "V19": 106,
+        "ZEUS X": 23,
         "PUSULA X": 21,
         "ATLAS X": 10,
-        "TEMPO X": 15,
-        "ASLAN": 15,
+        "TEMPO X": 12,
+        "ASLAN": 14,
         "ATHENA X": 1,
         "HADES X": 1
       },
@@ -73199,352 +73351,6 @@
                   "line": 6.5,
                   "probability": 0.09449003747567616,
                   "alternative_probability": 0.10062533571048077,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                }
-              ],
-              "publish": false,
-              "locked": false
-            },
-            "production": false,
-            "publish": false,
-            "locked": false
-          }
-        },
-        {
-          "id": "401877494",
-          "fixture": {
-            "lig": "jpn.1",
-            "ev": "Gamba Osaka",
-            "dep": "Machida Zelvia",
-            "tarih": "2026-12-19T07:00:00+00:00"
-          },
-          "predictions": {
-            "APOLLO X": {
-              "probabilities": {
-                "1.5": 58.58645226264567,
-                "2.5": 34.193616153373405,
-                "3.5": 17.402134368562944,
-                "4.5": 7.939836482935883,
-                "5.5": 3.316540414670307,
-                "6.5": 1.2884951156560793
-              },
-              "score": null,
-              "publish": false
-            },
-            "CHAOS X": {
-              "probabilities": {
-                "1.5": 59.90061539446659,
-                "2.5": 33.848732800402324,
-                "3.5": 16.03228227082756,
-                "4.5": 6.5698462107764435,
-                "5.5": 2.3964984539281358,
-                "6.5": 0.7976297902602557
-              },
-              "score": null,
-              "publish": false
-            },
-            "MERSIN": {
-              "probabilities": {
-                "1.5": 67.2675177785159,
-                "2.5": 46.144485593537595,
-                "3.5": 26.676656759216154,
-                "4.5": 11.097621307460667,
-                "5.5": 3.6063587642411377,
-                "6.5": 0.7869484103922297
-              },
-              "score": null,
-              "publish": false
-            },
-            "V18 GOL MODELI": {
-              "probabilities": {
-                "1.5": 47.4,
-                "2.5": 21.6,
-                "3.5": 7.8,
-                "4.5": 2.4,
-                "5.5": 0.6,
-                "6.5": 0.1
-              },
-              "score": null,
-              "publish": false
-            }
-          },
-          "unavailable": {
-            "labs": {
-              "ATLAS X": "Insufficient history"
-            },
-            "legacy": {
-              "V19": "SAHA_ORNEKLEMI_YETERSIZ"
-            },
-            "aslan": "COUNTRY_FILTER",
-            "owner_scope190": {
-              "ZEUS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "MATRIX X": "OUTSIDE_ASSIGNED_COUNTRY"
-            }
-          },
-          "radar": null,
-          "pusula_review": {
-            "decision": {
-              "choice": "RISKLI",
-              "reason": "no_eligible_line",
-              "probabilities": {
-                "1.5": 60.12603187890818,
-                "2.5": 41.97970648182823,
-                "3.5": 24.37356298924701,
-                "4.5": 9.813765482260221,
-                "5.5": 2.2159256380010763,
-                "6.5": 0.0455120206977606
-              },
-              "score": null,
-              "production": false,
-              "review_lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.4197970648182823,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.2437356298924701,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.09813765482260221,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.02215925638001076,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.000455120206977606,
-                  "threshold_met": false,
-                  "score_agrees": false
-                }
-              ],
-              "review_only": true
-            },
-            "opportunities": [],
-            "recovery": {
-              "status": "low_probability_archive",
-              "lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.4197970648182823,
-                  "alternative_probability": 0.2914391589864295,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.2437356298924701,
-                  "alternative_probability": 0.1222466140172604,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.09813765482260221,
-                  "alternative_probability": 0.042638925964423265,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.02215925638001076,
-                  "alternative_probability": 0.012673615148759849,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.000455120206977606,
-                  "alternative_probability": 0.003274189517036229,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                }
-              ],
-              "publish": false,
-              "locked": false
-            },
-            "production": false,
-            "publish": false,
-            "locked": false
-          }
-        },
-        {
-          "id": "401877500",
-          "fixture": {
-            "lig": "jpn.1",
-            "ev": "Kawasaki Frontale",
-            "dep": "Kashiwa Reysol",
-            "tarih": "2026-12-19T07:00:00+00:00"
-          },
-          "predictions": {
-            "APOLLO X": {
-              "probabilities": {
-                "1.5": 65.83221467658326,
-                "2.5": 39.809666987163375,
-                "3.5": 20.10757959280317,
-                "4.5": 8.683858146519754,
-                "5.5": 3.2753310914282108,
-                "6.5": 1.098237816149827
-              },
-              "score": null,
-              "publish": false
-            },
-            "CHAOS X": {
-              "probabilities": {
-                "1.5": 62.206395278347706,
-                "2.5": 35.90657862240813,
-                "3.5": 17.214972318183978,
-                "4.5": 7.032678663495727,
-                "5.5": 2.5042827766334765,
-                "6.5": 0.7923649438942422
-              },
-              "score": null,
-              "publish": false
-            },
-            "MERSIN": {
-              "probabilities": {
-                "1.5": 67.2675177785159,
-                "2.5": 46.144485593537595,
-                "3.5": 26.676656759216154,
-                "4.5": 11.097621307460667,
-                "5.5": 3.6063587642411377,
-                "6.5": 0.7869484103922297
-              },
-              "score": null,
-              "publish": false
-            },
-            "V18 GOL MODELI": {
-              "probabilities": {
-                "1.5": 65.9,
-                "2.5": 39.2,
-                "3.5": 19.2,
-                "4.5": 7.9,
-                "5.5": 2.8,
-                "6.5": 0.8
-              },
-              "score": null,
-              "publish": false
-            }
-          },
-          "unavailable": {
-            "labs": {
-              "ATLAS X": "Insufficient history"
-            },
-            "legacy": {
-              "V19": "SAHA_ORNEKLEMI_YETERSIZ"
-            },
-            "aslan": "COUNTRY_FILTER",
-            "owner_scope190": {
-              "ZEUS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "MATRIX X": "OUTSIDE_ASSIGNED_COUNTRY"
-            }
-          },
-          "radar": null,
-          "pusula_review": {
-            "decision": {
-              "choice": "RISKLI",
-              "reason": "no_eligible_line",
-              "probabilities": {
-                "1.5": 63.35394954447109,
-                "2.5": 45.79546817806923,
-                "3.5": 26.07007036571719,
-                "4.5": 9.809029060588628,
-                "5.5": 2.848976621810297,
-                "6.5": 0.1281418462748392
-              },
-              "score": null,
-              "production": false,
-              "review_lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.45795468178069226,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.2607007036571719,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.09809029060588628,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.02848976621810297,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.001281418462748392,
-                  "threshold_met": false,
-                  "score_agrees": false
-                }
-              ],
-              "review_only": true
-            },
-            "opportunities": [],
-            "recovery": {
-              "status": "low_probability_archive",
-              "lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.45795468178069226,
-                  "alternative_probability": 0.27939198936862103,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.2607007036571719,
-                  "alternative_probability": 0.11477856011598034,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.09809029060588628,
-                  "alternative_probability": 0.03916666728488233,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.02848976621810297,
-                  "alternative_probability": 0.011382016355937533,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.001281418462748392,
-                  "alternative_probability": 0.0028737998314134422,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 }
@@ -84683,192 +84489,6 @@
           }
         },
         {
-          "id": "401885013",
-          "fixture": {
-            "lig": "ger.2",
-            "ev": "Karlsruher SC",
-            "dep": "Dynamo Dresden",
-            "tarih": "2026-12-19T12:00:00+00:00"
-          },
-          "predictions": {
-            "CHAOS X": {
-              "probabilities": {
-                "1.5": 79.5359286846338,
-                "2.5": 57.015482071021,
-                "3.5": 34.77100475430769,
-                "4.5": 18.216330963875176,
-                "5.5": 8.312743041821653,
-                "6.5": 3.350538492776451
-              },
-              "score": null,
-              "publish": false
-            },
-            "TEMPO X": {
-              "probabilities": {
-                "1.5": 76.2861667608322,
-                "2.5": 53.53129773839462,
-                "3.5": 32.47793052743149,
-                "4.5": 17.304152388043192,
-                "5.5": 8.229747273545263,
-                "6.5": 3.545232277071697
-              },
-              "score": null,
-              "publish": false
-            },
-            "MERSIN": {
-              "probabilities": {
-                "1.5": 77.80797341316634,
-                "2.5": 56.74459466960189,
-                "3.5": 32.78697855980754,
-                "4.5": 15.934503951625118,
-                "5.5": 8.273519490897405,
-                "6.5": 4.120571522700843
-              },
-              "score": null,
-              "publish": false
-            },
-            "V18 GOL MODELI": {
-              "probabilities": {
-                "1.5": 81.2,
-                "2.5": 59.4,
-                "3.5": 37.0,
-                "4.5": 19.8,
-                "5.5": 9.2,
-                "6.5": 3.8
-              },
-              "score": null,
-              "publish": false
-            },
-            "V19": {
-              "probabilities": {
-                "1.5": 71.39,
-                "2.5": 45.77,
-                "3.5": 24.36,
-                "4.5": 10.96,
-                "5.5": 4.24,
-                "6.5": 1.43
-              },
-              "score": null,
-              "publish": false
-            }
-          },
-          "unavailable": {
-            "labs": {},
-            "legacy": {},
-            "aslan": "COUNTRY_FILTER",
-            "owner_scope190": {
-              "ZEUS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "APOLLO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATLAS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "MATRIX X": "OUTSIDE_ASSIGNED_COUNTRY"
-            }
-          },
-          "radar": {
-            "sapma": -0.3173,
-            "lig_ortalama": 2.8688524590163933,
-            "takim_ortalama": 2.3
-          },
-          "pusula_review": {
-            "decision": {
-              "choice": "RISKLI",
-              "reason": "no_eligible_line",
-              "probabilities": {
-                "1.5": 77.15786958760815,
-                "2.5": 58.72979887804435,
-                "3.5": 31.213221760203343,
-                "4.5": 12.598786649718413,
-                "5.5": 7.933990286872312,
-                "6.5": 4.701386217836298
-              },
-              "score": null,
-              "production": false,
-              "review_lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.5872979887804435,
-                  "threshold_met": false,
-                  "score_agrees": true
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.3121322176020334,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.12598786649718413,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.07933990286872313,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.047013862178362974,
-                  "threshold_met": false,
-                  "score_agrees": false
-                }
-              ],
-              "review_only": true
-            },
-            "opportunities": [],
-            "recovery": {
-              "status": "low_probability_archive",
-              "lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.5872979887804435,
-                  "alternative_probability": 0.6030122188670388,
-                  "score_conflict": false,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.3121322176020334,
-                  "alternative_probability": 0.37948805371426775,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.12598786649718413,
-                  "alternative_probability": 0.20517520567125075,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.07933990286872313,
-                  "alternative_probability": 0.09642644833809753,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.047013862178362974,
-                  "alternative_probability": 0.03988877123302963,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                }
-              ],
-              "publish": false,
-              "locked": false
-            },
-            "production": false,
-            "publish": false,
-            "locked": false
-          }
-        },
-        {
           "id": "401885014",
           "fixture": {
             "lig": "ger.2",
@@ -85613,378 +85233,6 @@
           }
         },
         {
-          "id": "401885019",
-          "fixture": {
-            "lig": "ger.2",
-            "ev": "St. Pauli",
-            "dep": "Hertha Berlin",
-            "tarih": "2026-12-19T12:00:00+00:00"
-          },
-          "predictions": {
-            "CHAOS X": {
-              "probabilities": {
-                "1.5": 76.87374748069004,
-                "2.5": 53.38839210762565,
-                "3.5": 31.42923244785013,
-                "4.5": 15.877620434984522,
-                "5.5": 6.988464947287983,
-                "6.5": 2.719358532580347
-              },
-              "score": null,
-              "publish": false
-            },
-            "TEMPO X": {
-              "probabilities": {
-                "1.5": 76.2861667608322,
-                "2.5": 53.53129773839462,
-                "3.5": 32.47793052743149,
-                "4.5": 17.304152388043192,
-                "5.5": 8.229747273545263,
-                "6.5": 3.545232277071697
-              },
-              "score": null,
-              "publish": false
-            },
-            "MERSIN": {
-              "probabilities": {
-                "1.5": 77.9672744102043,
-                "2.5": 56.98484793486455,
-                "3.5": 33.02854300174254,
-                "4.5": 16.11666777820054,
-                "5.5": 8.383416386225004,
-                "6.5": 4.1758214387285015
-              },
-              "score": null,
-              "publish": false
-            },
-            "V18 GOL MODELI": {
-              "probabilities": {
-                "1.5": 82.4,
-                "2.5": 61.2,
-                "3.5": 38.9,
-                "4.5": 21.3,
-                "5.5": 10.1,
-                "6.5": 4.2
-              },
-              "score": null,
-              "publish": false
-            },
-            "V19": {
-              "probabilities": {
-                "1.5": 83.72,
-                "2.5": 63.37,
-                "3.5": 41.21,
-                "4.5": 23.12,
-                "5.5": 11.31,
-                "6.5": 4.87
-              },
-              "score": null,
-              "publish": false
-            }
-          },
-          "unavailable": {
-            "labs": {},
-            "legacy": {},
-            "aslan": "COUNTRY_FILTER",
-            "owner_scope190": {
-              "ZEUS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "APOLLO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATLAS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "MATRIX X": "OUTSIDE_ASSIGNED_COUNTRY"
-            }
-          },
-          "radar": {
-            "sapma": -0.0384,
-            "lig_ortalama": 2.8688524590163933,
-            "takim_ortalama": 2.8
-          },
-          "pusula_review": {
-            "decision": {
-              "choice": "RISKLI",
-              "reason": "no_eligible_line",
-              "probabilities": {
-                "1.5": 76.64476417140922,
-                "2.5": 56.878261789074216,
-                "3.5": 29.678123678165,
-                "4.5": 12.093473322329006,
-                "5.5": 7.424863323996828,
-                "6.5": 4.353470479033595
-              },
-              "score": null,
-              "production": false,
-              "review_lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.5687826178907421,
-                  "threshold_met": false,
-                  "score_agrees": true
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.29678123678165,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.12093473322329006,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.07424863323996828,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.04353470479033595,
-                  "threshold_met": false,
-                  "score_agrees": false
-                }
-              ],
-              "review_only": true
-            },
-            "opportunities": [],
-            "recovery": {
-              "status": "low_probability_archive",
-              "lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.5687826178907421,
-                  "alternative_probability": 0.6373889629559312,
-                  "score_conflict": false,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.29678123678165,
-                  "alternative_probability": 0.4161671736588884,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.12093473322329006,
-                  "alternative_probability": 0.2345334624850417,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.07424863323996828,
-                  "alternative_probability": 0.11522946394270492,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.04353470479033595,
-                  "alternative_probability": 0.049926589748797476,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                }
-              ],
-              "publish": false,
-              "locked": false
-            },
-            "production": false,
-            "publish": false,
-            "locked": false
-          }
-        },
-        {
-          "id": "401885020",
-          "fixture": {
-            "lig": "ger.2",
-            "ev": "VfL Wolfsburg",
-            "dep": "Arminia Bielefeld",
-            "tarih": "2026-12-19T12:00:00+00:00"
-          },
-          "predictions": {
-            "CHAOS X": {
-              "probabilities": {
-                "1.5": 72.1108000411679,
-                "2.5": 47.79939752329734,
-                "3.5": 26.986958884368406,
-                "4.5": 13.218474300093547,
-                "5.5": 5.728617946285063,
-                "6.5": 2.238465809780268
-              },
-              "score": null,
-              "publish": false
-            },
-            "TEMPO X": {
-              "probabilities": {
-                "1.5": 76.2861667608322,
-                "2.5": 53.53129773839462,
-                "3.5": 32.47793052743149,
-                "4.5": 17.304152388043192,
-                "5.5": 8.229747273545263,
-                "6.5": 3.545232277071697
-              },
-              "score": null,
-              "publish": false
-            },
-            "MERSIN": {
-              "probabilities": {
-                "1.5": 77.35172743836246,
-                "2.5": 56.0704219884616,
-                "3.5": 32.122800092005654,
-                "4.5": 15.443717582222552,
-                "5.5": 7.983369226358958,
-                "6.5": 3.9776146673868986
-              },
-              "score": null,
-              "publish": false
-            },
-            "V18 GOL MODELI": {
-              "probabilities": {
-                "1.5": 75.8,
-                "2.5": 51.6,
-                "3.5": 29.4,
-                "4.5": 14.3,
-                "5.5": 6.0,
-                "6.5": 2.2
-              },
-              "score": null,
-              "publish": false
-            },
-            "V19": {
-              "probabilities": {
-                "1.5": 71.74,
-                "2.5": 46.21,
-                "3.5": 24.74,
-                "4.5": 11.2,
-                "5.5": 4.36,
-                "6.5": 1.48
-              },
-              "score": null,
-              "publish": false
-            }
-          },
-          "unavailable": {
-            "labs": {},
-            "legacy": {},
-            "aslan": "COUNTRY_FILTER",
-            "owner_scope190": {
-              "ZEUS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "APOLLO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATLAS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "MATRIX X": "OUTSIDE_ASSIGNED_COUNTRY"
-            }
-          },
-          "radar": {
-            "sapma": -0.15,
-            "lig_ortalama": 2.8688524590163933,
-            "takim_ortalama": 2.6
-          },
-          "pusula_review": {
-            "decision": {
-              "choice": "RISKLI",
-              "reason": "no_eligible_line",
-              "probabilities": {
-                "1.5": 76.6939934269675,
-                "2.5": 56.84787533462554,
-                "3.5": 29.235689146703553,
-                "4.5": 11.643818231927987,
-                "5.5": 7.237034824420396,
-                "6.5": 4.494163959634804
-              },
-              "score": null,
-              "production": false,
-              "review_lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.5684787533462554,
-                  "threshold_met": false,
-                  "score_agrees": true
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.29235689146703553,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.11643818231927987,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.07237034824420396,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.04494163959634804,
-                  "threshold_met": false,
-                  "score_agrees": false
-                }
-              ],
-              "review_only": true
-            },
-            "opportunities": [],
-            "recovery": {
-              "status": "low_probability_archive",
-              "lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.5684787533462554,
-                  "alternative_probability": 0.5101526744818943,
-                  "score_conflict": false,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.29235689146703553,
-                  "alternative_probability": 0.2893169932480356,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.11643818231927987,
-                  "alternative_probability": 0.13939991223003836,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.07237034824420396,
-                  "alternative_probability": 0.057981434725377486,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.04494163959634804,
-                  "alternative_probability": 0.02113346275445189,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                }
-              ],
-              "publish": false,
-              "locked": false
-            },
-            "production": false,
-            "publish": false,
-            "locked": false
-          }
-        },
-        {
           "id": "401888214",
           "fixture": {
             "lig": "tur.1",
@@ -85995,24 +85243,24 @@
           "predictions": {
             "CHAOS X": {
               "probabilities": {
-                "1.5": 79.5990994982976,
-                "2.5": 57.363341409526235,
-                "3.5": 35.364862153344085,
-                "4.5": 18.84787140877606,
-                "5.5": 8.808536139296892,
-                "6.5": 3.661686677029141
+                "1.5": 79.47936091672466,
+                "2.5": 57.20303910230691,
+                "3.5": 35.22053770216107,
+                "4.5": 18.749916143785704,
+                "5.5": 8.755339471125033,
+                "6.5": 3.6377803777131215
               },
               "score": null,
               "publish": false
             },
             "MERSIN": {
               "probabilities": {
-                "1.5": 80.76857058465689,
-                "2.5": 60.6408995701992,
-                "3.5": 36.63540026174699,
-                "4.5": 19.422004923496218,
-                "5.5": 9.612679291989581,
-                "6.5": 4.292870749597313
+                "1.5": 80.36520164868861,
+                "2.5": 60.22308918890208,
+                "3.5": 36.321413225704276,
+                "4.5": 19.23027590694405,
+                "5.5": 9.512824196146557,
+                "6.5": 4.249726861067118
               },
               "score": null,
               "publish": false
@@ -86031,12 +85279,12 @@
             },
             "V19": {
               "probabilities": {
-                "1.5": 74.47,
-                "2.5": 49.75,
-                "3.5": 27.79,
-                "4.5": 13.18,
-                "5.5": 5.39,
-                "6.5": 1.93
+                "1.5": 74.32,
+                "2.5": 49.54,
+                "3.5": 27.61,
+                "4.5": 13.05,
+                "5.5": 5.32,
+                "6.5": 1.9
               },
               "score": null,
               "publish": false
@@ -86044,20 +85292,20 @@
             "ASLAN": {
               "status": "OK",
               "probabilities": {
-                "1.5": 80.48059035330508,
-                "2.5": 58.27675105351455,
-                "3.5": 35.875218506657056,
-                "4.5": 18.92447903073735,
-                "5.5": 8.663482175116087,
-                "6.5": 3.487304039414787
+                "1.5": 80.33272886211414,
+                "2.5": 58.05335577261624,
+                "3.5": 35.6502083881767,
+                "4.5": 18.75450140241189,
+                "5.5": 8.560758187667112,
+                "6.5": 3.4355706269204345
               },
               "choice": "RISKLI",
               "expected_goals": [
-                1.5915366146458583,
-                1.435174069627851
+                1.5880952380952382,
+                1.4285714285714284
               ],
               "sample": {
-                "league": 119,
+                "league": 120,
                 "home": 6,
                 "away": 6
               },
@@ -86081,8 +85329,8 @@
             }
           },
           "radar": {
-            "sapma": -0.227,
-            "lig_ortalama": 3.1092436974789917,
+            "sapma": -0.2169,
+            "lig_ortalama": 3.091666666666667,
             "takim_ortalama": 2.7
           },
           "pusula_review": {
@@ -86090,43 +85338,43 @@
               "choice": "RISKLI",
               "reason": "no_eligible_line",
               "probabilities": {
-                "1.5": 80.39828090369512,
-                "2.5": 62.1142104403662,
-                "3.5": 35.118450575655714,
-                "4.5": 17.908380918377624,
-                "5.5": 9.71869440716775,
-                "6.5": 4.958134380102277
+                "1.5": 79.9065695642573,
+                "2.5": 61.71982598033191,
+                "3.5": 34.89076888138238,
+                "4.5": 17.789530776837132,
+                "5.5": 9.653569109300593,
+                "6.5": 4.925637016196926
               },
               "score": null,
               "production": false,
               "review_lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.621142104403662,
+                  "probability": 0.6171982598033191,
                   "threshold_met": false,
                   "score_agrees": true
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.35118450575655713,
+                  "probability": 0.3489076888138238,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.17908380918377625,
+                  "probability": 0.1778953077683713,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.0971869440716775,
+                  "probability": 0.09653569109300593,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.04958134380102277,
+                  "probability": 0.04925637016196926,
                   "threshold_met": false,
                   "score_agrees": false
                 }
@@ -86136,8 +85384,8 @@
             "opportunities": [
               {
                 "line": 2.5,
-                "probability": 0.621142104403662,
-                "alternative_probability": 0.5445264472747274,
+                "probability": 0.6171982598033191,
+                "alternative_probability": 0.5444160704391589,
                 "reasons": [
                   "near_threshold"
                 ],
@@ -86149,36 +85397,36 @@
               "lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.621142104403662,
-                  "alternative_probability": 0.5445264472747274,
+                  "probability": 0.6171982598033191,
+                  "alternative_probability": 0.5444160704391589,
                   "score_conflict": false,
                   "status": "near_threshold"
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.35118450575655713,
-                  "alternative_probability": 0.32124811931598773,
+                  "probability": 0.3489076888138238,
+                  "alternative_probability": 0.32114293322204984,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.17908380918377625,
-                  "alternative_probability": 0.16165138320651087,
+                  "probability": 0.1778953077683713,
+                  "alternative_probability": 0.1615762036115853,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.0971869440716775,
-                  "alternative_probability": 0.07038907966040059,
+                  "probability": 0.09653569109300593,
+                  "alternative_probability": 0.07034609320624605,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.04958134380102277,
-                  "alternative_probability": 0.02690026188768454,
+                  "probability": 0.04925637016196926,
+                  "alternative_probability": 0.026879779432230157,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 }
@@ -86202,24 +85450,24 @@
           "predictions": {
             "CHAOS X": {
               "probabilities": {
-                "1.5": 84.94434087723259,
-                "2.5": 65.51715365798199,
-                "3.5": 43.72176469047986,
-                "4.5": 25.31729678771317,
-                "5.5": 12.841135756674268,
-                "6.5": 5.768887723477711
+                "1.5": 84.85738223694183,
+                "2.5": 65.38476185869092,
+                "3.5": 43.58799170128025,
+                "4.5": 25.21649052601518,
+                "5.5": 12.780792218254938,
+                "6.5": 5.739051091074251
               },
               "score": null,
               "publish": false
             },
             "MERSIN": {
               "probabilities": {
-                "1.5": 81.6926892755365,
-                "2.5": 62.09016001235492,
-                "3.5": 38.151145879582934,
-                "4.5": 20.611382927994736,
-                "5.5": 10.359567871100092,
-                "6.5": 4.683858079817744
+                "1.5": 81.2990068399965,
+                "2.5": 61.682557018855775,
+                "3.5": 37.84264709304334,
+                "4.5": 20.419909334208754,
+                "5.5": 10.257341300402057,
+                "6.5": 4.6381536356019115
               },
               "score": null,
               "publish": false
@@ -86238,12 +85486,12 @@
             },
             "V19": {
               "probabilities": {
-                "1.5": 85.26,
-                "2.5": 65.94,
-                "3.5": 44.06,
-                "4.5": 25.5,
-                "5.5": 12.89,
-                "6.5": 5.75
+                "1.5": 85.23,
+                "2.5": 65.89,
+                "3.5": 44.01,
+                "4.5": 25.45,
+                "5.5": 12.85,
+                "6.5": 5.73
               },
               "score": null,
               "publish": false
@@ -86251,20 +85499,20 @@
             "ASLAN": {
               "status": "OK",
               "probabilities": {
-                "1.5": 83.62479528670788,
-                "2.5": 63.212277082655376,
-                "3.5": 41.04249073816062,
-                "4.5": 22.983740404885918,
-                "5.5": 11.215707694709371,
-                "6.5": 4.82514950214291
+                "1.5": 83.50695448783078,
+                "2.5": 63.02057537828114,
+                "3.5": 40.83458555742073,
+                "4.5": 22.814631602921878,
+                "5.5": 11.10566596670974,
+                "6.5": 4.765477907397829
               },
               "choice": "RISKLI",
               "expected_goals": [
-                1.9521008403361346,
-                1.3061624649859942
+                1.948888888888889,
+                1.2999999999999998
               ],
               "sample": {
-                "league": 119,
+                "league": 120,
                 "home": 7,
                 "away": 7
               },
@@ -86288,8 +85536,8 @@
             }
           },
           "radar": {
-            "sapma": 0.0503,
-            "lig_ortalama": 3.1092436974789917,
+            "sapma": 0.06,
+            "lig_ortalama": 3.091666666666667,
             "takim_ortalama": 3.2
           },
           "pusula_review": {
@@ -86297,43 +85545,43 @@
               "choice": "2.5 UST",
               "reason": "eligible",
               "probabilities": {
-                "1.5": 83.33431916569249,
-                "2.5": 65.69364974586512,
-                "3.5": 39.496185793084706,
-                "4.5": 21.970515028247778,
-                "5.5": 11.869502513999663,
-                "6.5": 6.026070023793459
+                "1.5": 82.86169466215777,
+                "2.5": 65.33131313489892,
+                "3.5": 39.304797391564996,
+                "4.5": 21.882823920733653,
+                "5.5": 11.825987147834663,
+                "6.5": 6.006170199892558
               },
               "score": null,
               "production": false,
               "review_lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.6569364974586511,
+                  "probability": 0.6533131313489892,
                   "threshold_met": true,
                   "score_agrees": true
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.3949618579308471,
+                  "probability": 0.39304797391564994,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.21970515028247778,
+                  "probability": 0.21882823920733652,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.11869502513999663,
+                  "probability": 0.11825987147834663,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.06026070023793459,
+                  "probability": 0.060061701998925576,
                   "threshold_met": false,
                   "score_agrees": false
                 }
@@ -86346,36 +85594,36 @@
               "lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.6569364974586511,
-                  "alternative_probability": 0.6665044176288143,
+                  "probability": 0.6533131313489892,
+                  "alternative_probability": 0.6668030384142173,
                   "score_conflict": false,
                   "status": "threshold_met"
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.3949618579308471,
-                  "alternative_probability": 0.4487536650415926,
+                  "probability": 0.39304797391564994,
+                  "alternative_probability": 0.4490954240404806,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.21970515028247778,
-                  "alternative_probability": 0.2618914129013678,
+                  "probability": 0.21882823920733652,
+                  "alternative_probability": 0.2621847595664313,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.11869502513999663,
-                  "alternative_probability": 0.13360712139819883,
+                  "probability": 0.11825987147834663,
+                  "alternative_probability": 0.13380855519846788,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.06026070023793459,
-                  "alternative_probability": 0.060215896677040436,
+                  "probability": 0.060061701998925576,
+                  "alternative_probability": 0.06033116296271864,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 }
@@ -86411,12 +85659,12 @@
             },
             "MERSIN": {
               "probabilities": {
-                "1.5": 81.6926892755365,
-                "2.5": 62.09016001235492,
-                "3.5": 38.151145879582934,
-                "4.5": 20.611382927994736,
-                "5.5": 10.359567871100092,
-                "6.5": 4.683858079817744
+                "1.5": 81.2990068399965,
+                "2.5": 61.682557018855775,
+                "3.5": 37.84264709304334,
+                "4.5": 20.419909334208754,
+                "5.5": 10.257341300402057,
+                "6.5": 4.6381536356019115
               },
               "score": null,
               "publish": false
@@ -86435,12 +85683,12 @@
             },
             "V19": {
               "probabilities": {
-                "1.5": 87.39,
-                "2.5": 69.65,
-                "3.5": 48.39,
-                "4.5": 29.28,
-                "5.5": 15.53,
-                "6.5": 7.29
+                "1.5": 87.37,
+                "2.5": 69.62,
+                "3.5": 48.35,
+                "4.5": 29.25,
+                "5.5": 15.51,
+                "6.5": 7.28
               },
               "score": null,
               "publish": false
@@ -86448,20 +85696,20 @@
             "ASLAN": {
               "status": "OK",
               "probabilities": {
-                "1.5": 83.62479528670788,
-                "2.5": 63.212277082655376,
-                "3.5": 41.04249073816062,
-                "4.5": 22.983740404885918,
-                "5.5": 11.215707694709371,
-                "6.5": 4.82514950214291
+                "1.5": 83.50695448783078,
+                "2.5": 63.02057537828114,
+                "3.5": 40.83458555742073,
+                "4.5": 22.814631602921878,
+                "5.5": 11.10566596670974,
+                "6.5": 4.765477907397829
               },
               "choice": "RISKLI",
               "expected_goals": [
-                1.9854341736694678,
-                1.272829131652661
+                1.982222222222222,
+                1.2666666666666666
               ],
               "sample": {
-                "league": 119,
+                "league": 120,
                 "home": 7,
                 "away": 7
               },
@@ -86485,8 +85733,8 @@
             }
           },
           "radar": {
-            "sapma": 0.3831,
-            "lig_ortalama": 3.1092436974789917,
+            "sapma": 0.3923,
+            "lig_ortalama": 3.091666666666667,
             "takim_ortalama": 3.8
           },
           "pusula_review": {
@@ -86494,43 +85742,43 @@
               "choice": "2.5 UST",
               "reason": "eligible",
               "probabilities": {
-                "1.5": 82.71576851145488,
-                "2.5": 65.42795607708038,
-                "3.5": 38.09726709567813,
-                "4.5": 20.295636046686138,
-                "5.5": 10.644076674918466,
-                "6.5": 5.458025998906688
+                "1.5": 82.26587214473736,
+                "2.5": 65.10485690796686,
+                "3.5": 37.95098565370712,
+                "4.5": 20.246787116025452,
+                "5.5": 10.627282950484117,
+                "6.5": 5.453422921523897
               },
               "score": null,
               "production": false,
               "review_lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.6542795607708038,
+                  "probability": 0.6510485690796687,
                   "threshold_met": true,
                   "score_agrees": true
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.3809726709567813,
+                  "probability": 0.3795098565370712,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.20295636046686139,
+                  "probability": 0.20246787116025453,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.10644076674918466,
+                  "probability": 0.10627282950484117,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.05458025998906688,
+                  "probability": 0.05453422921523897,
                   "threshold_met": false,
                   "score_agrees": false
                 }
@@ -86543,233 +85791,36 @@
               "lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.6542795607708038,
-                  "alternative_probability": 0.6751989910338254,
+                  "probability": 0.6510485690796687,
+                  "alternative_probability": 0.6754862452253767,
                   "score_conflict": false,
                   "status": "threshold_met"
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.3809726709567813,
-                  "alternative_probability": 0.4587685974696911,
+                  "probability": 0.3795098565370712,
+                  "alternative_probability": 0.4591017635043035,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.20295636046686139,
-                  "alternative_probability": 0.2705433923910736,
+                  "probability": 0.20246787116025453,
+                  "alternative_probability": 0.27083320437213865,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.10644076674918466,
-                  "alternative_probability": 0.13958682111305998,
+                  "probability": 0.10627282950484117,
+                  "alternative_probability": 0.13978850070104526,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.05458025998906688,
-                  "alternative_probability": 0.0636599389431507,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                }
-              ],
-              "publish": false,
-              "locked": false
-            },
-            "production": false,
-            "publish": false,
-            "locked": false
-          }
-        },
-        {
-          "id": "401888217",
-          "fixture": {
-            "lig": "tur.1",
-            "ev": "Konyaspor",
-            "dep": "Eyupspor",
-            "tarih": "2026-12-19T10:30:00+00:00"
-          },
-          "predictions": {
-            "CHAOS X": {
-              "probabilities": {
-                "1.5": 78.08739807908871,
-                "2.5": 55.45966117014183,
-                "3.5": 33.776803052378085,
-                "4.5": 17.880551247480238,
-                "5.5": 8.366362774924047,
-                "6.5": 3.517685337716407
-              },
-              "score": null,
-              "publish": false
-            },
-            "MERSIN": {
-              "probabilities": {
-                "1.5": 80.78558168946883,
-                "2.5": 60.666746071874414,
-                "3.5": 36.66158087456275,
-                "4.5": 19.441894207897615,
-                "5.5": 9.624767127539615,
-                "6.5": 4.298992797595176
-              },
-              "score": null,
-              "publish": false
-            },
-            "V18 GOL MODELI": {
-              "probabilities": {
-                "1.5": 79.8,
-                "2.5": 57.3,
-                "3.5": 34.9,
-                "4.5": 18.2,
-                "5.5": 8.2,
-                "6.5": 3.3
-              },
-              "score": null,
-              "publish": false
-            },
-            "V19": {
-              "probabilities": {
-                "1.5": 75.02,
-                "2.5": 50.49,
-                "3.5": 28.45,
-                "4.5": 13.62,
-                "5.5": 5.62,
-                "6.5": 2.03
-              },
-              "score": null,
-              "publish": false
-            },
-            "ASLAN": {
-              "status": "OK",
-              "probabilities": {
-                "1.5": 80.55473424877832,
-                "2.5": 58.38905089034652,
-                "3.5": 35.988612928918926,
-                "4.5": 19.01035380817463,
-                "5.5": 8.715509278170057,
-                "6.5": 3.513571163115594
-              },
-              "choice": "RISKLI",
-              "expected_goals": [
-                1.8968187274909964,
-                1.134953981592637
-              ],
-              "sample": {
-                "league": 119,
-                "home": 7,
-                "away": 6
-              },
-              "publish": false
-            }
-          },
-          "unavailable": {
-            "labs": {},
-            "legacy": {},
-            "aslan": "OK",
-            "owner_scope190": {
-              "ZEUS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "APOLLO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATLAS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "MATRIX X": "OUTSIDE_ASSIGNED_COUNTRY"
-            }
-          },
-          "radar": {
-            "sapma": -0.0051,
-            "lig_ortalama": 3.1092436974789917,
-            "takim_ortalama": 3.1
-          },
-          "pusula_review": {
-            "decision": {
-              "choice": "RISKLI",
-              "reason": "no_eligible_line",
-              "probabilities": {
-                "1.5": 77.57332771935903,
-                "2.5": 58.73631265638781,
-                "3.5": 33.70745142904876,
-                "4.5": 16.89485313522207,
-                "5.5": 9.543312454428296,
-                "6.5": 4.135580995415751
-              },
-              "score": null,
-              "production": false,
-              "review_lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.5873631265638781,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.33707451429048757,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.1689485313522207,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.09543312454428296,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.04135580995415751,
-                  "threshold_met": false,
-                  "score_agrees": false
-                }
-              ],
-              "review_only": true
-            },
-            "opportunities": [],
-            "recovery": {
-              "status": "low_probability_archive",
-              "lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.5873631265638781,
-                  "alternative_probability": 0.5248042948494128,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.33707451429048757,
-                  "alternative_probability": 0.30272634718861907,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.1689485313522207,
-                  "alternative_probability": 0.1486045968043091,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.09543312454428296,
-                  "alternative_probability": 0.06303639269678504,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.04135580995415751,
-                  "alternative_probability": 0.02344692562540946,
+                  "probability": 0.05453422921523897,
+                  "alternative_probability": 0.06377689596911619,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 }
@@ -86805,12 +85856,12 @@
             },
             "MERSIN": {
               "probabilities": {
-                "1.5": 81.80122905429515,
-                "2.5": 62.26673499149238,
-                "3.5": 38.34265101756148,
-                "4.5": 20.76715702939181,
-                "5.5": 10.46093621705856,
-                "6.5": 4.738828684420395
+                "1.5": 81.40697470685436,
+                "2.5": 61.85763476908742,
+                "3.5": 38.03191561308701,
+                "4.5": 20.573367262355337,
+                "5.5": 10.356880126228349,
+                "6.5": 4.691957900493106
               },
               "score": null,
               "publish": false
@@ -86829,12 +85880,12 @@
             },
             "V19": {
               "probabilities": {
-                "1.5": 88.35,
-                "2.5": 71.4,
-                "3.5": 50.51,
-                "4.5": 31.21,
-                "5.5": 16.94,
-                "6.5": 8.15
+                "1.5": 88.32,
+                "2.5": 71.35,
+                "3.5": 50.45,
+                "4.5": 31.15,
+                "5.5": 16.9,
+                "6.5": 8.12
               },
               "score": null,
               "publish": false
@@ -86842,20 +85893,20 @@
             "ASLAN": {
               "status": "OK",
               "probabilities": {
-                "1.5": 83.97557378851452,
-                "2.5": 63.78621257284559,
-                "3.5": 41.668534417270074,
-                "4.5": 23.4959057082215,
-                "5.5": 11.55091105285124,
-                "6.5": 5.00797132000552
+                "1.5": 83.85588166059354,
+                "2.5": 63.589817268222696,
+                "3.5": 41.45369910334951,
+                "4.5": 23.31965055590337,
+                "5.5": 11.435228390396126,
+                "6.5": 4.9446989939746615
               },
               "choice": "RISKLI",
               "expected_goals": [
-                1.975390156062425,
-                1.3111444577831133
+                1.972063492063492,
+                1.3047619047619046
               ],
               "sample": {
-                "league": 119,
+                "league": 120,
                 "home": 7,
                 "away": 6
               },
@@ -86879,8 +85930,8 @@
             }
           },
           "radar": {
-            "sapma": 0.3277,
-            "lig_ortalama": 3.1092436974789917,
+            "sapma": 0.3369,
+            "lig_ortalama": 3.091666666666667,
             "takim_ortalama": 3.7
           },
           "pusula_review": {
@@ -86888,43 +85939,43 @@
               "choice": "RISKLI",
               "reason": "no_eligible_line",
               "probabilities": {
-                "1.5": 79.9013692310529,
-                "2.5": 61.960071921616986,
-                "3.5": 35.67838676420111,
-                "4.5": 18.045773102078222,
-                "5.5": 9.941240519253833,
-                "6.5": 4.419416141437808
+                "1.5": 79.4240579193846,
+                "2.5": 61.58655059403292,
+                "3.5": 35.47085728202456,
+                "4.5": 17.94152271206216,
+                "5.5": 9.884577287942086,
+                "6.5": 4.391006151627605
               },
               "score": null,
               "production": false,
               "review_lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.6196007192161699,
+                  "probability": 0.6158655059403292,
                   "threshold_met": false,
                   "score_agrees": true
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.3567838676420111,
+                  "probability": 0.3547085728202456,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.18045773102078222,
+                  "probability": 0.1794152271206216,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.09941240519253834,
+                  "probability": 0.09884577287942087,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.04419416141437808,
+                  "probability": 0.04391006151627604,
                   "threshold_met": false,
                   "score_agrees": false
                 }
@@ -86934,8 +85985,8 @@
             "opportunities": [
               {
                 "line": 2.5,
-                "probability": 0.6196007192161699,
-                "alternative_probability": 0.6672958874257844,
+                "probability": 0.6158655059403292,
+                "alternative_probability": 0.6674593489027252,
                 "reasons": [
                   "near_threshold",
                   "alternative_model_signal"
@@ -86948,36 +85999,36 @@
               "lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.6196007192161699,
-                  "alternative_probability": 0.6672958874257844,
+                  "probability": 0.6158655059403292,
+                  "alternative_probability": 0.6674593489027252,
                   "score_conflict": false,
                   "status": "alternative_review"
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.3567838676420111,
-                  "alternative_probability": 0.44965981100892133,
+                  "probability": 0.3547085728202456,
+                  "alternative_probability": 0.4498470933199282,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.18045773102078222,
-                  "alternative_probability": 0.2626694911847204,
+                  "probability": 0.1794152271206216,
+                  "alternative_probability": 0.2628304220574973,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.09941240519253834,
-                  "alternative_probability": 0.13414161002228378,
+                  "probability": 0.09884577287942087,
+                  "alternative_probability": 0.1342522397803587,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.04419416141437808,
-                  "alternative_probability": 0.060521862167438545,
+                  "probability": 0.04391006151627604,
+                  "alternative_probability": 0.06058523794707441,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 }
@@ -87001,24 +86052,24 @@
           "predictions": {
             "CHAOS X": {
               "probabilities": {
-                "1.5": 75.80132827406497,
-                "2.5": 51.734665895699536,
-                "3.5": 29.760408631388785,
-                "4.5": 14.627255082146387,
-                "5.5": 6.242320069306615,
-                "6.5": 2.3484049220891645
+                "1.5": 75.67309916465929,
+                "2.5": 51.56770007327241,
+                "3.5": 29.615492238327683,
+                "4.5": 14.53304520684903,
+                "5.5": 6.193458315538567,
+                "6.5": 2.327382631016282
               },
               "score": null,
               "publish": false
             },
             "MERSIN": {
               "probabilities": {
-                "1.5": 80.16361713905079,
-                "2.5": 59.74060558445344,
-                "3.5": 35.74206608654704,
-                "4.5": 18.757094301128895,
-                "5.5": 9.216710438771393,
-                "6.5": 4.096337535907344
+                "1.5": 79.75753477381518,
+                "2.5": 59.32204404836956,
+                "3.5": 35.43058319289252,
+                "4.5": 18.56963876900758,
+                "5.5": 9.12082997944003,
+                "6.5": 4.055873372913764
               },
               "score": null,
               "publish": false
@@ -87037,12 +86088,12 @@
             },
             "V19": {
               "probabilities": {
-                "1.5": 70.32,
-                "2.5": 44.44,
-                "3.5": 23.27,
-                "4.5": 10.28,
-                "5.5": 3.9,
-                "6.5": 1.3
+                "1.5": 70.13,
+                "2.5": 44.21,
+                "3.5": 23.08,
+                "4.5": 10.16,
+                "5.5": 3.85,
+                "6.5": 1.27
               },
               "score": null,
               "publish": false
@@ -87050,20 +86101,20 @@
             "ASLAN": {
               "status": "OK",
               "probabilities": {
-                "1.5": 78.4016685342088,
-                "2.5": 55.20203379430707,
-                "3.5": 32.84302607549301,
-                "4.5": 16.681395781262008,
-                "5.5": 7.335782700315876,
-                "6.5": 2.8322929394505865
+                "1.5": 78.24536033481273,
+                "2.5": 54.976446926746355,
+                "3.5": 32.62597846060684,
+                "4.5": 16.52477193146808,
+                "5.5": 7.245365476547919,
+                "6.5": 2.7887955087537235
               },
               "choice": "RISKLI",
               "expected_goals": [
-                1.7920568227290916,
-                1.0992396958783512
+                1.788730158730159,
+                1.0928571428571427
               ],
               "sample": {
-                "league": 119,
+                "league": 120,
                 "home": 6,
                 "away": 7
               },
@@ -87087,8 +86138,8 @@
             }
           },
           "radar": {
-            "sapma": -0.3379,
-            "lig_ortalama": 3.1092436974789917,
+            "sapma": -0.3277,
+            "lig_ortalama": 3.091666666666667,
             "takim_ortalama": 2.5
           },
           "pusula_review": {
@@ -87096,43 +86147,43 @@
               "choice": "RISKLI",
               "reason": "no_eligible_line",
               "probabilities": {
-                "1.5": 78.22343300887215,
-                "2.5": 59.2638614317026,
-                "3.5": 32.8817319122504,
-                "4.5": 15.784949351137307,
-                "5.5": 8.316447036460628,
-                "6.5": 4.141432069256466
+                "1.5": 77.723645093494,
+                "2.5": 58.861111307740586,
+                "3.5": 32.6487403901249,
+                "4.5": 15.66397935177247,
+                "5.5": 8.250954712709598,
+                "6.5": 4.109115939281692
               },
               "score": null,
               "production": false,
               "review_lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.592638614317026,
+                  "probability": 0.5886111130774059,
                   "threshold_met": false,
                   "score_agrees": true
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.328817319122504,
+                  "probability": 0.32648740390124903,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.15784949351137306,
+                  "probability": 0.1566397935177247,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.08316447036460628,
+                  "probability": 0.08250954712709599,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.04141432069256466,
+                  "probability": 0.04109115939281692,
                   "threshold_met": false,
                   "score_agrees": false
                 }
@@ -87145,36 +86196,36 @@
               "lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.592638614317026,
-                  "alternative_probability": 0.438849771076141,
+                  "probability": 0.5886111130774059,
+                  "alternative_probability": 0.4383216894901971,
                   "score_conflict": false,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.328817319122504,
-                  "alternative_probability": 0.2281707160371029,
+                  "probability": 0.32648740390124903,
+                  "alternative_probability": 0.22774264725645624,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.15784949351137306,
-                  "alternative_probability": 0.10003311048684037,
+                  "probability": 0.1566397935177247,
+                  "alternative_probability": 0.09977286250171807,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.08316447036460628,
-                  "alternative_probability": 0.037685209968253974,
+                  "probability": 0.08250954712709599,
+                  "alternative_probability": 0.037558634014548786,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.04141432069256466,
-                  "alternative_probability": 0.012404700768902445,
+                  "probability": 0.04109115939281692,
+                  "alternative_probability": 0.012353398825164235,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 }
@@ -87198,24 +86249,24 @@
           "predictions": {
             "CHAOS X": {
               "probabilities": {
-                "1.5": 82.82631484215072,
-                "2.5": 62.04758172923681,
-                "3.5": 39.924249008532094,
-                "4.5": 22.19282944924018,
-                "5.5": 10.77972627479738,
-                "6.5": 4.632744182376431
+                "1.5": 82.74904667546372,
+                "2.5": 61.92642603354912,
+                "3.5": 39.79721013719627,
+                "4.5": 22.092588616941455,
+                "5.5": 10.7162168854396,
+                "6.5": 4.599076141413437
               },
               "score": null,
               "publish": false
             },
             "MERSIN": {
               "probabilities": {
-                "1.5": 81.6926892755365,
-                "2.5": 62.09016001235492,
-                "3.5": 38.151145879582934,
-                "4.5": 20.611382927994736,
-                "5.5": 10.359567871100092,
-                "6.5": 4.683858079817744
+                "1.5": 81.2990068399965,
+                "2.5": 61.682557018855775,
+                "3.5": 37.84264709304334,
+                "4.5": 20.419909334208754,
+                "5.5": 10.257341300402057,
+                "6.5": 4.6381536356019115
               },
               "score": null,
               "publish": false
@@ -87234,12 +86285,12 @@
             },
             "V19": {
               "probabilities": {
-                "1.5": 79.59,
-                "2.5": 56.94,
-                "3.5": 34.54,
-                "4.5": 17.92,
-                "5.5": 8.06,
-                "6.5": 3.19
+                "1.5": 79.51,
+                "2.5": 56.83,
+                "3.5": 34.43,
+                "4.5": 17.84,
+                "5.5": 8.02,
+                "6.5": 3.16
               },
               "score": null,
               "publish": false
@@ -87247,20 +86298,20 @@
             "ASLAN": {
               "status": "OK",
               "probabilities": {
-                "1.5": 83.62479528670788,
-                "2.5": 63.212277082655376,
-                "3.5": 41.04249073816062,
-                "4.5": 22.983740404885918,
-                "5.5": 11.215707694709371,
-                "6.5": 4.82514950214291
+                "1.5": 83.50695448783078,
+                "2.5": 63.02057537828114,
+                "3.5": 40.83458555742073,
+                "4.5": 22.814631602921878,
+                "5.5": 11.10566596670974,
+                "6.5": 4.765477907397829
               },
               "choice": "RISKLI",
               "expected_goals": [
-                1.8187675070028013,
-                1.4394957983193277
+                1.8155555555555556,
+                1.4333333333333333
               ],
               "sample": {
-                "league": 119,
+                "league": 120,
                 "home": 7,
                 "away": 7
               },
@@ -87284,8 +86335,8 @@
             }
           },
           "radar": {
-            "sapma": -0.1161,
-            "lig_ortalama": 3.1092436974789917,
+            "sapma": -0.1061,
+            "lig_ortalama": 3.091666666666667,
             "takim_ortalama": 2.9
           },
           "pusula_review": {
@@ -87293,43 +86344,43 @@
               "choice": "RISKLI",
               "reason": "no_eligible_line",
               "probabilities": {
-                "1.5": 79.61848656797433,
-                "2.5": 62.13635661788174,
-                "3.5": 35.309784700243036,
-                "4.5": 17.815726618885634,
-                "5.5": 9.220045263311226,
-                "6.5": 4.197650505818958
+                "1.5": 79.10689393062893,
+                "2.5": 61.71503777399884,
+                "3.5": 35.05781563351532,
+                "4.5": 17.680480159115454,
+                "5.5": 9.14608201654297,
+                "6.5": 4.16119190647337
               },
               "score": null,
               "production": false,
               "review_lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.6213635661788174,
+                  "probability": 0.6171503777399884,
                   "threshold_met": false,
                   "score_agrees": true
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.35309784700243035,
+                  "probability": 0.3505781563351532,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.17815726618885633,
+                  "probability": 0.17680480159115453,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.09220045263311226,
+                  "probability": 0.0914608201654297,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.041976505058189575,
+                  "probability": 0.041611919064733695,
                   "threshold_met": false,
                   "score_agrees": false
                 }
@@ -87339,8 +86390,8 @@
             "opportunities": [
               {
                 "line": 2.5,
-                "probability": 0.6213635661788174,
-                "alternative_probability": 0.6259352264242889,
+                "probability": 0.6171503777399884,
+                "alternative_probability": 0.626233148163457,
                 "reasons": [
                   "near_threshold"
                 ],
@@ -87352,40 +86403,82 @@
               "lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.6213635661788174,
-                  "alternative_probability": 0.6259352264242889,
+                  "probability": 0.6171503777399884,
+                  "alternative_probability": 0.626233148163457,
                   "score_conflict": false,
                   "status": "near_threshold"
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.35309784700243035,
-                  "alternative_probability": 0.40373583025684195,
+                  "probability": 0.3505781563351532,
+                  "alternative_probability": 0.4040564782104876,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.17815726618885633,
-                  "alternative_probability": 0.22441391875610608,
+                  "probability": 0.17680480159115453,
+                  "alternative_probability": 0.22467274959581482,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.09220045263311226,
-                  "alternative_probability": 0.1086391740937211,
+                  "probability": 0.0914608201654297,
+                  "alternative_probability": 0.1088063191609213,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.041976505058189575,
-                  "alternative_probability": 0.046349930365013774,
+                  "probability": 0.041611919064733695,
+                  "alternative_probability": 0.04643987802473453,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 }
               ],
+              "publish": false,
+              "locked": false
+            },
+            "production": false,
+            "publish": false,
+            "locked": false
+          }
+        },
+        {
+          "id": "401892116",
+          "fixture": {
+            "lig": "aus.1",
+            "ev": "Western Sydney Wanderers FC",
+            "dep": "Newcastle Jets",
+            "tarih": "2026-12-26T08:40:00+00:00"
+          },
+          "predictions": {},
+          "unavailable": {
+            "labs": {
+              "DATA": "Insufficient history"
+            },
+            "legacy": {
+              "V18 GOL MODELI": "Insufficient history",
+              "V19": "TAKIM_VERISI_YETERSIZ"
+            },
+            "aslan": "COUNTRY_FILTER",
+            "owner_scope190": {
+              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY"
+            }
+          },
+          "radar": null,
+          "pusula_review": {
+            "decision": {
+              "choice": "RISKLI",
+              "reason": "insufficient_data",
+              "production": false,
+              "review_lines": []
+            },
+            "opportunities": [],
+            "recovery": {
+              "status": "missing_data",
+              "lines": [],
               "publish": false,
               "locked": false
             },
@@ -87402,29 +86495,163 @@
             "dep": "Central Coast Mariners FC",
             "tarih": "2026-12-21T08:00:00+00:00"
           },
-          "predictions": {},
+          "predictions": {
+            "ZEUS X": {
+              "probabilities": {
+                "1.5": 68.34229377463626,
+                "2.5": 42.06034912762986,
+                "3.5": 21.358662882960292,
+                "4.5": 9.128979564371962,
+                "5.5": 3.349154585661587,
+                "6.5": 1.0728366635021451
+              },
+              "score": null,
+              "publish": false
+            },
+            "CHAOS X": {
+              "probabilities": {
+                "1.5": 67.6430261514612,
+                "2.5": 41.912769523483234,
+                "3.5": 21.76128704300372,
+                "4.5": 9.68093798472146,
+                "5.5": 3.7701438778390335,
+                "6.5": 1.3099811415350437
+              },
+              "score": null,
+              "publish": false
+            },
+            "MERSIN": {
+              "probabilities": {
+                "1.5": 65.71895604537296,
+                "2.5": 48.43592797688102,
+                "3.5": 22.597243698147423,
+                "4.5": 10.173006275825056,
+                "5.5": 3.8650438318141314,
+                "6.5": 0.8651796080897889
+              },
+              "score": null,
+              "publish": false
+            },
+            "V18 GOL MODELI": {
+              "probabilities": {
+                "1.5": 63.1,
+                "2.5": 36.2,
+                "3.5": 16.9,
+                "4.5": 6.6,
+                "5.5": 2.2,
+                "6.5": 0.6
+              },
+              "score": null,
+              "publish": false
+            }
+          },
           "unavailable": {
             "labs": {
-              "DATA": "Insufficient history"
+              "ATLAS X": "Insufficient history"
             },
             "legacy": {
-              "V18 GOL MODELI": "Insufficient history",
               "V19": "TAKIM_VERISI_YETERSIZ"
             },
-            "aslan": "COUNTRY_FILTER"
+            "aslan": "COUNTRY_FILTER",
+            "owner_scope190": {
+              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "APOLLO X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "MATRIX X": "OUTSIDE_ASSIGNED_COUNTRY"
+            }
           },
           "radar": null,
           "pusula_review": {
             "decision": {
               "choice": "RISKLI",
-              "reason": "insufficient_data",
+              "reason": "no_eligible_line",
+              "probabilities": {
+                "1.5": 64.52036692783864,
+                "2.5": 50.63251103870889,
+                "3.5": 21.77154483570075,
+                "4.5": 10.18580419242346,
+                "5.5": 2.8960361143897266,
+                "6.5": 0.1773027455713004
+              },
+              "score": null,
               "production": false,
-              "review_lines": []
+              "review_lines": [
+                {
+                  "line": 2.5,
+                  "probability": 0.5063251103870889,
+                  "threshold_met": false,
+                  "score_agrees": true
+                },
+                {
+                  "line": 3.5,
+                  "probability": 0.2177154483570075,
+                  "threshold_met": false,
+                  "score_agrees": false
+                },
+                {
+                  "line": 4.5,
+                  "probability": 0.1018580419242346,
+                  "threshold_met": false,
+                  "score_agrees": false
+                },
+                {
+                  "line": 5.5,
+                  "probability": 0.028960361143897266,
+                  "threshold_met": false,
+                  "score_agrees": false
+                },
+                {
+                  "line": 6.5,
+                  "probability": 0.0017730274557130042,
+                  "threshold_met": false,
+                  "score_agrees": false
+                }
+              ],
+              "review_only": true
             },
             "opportunities": [],
             "recovery": {
-              "status": "missing_data",
-              "lines": [],
+              "status": "low_probability_archive",
+              "lines": [
+                {
+                  "line": 2.5,
+                  "probability": 0.5063251103870889,
+                  "alternative_probability": 0.41525043174414233,
+                  "score_conflict": false,
+                  "status": "low_probability_archive"
+                },
+                {
+                  "line": 3.5,
+                  "probability": 0.2177154483570075,
+                  "alternative_probability": 0.2093882993537602,
+                  "score_conflict": true,
+                  "status": "low_probability_archive"
+                },
+                {
+                  "line": 4.5,
+                  "probability": 0.1018580419242346,
+                  "alternative_probability": 0.0888202620976234,
+                  "score_conflict": true,
+                  "status": "low_probability_archive"
+                },
+                {
+                  "line": 5.5,
+                  "probability": 0.028960361143897266,
+                  "alternative_probability": 0.0323294390831957,
+                  "score_conflict": true,
+                  "status": "low_probability_archive"
+                },
+                {
+                  "line": 6.5,
+                  "probability": 0.0017730274557130042,
+                  "alternative_probability": 0.010272646106436256,
+                  "score_conflict": true,
+                  "status": "low_probability_archive"
+                }
+              ],
               "publish": false,
               "locked": false
             },
@@ -87450,46 +86677,10 @@
               "V18 GOL MODELI": "Insufficient history",
               "V19": "TAKIM_VERISI_YETERSIZ"
             },
-            "aslan": "COUNTRY_FILTER"
-          },
-          "radar": null,
-          "pusula_review": {
-            "decision": {
-              "choice": "RISKLI",
-              "reason": "insufficient_data",
-              "production": false,
-              "review_lines": []
-            },
-            "opportunities": [],
-            "recovery": {
-              "status": "missing_data",
-              "lines": [],
-              "publish": false,
-              "locked": false
-            },
-            "production": false,
-            "publish": false,
-            "locked": false
-          }
-        },
-        {
-          "id": "401892119",
-          "fixture": {
-            "lig": "aus.1",
-            "ev": "Melbourne City FC",
-            "dep": "Melbourne Victory",
-            "tarih": "2026-12-19T08:40:00+00:00"
-          },
-          "predictions": {},
-          "unavailable": {
-            "labs": {
-              "DATA": "Insufficient history"
-            },
-            "legacy": {
-              "V18 GOL MODELI": "Insufficient history",
-              "V19": "TAKIM_VERISI_YETERSIZ"
-            },
-            "aslan": "COUNTRY_FILTER"
+            "aslan": "COUNTRY_FILTER",
+            "owner_scope190": {
+              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY"
+            }
           },
           "radar": null,
           "pusula_review": {
@@ -92311,16 +91502,16 @@
           "production": false,
           "publication_blocked": true,
           "live_verified": false,
-          "checked_at": "2026-12-19T06:48:10.808554+00:00",
-          "window_start": "2026-12-19T05:18:48.386283+00:00",
+          "checked_at": "2026-12-19T12:28:02.047001+00:00",
+          "window_start": "2026-12-19T06:48:10.808554+00:00",
           "league_count": 30,
           "day_queries": 60,
-          "source_rows": 22,
-          "already_known": 18,
-          "new_daily_results": 3,
-          "review_before": 75,
-          "review_after": 78,
-          "review_sha256": "8ff443082c40c2d0046ed3336f5e73ca7dc7d6f400d1465583610ffb595e8689",
+          "source_rows": 35,
+          "already_known": 21,
+          "new_daily_results": 13,
+          "review_before": 78,
+          "review_after": 91,
+          "review_sha256": "6d8ff13b10632057fa2b0b80d3ee8719aeaefc007cdb40a8e2d6620b8709ea70",
           "seed_sha256": "2eef40ee3ab2cd318794bd622e3df8550bc62fa6aa64b3b9b491013f550e61bc",
           "owner_audit": {
             "countries": 47,
@@ -92380,210 +91571,210 @@
           "scope_version": 192,
           "route_windows": {
             "ita.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "ita.2": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "bel.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "swe.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "ind.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "fra.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "fra.2": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "ned.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "ned.2": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "sco.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "sco.2": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "sco.3": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "aus.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "aus.w.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "bra.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "arg.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "arg.2": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "arg.3": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "crc.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "bol.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "uru.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "eng.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "esp.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "ger.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "tur.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "jpn.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "mex.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "col.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "usa.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "slv.1": {
-              "start": "2026-12-19T05:18:48.386283+00:00",
+              "start": "2026-12-19T06:48:10.808554+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
@@ -92591,7 +91782,7 @@
             }
           }
         },
-        "effective_history_sha256": "ddbcdf887bf158b0a8d9e97e27305e7097d45e852361f716f821a9fb9175166a",
+        "effective_history_sha256": "7379dc0eac1e73ebed706d00db21a7c97738a222df431e615fc6d1e31a4a53b2",
         "fixture_identities": {
           "401874777": {
             "league": "ita.1",
@@ -92788,28 +91979,6 @@
             "home_team_id": "3731",
             "away_team_id": "18278",
             "kickoff": "2026-12-19T15:30:00+00:00",
-            "publish": false,
-            "provider": "ESPN"
-          },
-          "401877494": {
-            "league": "jpn.1",
-            "event_id": "401877494",
-            "home": "Gamba Osaka",
-            "away": "Machida Zelvia",
-            "home_team_id": "7102",
-            "away_team_id": "22167",
-            "kickoff": "2026-12-19T07:00:00+00:00",
-            "publish": false,
-            "provider": "ESPN"
-          },
-          "401877500": {
-            "league": "jpn.1",
-            "event_id": "401877500",
-            "home": "Kawasaki Frontale",
-            "away": "Kashiwa Reysol",
-            "home_team_id": "7112",
-            "away_team_id": "7476",
-            "kickoff": "2026-12-19T07:00:00+00:00",
             "publish": false,
             "provider": "ESPN"
           },
@@ -93462,17 +92631,6 @@
             "publish": false,
             "provider": "ESPN"
           },
-          "401885013": {
-            "league": "ger.2",
-            "event_id": "401885013",
-            "home": "Karlsruher SC",
-            "away": "Dynamo Dresden",
-            "home_team_id": "4471",
-            "away_team_id": "7017",
-            "kickoff": "2026-12-19T12:00:00+00:00",
-            "publish": false,
-            "provider": "ESPN"
-          },
           "401885014": {
             "league": "ger.2",
             "event_id": "401885014",
@@ -93517,28 +92675,6 @@
             "publish": false,
             "provider": "ESPN"
           },
-          "401885019": {
-            "league": "ger.2",
-            "event_id": "401885019",
-            "home": "St. Pauli",
-            "away": "Hertha Berlin",
-            "home_team_id": "270",
-            "away_team_id": "129",
-            "kickoff": "2026-12-19T12:00:00+00:00",
-            "publish": false,
-            "provider": "ESPN"
-          },
-          "401885020": {
-            "league": "ger.2",
-            "event_id": "401885020",
-            "home": "VfL Wolfsburg",
-            "away": "Arminia Bielefeld",
-            "home_team_id": "138",
-            "away_team_id": "2506",
-            "kickoff": "2026-12-19T12:00:00+00:00",
-            "publish": false,
-            "provider": "ESPN"
-          },
           "401888214": {
             "league": "tur.1",
             "event_id": "401888214",
@@ -93569,17 +92705,6 @@
             "home_team_id": "432",
             "away_team_id": "9078",
             "kickoff": "2026-12-19T16:00:00+00:00",
-            "publish": false,
-            "provider": "ESPN"
-          },
-          "401888217": {
-            "league": "tur.1",
-            "event_id": "401888217",
-            "home": "Konyaspor",
-            "away": "Eyupspor",
-            "home_team_id": "7648",
-            "away_team_id": "20729",
-            "kickoff": "2026-12-19T10:30:00+00:00",
             "publish": false,
             "provider": "ESPN"
           },
@@ -93616,6 +92741,17 @@
             "publish": false,
             "provider": "ESPN"
           },
+          "401892116": {
+            "league": "aus.1",
+            "event_id": "401892116",
+            "home": "Western Sydney Wanderers FC",
+            "away": "Newcastle Jets",
+            "home_team_id": "13696",
+            "away_team_id": "5323",
+            "kickoff": "2026-12-26T08:40:00+00:00",
+            "publish": false,
+            "provider": "ESPN"
+          },
           "401892117": {
             "league": "aus.1",
             "event_id": "401892117",
@@ -93635,17 +92771,6 @@
             "home_team_id": "5321",
             "away_team_id": "5323",
             "kickoff": "2026-12-20T08:00:00+00:00",
-            "publish": false,
-            "provider": "ESPN"
-          },
-          "401892119": {
-            "league": "aus.1",
-            "event_id": "401892119",
-            "home": "Melbourne City FC",
-            "away": "Melbourne Victory",
-            "home_team_id": "11143",
-            "away_team_id": "5328",
-            "kickoff": "2026-12-19T08:40:00+00:00",
             "publish": false,
             "provider": "ESPN"
           },
@@ -94013,10 +93138,10 @@
             "provider": "ESPN"
           }
         },
-        "fixture_identity_checked_at": "2026-12-19T06:48:13.780089+00:00",
+        "fixture_identity_checked_at": "2026-12-19T12:28:15.259568+00:00",
         "fixture_recheck": {
           "counts": {
-            "unchanged": 130,
+            "unchanged": 123,
             "changed": 0,
             "missing": 0,
             "expired": 0,
@@ -94026,16 +93151,16 @@
           "live_verified": false,
           "publication_blocked": true
         },
-        "history_added": 69,
-        "review_sha256": "8ff443082c40c2d0046ed3336f5e73ca7dc7d6f400d1465583610ffb595e8689",
-        "history_sha256": "b88a2558e2d3a07bc210b04f4351000b5e07d6c230b39990a1c3d439a58c8041",
-        "fixture_count": 130,
-        "matched_count": 129,
+        "history_added": 82,
+        "review_sha256": "6d8ff13b10632057fa2b0b80d3ee8719aeaefc007cdb40a8e2d6620b8709ea70",
+        "history_sha256": "33091c77b3b7d6d4330c5e8374921bea20ebd3c59a0960529b54162424b68dc2",
+        "fixture_count": 123,
+        "matched_count": 123,
         "production": false,
         "publication_blocked": true
       }
     },
-    "sha256": "a1fc52836c7b18097d6f086212bb1aeed12bb102a02a7f679fadd172d81916f8"
+    "sha256": "edc487b89d9ff8730274b20535c6dc956d6d8b34513b3ddfe25b5048e8710233"
   },
-  "sha256": "525a949211f5e085616850f129e191a029928e02be5b6b92b16a8a9398c88b3d"
+  "sha256": "9a110f2c0a78ca6a8d56e3996d1438939af68ad79d83a498d2649c7b43eb40b5"
 }
