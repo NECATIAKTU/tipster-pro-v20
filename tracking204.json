@@ -1347,6 +1347,70 @@
           "6.5": 8.78642925984249
         },
         "score": null
+      },
+      "CHAOS X|espn:eng.2:401880074": {
+        "engine": "CHAOS X",
+        "id": "espn:eng.2:401880074",
+        "kickoff": "2026-12-26T15:00:00+00:00",
+        "locked_at": "2026-12-19T16:24:25.861172+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.76418328515139,
+          "2.5": 66.99733540082313,
+          "3.5": 45.51577449632479,
+          "4.5": 26.95751833561512,
+          "5.5": 14.046592194749607,
+          "6.5": 6.510115588695131
+        },
+        "score": null
+      },
+      "ZEUS X|espn:sco.1:401878297": {
+        "engine": "ZEUS X",
+        "id": "espn:sco.1:401878297",
+        "kickoff": "2026-12-26T15:00:00+00:00",
+        "locked_at": "2026-12-19T16:24:25.861172+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.89632287606021,
+          "2.5": 67.02048326744304,
+          "3.5": 45.299969194180655,
+          "4.5": 26.554548802731688,
+          "5.5": 13.612284748872778,
+          "6.5": 6.165923835915361
+        },
+        "score": null
+      },
+      "CHAOS X|espn:sco.1:401878297": {
+        "engine": "CHAOS X",
+        "id": "espn:sco.1:401878297",
+        "kickoff": "2026-12-26T15:00:00+00:00",
+        "locked_at": "2026-12-19T16:24:25.861172+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 84.89529045136788,
+          "2.5": 65.45473396946035,
+          "3.5": 43.66982487737949,
+          "4.5": 25.285192010224026,
+          "5.5": 12.824878590723065,
+          "6.5": 5.7613210810828885
+        },
+        "score": null
+      },
+      "CHAOS X|espn:sco.1:401878302": {
+        "engine": "CHAOS X",
+        "id": "espn:sco.1:401878302",
+        "kickoff": "2026-12-26T15:00:00+00:00",
+        "locked_at": "2026-12-19T16:24:25.861172+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 84.63523001977447,
+          "2.5": 65.00578876951556,
+          "3.5": 43.152864889747185,
+          "4.5": 24.838345512822855,
+          "5.5": 12.51554172859906,
+          "6.5": 5.582637843408787
+        },
+        "score": null
       }
     },
     "bindings": {
@@ -1943,6 +2007,54 @@
           "receipt_sha256": "5167748b5cbcc31c562f82c311a0abcdbb74727622e1da4fcd1cd491ff95658b",
           "source_identity_sha256": "fe9d154879f3471cf435ec6062380ca3f3599bcf5be3b80d22140db4ebffebed",
           "binding_sha256": "99e26924f5c7e699043124a96a03d57517cd0c282f0e104f6bb3d9c1e3f3792f"
+        },
+        "espn:eng.2:401880074": {
+          "match_id": "espn:eng.2:401880074",
+          "provider": "ESPN",
+          "event_id": "401880074",
+          "league": "eng.2",
+          "home": "Cardiff City",
+          "away": "Millwall",
+          "home_team_id": "347",
+          "away_team_id": "391",
+          "kickoff": "2026-12-26T15:00:00+00:00",
+          "bound_at": "2026-12-19T16:23:39.135895+00:00",
+          "source_receipt_id": "401880074",
+          "receipt_sha256": "517e9952b6bf5f8c32cc4b9342ddfffa94a5019f099b3845b996e11976d6a173",
+          "source_identity_sha256": "783e795cc5069fff4122cae2ce5de9c4d72fcc93aee89fecf0cc03684ed1c6aa",
+          "binding_sha256": "9127b70e9a5bce1608c7cf6dcea2bb9aec0de74c083dac6b251194c5e645a04b"
+        },
+        "espn:sco.1:401878297": {
+          "match_id": "espn:sco.1:401878297",
+          "provider": "ESPN",
+          "event_id": "401878297",
+          "league": "sco.1",
+          "home": "St Johnstone",
+          "away": "Aberdeen",
+          "home_team_id": "267",
+          "away_team_id": "263",
+          "kickoff": "2026-12-26T15:00:00+00:00",
+          "bound_at": "2026-12-19T16:23:39.312510+00:00",
+          "source_receipt_id": "401878297",
+          "receipt_sha256": "517e9952b6bf5f8c32cc4b9342ddfffa94a5019f099b3845b996e11976d6a173",
+          "source_identity_sha256": "ab3706e0f7f7e4245e84f98dd2c37334ea99f8164e381532e236ef3ff926e7d3",
+          "binding_sha256": "886f5e97aaae5d04ad4159b727293f92c0f44335ade06c612b6954ebe81be27a"
+        },
+        "espn:sco.1:401878302": {
+          "match_id": "espn:sco.1:401878302",
+          "provider": "ESPN",
+          "event_id": "401878302",
+          "league": "sco.1",
+          "home": "Celtic",
+          "away": "Motherwell",
+          "home_team_id": "256",
+          "away_team_id": "266",
+          "kickoff": "2026-12-26T15:00:00+00:00",
+          "bound_at": "2026-12-19T16:23:39.511055+00:00",
+          "source_receipt_id": "401878302",
+          "receipt_sha256": "517e9952b6bf5f8c32cc4b9342ddfffa94a5019f099b3845b996e11976d6a173",
+          "source_identity_sha256": "df02992ad1773ddd41f6a65ad9dd12769e0548fe131c5094bef7a5f814c3b2f4",
+          "binding_sha256": "a70290df22ab62fa1fa439e6115ecbd6baf795dbd0c5471fab3dd2b7ce63bc31"
         }
       }
     },
@@ -2197,6 +2309,48 @@
         "away_team_id": "110",
         "proof_sha256": "0ac462827c82487f7b47ae6bb859d07b1d5210eabadfff0ac56f8df15a97d76e",
         "binding_sha256": "20b5f74c1c74d2d0db2abbb58c122de9a8ec4af5e3de38e5ead8048af03038f6",
+        "regulation_time": true
+      },
+      "espn:ger.1:401884695": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ger.1:401884695",
+        "provider": "ESPN",
+        "event_id": "401884695",
+        "league": "ger.1",
+        "home": "Mainz",
+        "away": "FC Cologne",
+        "kickoff": "2026-12-19T14:30:00+00:00",
+        "verified_at": "2026-12-19T16:24:25.861172+00:00",
+        "score": [
+          2,
+          2
+        ],
+        "home_team_id": "2950",
+        "away_team_id": "122",
+        "proof_sha256": "1f42ae4a53892b0e2bd581776f07e9dcf4b05f337ec233ac5772955a8e59ee73",
+        "binding_sha256": "2ebce94ecd4e821dffbd6e912a629c801a083cd46f6f3376c6741d3aded45f87",
+        "regulation_time": true
+      },
+      "espn:ger.1:401884696": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ger.1:401884696",
+        "provider": "ESPN",
+        "event_id": "401884696",
+        "league": "ger.1",
+        "home": "FC Augsburg",
+        "away": "SC Paderborn 07",
+        "kickoff": "2026-12-19T14:30:00+00:00",
+        "verified_at": "2026-12-19T16:24:25.861172+00:00",
+        "score": [
+          3,
+          2
+        ],
+        "home_team_id": "3841",
+        "away_team_id": "3307",
+        "proof_sha256": "2310d640f5d6ab7d09e509f912d718b75048d56447dd5f2182cd1c9150f01155",
+        "binding_sha256": "a20fd559405841e09ffcde4ed1b4028f64abafe7fba6feb9c5190fe36906f151",
         "regulation_time": true
       }
     },
@@ -3075,5 +3229,5 @@
       }
     }
   },
-  "sha256": "1ede0c719b0d08bd672a0f4ba7f52b34194dcb5914202177b25392e4a9103df2"
+  "sha256": "ba7c4a3cb0aa5154751f521f59a5c37777146c82b2d9cc76d4e82bb4ec1402c5"
 }
