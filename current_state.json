@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "review": {
-    "checked_at": "2026-12-19T13:24:58.444939+00:00",
+    "checked_at": "2026-12-19T13:55:36.125087+00:00",
     "production": false,
     "publication_blocked": true,
     "live_verified": false,
@@ -61841,10 +61841,10 @@
         }
       ],
       "team_stage5.json": {
-        "as_of": "2026-12-19T13:25:05.144968+00:00",
+        "as_of": "2026-12-19T13:55:40.719768+00:00",
         "live_verified": false,
         "counts": {
-          "matched": 119
+          "matched": 117
         },
         "leagues": {
           "ita.1": {
@@ -61893,7 +61893,7 @@
             "matched": 9
           },
           "rsa.1": {
-            "matched": 6
+            "matched": 4
           },
           "aus.w.1": {
             "matched": 2
@@ -64670,58 +64670,6 @@
             "production_eligible": false
           },
           {
-            "id": "401901982",
-            "league": "rsa.1",
-            "kickoff": "2026-12-19T13:30:00+00:00",
-            "home": "Sekhukhune United FC",
-            "away": "Golden Arrows",
-            "status": "matched",
-            "match": {
-              "status": "matched",
-              "home": {
-                "status": "matched",
-                "team": "Sekhukhune United FC",
-                "reason": "exact_normalized"
-              },
-              "away": {
-                "status": "matched",
-                "team": "Golden Arrows",
-                "reason": "exact_normalized"
-              }
-            },
-            "team_ids": {
-              "home": "661a9b7a0ce6e659cb1700a301b319975d34021cffb66849e780e25c97b7b0ba",
-              "away": "ad7a87aa12ee5fe9bf90dd610b7cc2f4e7c077581e8eda17c44a39f5b63710b0"
-            },
-            "production_eligible": false
-          },
-          {
-            "id": "401901983",
-            "league": "rsa.1",
-            "kickoff": "2026-12-19T13:30:00+00:00",
-            "home": "Marumo Gallants",
-            "away": "Kaizer Chiefs",
-            "status": "matched",
-            "match": {
-              "status": "matched",
-              "home": {
-                "status": "matched",
-                "team": "Marumo Gallants",
-                "reason": "exact_normalized"
-              },
-              "away": {
-                "status": "matched",
-                "team": "Kaizer Chiefs",
-                "reason": "exact_normalized"
-              }
-            },
-            "team_ids": {
-              "home": "9d7aeac4a68ce8ed6c1a3a23528c8591b54a23fe970619adb1ed204a0773533d",
-              "away": "662437cd8c0c6bc897915e85a27e222c7e1c960d3c523455098284fddc8db10e"
-            },
-            "production_eligible": false
-          },
-          {
             "id": "401901984",
             "league": "rsa.1",
             "kickoff": "2026-12-20T13:30:00+00:00",
@@ -65040,7 +64988,7 @@
             "excluded_sha256": "32cf3b7e74976261249c7d178274136345c8314f1f83a3b47b1eb08d9818e601",
             "retained_sha256": "2cd950932346412fa34c99ef6b1276ea0176b6a86c6085fee085ed95aa3b556d",
             "scoreboard_sha256": "53d75d51039c23383d197ab0e87188f982d3a76d54c08a612cddbcafe39dc605",
-            "summary_sha256": "a1a430fe347506f82644faa5bcc8741cb7019793bd7029af6c8d9a0e874053f8",
+            "summary_sha256": "4b38c0e48ff3150c64782bafee5dc9588b76ffd31efbe6bc4c539d5598071378",
             "reason": "Exact duplicate with Eastern wall time stored as UTC; independent source time agrees with retained row",
             "isolated_only": true
           },
@@ -65050,7 +64998,7 @@
         "owner_scope190": true
       },
       "dvm_stage3.json": {
-        "as_of": "2026-12-19T13:25:05.144968+00:00",
+        "as_of": "2026-12-19T13:55:40.719768+00:00",
         "eligible_fixture_ids": [
           "401874777",
           "401874785",
@@ -65158,8 +65106,6 @@
           "401901978",
           "401901979",
           "401901981",
-          "401901982",
-          "401901983",
           "401901984",
           "401913216",
           "401913217",
@@ -65175,7 +65121,7 @@
         "live_verified": false
       },
       "league_stage4.json": {
-        "as_of": "2026-12-19T13:25:05.144968+00:00",
+        "as_of": "2026-12-19T13:55:40.719768+00:00",
         "eligible_fixture_ids": [
           "401874777",
           "401874785",
@@ -65283,8 +65229,6 @@
           "401901978",
           "401901979",
           "401901981",
-          "401901982",
-          "401901983",
           "401901984",
           "401913216",
           "401913217",
@@ -65301,8 +65245,8 @@
       }
     },
     "output": {
-      "run_id": "e0392e6c2ebf49f08994f352967afad4",
-      "as_of": "2026-12-19T13:25:05.144968+00:00",
+      "run_id": "eed6979535ad4b819aeb9e9b64880296",
+      "as_of": "2026-12-19T13:55:40.719768+00:00",
       "window": 180,
       "production": false,
       "live_verified": false,
@@ -88997,84 +88941,6 @@
           }
         },
         {
-          "id": "401901982",
-          "fixture": {
-            "lig": "rsa.1",
-            "ev": "Sekhukhune United FC",
-            "dep": "Golden Arrows",
-            "tarih": "2026-12-19T13:30:00+00:00"
-          },
-          "predictions": {},
-          "unavailable": {
-            "labs": {
-              "DATA": "Insufficient history"
-            },
-            "legacy": {
-              "V18 GOL MODELI": "Insufficient history",
-              "V19": "LIG_VERISI_YETERSIZ"
-            },
-            "aslan": "INSUFFICIENT_HISTORY"
-          },
-          "radar": null,
-          "pusula_review": {
-            "decision": {
-              "choice": "RISKLI",
-              "reason": "insufficient_data",
-              "production": false,
-              "review_lines": []
-            },
-            "opportunities": [],
-            "recovery": {
-              "status": "missing_data",
-              "lines": [],
-              "publish": false,
-              "locked": false
-            },
-            "production": false,
-            "publish": false,
-            "locked": false
-          }
-        },
-        {
-          "id": "401901983",
-          "fixture": {
-            "lig": "rsa.1",
-            "ev": "Marumo Gallants",
-            "dep": "Kaizer Chiefs",
-            "tarih": "2026-12-19T13:30:00+00:00"
-          },
-          "predictions": {},
-          "unavailable": {
-            "labs": {
-              "DATA": "Insufficient history"
-            },
-            "legacy": {
-              "V18 GOL MODELI": "Insufficient history",
-              "V19": "LIG_VERISI_YETERSIZ"
-            },
-            "aslan": "INSUFFICIENT_HISTORY"
-          },
-          "radar": null,
-          "pusula_review": {
-            "decision": {
-              "choice": "RISKLI",
-              "reason": "insufficient_data",
-              "production": false,
-              "review_lines": []
-            },
-            "opportunities": [],
-            "recovery": {
-              "status": "missing_data",
-              "lines": [],
-              "publish": false,
-              "locked": false
-            },
-            "production": false,
-            "publish": false,
-            "locked": false
-          }
-        },
-        {
           "id": "401901984",
           "fixture": {
             "lig": "rsa.1",
@@ -90419,8 +90285,8 @@
           "production": false,
           "publication_blocked": true,
           "live_verified": false,
-          "checked_at": "2026-12-19T13:24:58.444939+00:00",
-          "window_start": "2026-12-19T13:04:58.933486+00:00",
+          "checked_at": "2026-12-19T13:55:36.125087+00:00",
+          "window_start": "2026-12-19T13:24:58.444939+00:00",
           "league_count": 30,
           "day_queries": 60,
           "source_rows": 36,
@@ -90488,210 +90354,210 @@
           "scope_version": 192,
           "route_windows": {
             "ita.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "ita.2": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "bel.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "swe.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "ind.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "fra.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "fra.2": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "ned.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "ned.2": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "sco.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "sco.2": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "sco.3": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "aus.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "aus.w.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "bra.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "arg.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "arg.2": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "arg.3": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "crc.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "bol.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "uru.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "eng.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "esp.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "ger.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "tur.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "jpn.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "mex.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "col.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "usa.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
               ]
             },
             "slv.1": {
-              "start": "2026-12-19T13:04:58.933486+00:00",
+              "start": "2026-12-19T13:24:58.444939+00:00",
               "days": [
                 "2026-12-18",
                 "2026-12-19"
@@ -91867,28 +91733,6 @@
             "publish": false,
             "provider": "ESPN"
           },
-          "401901982": {
-            "league": "rsa.1",
-            "event_id": "401901982",
-            "home": "Sekhukhune United FC",
-            "away": "Golden Arrows",
-            "home_team_id": "20814",
-            "away_team_id": "7077",
-            "kickoff": "2026-12-19T13:30:00+00:00",
-            "publish": false,
-            "provider": "ESPN"
-          },
-          "401901983": {
-            "league": "rsa.1",
-            "event_id": "401901983",
-            "home": "Marumo Gallants",
-            "away": "Kaizer Chiefs",
-            "home_team_id": "13317",
-            "away_team_id": "7081",
-            "kickoff": "2026-12-19T13:30:00+00:00",
-            "publish": false,
-            "provider": "ESPN"
-          },
           "401901984": {
             "league": "rsa.1",
             "event_id": "401901984",
@@ -92011,10 +91855,10 @@
             "provider": "ESPN"
           }
         },
-        "fixture_identity_checked_at": "2026-12-19T13:25:05.144968+00:00",
+        "fixture_identity_checked_at": "2026-12-19T13:55:40.719768+00:00",
         "fixture_recheck": {
           "counts": {
-            "unchanged": 119,
+            "unchanged": 117,
             "changed": 0,
             "missing": 0,
             "expired": 0,
@@ -92027,13 +91871,13 @@
         "history_added": 83,
         "review_sha256": "41d3b6334d35136424c12650c2af1322abe0d5acc72220fcd30cd0dfa3be62fd",
         "history_sha256": "2eb3ceb8f494130a6073011b3fa74605b10c9b5448de50ff797b7b16b28d9aa7",
-        "fixture_count": 119,
-        "matched_count": 119,
+        "fixture_count": 117,
+        "matched_count": 117,
         "production": false,
         "publication_blocked": true
       }
     },
-    "sha256": "4bfe38d546cc094273cce58dadd3786aae07ac88cf9f33da26993c512199cd73"
+    "sha256": "b1bd75ae418aa1d0adeafa06791c97f602c7f88647318daae5bd3f9e302d6827"
   },
-  "sha256": "a9f142e9c3d1ef5adf686243bbbd1d18ecc652ffc68ac0e00f4c24f07522d563"
+  "sha256": "dc8c70c85b0cc25551a1b9b6ed5b7180b70cb0170bbb2609183fa69eee8ab925"
 }
