@@ -1117,6 +1117,349 @@ jobs:
           7d5bf7914b795d21eb5fef09272dd8ad536871686dcf0d2db05eddf8b8fdf069  v20_current_execution.py
           a2dae8caf012cf817348ff9513bec7051560dd8c91719abd9f02b9377169d9d6  test_v20_team_hold230.py
           V20_HASH_230
+          patch --batch --forward -p0 <<'V20_PATCH_231'
+          --- test_v20_banko218.py
+          +++ test_v20_banko218.py
+          @@ -39,7 +39,8 @@
+                   a=self.row(1,p=.79);b=self.row(2,high=True);c=self.row(3,'fra.1');d=self.row(4)
+                   e=dict(self.row(5),source_sha256='bad')
+                   s,_=advance(initial(),[a,b,c,d,d,e],self.sources({'PUSULA X':[a,b,c,d,e]},{}),self.n)
+          -        self.assertFalse(s['records'])
+          +        self.assertEqual(set(s['records']),{'espn:eng.1:1'})
+          +        self.assertEqual(s['records']['espn:eng.1:1']['p'],.79)
+               def test_verified_result(self):
+                   a=self.row(1)
+                   s,_=advance(initial(),[a],self.sources({'ANA MOTOR':[a]},{}),self.n)
+          --- test_v20_mersin216.py
+          +++ test_v20_mersin216.py
+          @@ -19,7 +19,13 @@
+                       self.assertTrue(all(r['pick']['line']>=2.5 for r in out[m]))
+                   self.assertNotIn('fra.1',{r['league'] for r in out['MERSIN']})
+                   self.assertTrue(all('pick' not in r for r in out['RADAR X']))
+          -        self.assertIsNone(selection([.99,.60,.50,.40,.30,.20],True))
+          +        original=[.99,.60,.50,.40,.30,.20]
+          +        pick=selection(original,True)
+          +        self.assertEqual(pick['p'],original[int(pick['line']-1.5)])
+          +        self.assertGreaterEqual(pick['line'],2.5)
+          +        self.assertFalse(pick['high'])
+          +        self.assertTrue(selection(original,False)['high'])
+          +        self.assertIsNone(selection([1,0,0,0,0,0],True))
+               def test_archive_banko_and_results(self):
+                   out,misses=forecasts(self.fixtures,self.history,self.now,self.now+timedelta(days=1))
+                   s,_=advance(initial(),self.fixtures,out,self.now)
+          --- /dev/null
+          +++ test_v20_rank231.py
+          @@ -0,0 +1,31 @@
+          +import unittest
+          +from datetime import datetime,timedelta,timezone
+          +from v20_mersin216 import selection
+          +from v20_haftalik207 import select_weekly,week_bounds
+          +from v20_firsat210 import choose_opportunities
+          +from v20_top213 import rank_top
+          +
+          +class RankTests(unittest.TestCase):
+          +    def test_native_vector(self):
+          +        v=[.96,.70,.69,.65,.42,.30]
+          +        x=selection(v,True)
+          +        self.assertGreaterEqual(x['line'],2.5)
+          +        self.assertEqual(x['p'],v[int(x['line']-1.5)])
+          +        self.assertLess(x['p'],.8)
+          +        self.assertFalse(x['high'])
+          +        self.assertTrue(selection(v,False)['high'])
+          +        self.assertIsNone(selection([1,0,0,0,0,0],True))
+          +        self.assertIsNone(selection([.5,1,0,0,0,0],True))
+          +    def test_downstream_preserves_probability(self):
+          +        now=datetime(2026,12,19,4,tzinfo=timezone.utc)
+          +        _,end=week_bounds(now)
+          +        def row(i,p,high=False,line=2.5):
+          +            return dict(id=str(i),league='eng.1',home_id=str(i*2),away_id=str(i*2+1),kickoff=now+timedelta(hours=2),pick=dict(line=line,p=p,high=high))
+          +        a,b,c,d=row(1,.72),row(2,.77),row(3,.95,True),row(4,.99,line=1.5)
+          +        rows=[a,b,c,d]
+          +        self.assertEqual(select_weekly(rows,now,end),[b,a])
+          +        self.assertEqual(choose_opportunities(rows,now,end,1),[b])
+          +        top=rank_top([('MOTOR',rows)],[],now,end)
+          +        self.assertEqual([r['pick']['p'] for r in top],[.77,.72])
+          +
+          +if __name__=='__main__':unittest.main()
+          --- v20_banko218.py
+          +++ v20_banko218.py
+          @@ -21,7 +21,7 @@
+           FILE='banko218.json'
+           ENGINES=('ANA MOTOR','KARTAL','ASLAN','YILDIZ','FIRSAT','GOL KEŞİF',*MERSIN,*OLYMPUS)
+           LINES=(2.5,3.5,4.5,5.5,6.5)
+          -MIN=.80
+          +MIN=0.0  # no fixed confidence floor
+           
+           def allowed(engine,league):
+               if engine in MERSIN:return mersin_allowed(engine,league)
+          @@ -64,7 +64,7 @@
+                   if mid!='espn:'+b['league']+':'+b['event_id'] or not hex64(b.get('binding_sha256')) or not all(b.get(k) for k in ('home_team_id','away_team_id')) or b['event_id'] in event_ids:
+                       raise ValueError('Duplicate or unverified fixture')
+                   event_ids.add(b['event_id'])
+          -        if r['engine'] not in ENGINES or not allowed(r['engine'],b['league']) or r['kind'] not in ('day','week') or r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not MIN<=r['p']<=1:
+          +        if r['engine'] not in ENGINES or not allowed(r['engine'],b['league']) or r['kind'] not in ('day','week') or r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not MIN<r['p']<=1:
+                       raise ValueError('Invalid banko selection')
+                   at=utc(r['recorded_at']);kick=utc(b['kickoff'])
+                   if not utc(b['bound_at'])<=at<kick:raise ValueError('Late banko')
+          @@ -97,7 +97,7 @@
+                       try:
+                           mid=identity(r);f=fs[mid];p=r['pick'];b=binding(f)
+                           if b['event_id'] in used or not same(b,r) or not allowed(m,b['league']) or not now<r['kickoff']<end:continue
+          -                if not p or p['high'] is not False or p['line'] not in LINES or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not MIN<=p['p']<=1:continue
+          +                if not p or p['high'] is not False or p['line'] not in LINES or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not MIN<p['p']<=1:continue
+                           valid_binding(mid,b)
+                           if not hex64(b['binding_sha256']) or utc(b['bound_at'])>now:continue
+                           item=dict(binding=b,engine=m,line=p['line'],p=p['p'])
+          @@ -204,7 +204,7 @@
+               data=json.dumps(dict(rows=display_rows(s,catalog),engines=ENGINES,day=now.date().isoformat(),week=w0.date().isoformat(),ready=ready),ensure_ascii=False,allow_nan=False).replace('<',r'\u003c')
+               return '''<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Banko Merkezi</title><style>
+           *{box-sizing:border-box}body{margin:0;background:#0e1421;color:#edf2fb;font:15px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:12px}a{color:#8fcaff}h1{font-size:25px}small{color:#b4c1d5;display:block}button,select{min-height:44px;border:1px solid #40516a;border-radius:9px;background:#172235;color:inherit;font:inherit;padding:8px;width:100%}button[aria-pressed=true]{color:#7be5a7;border-color:#7be5a7}.tabs,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stat{background:#172235;border:1px solid #34455d;border-radius:9px;padding:7px 2px;text-align:center;font-size:clamp(10px,2.8vw,14px)}.stat b{display:block;font-size:20px}.good{color:#7be5a7}.bad{color:#ff8490}.pending{color:#ffd278}.motor{color:#ffd278;font-weight:700}article{border-bottom:1px solid #40516a;padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(64px,auto);gap:8px;overflow-wrap:anywhere}.right{text-align:right;align-self:center}.team{font-weight:700}.list{background:#172235;border:1px solid #34455d;border-radius:12px;padding:11px}label{display:block;margin:10px 0 5px}summary{cursor:pointer}p{overflow-wrap:anywhere}
+          -</style></head><body><main><a href="index.html">← Ana panel</a><h1>BANKO MERKEZİ</h1><div class="tabs"><button id="day">Günlük · 2/motor</button><button id="week">Haftalık · 2/motor</button></div><small>2.5 ÜST ve üzeri · yüksek riskli seçim yok · %80 model eşiği · aynı maç sadece bir kez. Garanti değildir.</small><label for="period">Dönem (UTC)</label><select id="period"></select><label for="engine">Motor</label><select id="engine"><option value="">Tüm motorlar</option></select><div class="stats" id="stats"></div><p id="count"></p><details><summary>Motor bazında 2 seçim hedefi</summary><div id="coverage"></div></details><label for="status">Durum</label><select id="status"><option>Tümü</option><option>Doğru</option><option>Yanlış</option><option>Bekleyen</option></select><div class="list" id="rows"></div></main><script type="application/json" id="data">'''+data+'''</script><script>
+          +</style></head><body><main><a href="index.html">← Ana panel</a><h1>BANKO MERKEZİ</h1><div class="tabs"><button id="day">Günlük · 2/motor</button><button id="week">Haftalık · 2/motor</button></div><small>2.5 ÜST ve üzeri · yüksek riskli seçim yok · orijinal model olasılığına göre sıralama; sabit yüzde barajı yok · aynı maç sadece bir kez. Garanti değildir.</small><label for="period">Dönem (UTC)</label><select id="period"></select><label for="engine">Motor</label><select id="engine"><option value="">Tüm motorlar</option></select><div class="stats" id="stats"></div><p id="count"></p><details><summary>Motor bazında 2 seçim hedefi</summary><div id="coverage"></div></details><label for="status">Durum</label><select id="status"><option>Tümü</option><option>Doğru</option><option>Yanlış</option><option>Bekleyen</option></select><div class="list" id="rows"></div></main><script type="application/json" id="data">'''+data+'''</script><script>
+           const $=id=>document.getElementById(id),d=JSON.parse($("data").textContent),el=(t,s)=>{const e=document.createElement(t);e.textContent=s;return e};let kind="day";
+           for(const m of d.engines)$("engine").append(new Option(m,m));const query=new URLSearchParams(location.search);if(d.engines.includes(query.get("motor")))$("engine").value=query.get("motor");
+           function tabs(k){kind=k;for(const x of ["day","week"])$(x).setAttribute("aria-pressed",String(x===k));const sel=$("period");sel.replaceChildren();for(const p of [...new Set([d[k],...d.rows.filter(r=>r.kind===k).map(r=>r.period)])].sort().reverse())sel.append(new Option(p,p));sel.value=d[k];render()}
+          --- v20_firsat210.py
+          +++ v20_firsat210.py
+          @@ -4,7 +4,7 @@
+           from math import isfinite
+           
+           PAGE = 'v20_firsat210.html'
+          -MIN_CONFIDENCE = .85
+          +MIN_CONFIDENCE = 0.0
+           DAILY_LIMIT = 3
+           WEEKLY_LIMIT = 7
+           LINES = (2.5, 3.5, 4.5, 5.5, 6.5)
+          @@ -23,7 +23,7 @@
+                   p = pick.get('p')
+                   if (pick.get('high') is not False or pick.get('line') not in LINES
+                           or type(p) not in (int,float) or not isfinite(p)
+          -                or not MIN_CONFIDENCE <= p <= 1):
+          +                or not MIN_CONFIDENCE < p <= 1):
+                       continue
+                   eligible.append(dict(row, pick=dict(pick)))
+               ranked = sorted(eligible, key=lambda r: (-r['pick']['line'],
+          @@ -53,7 +53,7 @@
+           </style></head><body><main><a href="index.html">← Ana panel</a><h1>FIRSAT TAHMİNLERİ</h1>
+           <div class="tabs"><button id="dailyTab" aria-pressed="true">Günlük · {len(daily)}/{DAILY_LIMIT}</button>
+           <button id="weeklyTab" aria-pressed="false">Haftalık · {len(weekly)}/{WEEKLY_LIMIT}</button></div>
+          -<section><b>2.5 ÜST ve üzeri · En az %85 model olasılığı</b>
+          +<section><b>2.5 ÜST ve üzeri · Sabit yüzde barajı yok; model sıralaması</b>
+           <p>Yüksek risk sınıfı yok. Yeterli aday bulunamazsa liste eksik kalabilir.</p>
+           <small>Güncelleme: {updated:%d.%m.%Y %H:%M} UTC · Kaynak model olasılığıdır, gerçek başarı garantisi değildir.</small></section>
+           <div id="daily"><p>{updated:%d.%m.%Y} · Günlük</p><div id="dailyExpired" hidden>Bu günlük liste sona erdi.</div><div id="dailyRows">{cards(daily)}</div></div>
+          --- v20_haftalik207.py
+          +++ v20_haftalik207.py
+          @@ -4,7 +4,7 @@
+           from math import isfinite
+           
+           PAGE = 'v20_haftalik207.html'
+          -MIN_CONFIDENCE = 0.80
+          +MIN_CONFIDENCE = 0.0
+           DAYS = ('Salı','Çarşamba','Perşembe','Cuma','Cumartesi','Pazar','Pazartesi')
+           LINES = (2.5, 3.5, 4.5, 5.5, 6.5)
+           
+          @@ -35,7 +35,7 @@
+                   if p.get('high') is not False or p.get('line') not in LINES:
+                       continue
+                   confidence = p.get('p')
+          -        if type(confidence) not in (int, float) or not isfinite(confidence) or not MIN_CONFIDENCE <= confidence <= 1:
+          +        if type(confidence) not in (int, float) or not isfinite(confidence) or not MIN_CONFIDENCE < confidence <= 1:
+                       continue
+                   selected.append(dict(row, pick=dict(p)))
+               return sorted(selected, key=lambda row: (row['kickoff'], -row['pick']['p'], row['id']))
+          @@ -72,7 +72,7 @@
+           </style></head><body><main><a href="index.html">← Ana panel</a>
+           <h1>HAFTALIK TAHMİN MERKEZİ</h1>
+           <p>{start:%d.%m.%Y} – {end-timedelta(days=1):%d.%m.%Y} · UTC</p>
+          -<section><b>{len(rows)} yaklaşan tahmin · 0 yüksek riskli seçim</b><p>2.5 ÜST ve üzeri · Model olasılığı en az %80</p>
+          +<section><b>{len(rows)} yaklaşan tahmin · 0 yüksek riskli seçim</b><p>2.5 ÜST ve üzeri · Sabit yüzde barajı yok; ana motorun özgün seçimleri</p>
+           <small>Ana motorun seçtiği tahminler. Yüksek riskli sınıf hariç; sonuç garantisi veya doğrulanmış başarı oranı değildir. Güncelleme: {updated:%d.%m.%Y %H:%M} UTC.</small></section>
+           <details><summary>Haftalık kaynak hataları: {len(failures)}</summary><ul>{errors or '<li>Yok</li>'}</ul></details>
+           <div id="expired" hidden>Bu hafta sona erdi. Yeni Action çalıştırılmalı.</div>
+          --- v20_mersin216.py
+          +++ v20_mersin216.py
+          @@ -17,7 +17,7 @@
+           ENGINES=(*OWNERS,'MERSIN')
+           MENU=(*ENGINES,'RADAR X')
+           LINES=mm.LINES
+          -BANKO_MIN=.80
+          +BANKO_MIN=0.0  # retained import compatibility; no probability floor
+           
+           def allowed(engine,league):
+               owner=sahip(league)
+          @@ -28,11 +28,12 @@
+           
+           def selection(p,robust):
+               if not valid_vector(p):return None
+          -    eligible=[(l,x) for l,x in zip(LINES,p) if l>=2.5 and x>=.65]
+          -    safe=[(l,x) for l,x in eligible if x>=.75] if robust else []
+          -    if not eligible:return None
+          -    l,x=(safe or eligible)[-1]
+          -    return dict(line=l,p=x,high=not bool(safe))
+          +    # The original Olympus TOP20_MIX ranking balances market and probability.
+          +    # Neither the probabilities nor any underlying LAB formulas are changed.
+          +    eligible=[(l,x) for l,x in zip(LINES,p) if l>=2.5]
+          +    l,x=max(eligible,key=lambda z:(z[1]*(z[0]/2.5)**.35,z[1],-z[0]))
+          +    if x==0:return None  # structurally impossible event, not a confidence floor
+          +    return dict(line=l,p=x,high=not robust)
+           
+           def forecasts(fixtures,history,now,end,*,analyses=None):
+               result={m:[] for m in MENU}; misses={m:Counter() for m in MENU}
+          @@ -64,7 +65,7 @@
+                       if analyses is not None and valid_vector(v):
+                           record_analysis(analyses,m,f,v,now,len(past))
+                       if not pick:
+          -                misses[m]['2.5+ eşiği veya model verisi yetersiz']+=1
+          +                misses[m]['Geçerli 2.5+ model çıktısı yok']+=1
+                           continue
+                       # Never copy ANA/KARTAL selection or a foreign fixture.
+                       row={k:f[k] for k in ('id','league','home','away','home_id','away_id','kickoff') if k in f}
+          @@ -163,7 +164,7 @@
+           else if(mode==="perf"){const exact=arch.filter(r=>r.pick.line===2.5);const good=exact.filter(r=>r.status==="Doğru").length,bad=exact.filter(r=>r.status==="Yanlış").length;out.append(make("p",good+" doğru · "+bad+" yanlış · "+(exact.length-good-bad)+" bekleyen · Başarı "+(good+bad?"%"+(100*good/(good+bad)).toFixed(1):"—")));for(let l=2.5;l<=2.5;l++){const a=arch.filter(r=>r.pick.line===l),g=a.filter(r=>r.status==="Doğru").length,w=a.filter(r=>r.status==="Yanlış").length;out.append(make("p",l.toFixed(1)+" ÜST · "+g+" doğru / "+w+" yanlış · "+(g+w?"%"+(100*g/(g+w)).toFixed(1):"—")))}$("info").textContent="Sadece doğrulanmış normal süre sonuçları";return}
+           else if(mode==="archive")list=arch;
+           else if(mode==="past")list=arch.filter(r=>r.status!=="Bekleyen");
+          -else if(mode==="banko"){const ids=d.banko[engine+"|"+d.today]||[];list=d.ready?ids.map(id=>arch.find(r=>r.mid===id)).filter(Boolean):active.filter(r=>!r.pick.high&&r.pick.p>=.80).sort(rank).slice(0,2);info=list.length+"/2 güçlü seçim · garanti değil";}
+          +else if(mode==="banko"){const ids=d.banko[engine+"|"+d.today]||[];list=d.ready?ids.map(id=>arch.find(r=>r.mid===id)).filter(Boolean):active.filter(r=>!r.pick.high&&r.pick.p>0).sort(rank).slice(0,2);info=list.length+"/2 güçlü seçim · garanti değil";}
+           else if(mode==="top5"||mode==="top10")list=[...active].sort(rank).slice(0,mode==="top5"?5:10);
+           else if(mode==="top20"||mode==="mix"){list=[...(mode==="mix"?rolling:week)].sort(rank).slice(0,20);if(mode==="mix")info="7 günlük farklı gol marketlerinin en yüksek model olasılıkları."}
+           else if(mode==="week"){list=merge(week,analysisWeek);info="Haftalık seçimler ve ayrı model analizleri"}
+          --- v20_mersin_arsiv216.py
+          +++ v20_mersin_arsiv216.py
+          @@ -56,7 +56,7 @@
+                       raise ValueError('Invalid scoped vector')
+                   if not utc(b['bound_at'])<=utc(p['recorded_at'])<utc(b['kickoff']) or utc(p['recorded_at']).date()!=utc(b['kickoff']).date():
+                       raise ValueError('Late or out-of-day pick')
+          -        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not .65<=p['p']<=1 or type(p['high']) is not bool:
+          +        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not 0<p['p']<=1 or type(p['high']) is not bool:
+                       raise ValueError('Invalid pick')
+                   group=(p['engine'],utc(b['kickoff']).date())
+                   totals[group]+=1; risks[group]+=p['high']
+          @@ -108,7 +108,7 @@
+                           valid_binding(mid,b)
+                           if not same(b,r) or not same(b,f) or not hex64(b['binding_sha256']) or utc(b['bound_at'])>at:
+                               raise ValueError('Source identity')
+          -                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not .65<=p['p']<=1 or type(p['high']) is not bool:
+          +                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not 0<p['p']<=1 or type(p['high']) is not bool:
+                               raise ValueError('Pick')
+                       except (ValueError,KeyError,TypeError):
+                           report['binding_failed']+=1;continue
+          --- v20_olympus217.py
+          +++ v20_olympus217.py
+          @@ -63,7 +63,7 @@
+                           except (KeyError,TypeError,ValueError):
+                               misses[m]['Motor çıktısı yok veya geçersiz']+=1;continue
+                           if not pick:
+          -                    misses[m]['2.5+ eşiği sağlanmadı']+=1;continue
+          +                    misses[m]['Geçerli 2.5+ model çıktısı yok']+=1;continue
+                           row={k:f[k] for k in ('id','league','home','away','home_id','away_id','kickoff') if k in f}
+                           result[m].append(dict(row,pick=pick,probabilities=v,history_n=len(past)))
+               for m in ENGINES:
+          --- v20_olympus_arsiv217.py
+          +++ v20_olympus_arsiv217.py
+          @@ -56,7 +56,7 @@
+                       raise ValueError('Invalid scoped vector')
+                   if not utc(b['bound_at'])<=utc(p['recorded_at'])<utc(b['kickoff']) or utc(p['recorded_at']).date()!=utc(b['kickoff']).date():
+                       raise ValueError('Late or out-of-day pick')
+          -        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not .65<=p['p']<=1 or type(p['high']) is not bool:
+          +        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not 0<p['p']<=1 or type(p['high']) is not bool:
+                       raise ValueError('Invalid pick')
+                   group=(p['engine'],utc(b['kickoff']).date())
+                   totals[group]+=1; risks[group]+=p['high']
+          @@ -108,7 +108,7 @@
+                           valid_binding(mid,b)
+                           if not same(b,r) or not same(b,f) or not hex64(b['binding_sha256']) or utc(b['bound_at'])>at:
+                               raise ValueError('Source identity')
+          -                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not .65<=p['p']<=1 or type(p['high']) is not bool:
+          +                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not 0<p['p']<=1 or type(p['high']) is not bool:
+                               raise ValueError('Pick')
+                       except (ValueError,KeyError,TypeError):
+                           report['binding_failed']+=1;continue
+          --- v20_performans219.py
+          +++ v20_performans219.py
+          @@ -68,7 +68,7 @@
+                   valid_binding(mid,b)
+                   if mid!='espn:'+b['league']+':'+b['event_id'] or not hex64(b.get('binding_sha256')) or not all(b.get(k) for k in ('home_team_id','away_team_id')):raise ValueError('Invalid identity')
+               for key,p in s['picks'].items():
+          -        if set(p)!={'engine','mid','line','p','recorded_at'} or p['engine'] not in EXTRA or key!=p['engine']+'|'+p['mid'] or p['line']!=2.5 or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not .65<=p['p']<=1:raise ValueError('Invalid selection')
+          +        if set(p)!={'engine','mid','line','p','recorded_at'} or p['engine'] not in EXTRA or key!=p['engine']+'|'+p['mid'] or p['line']!=2.5 or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not 0<p['p']<=1:raise ValueError('Invalid selection')
+                   b=s['bindings'][p['mid']];used.add(p['mid'])
+                   if not utc(b['bound_at'])<=utc(p['recorded_at'])<utc(b['kickoff']):raise ValueError('Late selection')
+               if used!=set(s['bindings']):raise ValueError('Unused binding')
+          @@ -99,7 +99,7 @@
+                       try:
+                           b=s['bindings'].get(mid) or binding(fixtures[mid])
+                           valid_binding(mid,b)
+          -                if not same(b,r) or not same(b,fixtures[mid]) or not hex64(b['binding_sha256']) or not utc(b['bound_at'])<=at<utc(b['kickoff']) or not now<r['kickoff'] or not .65<=p['p']<=1:continue
+          +                if not same(b,r) or not same(b,fixtures[mid]) or not hex64(b['binding_sha256']) or not utc(b['bound_at'])<=at<utc(b['kickoff']) or not now<r['kickoff'] or not 0<p['p']<=1:continue
+                       except (KeyError,TypeError,ValueError):continue
+                       s['bindings'][mid]=b;s['picks'][key]=dict(engine=engine,mid=mid,line=2.5,p=p['p'],recorded_at=at.isoformat())
+               pending=sorted((b for mid,b in s['bindings'].items() if mid not in s['results'] and utc(b['kickoff'])+timedelta(minutes=90)<=now),key=lambda b:(utc(b['kickoff']),b['match_id']))
+          --- v20_top213.py
+          +++ v20_top213.py
+          @@ -10,7 +10,7 @@
+           from v20_results184 import validate_bindings, matches_lock
+           
+           PAGE='v20_top213.html'
+          -MIN_CONFIDENCE=.80
+          +MIN_CONFIDENCE=0.0
+           MARKETS=(2.5,3.5,4.5,5.5,6.5)
+           LIMITS=(5,10,20)
+           
+          @@ -42,7 +42,7 @@
+                       continue
+                   line=float(r['choice'].split()[0])
+                   pct=r['probabilities'].get(str(line))
+          -        if type(pct) not in (int,float) or not isfinite(pct) or not 80<=pct<=100:
+          +        if type(pct) not in (int,float) or not isfinite(pct) or not 0<pct<=100:
+                       continue
+                   selected.append(dict(f,pick=dict(line=line,p=pct/100,high=None),
+                                        source='V20 / '+r['engine'],locked=True))
+          @@ -65,7 +65,7 @@
+                   if not p or p.get('line') not in MARKETS or not now<r['kickoff']<end:
+                       continue
+                   v=p.get('p')
+          -        if type(v) not in (int,float) or not isfinite(v) or not MIN_CONFIDENCE<=v<=1 or p.get('high') is True:
+          +        if type(v) not in (int,float) or not isfinite(v) or not MIN_CONFIDENCE<v<=1 or p.get('high') is True:
+                       continue
+                   if not r.get('id') or not r.get('league') or not r.get('home_id') or not r.get('away_id'):
+                       continue
+          @@ -104,7 +104,7 @@
+           article,section{{background:#172235;border:1px solid #34455d;border-radius:12px;padding:14px;margin:10px 0;overflow-wrap:anywhere}}
+           h2{{font-size:18px}}strong{{color:#7be5a7}}[hidden]{{display:none!important}}
+           </style></head><body><main><a href="index.html">← Ana panel</a> · <a href="v20_toparsiv214.html">TOP arşivi</a><h1>GÜNLÜK TOP TAHMİNLER</h1><div id="tabs">{tabs}</div>
+          -<section><b>{updated:%d.%m.%Y} · UTC</b><p>2.5 ÜST ve üzeri · En az %80 model olasılığı · Aynı maça tek seçim</p>
+          +<section><b>{updated:%d.%m.%Y} · UTC</b><p>2.5 ÜST ve üzeri · Model olasılığına göre sıralama; sabit yüzde barajı yok · Aynı maça tek seçim</p>
+           <small>Farklı modellerin olasılıkları kalibre edilmiş ortak başarı ölçeği değildir. Eksik liste zorla tamamlanmaz.</small>{status}</section>
+           <p id="count" role="status"></p><p id="expired" hidden>Gün sona erdi. Action yenilenmeli.</p>
+           <div id="rows">{''.join(cards) or '<p>Bugün uygun seçim bulunamadı.</p>'}</div></main>
+          --- v20_toparsiv214.py
+          +++ v20_toparsiv214.py
+          @@ -54,7 +54,7 @@
+                           raise ValueError('Duplicate or out-of-day selection')
+                       if not utc(b['bound_at'])<=utc(r['recorded_at'])<utc(b['kickoff']):
+                           raise ValueError('Late TOP record')
+          -            if r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not .8<=r['p']<=1:
+          +            if r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not 0<r['p']<=1:
+                           raise ValueError('Invalid TOP pick')
+                       if not isinstance(r['source'],str) or not r['source'] or r['high'] not in (False,None) or type(r['locked']) is not bool:
+                           raise ValueError('Invalid TOP source')
+          V20_PATCH_231
+          sha256sum -c <<'V20_HASH_231'
+          6ca74db8455c2423a0e15394684815bd6be90291cac919f5300459ca5ee7a7f3  test_v20_banko218.py
+          35effe944bf3dcd4a6dd39019c991d5b6d42ad2be429ffdcfaec87d4483d7b47  test_v20_mersin216.py
+          453f6c9ea179dc3c46695493f3b91462bdb361b0ea699fddfcc8d0c898c9de65  test_v20_rank231.py
+          9e1fa02189508b4a6ded680319d1a80b5f65b28af13f218fbe4480bc75dd5cfa  v20_banko218.py
+          071e1f17b390a23ab588d2b6554f3373650647c1897dd26a7cc079f3ffb38ca5  v20_firsat210.py
+          c314a169487f655e698974b73ddca97d038ff4406078fbe8ec52e9f2803bf0e0  v20_haftalik207.py
+          f3e27dfd99a9b7dd0f4f003af51baf7c0bd1ba2359ffb9bae86f99cc66a9fae9  v20_mersin216.py
+          311a9e13d908899429e0c4beadf58ec7473351052e4e0bcfdc7fbf3a7e843f89  v20_mersin_arsiv216.py
+          b8f943a2fb5e805894c08537fe09fa21fbee9047c098c4e6740e400853d76380  v20_olympus217.py
+          4e882e2c46d693d7ff6d85a7a2121a778bdb37b7d74f5835ce3a5f8b50b3847c  v20_olympus_arsiv217.py
+          0753ea13937f1558505155a3fd775dd9c149f091b5f6d45fd8e9b945f92e64b0  v20_performans219.py
+          90efb176ab0bd257212ecf7783d9910badf280f3c494ec7ea94f55b2ff11dc43  v20_top213.py
+          ebcf6f2567656fe033747bfc2eee219b577b8d74c8f1476d68db3fb74c3365bb  v20_toparsiv214.py
+          V20_HASH_231
       - name: Automatically select safe state restore or first installation
         id: state
         env:
@@ -2396,6 +2739,349 @@ jobs:
           7d5bf7914b795d21eb5fef09272dd8ad536871686dcf0d2db05eddf8b8fdf069  v20_current_execution.py
           a2dae8caf012cf817348ff9513bec7051560dd8c91719abd9f02b9377169d9d6  test_v20_team_hold230.py
           V20_HASH_230
+          patch --batch --forward -p0 <<'V20_PATCH_231'
+          --- test_v20_banko218.py
+          +++ test_v20_banko218.py
+          @@ -39,7 +39,8 @@
+                   a=self.row(1,p=.79);b=self.row(2,high=True);c=self.row(3,'fra.1');d=self.row(4)
+                   e=dict(self.row(5),source_sha256='bad')
+                   s,_=advance(initial(),[a,b,c,d,d,e],self.sources({'PUSULA X':[a,b,c,d,e]},{}),self.n)
+          -        self.assertFalse(s['records'])
+          +        self.assertEqual(set(s['records']),{'espn:eng.1:1'})
+          +        self.assertEqual(s['records']['espn:eng.1:1']['p'],.79)
+               def test_verified_result(self):
+                   a=self.row(1)
+                   s,_=advance(initial(),[a],self.sources({'ANA MOTOR':[a]},{}),self.n)
+          --- test_v20_mersin216.py
+          +++ test_v20_mersin216.py
+          @@ -19,7 +19,13 @@
+                       self.assertTrue(all(r['pick']['line']>=2.5 for r in out[m]))
+                   self.assertNotIn('fra.1',{r['league'] for r in out['MERSIN']})
+                   self.assertTrue(all('pick' not in r for r in out['RADAR X']))
+          -        self.assertIsNone(selection([.99,.60,.50,.40,.30,.20],True))
+          +        original=[.99,.60,.50,.40,.30,.20]
+          +        pick=selection(original,True)
+          +        self.assertEqual(pick['p'],original[int(pick['line']-1.5)])
+          +        self.assertGreaterEqual(pick['line'],2.5)
+          +        self.assertFalse(pick['high'])
+          +        self.assertTrue(selection(original,False)['high'])
+          +        self.assertIsNone(selection([1,0,0,0,0,0],True))
+               def test_archive_banko_and_results(self):
+                   out,misses=forecasts(self.fixtures,self.history,self.now,self.now+timedelta(days=1))
+                   s,_=advance(initial(),self.fixtures,out,self.now)
+          --- /dev/null
+          +++ test_v20_rank231.py
+          @@ -0,0 +1,31 @@
+          +import unittest
+          +from datetime import datetime,timedelta,timezone
+          +from v20_mersin216 import selection
+          +from v20_haftalik207 import select_weekly,week_bounds
+          +from v20_firsat210 import choose_opportunities
+          +from v20_top213 import rank_top
+          +
+          +class RankTests(unittest.TestCase):
+          +    def test_native_vector(self):
+          +        v=[.96,.70,.69,.65,.42,.30]
+          +        x=selection(v,True)
+          +        self.assertGreaterEqual(x['line'],2.5)
+          +        self.assertEqual(x['p'],v[int(x['line']-1.5)])
+          +        self.assertLess(x['p'],.8)
+          +        self.assertFalse(x['high'])
+          +        self.assertTrue(selection(v,False)['high'])
+          +        self.assertIsNone(selection([1,0,0,0,0,0],True))
+          +        self.assertIsNone(selection([.5,1,0,0,0,0],True))
+          +    def test_downstream_preserves_probability(self):
+          +        now=datetime(2026,12,19,4,tzinfo=timezone.utc)
+          +        _,end=week_bounds(now)
+          +        def row(i,p,high=False,line=2.5):
+          +            return dict(id=str(i),league='eng.1',home_id=str(i*2),away_id=str(i*2+1),kickoff=now+timedelta(hours=2),pick=dict(line=line,p=p,high=high))
+          +        a,b,c,d=row(1,.72),row(2,.77),row(3,.95,True),row(4,.99,line=1.5)
+          +        rows=[a,b,c,d]
+          +        self.assertEqual(select_weekly(rows,now,end),[b,a])
+          +        self.assertEqual(choose_opportunities(rows,now,end,1),[b])
+          +        top=rank_top([('MOTOR',rows)],[],now,end)
+          +        self.assertEqual([r['pick']['p'] for r in top],[.77,.72])
+          +
+          +if __name__=='__main__':unittest.main()
+          --- v20_banko218.py
+          +++ v20_banko218.py
+          @@ -21,7 +21,7 @@
+           FILE='banko218.json'
+           ENGINES=('ANA MOTOR','KARTAL','ASLAN','YILDIZ','FIRSAT','GOL KEŞİF',*MERSIN,*OLYMPUS)
+           LINES=(2.5,3.5,4.5,5.5,6.5)
+          -MIN=.80
+          +MIN=0.0  # no fixed confidence floor
+           
+           def allowed(engine,league):
+               if engine in MERSIN:return mersin_allowed(engine,league)
+          @@ -64,7 +64,7 @@
+                   if mid!='espn:'+b['league']+':'+b['event_id'] or not hex64(b.get('binding_sha256')) or not all(b.get(k) for k in ('home_team_id','away_team_id')) or b['event_id'] in event_ids:
+                       raise ValueError('Duplicate or unverified fixture')
+                   event_ids.add(b['event_id'])
+          -        if r['engine'] not in ENGINES or not allowed(r['engine'],b['league']) or r['kind'] not in ('day','week') or r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not MIN<=r['p']<=1:
+          +        if r['engine'] not in ENGINES or not allowed(r['engine'],b['league']) or r['kind'] not in ('day','week') or r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not MIN<r['p']<=1:
+                       raise ValueError('Invalid banko selection')
+                   at=utc(r['recorded_at']);kick=utc(b['kickoff'])
+                   if not utc(b['bound_at'])<=at<kick:raise ValueError('Late banko')
+          @@ -97,7 +97,7 @@
+                       try:
+                           mid=identity(r);f=fs[mid];p=r['pick'];b=binding(f)
+                           if b['event_id'] in used or not same(b,r) or not allowed(m,b['league']) or not now<r['kickoff']<end:continue
+          -                if not p or p['high'] is not False or p['line'] not in LINES or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not MIN<=p['p']<=1:continue
+          +                if not p or p['high'] is not False or p['line'] not in LINES or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not MIN<p['p']<=1:continue
+                           valid_binding(mid,b)
+                           if not hex64(b['binding_sha256']) or utc(b['bound_at'])>now:continue
+                           item=dict(binding=b,engine=m,line=p['line'],p=p['p'])
+          @@ -204,7 +204,7 @@
+               data=json.dumps(dict(rows=display_rows(s,catalog),engines=ENGINES,day=now.date().isoformat(),week=w0.date().isoformat(),ready=ready),ensure_ascii=False,allow_nan=False).replace('<',r'\u003c')
+               return '''<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Banko Merkezi</title><style>
+           *{box-sizing:border-box}body{margin:0;background:#0e1421;color:#edf2fb;font:15px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:12px}a{color:#8fcaff}h1{font-size:25px}small{color:#b4c1d5;display:block}button,select{min-height:44px;border:1px solid #40516a;border-radius:9px;background:#172235;color:inherit;font:inherit;padding:8px;width:100%}button[aria-pressed=true]{color:#7be5a7;border-color:#7be5a7}.tabs,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stat{background:#172235;border:1px solid #34455d;border-radius:9px;padding:7px 2px;text-align:center;font-size:clamp(10px,2.8vw,14px)}.stat b{display:block;font-size:20px}.good{color:#7be5a7}.bad{color:#ff8490}.pending{color:#ffd278}.motor{color:#ffd278;font-weight:700}article{border-bottom:1px solid #40516a;padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(64px,auto);gap:8px;overflow-wrap:anywhere}.right{text-align:right;align-self:center}.team{font-weight:700}.list{background:#172235;border:1px solid #34455d;border-radius:12px;padding:11px}label{display:block;margin:10px 0 5px}summary{cursor:pointer}p{overflow-wrap:anywhere}
+          -</style></head><body><main><a href="index.html">← Ana panel</a><h1>BANKO MERKEZİ</h1><div class="tabs"><button id="day">Günlük · 2/motor</button><button id="week">Haftalık · 2/motor</button></div><small>2.5 ÜST ve üzeri · yüksek riskli seçim yok · %80 model eşiği · aynı maç sadece bir kez. Garanti değildir.</small><label for="period">Dönem (UTC)</label><select id="period"></select><label for="engine">Motor</label><select id="engine"><option value="">Tüm motorlar</option></select><div class="stats" id="stats"></div><p id="count"></p><details><summary>Motor bazında 2 seçim hedefi</summary><div id="coverage"></div></details><label for="status">Durum</label><select id="status"><option>Tümü</option><option>Doğru</option><option>Yanlış</option><option>Bekleyen</option></select><div class="list" id="rows"></div></main><script type="application/json" id="data">'''+data+'''</script><script>
+          +</style></head><body><main><a href="index.html">← Ana panel</a><h1>BANKO MERKEZİ</h1><div class="tabs"><button id="day">Günlük · 2/motor</button><button id="week">Haftalık · 2/motor</button></div><small>2.5 ÜST ve üzeri · yüksek riskli seçim yok · orijinal model olasılığına göre sıralama; sabit yüzde barajı yok · aynı maç sadece bir kez. Garanti değildir.</small><label for="period">Dönem (UTC)</label><select id="period"></select><label for="engine">Motor</label><select id="engine"><option value="">Tüm motorlar</option></select><div class="stats" id="stats"></div><p id="count"></p><details><summary>Motor bazında 2 seçim hedefi</summary><div id="coverage"></div></details><label for="status">Durum</label><select id="status"><option>Tümü</option><option>Doğru</option><option>Yanlış</option><option>Bekleyen</option></select><div class="list" id="rows"></div></main><script type="application/json" id="data">'''+data+'''</script><script>
+           const $=id=>document.getElementById(id),d=JSON.parse($("data").textContent),el=(t,s)=>{const e=document.createElement(t);e.textContent=s;return e};let kind="day";
+           for(const m of d.engines)$("engine").append(new Option(m,m));const query=new URLSearchParams(location.search);if(d.engines.includes(query.get("motor")))$("engine").value=query.get("motor");
+           function tabs(k){kind=k;for(const x of ["day","week"])$(x).setAttribute("aria-pressed",String(x===k));const sel=$("period");sel.replaceChildren();for(const p of [...new Set([d[k],...d.rows.filter(r=>r.kind===k).map(r=>r.period)])].sort().reverse())sel.append(new Option(p,p));sel.value=d[k];render()}
+          --- v20_firsat210.py
+          +++ v20_firsat210.py
+          @@ -4,7 +4,7 @@
+           from math import isfinite
+           
+           PAGE = 'v20_firsat210.html'
+          -MIN_CONFIDENCE = .85
+          +MIN_CONFIDENCE = 0.0
+           DAILY_LIMIT = 3
+           WEEKLY_LIMIT = 7
+           LINES = (2.5, 3.5, 4.5, 5.5, 6.5)
+          @@ -23,7 +23,7 @@
+                   p = pick.get('p')
+                   if (pick.get('high') is not False or pick.get('line') not in LINES
+                           or type(p) not in (int,float) or not isfinite(p)
+          -                or not MIN_CONFIDENCE <= p <= 1):
+          +                or not MIN_CONFIDENCE < p <= 1):
+                       continue
+                   eligible.append(dict(row, pick=dict(pick)))
+               ranked = sorted(eligible, key=lambda r: (-r['pick']['line'],
+          @@ -53,7 +53,7 @@
+           </style></head><body><main><a href="index.html">← Ana panel</a><h1>FIRSAT TAHMİNLERİ</h1>
+           <div class="tabs"><button id="dailyTab" aria-pressed="true">Günlük · {len(daily)}/{DAILY_LIMIT}</button>
+           <button id="weeklyTab" aria-pressed="false">Haftalık · {len(weekly)}/{WEEKLY_LIMIT}</button></div>
+          -<section><b>2.5 ÜST ve üzeri · En az %85 model olasılığı</b>
+          +<section><b>2.5 ÜST ve üzeri · Sabit yüzde barajı yok; model sıralaması</b>
+           <p>Yüksek risk sınıfı yok. Yeterli aday bulunamazsa liste eksik kalabilir.</p>
+           <small>Güncelleme: {updated:%d.%m.%Y %H:%M} UTC · Kaynak model olasılığıdır, gerçek başarı garantisi değildir.</small></section>
+           <div id="daily"><p>{updated:%d.%m.%Y} · Günlük</p><div id="dailyExpired" hidden>Bu günlük liste sona erdi.</div><div id="dailyRows">{cards(daily)}</div></div>
+          --- v20_haftalik207.py
+          +++ v20_haftalik207.py
+          @@ -4,7 +4,7 @@
+           from math import isfinite
+           
+           PAGE = 'v20_haftalik207.html'
+          -MIN_CONFIDENCE = 0.80
+          +MIN_CONFIDENCE = 0.0
+           DAYS = ('Salı','Çarşamba','Perşembe','Cuma','Cumartesi','Pazar','Pazartesi')
+           LINES = (2.5, 3.5, 4.5, 5.5, 6.5)
+           
+          @@ -35,7 +35,7 @@
+                   if p.get('high') is not False or p.get('line') not in LINES:
+                       continue
+                   confidence = p.get('p')
+          -        if type(confidence) not in (int, float) or not isfinite(confidence) or not MIN_CONFIDENCE <= confidence <= 1:
+          +        if type(confidence) not in (int, float) or not isfinite(confidence) or not MIN_CONFIDENCE < confidence <= 1:
+                       continue
+                   selected.append(dict(row, pick=dict(p)))
+               return sorted(selected, key=lambda row: (row['kickoff'], -row['pick']['p'], row['id']))
+          @@ -72,7 +72,7 @@
+           </style></head><body><main><a href="index.html">← Ana panel</a>
+           <h1>HAFTALIK TAHMİN MERKEZİ</h1>
+           <p>{start:%d.%m.%Y} – {end-timedelta(days=1):%d.%m.%Y} · UTC</p>
+          -<section><b>{len(rows)} yaklaşan tahmin · 0 yüksek riskli seçim</b><p>2.5 ÜST ve üzeri · Model olasılığı en az %80</p>
+          +<section><b>{len(rows)} yaklaşan tahmin · 0 yüksek riskli seçim</b><p>2.5 ÜST ve üzeri · Sabit yüzde barajı yok; ana motorun özgün seçimleri</p>
+           <small>Ana motorun seçtiği tahminler. Yüksek riskli sınıf hariç; sonuç garantisi veya doğrulanmış başarı oranı değildir. Güncelleme: {updated:%d.%m.%Y %H:%M} UTC.</small></section>
+           <details><summary>Haftalık kaynak hataları: {len(failures)}</summary><ul>{errors or '<li>Yok</li>'}</ul></details>
+           <div id="expired" hidden>Bu hafta sona erdi. Yeni Action çalıştırılmalı.</div>
+          --- v20_mersin216.py
+          +++ v20_mersin216.py
+          @@ -17,7 +17,7 @@
+           ENGINES=(*OWNERS,'MERSIN')
+           MENU=(*ENGINES,'RADAR X')
+           LINES=mm.LINES
+          -BANKO_MIN=.80
+          +BANKO_MIN=0.0  # retained import compatibility; no probability floor
+           
+           def allowed(engine,league):
+               owner=sahip(league)
+          @@ -28,11 +28,12 @@
+           
+           def selection(p,robust):
+               if not valid_vector(p):return None
+          -    eligible=[(l,x) for l,x in zip(LINES,p) if l>=2.5 and x>=.65]
+          -    safe=[(l,x) for l,x in eligible if x>=.75] if robust else []
+          -    if not eligible:return None
+          -    l,x=(safe or eligible)[-1]
+          -    return dict(line=l,p=x,high=not bool(safe))
+          +    # The original Olympus TOP20_MIX ranking balances market and probability.
+          +    # Neither the probabilities nor any underlying LAB formulas are changed.
+          +    eligible=[(l,x) for l,x in zip(LINES,p) if l>=2.5]
+          +    l,x=max(eligible,key=lambda z:(z[1]*(z[0]/2.5)**.35,z[1],-z[0]))
+          +    if x==0:return None  # structurally impossible event, not a confidence floor
+          +    return dict(line=l,p=x,high=not robust)
+           
+           def forecasts(fixtures,history,now,end,*,analyses=None):
+               result={m:[] for m in MENU}; misses={m:Counter() for m in MENU}
+          @@ -64,7 +65,7 @@
+                       if analyses is not None and valid_vector(v):
+                           record_analysis(analyses,m,f,v,now,len(past))
+                       if not pick:
+          -                misses[m]['2.5+ eşiği veya model verisi yetersiz']+=1
+          +                misses[m]['Geçerli 2.5+ model çıktısı yok']+=1
+                           continue
+                       # Never copy ANA/KARTAL selection or a foreign fixture.
+                       row={k:f[k] for k in ('id','league','home','away','home_id','away_id','kickoff') if k in f}
+          @@ -163,7 +164,7 @@
+           else if(mode==="perf"){const exact=arch.filter(r=>r.pick.line===2.5);const good=exact.filter(r=>r.status==="Doğru").length,bad=exact.filter(r=>r.status==="Yanlış").length;out.append(make("p",good+" doğru · "+bad+" yanlış · "+(exact.length-good-bad)+" bekleyen · Başarı "+(good+bad?"%"+(100*good/(good+bad)).toFixed(1):"—")));for(let l=2.5;l<=2.5;l++){const a=arch.filter(r=>r.pick.line===l),g=a.filter(r=>r.status==="Doğru").length,w=a.filter(r=>r.status==="Yanlış").length;out.append(make("p",l.toFixed(1)+" ÜST · "+g+" doğru / "+w+" yanlış · "+(g+w?"%"+(100*g/(g+w)).toFixed(1):"—")))}$("info").textContent="Sadece doğrulanmış normal süre sonuçları";return}
+           else if(mode==="archive")list=arch;
+           else if(mode==="past")list=arch.filter(r=>r.status!=="Bekleyen");
+          -else if(mode==="banko"){const ids=d.banko[engine+"|"+d.today]||[];list=d.ready?ids.map(id=>arch.find(r=>r.mid===id)).filter(Boolean):active.filter(r=>!r.pick.high&&r.pick.p>=.80).sort(rank).slice(0,2);info=list.length+"/2 güçlü seçim · garanti değil";}
+          +else if(mode==="banko"){const ids=d.banko[engine+"|"+d.today]||[];list=d.ready?ids.map(id=>arch.find(r=>r.mid===id)).filter(Boolean):active.filter(r=>!r.pick.high&&r.pick.p>0).sort(rank).slice(0,2);info=list.length+"/2 güçlü seçim · garanti değil";}
+           else if(mode==="top5"||mode==="top10")list=[...active].sort(rank).slice(0,mode==="top5"?5:10);
+           else if(mode==="top20"||mode==="mix"){list=[...(mode==="mix"?rolling:week)].sort(rank).slice(0,20);if(mode==="mix")info="7 günlük farklı gol marketlerinin en yüksek model olasılıkları."}
+           else if(mode==="week"){list=merge(week,analysisWeek);info="Haftalık seçimler ve ayrı model analizleri"}
+          --- v20_mersin_arsiv216.py
+          +++ v20_mersin_arsiv216.py
+          @@ -56,7 +56,7 @@
+                       raise ValueError('Invalid scoped vector')
+                   if not utc(b['bound_at'])<=utc(p['recorded_at'])<utc(b['kickoff']) or utc(p['recorded_at']).date()!=utc(b['kickoff']).date():
+                       raise ValueError('Late or out-of-day pick')
+          -        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not .65<=p['p']<=1 or type(p['high']) is not bool:
+          +        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not 0<p['p']<=1 or type(p['high']) is not bool:
+                       raise ValueError('Invalid pick')
+                   group=(p['engine'],utc(b['kickoff']).date())
+                   totals[group]+=1; risks[group]+=p['high']
+          @@ -108,7 +108,7 @@
+                           valid_binding(mid,b)
+                           if not same(b,r) or not same(b,f) or not hex64(b['binding_sha256']) or utc(b['bound_at'])>at:
+                               raise ValueError('Source identity')
+          -                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not .65<=p['p']<=1 or type(p['high']) is not bool:
+          +                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not 0<p['p']<=1 or type(p['high']) is not bool:
+                               raise ValueError('Pick')
+                       except (ValueError,KeyError,TypeError):
+                           report['binding_failed']+=1;continue
+          --- v20_olympus217.py
+          +++ v20_olympus217.py
+          @@ -63,7 +63,7 @@
+                           except (KeyError,TypeError,ValueError):
+                               misses[m]['Motor çıktısı yok veya geçersiz']+=1;continue
+                           if not pick:
+          -                    misses[m]['2.5+ eşiği sağlanmadı']+=1;continue
+          +                    misses[m]['Geçerli 2.5+ model çıktısı yok']+=1;continue
+                           row={k:f[k] for k in ('id','league','home','away','home_id','away_id','kickoff') if k in f}
+                           result[m].append(dict(row,pick=pick,probabilities=v,history_n=len(past)))
+               for m in ENGINES:
+          --- v20_olympus_arsiv217.py
+          +++ v20_olympus_arsiv217.py
+          @@ -56,7 +56,7 @@
+                       raise ValueError('Invalid scoped vector')
+                   if not utc(b['bound_at'])<=utc(p['recorded_at'])<utc(b['kickoff']) or utc(p['recorded_at']).date()!=utc(b['kickoff']).date():
+                       raise ValueError('Late or out-of-day pick')
+          -        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not .65<=p['p']<=1 or type(p['high']) is not bool:
+          +        if p['line'] not in LINES or type(p['p']) not in (int,float) or not math.isfinite(p['p']) or not 0<p['p']<=1 or type(p['high']) is not bool:
+                       raise ValueError('Invalid pick')
+                   group=(p['engine'],utc(b['kickoff']).date())
+                   totals[group]+=1; risks[group]+=p['high']
+          @@ -108,7 +108,7 @@
+                           valid_binding(mid,b)
+                           if not same(b,r) or not same(b,f) or not hex64(b['binding_sha256']) or utc(b['bound_at'])>at:
+                               raise ValueError('Source identity')
+          -                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not .65<=p['p']<=1 or type(p['high']) is not bool:
+          +                if not valid_vector(r.get('probabilities')) or p['line'] not in LINES or p['p']!=r['probabilities'][int(p['line']-1.5)] or type(r.get('history_n')) is not int or r['history_n']<30 or type(p['p']) not in (int,float) or not 0<p['p']<=1 or type(p['high']) is not bool:
+                               raise ValueError('Pick')
+                       except (ValueError,KeyError,TypeError):
+                           report['binding_failed']+=1;continue
+          --- v20_performans219.py
+          +++ v20_performans219.py
+          @@ -68,7 +68,7 @@
+                   valid_binding(mid,b)
+                   if mid!='espn:'+b['league']+':'+b['event_id'] or not hex64(b.get('binding_sha256')) or not all(b.get(k) for k in ('home_team_id','away_team_id')):raise ValueError('Invalid identity')
+               for key,p in s['picks'].items():
+          -        if set(p)!={'engine','mid','line','p','recorded_at'} or p['engine'] not in EXTRA or key!=p['engine']+'|'+p['mid'] or p['line']!=2.5 or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not .65<=p['p']<=1:raise ValueError('Invalid selection')
+          +        if set(p)!={'engine','mid','line','p','recorded_at'} or p['engine'] not in EXTRA or key!=p['engine']+'|'+p['mid'] or p['line']!=2.5 or type(p['p']) not in (float,int) or not math.isfinite(p['p']) or not 0<p['p']<=1:raise ValueError('Invalid selection')
+                   b=s['bindings'][p['mid']];used.add(p['mid'])
+                   if not utc(b['bound_at'])<=utc(p['recorded_at'])<utc(b['kickoff']):raise ValueError('Late selection')
+               if used!=set(s['bindings']):raise ValueError('Unused binding')
+          @@ -99,7 +99,7 @@
+                       try:
+                           b=s['bindings'].get(mid) or binding(fixtures[mid])
+                           valid_binding(mid,b)
+          -                if not same(b,r) or not same(b,fixtures[mid]) or not hex64(b['binding_sha256']) or not utc(b['bound_at'])<=at<utc(b['kickoff']) or not now<r['kickoff'] or not .65<=p['p']<=1:continue
+          +                if not same(b,r) or not same(b,fixtures[mid]) or not hex64(b['binding_sha256']) or not utc(b['bound_at'])<=at<utc(b['kickoff']) or not now<r['kickoff'] or not 0<p['p']<=1:continue
+                       except (KeyError,TypeError,ValueError):continue
+                       s['bindings'][mid]=b;s['picks'][key]=dict(engine=engine,mid=mid,line=2.5,p=p['p'],recorded_at=at.isoformat())
+               pending=sorted((b for mid,b in s['bindings'].items() if mid not in s['results'] and utc(b['kickoff'])+timedelta(minutes=90)<=now),key=lambda b:(utc(b['kickoff']),b['match_id']))
+          --- v20_top213.py
+          +++ v20_top213.py
+          @@ -10,7 +10,7 @@
+           from v20_results184 import validate_bindings, matches_lock
+           
+           PAGE='v20_top213.html'
+          -MIN_CONFIDENCE=.80
+          +MIN_CONFIDENCE=0.0
+           MARKETS=(2.5,3.5,4.5,5.5,6.5)
+           LIMITS=(5,10,20)
+           
+          @@ -42,7 +42,7 @@
+                       continue
+                   line=float(r['choice'].split()[0])
+                   pct=r['probabilities'].get(str(line))
+          -        if type(pct) not in (int,float) or not isfinite(pct) or not 80<=pct<=100:
+          +        if type(pct) not in (int,float) or not isfinite(pct) or not 0<pct<=100:
+                       continue
+                   selected.append(dict(f,pick=dict(line=line,p=pct/100,high=None),
+                                        source='V20 / '+r['engine'],locked=True))
+          @@ -65,7 +65,7 @@
+                   if not p or p.get('line') not in MARKETS or not now<r['kickoff']<end:
+                       continue
+                   v=p.get('p')
+          -        if type(v) not in (int,float) or not isfinite(v) or not MIN_CONFIDENCE<=v<=1 or p.get('high') is True:
+          +        if type(v) not in (int,float) or not isfinite(v) or not MIN_CONFIDENCE<v<=1 or p.get('high') is True:
+                       continue
+                   if not r.get('id') or not r.get('league') or not r.get('home_id') or not r.get('away_id'):
+                       continue
+          @@ -104,7 +104,7 @@
+           article,section{{background:#172235;border:1px solid #34455d;border-radius:12px;padding:14px;margin:10px 0;overflow-wrap:anywhere}}
+           h2{{font-size:18px}}strong{{color:#7be5a7}}[hidden]{{display:none!important}}
+           </style></head><body><main><a href="index.html">← Ana panel</a> · <a href="v20_toparsiv214.html">TOP arşivi</a><h1>GÜNLÜK TOP TAHMİNLER</h1><div id="tabs">{tabs}</div>
+          -<section><b>{updated:%d.%m.%Y} · UTC</b><p>2.5 ÜST ve üzeri · En az %80 model olasılığı · Aynı maça tek seçim</p>
+          +<section><b>{updated:%d.%m.%Y} · UTC</b><p>2.5 ÜST ve üzeri · Model olasılığına göre sıralama; sabit yüzde barajı yok · Aynı maça tek seçim</p>
+           <small>Farklı modellerin olasılıkları kalibre edilmiş ortak başarı ölçeği değildir. Eksik liste zorla tamamlanmaz.</small>{status}</section>
+           <p id="count" role="status"></p><p id="expired" hidden>Gün sona erdi. Action yenilenmeli.</p>
+           <div id="rows">{''.join(cards) or '<p>Bugün uygun seçim bulunamadı.</p>'}</div></main>
+          --- v20_toparsiv214.py
+          +++ v20_toparsiv214.py
+          @@ -54,7 +54,7 @@
+                           raise ValueError('Duplicate or out-of-day selection')
+                       if not utc(b['bound_at'])<=utc(r['recorded_at'])<utc(b['kickoff']):
+                           raise ValueError('Late TOP record')
+          -            if r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not .8<=r['p']<=1:
+          +            if r['line'] not in LINES or type(r['p']) not in (int,float) or not math.isfinite(r['p']) or not 0<r['p']<=1:
+                           raise ValueError('Invalid TOP pick')
+                       if not isinstance(r['source'],str) or not r['source'] or r['high'] not in (False,None) or type(r['locked']) is not bool:
+                           raise ValueError('Invalid TOP source')
+          V20_PATCH_231
+          sha256sum -c <<'V20_HASH_231'
+          6ca74db8455c2423a0e15394684815bd6be90291cac919f5300459ca5ee7a7f3  test_v20_banko218.py
+          35effe944bf3dcd4a6dd39019c991d5b6d42ad2be429ffdcfaec87d4483d7b47  test_v20_mersin216.py
+          453f6c9ea179dc3c46695493f3b91462bdb361b0ea699fddfcc8d0c898c9de65  test_v20_rank231.py
+          9e1fa02189508b4a6ded680319d1a80b5f65b28af13f218fbe4480bc75dd5cfa  v20_banko218.py
+          071e1f17b390a23ab588d2b6554f3373650647c1897dd26a7cc079f3ffb38ca5  v20_firsat210.py
+          c314a169487f655e698974b73ddca97d038ff4406078fbe8ec52e9f2803bf0e0  v20_haftalik207.py
+          f3e27dfd99a9b7dd0f4f003af51baf7c0bd1ba2359ffb9bae86f99cc66a9fae9  v20_mersin216.py
+          311a9e13d908899429e0c4beadf58ec7473351052e4e0bcfdc7fbf3a7e843f89  v20_mersin_arsiv216.py
+          b8f943a2fb5e805894c08537fe09fa21fbee9047c098c4e6740e400853d76380  v20_olympus217.py
+          4e882e2c46d693d7ff6d85a7a2121a778bdb37b7d74f5835ce3a5f8b50b3847c  v20_olympus_arsiv217.py
+          0753ea13937f1558505155a3fd775dd9c149f091b5f6d45fd8e9b945f92e64b0  v20_performans219.py
+          90efb176ab0bd257212ecf7783d9910badf280f3c494ec7ea94f55b2ff11dc43  v20_top213.py
+          ebcf6f2567656fe033747bfc2eee219b577b8d74c8f1476d68db3fb74c3365bb  v20_toparsiv214.py
+          V20_HASH_231
       - uses: actions/download-artifact@v4
         with:
           name: v20-durable-state
