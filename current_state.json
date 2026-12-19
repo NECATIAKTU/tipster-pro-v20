@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "review": {
-    "checked_at": "2026-12-19T04:51:34.210573+00:00",
+    "checked_at": "2026-12-19T05:18:48.386283+00:00",
     "production": false,
     "publication_blocked": true,
     "live_verified": false,
@@ -61382,10 +61382,10 @@
         }
       ],
       "team_stage5.json": {
-        "as_of": "2026-12-19T04:51:37.480650+00:00",
+        "as_of": "2026-12-19T05:18:53.759721+00:00",
         "live_verified": false,
         "counts": {
-          "matched": 137,
+          "matched": 135,
           "review": 3
         },
         "leagues": {
@@ -61399,7 +61399,7 @@
             "matched": 8
           },
           "jpn.1": {
-            "matched": 8
+            "matched": 6
           },
           "sco.1": {
             "matched": 6
@@ -62032,32 +62032,6 @@
             "production_eligible": false
           },
           {
-            "id": "401877499",
-            "league": "jpn.1",
-            "kickoff": "2026-12-19T05:00:00+00:00",
-            "home": "Nagoya Grampus",
-            "away": "Sanfrecce Hiroshima",
-            "status": "matched",
-            "match": {
-              "status": "matched",
-              "home": {
-                "status": "matched",
-                "team": "Nagoya Grampus",
-                "reason": "exact_normalized"
-              },
-              "away": {
-                "status": "matched",
-                "team": "Sanfrecce Hiroshima",
-                "reason": "exact_normalized"
-              }
-            },
-            "team_ids": {
-              "home": "bf36ae20f4873177ef3e4f5345c5db2a0fadced8e730d18f69da26b743b98f4f",
-              "away": "f0ccd22d1d31aef5acac305e82cf52c257d58ac16d7141a845e4edc85b70c3e0"
-            },
-            "production_eligible": false
-          },
-          {
             "id": "401877500",
             "league": "jpn.1",
             "kickoff": "2026-12-19T07:00:00+00:00",
@@ -62080,32 +62054,6 @@
             "team_ids": {
               "home": "b881fcf9a5b725d04ef55ff9b37a4b3e683383c9131f59c292377a45732b3d78",
               "away": "693f32211b34bc5d4972f1f765124818430416d39bdaa12b613bf90e5762d259"
-            },
-            "production_eligible": false
-          },
-          {
-            "id": "401877502",
-            "league": "jpn.1",
-            "kickoff": "2026-12-19T05:00:00+00:00",
-            "home": "Mito Hollyhock",
-            "away": "FC Tokyo",
-            "status": "matched",
-            "match": {
-              "status": "matched",
-              "home": {
-                "status": "matched",
-                "team": "Mito Hollyhock",
-                "reason": "exact_normalized"
-              },
-              "away": {
-                "status": "matched",
-                "team": "FC Tokyo",
-                "reason": "exact_normalized"
-              }
-            },
-            "team_ids": {
-              "home": "017d25b2ff8ee11c2e805a720962de29cf588e2031769d6b874b8d8a3427161b",
-              "away": "7d8d5960ce2ce9b6224bc0d61f14e5eab603270c10d073b942f4420cf1424704"
             },
             "production_eligible": false
           },
@@ -65123,7 +65071,7 @@
             "excluded_sha256": "32cf3b7e74976261249c7d178274136345c8314f1f83a3b47b1eb08d9818e601",
             "retained_sha256": "2cd950932346412fa34c99ef6b1276ea0176b6a86c6085fee085ed95aa3b556d",
             "scoreboard_sha256": "53d75d51039c23383d197ab0e87188f982d3a76d54c08a612cddbcafe39dc605",
-            "summary_sha256": "fc12b678cf2b829e7d11538cbe6ffa99b65795b9b4aff95e674fb1581efbcbae",
+            "summary_sha256": "59f517b89a0a97f8ced8fc7b0ff05aaf8f53a006bc30c0a142c7d3426e2e2815",
             "reason": "Exact duplicate with Eastern wall time stored as UTC; independent source time agrees with retained row",
             "isolated_only": true
           },
@@ -65133,7 +65081,7 @@
         "owner_scope190": true
       },
       "dvm_stage3.json": {
-        "as_of": "2026-12-19T04:51:37.480650+00:00",
+        "as_of": "2026-12-19T05:18:53.759721+00:00",
         "eligible_fixture_ids": [
           "401874777",
           "401874785",
@@ -65157,9 +65105,7 @@
           "401877493",
           "401877494",
           "401877497",
-          "401877499",
           "401877500",
-          "401877502",
           "401877503",
           "401878303",
           "401878304",
@@ -65279,7 +65225,7 @@
         "live_verified": false
       },
       "league_stage4.json": {
-        "as_of": "2026-12-19T04:51:37.480650+00:00",
+        "as_of": "2026-12-19T05:18:53.759721+00:00",
         "eligible_fixture_ids": [
           "401874777",
           "401874785",
@@ -65303,9 +65249,7 @@
           "401877493",
           "401877494",
           "401877497",
-          "401877499",
           "401877500",
-          "401877502",
           "401877503",
           "401878303",
           "401878304",
@@ -65426,8 +65370,8 @@
       }
     },
     "output": {
-      "run_id": "cee665e05e6e432a8042bf13e92b3303",
-      "as_of": "2026-12-19T04:51:37.480650+00:00",
+      "run_id": "af973dbc230c4336937e9046d265b063",
+      "as_of": "2026-12-19T05:18:53.759721+00:00",
       "window": 180,
       "production": false,
       "live_verified": false,
@@ -69939,13 +69883,13 @@
         ]
       },
       "counts": {
-        "CHAOS X": 122,
+        "CHAOS X": 120,
         "MATRIX X": 29,
-        "MERSIN": 122,
-        "V18 GOL MODELI": 122,
-        "V19": 116,
+        "MERSIN": 120,
+        "V18 GOL MODELI": 120,
+        "V19": 114,
         "ZEUS X": 22,
-        "APOLLO X": 8,
+        "APOLLO X": 6,
         "PUSULA X": 21,
         "ATLAS X": 10,
         "TEMPO X": 15,
@@ -74127,189 +74071,6 @@
           }
         },
         {
-          "id": "401877499",
-          "fixture": {
-            "lig": "jpn.1",
-            "ev": "Nagoya Grampus",
-            "dep": "Sanfrecce Hiroshima",
-            "tarih": "2026-12-19T05:00:00+00:00"
-          },
-          "predictions": {
-            "APOLLO X": {
-              "probabilities": {
-                "1.5": 68.32292688848057,
-                "2.5": 42.037471062937776,
-                "3.5": 21.3406456740799,
-                "4.5": 9.118337717355706,
-                "5.5": 3.3441261082873943,
-                "6.5": 1.0708566199365084
-              },
-              "score": null,
-              "publish": false
-            },
-            "CHAOS X": {
-              "probabilities": {
-                "1.5": 67.82898976348565,
-                "2.5": 41.61861769287801,
-                "3.5": 21.136954205222082,
-                "4.5": 9.073221523627813,
-                "5.5": 3.35994621952762,
-                "6.5": 1.0928928105918445
-              },
-              "score": null,
-              "publish": false
-            },
-            "MERSIN": {
-              "probabilities": {
-                "1.5": 67.49739925636962,
-                "2.5": 45.85699669400138,
-                "3.5": 25.94645622219771,
-                "4.5": 10.12844377632351,
-                "5.5": 2.6485152383918766,
-                "6.5": 0.6417204005198796
-              },
-              "score": null,
-              "publish": false
-            },
-            "V18 GOL MODELI": {
-              "probabilities": {
-                "1.5": 64.9,
-                "2.5": 38.1,
-                "3.5": 18.4,
-                "4.5": 7.4,
-                "5.5": 2.6,
-                "6.5": 0.8
-              },
-              "score": null,
-              "publish": false
-            },
-            "V19": {
-              "probabilities": {
-                "1.5": 68.19,
-                "2.5": 41.88,
-                "3.5": 21.22,
-                "4.5": 9.04,
-                "5.5": 3.31,
-                "6.5": 1.06
-              },
-              "score": null,
-              "publish": false
-            }
-          },
-          "unavailable": {
-            "labs": {
-              "ATLAS X": "Insufficient history"
-            },
-            "legacy": {},
-            "aslan": "COUNTRY_FILTER",
-            "owner_scope190": {
-              "ZEUS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "MATRIX X": "OUTSIDE_ASSIGNED_COUNTRY"
-            }
-          },
-          "radar": null,
-          "pusula_review": {
-            "decision": {
-              "choice": "RISKLI",
-              "reason": "no_eligible_line",
-              "probabilities": {
-                "1.5": 64.89850786708226,
-                "2.5": 45.98580731676791,
-                "3.5": 27.457832680192762,
-                "4.5": 8.756412512477581,
-                "5.5": 1.5426144223969342,
-                "6.5": 0.14957207788910257
-              },
-              "score": null,
-              "production": false,
-              "review_lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.4598580731676791,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.2745783268019276,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.08756412512477582,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.015426144223969342,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.0014957207788910258,
-                  "threshold_met": false,
-                  "score_agrees": false
-                }
-              ],
-              "review_only": true
-            },
-            "opportunities": [],
-            "recovery": {
-              "status": "low_probability_archive",
-              "lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.4598580731676791,
-                  "alternative_probability": 0.391181496677933,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.2745783268019276,
-                  "alternative_probability": 0.19095763480924946,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.08756412512477582,
-                  "alternative_probability": 0.0782339952485291,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.015426144223969342,
-                  "alternative_probability": 0.02746434652744374,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.0014957207788910258,
-                  "alternative_probability": 0.0084092098431079,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                }
-              ],
-              "publish": false,
-              "locked": false
-            },
-            "production": false,
-            "publish": false,
-            "locked": false
-          }
-        },
-        {
           "id": "401877500",
           "fixture": {
             "lig": "jpn.1",
@@ -74470,189 +74231,6 @@
                   "line": 6.5,
                   "probability": 0.0012261907467018484,
                   "alternative_probability": 0.0027827065873248036,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                }
-              ],
-              "publish": false,
-              "locked": false
-            },
-            "production": false,
-            "publish": false,
-            "locked": false
-          }
-        },
-        {
-          "id": "401877502",
-          "fixture": {
-            "lig": "jpn.1",
-            "ev": "Mito Hollyhock",
-            "dep": "FC Tokyo",
-            "tarih": "2026-12-19T05:00:00+00:00"
-          },
-          "predictions": {
-            "APOLLO X": {
-              "probabilities": {
-                "1.5": 69.83312628933726,
-                "2.5": 43.84710037715309,
-                "3.5": 22.78636467912486,
-                "4.5": 9.984640312696346,
-                "5.5": 3.759439100210582,
-                "6.5": 1.236788698678141
-              },
-              "score": null,
-              "publish": false
-            },
-            "CHAOS X": {
-              "probabilities": {
-                "1.5": 69.41795123843609,
-                "2.5": 43.50810798180852,
-                "3.5": 22.645675433148458,
-                "4.5": 9.983205447327055,
-                "5.5": 3.8023068272021536,
-                "6.5": 1.2735462888546545
-              },
-              "score": null,
-              "publish": false
-            },
-            "MERSIN": {
-              "probabilities": {
-                "1.5": 67.49739925636962,
-                "2.5": 45.85699669400138,
-                "3.5": 25.94645622219771,
-                "4.5": 10.12844377632351,
-                "5.5": 2.6485152383918766,
-                "6.5": 0.6417204005198796
-              },
-              "score": null,
-              "publish": false
-            },
-            "V18 GOL MODELI": {
-              "probabilities": {
-                "1.5": 69.2,
-                "2.5": 43.1,
-                "3.5": 22.2,
-                "4.5": 9.6,
-                "5.5": 3.6,
-                "6.5": 1.2
-              },
-              "score": null,
-              "publish": false
-            },
-            "V19": {
-              "probabilities": {
-                "1.5": 69.35,
-                "2.5": 43.27,
-                "3.5": 22.32,
-                "4.5": 9.7,
-                "5.5": 3.62,
-                "6.5": 1.18
-              },
-              "score": null,
-              "publish": false
-            }
-          },
-          "unavailable": {
-            "labs": {
-              "ATLAS X": "Insufficient history"
-            },
-            "legacy": {},
-            "aslan": "COUNTRY_FILTER",
-            "owner_scope190": {
-              "ZEUS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "MATRIX X": "OUTSIDE_ASSIGNED_COUNTRY"
-            }
-          },
-          "radar": null,
-          "pusula_review": {
-            "decision": {
-              "choice": "RISKLI",
-              "reason": "no_eligible_line",
-              "probabilities": {
-                "1.5": 65.44505103446131,
-                "2.5": 45.227477053924304,
-                "3.5": 26.081750611069314,
-                "4.5": 8.71213653474103,
-                "5.5": 1.5232153098253511,
-                "6.5": 0.14248907321379659
-              },
-              "score": null,
-              "production": false,
-              "review_lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.45227477053924303,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.26081750611069315,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.0871213653474103,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.015232153098253511,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.001424890732137966,
-                  "threshold_met": false,
-                  "score_agrees": false
-                }
-              ],
-              "review_only": true
-            },
-            "opportunities": [],
-            "recovery": {
-              "status": "low_probability_archive",
-              "lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.45227477053924303,
-                  "alternative_probability": 0.4344296957743303,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.26081750611069315,
-                  "alternative_probability": 0.22459877800316277,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.0871213653474103,
-                  "alternative_probability": 0.09786819371697227,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.015232153098253511,
-                  "alternative_probability": 0.036635497738263176,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.001424890732137966,
-                  "alternative_probability": 0.011980550408199894,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 }
@@ -93680,10 +93258,10 @@
           "production": false,
           "publication_blocked": true,
           "live_verified": false,
-          "checked_at": "2026-12-19T04:51:34.210573+00:00",
-          "window_start": "2026-12-19T04:26:02.883467+00:00",
+          "checked_at": "2026-12-19T05:18:48.386283+00:00",
+          "window_start": "2026-12-19T04:51:34.210573+00:00",
           "league_count": 30,
-          "day_queries": 60,
+          "day_queries": 90,
           "source_rows": 21,
           "already_known": 20,
           "new_daily_results": 0,
@@ -93749,213 +93327,243 @@
           "scope_version": 192,
           "route_windows": {
             "ita.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "ita.2": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "bel.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "swe.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "ind.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "fra.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "fra.2": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "ned.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "ned.2": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "sco.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "sco.2": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "sco.3": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "aus.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "aus.w.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "bra.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "arg.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "arg.2": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "arg.3": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "crc.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "bol.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "uru.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "eng.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "esp.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "ger.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "tur.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "jpn.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "mex.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "col.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "usa.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             },
             "slv.1": {
-              "start": "2026-12-19T04:26:02.883467+00:00",
+              "start": "2026-12-19T04:51:34.210573+00:00",
               "days": [
                 "2026-12-17",
-                "2026-12-18"
+                "2026-12-18",
+                "2026-12-19"
               ]
             }
           }
@@ -94204,17 +93812,6 @@
             "publish": false,
             "provider": "ESPN"
           },
-          "401877499": {
-            "league": "jpn.1",
-            "event_id": "401877499",
-            "home": "Nagoya Grampus",
-            "away": "Sanfrecce Hiroshima",
-            "home_team_id": "7108",
-            "away_team_id": "7114",
-            "kickoff": "2026-12-19T05:00:00+00:00",
-            "publish": false,
-            "provider": "ESPN"
-          },
           "401877500": {
             "league": "jpn.1",
             "event_id": "401877500",
@@ -94223,17 +93820,6 @@
             "home_team_id": "7112",
             "away_team_id": "7476",
             "kickoff": "2026-12-19T07:00:00+00:00",
-            "publish": false,
-            "provider": "ESPN"
-          },
-          "401877502": {
-            "league": "jpn.1",
-            "event_id": "401877502",
-            "home": "Mito Hollyhock",
-            "away": "FC Tokyo",
-            "home_team_id": "131701",
-            "away_team_id": "3384",
-            "kickoff": "2026-12-19T05:00:00+00:00",
             "publish": false,
             "provider": "ESPN"
           },
@@ -95470,10 +95056,10 @@
             "provider": "ESPN"
           }
         },
-        "fixture_identity_checked_at": "2026-12-19T04:51:37.480650+00:00",
+        "fixture_identity_checked_at": "2026-12-19T05:18:53.759721+00:00",
         "fixture_recheck": {
           "counts": {
-            "unchanged": 140,
+            "unchanged": 138,
             "changed": 0,
             "missing": 0,
             "expired": 0,
@@ -95486,13 +95072,13 @@
         "history_added": 66,
         "review_sha256": "1af81150df6a75948f17d32903bf68aae7d42dac4d9fa4bd7b581689d1f9e137",
         "history_sha256": "16428dcf3474207e437ea018b1815efabb8d3987a7364936e3dc48eef5eac118",
-        "fixture_count": 140,
-        "matched_count": 137,
+        "fixture_count": 138,
+        "matched_count": 135,
         "production": false,
         "publication_blocked": true
       }
     },
-    "sha256": "8f0e8f9a93d516403e927d6aea29113b701da803edfa7def3bde17373cdc6bfd"
+    "sha256": "c2acd4723e4446179f5fc057ea5bc5c78db7b900a2e612a11647bdb4c805dabd"
   },
-  "sha256": "b22a63670fe266850c901ec363c49091c49855c94c069291f57f33deee86a36b"
+  "sha256": "dee2dff478386b50ea4525d24d9003995d37c5f70f4c2a37de7b5e8523b0b6a6"
 }
