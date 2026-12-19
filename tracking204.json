@@ -2352,6 +2352,111 @@
         "proof_sha256": "2310d640f5d6ab7d09e509f912d718b75048d56447dd5f2182cd1c9150f01155",
         "binding_sha256": "a20fd559405841e09ffcde4ed1b4028f64abafe7fba6feb9c5190fe36906f151",
         "regulation_time": true
+      },
+      "espn:ger.1:401884692": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ger.1:401884692",
+        "provider": "ESPN",
+        "event_id": "401884692",
+        "league": "ger.1",
+        "home": "SV Elversberg",
+        "away": "Hamburg SV",
+        "kickoff": "2026-12-19T14:30:00+00:00",
+        "verified_at": "2026-12-19T18:57:10.335295+00:00",
+        "score": [
+          1,
+          1
+        ],
+        "home_team_id": "10388",
+        "away_team_id": "127",
+        "proof_sha256": "f4ce85b2e7cfeaa4af3ab8204c00c6e4050b39832ffd28b61d662a2f7f556141",
+        "binding_sha256": "29c20587e6dd8b61a9c15989e7e883e78c81689bf37c03c42ddd33cb934786f2",
+        "regulation_time": true
+      },
+      "espn:ger.1:401884698": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ger.1:401884698",
+        "provider": "ESPN",
+        "event_id": "401884698",
+        "league": "ger.1",
+        "home": "Bayer Leverkusen",
+        "away": "Eintracht Frankfurt",
+        "kickoff": "2026-12-19T14:30:00+00:00",
+        "verified_at": "2026-12-19T18:57:10.335295+00:00",
+        "score": [
+          4,
+          1
+        ],
+        "home_team_id": "131",
+        "away_team_id": "125",
+        "proof_sha256": "a50ee7ea64cf5bd47e256b2d9c3f4ecc35081bc49d647f7866311a70f5531693",
+        "binding_sha256": "47c58db51fe08d906fc4831caea550d5f962bfcfef9a04e07e08d0f9c026e5a0",
+        "regulation_time": true
+      },
+      "espn:sco.1:401878306": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:sco.1:401878306",
+        "provider": "ESPN",
+        "event_id": "401878306",
+        "league": "sco.1",
+        "home": "Hibernian",
+        "away": "St Johnstone",
+        "kickoff": "2026-12-19T15:00:00+00:00",
+        "verified_at": "2026-12-19T18:57:10.335295+00:00",
+        "score": [
+          2,
+          2
+        ],
+        "home_team_id": "258",
+        "away_team_id": "267",
+        "proof_sha256": "587445e64f3ef96963cc022a901d2afd1f9b43ac0dec4f5456a59746852f0b7f",
+        "binding_sha256": "820bfaca185cbbcac38f09e856721fadd115ad327da4e9486e952eed60217d66",
+        "regulation_time": true
+      },
+      "espn:ned.1:401875511": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.1:401875511",
+        "provider": "ESPN",
+        "event_id": "401875511",
+        "league": "ned.1",
+        "home": "Excelsior",
+        "away": "AZ Alkmaar",
+        "kickoff": "2026-12-19T15:30:00+00:00",
+        "verified_at": "2026-12-19T18:57:10.335295+00:00",
+        "score": [
+          1,
+          3
+        ],
+        "home_team_id": "2566",
+        "away_team_id": "140",
+        "proof_sha256": "a4d145266f07ab3251cbefa5cb3bc62945e6a92eabd5586acc690e6f8b8246ae",
+        "binding_sha256": "2397e9882282b999e28ee5e087162e4db20c8b520e31723c8b1ceaed4305ece7",
+        "regulation_time": true
+      },
+      "espn:ned.2:401876077": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.2:401876077",
+        "provider": "ESPN",
+        "event_id": "401876077",
+        "league": "ned.2",
+        "home": "VVV-Venlo",
+        "away": "Jong FC Utrecht",
+        "kickoff": "2026-12-19T15:30:00+00:00",
+        "verified_at": "2026-12-19T18:57:10.335295+00:00",
+        "score": [
+          2,
+          3
+        ],
+        "home_team_id": "3731",
+        "away_team_id": "18278",
+        "proof_sha256": "ad4c9b601a0ad63a7fb330f733f8a095d201b67107590eb4e01cdda66c74dba7",
+        "binding_sha256": "aa9734a79c0a3ed404d8d7d8d80c8688436247eae916c2157c1cc8945463e6c9",
+        "regulation_time": true
       }
     },
     "coupons": {
@@ -3229,5 +3334,5 @@
       }
     }
   },
-  "sha256": "ba7c4a3cb0aa5154751f521f59a5c37777146c82b2d9cc76d4e82bb4ec1402c5"
+  "sha256": "533d3df2e2f8ad4ff3d32f115b68a1035b440965cb9b6111c5da6ac999e429bc"
 }
