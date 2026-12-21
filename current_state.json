@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "review": {
-    "checked_at": "2026-12-21T00:15:57.014216+00:00",
+    "checked_at": "2026-12-21T12:09:06.357367+00:00",
     "production": false,
     "publication_blocked": true,
     "live_verified": false,
@@ -37,6 +37,22 @@
         "publish": false,
         "home_team_id": "18260",
         "away_team_id": "7",
+        "kind": "matches"
+      },
+      {
+        "lig": "aus.1",
+        "event_id": "401892117",
+        "ev": "Macarthur FC",
+        "dep": "Central Coast Mariners FC",
+        "tarih": "2026-12-21T08:00:00+00:00",
+        "ev_gol": 2,
+        "dep_gol": 3,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "19340",
+        "away_team_id": "5325",
         "kind": "matches"
       },
       {
@@ -2792,7 +2808,7 @@
         "kind": "matches"
       }
     ],
-    "sha256": "c5ffca8d76ed6defbef1108367dee2de22f9ac2cf40e7a54e182c197f9c03825"
+    "sha256": "aba785f99d92a4c3b638cef38af9aacf0ba4e627514b9b0c9316343b4842932c"
   },
   "receipt": {
     "schema": 1,
@@ -5502,6 +5518,17 @@
           "tarih": "2026-12-20T08:00:00+00:00",
           "ev_gol": 1,
           "dep_gol": 1,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
+          "lig": "aus.1",
+          "ev": "Macarthur FC",
+          "dep": "Central Coast Mariners FC",
+          "tarih": "2026-12-21T08:00:00+00:00",
+          "ev_gol": 2,
+          "dep_gol": 3,
           "kaynaklar": [
             "ESPN"
           ]
@@ -64055,11 +64082,11 @@
         }
       ],
       "team_stage5.json": {
-        "as_of": "2026-12-21T00:16:04.590962+00:00",
+        "as_of": "2026-12-21T12:09:11.094561+00:00",
         "live_verified": false,
         "counts": {
           "matched": 64,
-          "review": 1
+          "review": 2
         },
         "leagues": {
           "sco.1": {
@@ -64093,8 +64120,8 @@
             "matched": 10
           },
           "aus.w.1": {
-            "matched": 1,
-            "review": 1
+            "review": 2,
+            "matched": 1
           },
           "ind.1": {
             "matched": 3
@@ -65273,6 +65300,32 @@
             "production_eligible": false
           },
           {
+            "id": "401892113",
+            "league": "aus.1",
+            "kickoff": "2026-12-28T08:00:00+00:00",
+            "home": "Sydney FC",
+            "away": "Macarthur FC",
+            "status": "matched",
+            "match": {
+              "status": "matched",
+              "home": {
+                "status": "matched",
+                "team": "Sydney FC",
+                "reason": "exact_normalized"
+              },
+              "away": {
+                "status": "matched",
+                "team": "Macarthur FC",
+                "reason": "exact_normalized"
+              }
+            },
+            "team_ids": {
+              "home": "7685437fe406f47c161849e3a62d5520504de0c307b68a784ff2aa49da3ce5c0",
+              "away": "4e76c1f52c2f394378e74965fa901337a55b93b21f7ebde3cb730a1e5b1ee0b0"
+            },
+            "production_eligible": false
+          },
+          {
             "id": "401892114",
             "league": "aus.1",
             "kickoff": "2026-12-27T09:00:00+00:00",
@@ -65347,32 +65400,6 @@
             "team_ids": {
               "home": "250331548696ed780c871d772bbcb94c9afbcd1eb2f345c6e96fe3ced5e35027",
               "away": "42a9296a750c881ce39b026a2a0f77f76cfb4360f45002884148ce8ada471fed"
-            },
-            "production_eligible": false
-          },
-          {
-            "id": "401892117",
-            "league": "aus.1",
-            "kickoff": "2026-12-21T08:00:00+00:00",
-            "home": "Macarthur FC",
-            "away": "Central Coast Mariners FC",
-            "status": "matched",
-            "match": {
-              "status": "matched",
-              "home": {
-                "status": "matched",
-                "team": "Macarthur FC",
-                "reason": "exact_normalized"
-              },
-              "away": {
-                "status": "matched",
-                "team": "Central Coast Mariners FC",
-                "reason": "exact_normalized"
-              }
-            },
-            "team_ids": {
-              "home": "4e76c1f52c2f394378e74965fa901337a55b93b21f7ebde3cb730a1e5b1ee0b0",
-              "away": "daecc94e86735bb833e691bb2004478e05e2c0db09fc91cc9a37f4ff89beb978"
             },
             "production_eligible": false
           },
@@ -65663,6 +65690,29 @@
             "production_eligible": false
           },
           {
+            "id": "401913213",
+            "league": "aus.w.1",
+            "kickoff": "2026-12-28T06:00:00+00:00",
+            "home": "Western Sydney ",
+            "away": "Canberra United ",
+            "status": "review",
+            "match": {
+              "status": "review",
+              "home": {
+                "status": "matched",
+                "team": "Western Sydney ",
+                "reason": "exact_normalized"
+              },
+              "away": {
+                "status": "ambiguous",
+                "team": null,
+                "reason": "duplicate_normalized"
+              }
+            },
+            "team_ids": null,
+            "production_eligible": false
+          },
+          {
             "id": "401913214",
             "league": "aus.w.1",
             "kickoff": "2026-12-27T05:50:00+00:00",
@@ -65822,17 +65872,17 @@
             "excluded_sha256": "32cf3b7e74976261249c7d178274136345c8314f1f83a3b47b1eb08d9818e601",
             "retained_sha256": "2cd950932346412fa34c99ef6b1276ea0176b6a86c6085fee085ed95aa3b556d",
             "scoreboard_sha256": "53d75d51039c23383d197ab0e87188f982d3a76d54c08a612cddbcafe39dc605",
-            "summary_sha256": "120b1f5c5f2094e1a727c9d7a939fdfe7a842d880a88ac9d8c209e1e5c2cf425",
+            "summary_sha256": "e0b703a208242789363ee643cd48ad0f7f336dd8f63f2172c037ac3d3fc75268",
             "reason": "Exact duplicate with Eastern wall time stored as UTC; independent source time agrees with retained row",
             "isolated_only": true
           },
-          "base_sha256": "785c31c5e5c31142bc8bd27edc8e0b6dfd5a9f7ad7e968fb207ff1b7a7fc0abc",
-          "effective_sha256": "8a254f5bfa4c69f597e512c0533c24fc1ecac568a75f587ee44f6210962444cc"
+          "base_sha256": "06c667ad4fe89b27ce2f92f248a33bca417aadca2e1e632362c76d376a48fbed",
+          "effective_sha256": "e45e37b82c713d187998f03e9bd0c4ccc9f43ed4154ccb8801b299c27654078c"
         },
         "owner_scope190": true
       },
       "dvm_stage3.json": {
-        "as_of": "2026-12-21T00:16:04.590962+00:00",
+        "as_of": "2026-12-21T12:09:11.094561+00:00",
         "eligible_fixture_ids": [
           "401878297",
           "401878298",
@@ -65879,10 +65929,10 @@
           "401880076",
           "401882765",
           "401888220",
+          "401892113",
           "401892114",
           "401892115",
           "401892116",
-          "401892117",
           "401896717",
           "401899470",
           "401899471",
@@ -65894,6 +65944,7 @@
           "401899477",
           "401899478",
           "401899479",
+          "401913213",
           "401913214",
           "401913215",
           "401925378",
@@ -65903,7 +65954,7 @@
         "live_verified": false
       },
       "league_stage4.json": {
-        "as_of": "2026-12-21T00:16:04.590962+00:00",
+        "as_of": "2026-12-21T12:09:11.094561+00:00",
         "eligible_fixture_ids": [
           "401878297",
           "401878298",
@@ -65950,10 +66001,10 @@
           "401880076",
           "401882765",
           "401888220",
+          "401892113",
           "401892114",
           "401892115",
           "401892116",
-          "401892117",
           "401896717",
           "401899470",
           "401899471",
@@ -65965,6 +66016,7 @@
           "401899477",
           "401899478",
           "401899479",
+          "401913213",
           "401913214",
           "401913215",
           "401925378",
@@ -65975,8 +66027,8 @@
       }
     },
     "output": {
-      "run_id": "8ce22544b7d146ffb52ef83b2fbc7f1c",
-      "as_of": "2026-12-21T00:16:04.590962+00:00",
+      "run_id": "2b3f3ea5123a4d8f9774fe96d54e9cb9",
+      "as_of": "2026-12-21T12:09:11.094561+00:00",
       "window": 180,
       "production": false,
       "live_verified": false,
@@ -67798,7 +67850,7 @@
         "CHAOS X": 62,
         "MERSIN": 62,
         "V18 GOL MODELI": 62,
-        "V19": 57,
+        "V19": 58,
         "PUSULA X": 23,
         "MATRIX X": 22,
         "ATLAS X": 1,
@@ -76350,58 +76402,58 @@
           }
         },
         {
-          "id": "401892114",
+          "id": "401892113",
           "fixture": {
             "lig": "aus.1",
-            "ev": "Adelaide United FC",
-            "dep": "Central Coast Mariners FC",
-            "tarih": "2026-12-27T09:00:00+00:00"
+            "ev": "Sydney FC",
+            "dep": "Macarthur FC",
+            "tarih": "2026-12-28T08:00:00+00:00"
           },
           "predictions": {
             "ZEUS X": {
               "probabilities": {
-                "1.5": 69.51115216948375,
-                "2.5": 43.45688667428233,
-                "3.5": 22.471086296516592,
-                "4.5": 9.793589662331742,
-                "5.5": 3.666821351696388,
-                "6.5": 1.19937246599483
+                "1.5": 72.54552186404108,
+                "2.5": 47.23284224576282,
+                "3.5": 25.60451689676782,
+                "4.5": 11.744335029726578,
+                "5.5": 4.638666392413044,
+                "6.5": 1.602960267507322
               },
               "score": null,
               "publish": false
             },
             "CHAOS X": {
               "probabilities": {
-                "1.5": 69.56903146158336,
-                "2.5": 44.351943877979,
-                "3.5": 23.83550061252076,
-                "4.5": 11.016872795519344,
-                "5.5": 4.466868283415052,
-                "6.5": 1.6170258731242046
+                "1.5": 73.54747789700478,
+                "2.5": 48.83590095770997,
+                "3.5": 27.251931712849053,
+                "4.5": 12.986767422397188,
+                "5.5": 5.378866545008231,
+                "6.5": 1.9680213371438893
               },
               "score": null,
               "publish": false
             },
             "MERSIN": {
               "probabilities": {
-                "1.5": 66.34104827591578,
-                "2.5": 47.49587220043453,
-                "3.5": 22.051818459074884,
-                "4.5": 9.82350942550071,
-                "5.5": 3.671073558690352,
-                "6.5": 0.7822323914537466
+                "1.5": 67.60240706688867,
+                "2.5": 49.15258768146349,
+                "3.5": 24.06957568787216,
+                "4.5": 11.766646893303218,
+                "5.5": 3.94593277954335,
+                "6.5": 0.9390596384523386
               },
               "score": null,
               "publish": false
             },
             "V18 GOL MODELI": {
               "probabilities": {
-                "1.5": 66.3,
-                "2.5": 39.7,
-                "3.5": 19.6,
-                "4.5": 8.1,
-                "5.5": 2.9,
-                "6.5": 0.9
+                "1.5": 80.7,
+                "2.5": 58.6,
+                "3.5": 36.2,
+                "4.5": 19.2,
+                "5.5": 8.8,
+                "6.5": 3.6
               },
               "score": null,
               "publish": false
@@ -76412,7 +76464,7 @@
               "ATLAS X": "Insufficient history"
             },
             "legacy": {
-              "V19": "TAKIM_VERISI_YETERSIZ"
+              "V19": "SAHA_ORNEKLEMI_YETERSIZ"
             },
             "aslan": "COUNTRY_FILTER",
             "owner_scope190": {
@@ -76431,43 +76483,43 @@
               "choice": "RISKLI",
               "reason": "no_eligible_line",
               "probabilities": {
-                "1.5": 66.82611034631721,
-                "2.5": 51.305410731369264,
-                "3.5": 23.839233692325944,
-                "4.5": 11.320136893288707,
-                "5.5": 3.811869051157532,
-                "6.5": 0.314842379020556
+                "1.5": 67.81750322985538,
+                "2.5": 53.285338144490346,
+                "3.5": 24.585520160296483,
+                "4.5": 12.419811158957483,
+                "5.5": 3.0695047834250464,
+                "6.5": 0.3035780830954629
               },
               "score": null,
               "production": false,
               "review_lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.5130541073136926,
+                  "probability": 0.5328533814449035,
                   "threshold_met": false,
                   "score_agrees": true
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.23839233692325945,
+                  "probability": 0.2458552016029648,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.11320136893288707,
+                  "probability": 0.12419811158957483,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.03811869051157532,
+                  "probability": 0.030695047834250463,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.00314842379020556,
+                  "probability": 0.003035780830954629,
                   "threshold_met": false,
                   "score_agrees": false
                 }
@@ -76480,36 +76532,219 @@
               "lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.5130541073136926,
-                  "alternative_probability": 0.44868462826955247,
+                  "probability": 0.5328533814449035,
+                  "alternative_probability": 0.524143937112226,
                   "score_conflict": false,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.23839233692325945,
-                  "alternative_probability": 0.2362084862014895,
+                  "probability": 0.2458552016029648,
+                  "alternative_probability": 0.3021156002840365,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.11320136893288707,
-                  "alternative_probability": 0.10496000268684959,
+                  "probability": 0.12419811158957483,
+                  "alternative_probability": 0.14818094937315515,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.03811869051157532,
-                  "alternative_probability": 0.040101278287101735,
+                  "probability": 0.030695047834250463,
+                  "alternative_probability": 0.06280130066861599,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.00314842379020556,
-                  "alternative_probability": 0.013392054568126834,
+                  "probability": 0.003035780830954629,
+                  "alternative_probability": 0.02333821048838324,
+                  "score_conflict": true,
+                  "status": "low_probability_archive"
+                }
+              ],
+              "publish": false,
+              "locked": false
+            },
+            "production": false,
+            "publish": false,
+            "locked": false
+          }
+        },
+        {
+          "id": "401892114",
+          "fixture": {
+            "lig": "aus.1",
+            "ev": "Adelaide United FC",
+            "dep": "Central Coast Mariners FC",
+            "tarih": "2026-12-27T09:00:00+00:00"
+          },
+          "predictions": {
+            "ZEUS X": {
+              "probabilities": {
+                "1.5": 73.70824561542321,
+                "2.5": 48.74039230367689,
+                "3.5": 26.907668758345242,
+                "4.5": 12.589222611156032,
+                "5.5": 5.076906535911436,
+                "6.5": 1.7923966902291009
+              },
+              "score": null,
+              "publish": false
+            },
+            "CHAOS X": {
+              "probabilities": {
+                "1.5": 73.69844914496812,
+                "2.5": 49.40257677535177,
+                "3.5": 28.054158806792863,
+                "4.5": 13.714834657111657,
+                "5.5": 5.87272036388058,
+                "6.5": 2.2379122584939437
+              },
+              "score": null,
+              "publish": false
+            },
+            "MERSIN": {
+              "probabilities": {
+                "1.5": 67.60240706688867,
+                "2.5": 49.15258768146349,
+                "3.5": 24.06957568787216,
+                "4.5": 11.766646893303218,
+                "5.5": 3.94593277954335,
+                "6.5": 0.9390596384523386
+              },
+              "score": null,
+              "publish": false
+            },
+            "V18 GOL MODELI": {
+              "probabilities": {
+                "1.5": 78.5,
+                "2.5": 55.4,
+                "3.5": 33.0,
+                "4.5": 16.8,
+                "5.5": 7.4,
+                "6.5": 2.9
+              },
+              "score": null,
+              "publish": false
+            },
+            "V19": {
+              "probabilities": {
+                "1.5": 74.41,
+                "2.5": 49.67,
+                "3.5": 27.73,
+                "4.5": 13.13,
+                "5.5": 5.36,
+                "6.5": 1.92
+              },
+              "score": null,
+              "publish": false
+            }
+          },
+          "unavailable": {
+            "labs": {
+              "ATLAS X": "Insufficient history"
+            },
+            "legacy": {},
+            "aslan": "COUNTRY_FILTER",
+            "owner_scope190": {
+              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "APOLLO X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "MATRIX X": "OUTSIDE_ASSIGNED_COUNTRY"
+            }
+          },
+          "radar": null,
+          "pusula_review": {
+            "decision": {
+              "choice": "RISKLI",
+              "reason": "no_eligible_line",
+              "probabilities": {
+                "1.5": 68.78625099015811,
+                "2.5": 54.250677656353915,
+                "3.5": 27.324525483841978,
+                "4.5": 14.671586298144565,
+                "5.5": 4.197533897065549,
+                "6.5": 0.5191666558898616
+              },
+              "score": null,
+              "production": false,
+              "review_lines": [
+                {
+                  "line": 2.5,
+                  "probability": 0.5425067765635392,
+                  "threshold_met": false,
+                  "score_agrees": true
+                },
+                {
+                  "line": 3.5,
+                  "probability": 0.27324525483841977,
+                  "threshold_met": false,
+                  "score_agrees": false
+                },
+                {
+                  "line": 4.5,
+                  "probability": 0.14671586298144565,
+                  "threshold_met": false,
+                  "score_agrees": false
+                },
+                {
+                  "line": 5.5,
+                  "probability": 0.04197533897065549,
+                  "threshold_met": false,
+                  "score_agrees": false
+                },
+                {
+                  "line": 6.5,
+                  "probability": 0.005191666558898615,
+                  "threshold_met": false,
+                  "score_agrees": false
+                }
+              ],
+              "review_only": true
+            },
+            "opportunities": [],
+            "recovery": {
+              "status": "low_probability_archive",
+              "lines": [
+                {
+                  "line": 2.5,
+                  "probability": 0.5425067765635392,
+                  "alternative_probability": 0.5256410415429346,
+                  "score_conflict": false,
+                  "status": "low_probability_archive"
+                },
+                {
+                  "line": 3.5,
+                  "probability": 0.27324525483841977,
+                  "alternative_probability": 0.3035011014344212,
+                  "score_conflict": true,
+                  "status": "low_probability_archive"
+                },
+                {
+                  "line": 4.5,
+                  "probability": 0.14671586298144565,
+                  "alternative_probability": 0.14914261287140088,
+                  "score_conflict": true,
+                  "status": "low_probability_archive"
+                },
+                {
+                  "line": 5.5,
+                  "probability": 0.04197533897065549,
+                  "alternative_probability": 0.06333528626522238,
+                  "score_conflict": true,
+                  "status": "low_probability_archive"
+                },
+                {
+                  "line": 6.5,
+                  "probability": 0.005191666558898615,
+                  "alternative_probability": 0.02358530032965081,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 }
@@ -76533,36 +76768,36 @@
           "predictions": {
             "ZEUS X": {
               "probabilities": {
-                "1.5": 68.64647480340803,
-                "2.5": 42.42078641391201,
-                "3.5": 21.643395522134405,
-                "4.5": 9.297676531132765,
-                "5.5": 3.42911379585321,
-                "6.5": 1.1044193948349326
+                "1.5": 69.69496272433385,
+                "2.5": 43.67935848431447,
+                "3.5": 22.650596327722077,
+                "4.5": 9.902223262117191,
+                "5.5": 3.7194146075853056,
+                "6.5": 1.2205909889535822
               },
               "score": null,
               "publish": false
             },
             "CHAOS X": {
               "probabilities": {
-                "1.5": 70.16290554875533,
-                "2.5": 44.56408058692415,
-                "3.5": 23.62365045908016,
-                "4.5": 10.654501848113767,
-                "5.5": 4.1686138047259185,
-                "6.5": 1.439741062178737
+                "1.5": 71.0544617711213,
+                "2.5": 45.70881365928163,
+                "3.5": 24.609823419787034,
+                "4.5": 11.296434538773731,
+                "5.5": 4.5057623779032,
+                "6.5": 1.5887474466478109
               },
               "score": null,
               "publish": false
             },
             "MERSIN": {
               "probabilities": {
-                "1.5": 66.34104827591578,
-                "2.5": 47.49587220043453,
-                "3.5": 22.051818459074884,
-                "4.5": 9.82350942550071,
-                "5.5": 3.671073558690352,
-                "6.5": 0.7822323914537466
+                "1.5": 67.60240706688867,
+                "2.5": 49.15258768146349,
+                "3.5": 24.06957568787216,
+                "4.5": 11.766646893303218,
+                "5.5": 3.94593277954335,
+                "6.5": 0.9390596384523386
               },
               "score": null,
               "publish": false
@@ -76604,43 +76839,43 @@
               "choice": "RISKLI",
               "reason": "no_eligible_line",
               "probabilities": {
-                "1.5": 64.66854271220394,
-                "2.5": 48.680932823306414,
-                "3.5": 20.735178507077194,
-                "4.5": 8.87631197361582,
-                "5.5": 2.694522643555118,
-                "6.5": 0.1298056176366233
+                "1.5": 65.47762143173483,
+                "2.5": 49.76709074696799,
+                "3.5": 22.485126181995007,
+                "4.5": 10.87795817119536,
+                "5.5": 2.636808463991834,
+                "6.5": 0.1335518948925614
               },
               "score": null,
               "production": false,
               "review_lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.48680932823306416,
+                  "probability": 0.4976709074696799,
                   "threshold_met": false,
                   "score_agrees": true
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.20735178507077195,
+                  "probability": 0.22485126181995008,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.0887631197361582,
+                  "probability": 0.1087795817119536,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.02694522643555118,
+                  "probability": 0.02636808463991834,
                   "threshold_met": false,
                   "score_agrees": false
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.001298056176366233,
+                  "probability": 0.001335518948925614,
                   "threshold_met": false,
                   "score_agrees": false
                 }
@@ -76653,36 +76888,36 @@
               "lines": [
                 {
                   "line": 2.5,
-                  "probability": 0.48680932823306416,
-                  "alternative_probability": 0.45058575217254626,
+                  "probability": 0.4976709074696799,
+                  "alternative_probability": 0.4551836867245857,
                   "score_conflict": false,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 3.5,
-                  "probability": 0.20735178507077195,
-                  "alternative_probability": 0.2377766114291403,
+                  "probability": 0.22485126181995008,
+                  "alternative_probability": 0.2415885227645998,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 4.5,
-                  "probability": 0.0887631197361582,
-                  "alternative_probability": 0.10593009406766007,
+                  "probability": 0.1087795817119536,
+                  "alternative_probability": 0.10830029917367598,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 5.5,
-                  "probability": 0.02694522643555118,
-                  "alternative_probability": 0.040581381772218886,
+                  "probability": 0.02636808463991834,
+                  "alternative_probability": 0.04176040110237968,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 },
                 {
                   "line": 6.5,
-                  "probability": 0.001298056176366233,
-                  "alternative_probability": 0.013590059563304373,
+                  "probability": 0.001335518948925614,
+                  "alternative_probability": 0.014078798056642448,
                   "score_conflict": true,
                   "status": "low_probability_archive"
                 }
@@ -76729,179 +76964,6 @@
             "recovery": {
               "status": "missing_data",
               "lines": [],
-              "publish": false,
-              "locked": false
-            },
-            "production": false,
-            "publish": false,
-            "locked": false
-          }
-        },
-        {
-          "id": "401892117",
-          "fixture": {
-            "lig": "aus.1",
-            "ev": "Macarthur FC",
-            "dep": "Central Coast Mariners FC",
-            "tarih": "2026-12-21T08:00:00+00:00"
-          },
-          "predictions": {
-            "ZEUS X": {
-              "probabilities": {
-                "1.5": 68.17898927905588,
-                "2.5": 41.86770160738998,
-                "3.5": 21.207154104871737,
-                "4.5": 9.039613263736248,
-                "5.5": 3.3069849254928436,
-                "6.5": 1.0562543346045665
-              },
-              "score": null,
-              "publish": false
-            },
-            "CHAOS X": {
-              "probabilities": {
-                "1.5": 67.56852869881497,
-                "2.5": 41.75852476765162,
-                "3.5": 21.588066006429308,
-                "4.5": 9.544835650230016,
-                "5.5": 3.686571965876399,
-                "6.5": 1.2673015169325923
-              },
-              "score": null,
-              "publish": false
-            },
-            "MERSIN": {
-              "probabilities": {
-                "1.5": 66.34104827591578,
-                "2.5": 47.49587220043453,
-                "3.5": 22.051818459074884,
-                "4.5": 9.82350942550071,
-                "5.5": 3.671073558690352,
-                "6.5": 0.7822323914537466
-              },
-              "score": null,
-              "publish": false
-            },
-            "V18 GOL MODELI": {
-              "probabilities": {
-                "1.5": 63.1,
-                "2.5": 36.2,
-                "3.5": 16.9,
-                "4.5": 6.6,
-                "5.5": 2.2,
-                "6.5": 0.6
-              },
-              "score": null,
-              "publish": false
-            }
-          },
-          "unavailable": {
-            "labs": {
-              "ATLAS X": "Insufficient history"
-            },
-            "legacy": {
-              "V19": "TAKIM_VERISI_YETERSIZ"
-            },
-            "aslan": "COUNTRY_FILTER",
-            "owner_scope190": {
-              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "APOLLO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "MATRIX X": "OUTSIDE_ASSIGNED_COUNTRY"
-            }
-          },
-          "radar": null,
-          "pusula_review": {
-            "decision": {
-              "choice": "RISKLI",
-              "reason": "no_eligible_line",
-              "probabilities": {
-                "1.5": 65.29662070338827,
-                "2.5": 49.37348496745949,
-                "3.5": 21.24442068683991,
-                "4.5": 9.957231361411397,
-                "5.5": 2.818531624498837,
-                "6.5": 0.17543738306924453
-              },
-              "score": null,
-              "production": false,
-              "review_lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.4937348496745949,
-                  "threshold_met": false,
-                  "score_agrees": true
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.2124442068683991,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.09957231361411398,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.028185316244988372,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.0017543738306924452,
-                  "threshold_met": false,
-                  "score_agrees": false
-                }
-              ],
-              "review_only": true
-            },
-            "opportunities": [],
-            "recovery": {
-              "status": "low_probability_archive",
-              "lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.4937348496745949,
-                  "alternative_probability": 0.41454353560238233,
-                  "score_conflict": false,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.2124442068683991,
-                  "alternative_probability": 0.20883660125909181,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.09957231361411398,
-                  "alternative_probability": 0.0884973318930265,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.028185316244988372,
-                  "alternative_probability": 0.032178220248919705,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.0017543738306924452,
-                  "alternative_probability": 0.010213636610440065,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                }
-              ],
               "publish": false,
               "locked": false
             },
@@ -79634,16 +79696,16 @@
           "production": false,
           "publication_blocked": true,
           "live_verified": false,
-          "checked_at": "2026-12-21T00:15:57.014216+00:00",
-          "window_start": "2026-12-20T10:17:23.530173+00:00",
+          "checked_at": "2026-12-21T12:09:06.357367+00:00",
+          "window_start": "2026-12-21T00:15:57.014216+00:00",
           "league_count": 30,
-          "day_queries": 60,
-          "source_rows": 96,
-          "already_known": 61,
-          "new_daily_results": 35,
-          "review_before": 139,
-          "review_after": 174,
-          "review_sha256": "c5ffca8d76ed6defbef1108367dee2de22f9ac2cf40e7a54e182c197f9c03825",
+          "day_queries": 90,
+          "source_rows": 97,
+          "already_known": 96,
+          "new_daily_results": 1,
+          "review_before": 174,
+          "review_after": 175,
+          "review_sha256": "aba785f99d92a4c3b638cef38af9aacf0ba4e627514b9b0c9316343b4842932c",
           "seed_sha256": "2eef40ee3ab2cd318794bd622e3df8550bc62fa6aa64b3b9b491013f550e61bc",
           "owner_audit": {
             "countries": 47,
@@ -79703,218 +79765,248 @@
           "scope_version": 192,
           "route_windows": {
             "ita.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "ita.2": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "bel.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "swe.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "ind.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "fra.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "fra.2": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "ned.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "ned.2": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "sco.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "sco.2": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "sco.3": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "aus.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "aus.w.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "bra.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "arg.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "arg.2": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "arg.3": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "crc.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "bol.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "uru.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "eng.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "esp.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "ger.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "tur.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "jpn.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "mex.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "col.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "usa.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             },
             "slv.1": {
-              "start": "2026-12-20T10:17:23.530173+00:00",
+              "start": "2026-12-21T00:15:57.014216+00:00",
               "days": [
                 "2026-12-19",
-                "2026-12-20"
+                "2026-12-20",
+                "2026-12-21"
               ]
             }
           }
         },
-        "effective_history_sha256": "8a254f5bfa4c69f597e512c0533c24fc1ecac568a75f587ee44f6210962444cc",
+        "effective_history_sha256": "e45e37b82c713d187998f03e9bd0c4ccc9f43ed4154ccb8801b299c27654078c",
         "fixture_identities": {
           "401878297": {
             "league": "sco.1",
@@ -80411,6 +80503,17 @@
             "publish": false,
             "provider": "ESPN"
           },
+          "401892113": {
+            "league": "aus.1",
+            "event_id": "401892113",
+            "home": "Sydney FC",
+            "away": "Macarthur FC",
+            "home_team_id": "5327",
+            "away_team_id": "19340",
+            "kickoff": "2026-12-28T08:00:00+00:00",
+            "publish": false,
+            "provider": "ESPN"
+          },
           "401892114": {
             "league": "aus.1",
             "event_id": "401892114",
@@ -80441,17 +80544,6 @@
             "home_team_id": "13696",
             "away_team_id": "5323",
             "kickoff": "2026-12-26T08:40:00+00:00",
-            "publish": false,
-            "provider": "ESPN"
-          },
-          "401892117": {
-            "league": "aus.1",
-            "event_id": "401892117",
-            "home": "Macarthur FC",
-            "away": "Central Coast Mariners FC",
-            "home_team_id": "19340",
-            "away_team_id": "5325",
-            "kickoff": "2026-12-21T08:00:00+00:00",
             "publish": false,
             "provider": "ESPN"
           },
@@ -80621,10 +80713,10 @@
             "provider": "ESPN"
           }
         },
-        "fixture_identity_checked_at": "2026-12-21T00:16:04.590962+00:00",
+        "fixture_identity_checked_at": "2026-12-21T12:09:11.094561+00:00",
         "fixture_recheck": {
           "counts": {
-            "unchanged": 65,
+            "unchanged": 66,
             "changed": 0,
             "missing": 0,
             "expired": 0,
@@ -80634,16 +80726,16 @@
           "live_verified": false,
           "publication_blocked": true
         },
-        "history_added": 165,
-        "review_sha256": "c5ffca8d76ed6defbef1108367dee2de22f9ac2cf40e7a54e182c197f9c03825",
-        "history_sha256": "785c31c5e5c31142bc8bd27edc8e0b6dfd5a9f7ad7e968fb207ff1b7a7fc0abc",
-        "fixture_count": 65,
+        "history_added": 166,
+        "review_sha256": "aba785f99d92a4c3b638cef38af9aacf0ba4e627514b9b0c9316343b4842932c",
+        "history_sha256": "06c667ad4fe89b27ce2f92f248a33bca417aadca2e1e632362c76d376a48fbed",
+        "fixture_count": 66,
         "matched_count": 64,
         "production": false,
         "publication_blocked": true
       }
     },
-    "sha256": "d82787b6234283fee5127b4366034d4e1d982cd93502d60ab06a3e59ac5b7e45"
+    "sha256": "62bd16178f56d22a60c86680d5c6fa780dda46168c1ed7d141ca812eae8af151"
   },
-  "sha256": "7cb605ee2afe507fcf927e071d7b35e6be9c787337e9df76518dd938138480b5"
+  "sha256": "9534b5f897e61fb444f17ae03e500fe384364a25afbb4d65c72fa942f95f9204"
 }
