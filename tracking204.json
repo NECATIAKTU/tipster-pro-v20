@@ -1411,6 +1411,70 @@
           "6.5": 5.582637843408787
         },
         "score": null
+      },
+      "ZEUS X|espn:sco.1:401878299": {
+        "engine": "ZEUS X",
+        "id": "espn:sco.1:401878299",
+        "kickoff": "2026-12-27T12:00:00+00:00",
+        "locked_at": "2026-12-21T00:17:43.333297+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 86.60065191316261,
+          "2.5": 68.2477132450737,
+          "3.5": 46.72557025679109,
+          "4.5": 27.79661367992935,
+          "5.5": 14.47803672283763,
+          "6.5": 6.668815462555876
+        },
+        "score": null
+      },
+      "CHAOS X|espn:sco.1:401878299": {
+        "engine": "CHAOS X",
+        "id": "espn:sco.1:401878299",
+        "kickoff": "2026-12-27T12:00:00+00:00",
+        "locked_at": "2026-12-21T00:17:43.333297+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.85613168621421,
+          "2.5": 67.05413082335554,
+          "3.5": 45.456436008913656,
+          "4.5": 26.791646399138124,
+          "5.5": 13.847544121702535,
+          "6.5": 6.343560680249709
+        },
+        "score": null
+      },
+      "CHAOS X|espn:eng.1:401878736": {
+        "engine": "CHAOS X",
+        "id": "espn:eng.1:401878736",
+        "kickoff": "2026-12-27T14:00:00+00:00",
+        "locked_at": "2026-12-21T00:17:43.333297+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 84.81190900966865,
+          "2.5": 65.27109936829129,
+          "3.5": 43.41713319296738,
+          "4.5": 25.03437165022296,
+          "5.5": 12.630746213431745,
+          "6.5": 5.63832602614143
+        },
+        "score": null
+      },
+      "CHAOS X|espn:bel.1:401878900": {
+        "engine": "CHAOS X",
+        "id": "espn:bel.1:401878900",
+        "kickoff": "2026-12-27T18:15:00+00:00",
+        "locked_at": "2026-12-21T00:17:43.333297+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 86.09989749731402,
+          "2.5": 67.47789051654355,
+          "3.5": 45.94560451376003,
+          "4.5": 27.213892179530152,
+          "5.5": 14.138470938134578,
+          "6.5": 6.510315197251773
+        },
+        "score": null
       }
     },
     "bindings": {
@@ -2055,6 +2119,54 @@
           "receipt_sha256": "517e9952b6bf5f8c32cc4b9342ddfffa94a5019f099b3845b996e11976d6a173",
           "source_identity_sha256": "df02992ad1773ddd41f6a65ad9dd12769e0548fe131c5094bef7a5f814c3b2f4",
           "binding_sha256": "a70290df22ab62fa1fa439e6115ecbd6baf795dbd0c5471fab3dd2b7ce63bc31"
+        },
+        "espn:sco.1:401878299": {
+          "match_id": "espn:sco.1:401878299",
+          "provider": "ESPN",
+          "event_id": "401878299",
+          "league": "sco.1",
+          "home": "Heart of Midlothian",
+          "away": "Hibernian",
+          "home_team_id": "262",
+          "away_team_id": "258",
+          "kickoff": "2026-12-27T12:00:00+00:00",
+          "bound_at": "2026-12-21T00:17:05.368870+00:00",
+          "source_receipt_id": "401878299",
+          "receipt_sha256": "d82787b6234283fee5127b4366034d4e1d982cd93502d60ab06a3e59ac5b7e45",
+          "source_identity_sha256": "9699ecbfbbabb020783ea6c2d166672421e5f57770a8dc9ae19e772d015d907a",
+          "binding_sha256": "db61334688fdea0493c10fc70919154f9873cd1a6880a75bd8a44779ae7e6dca"
+        },
+        "espn:eng.1:401878736": {
+          "match_id": "espn:eng.1:401878736",
+          "provider": "ESPN",
+          "event_id": "401878736",
+          "league": "eng.1",
+          "home": "Coventry City",
+          "away": "Chelsea",
+          "home_team_id": "388",
+          "away_team_id": "363",
+          "kickoff": "2026-12-27T14:00:00+00:00",
+          "bound_at": "2026-12-21T00:17:05.624820+00:00",
+          "source_receipt_id": "401878736",
+          "receipt_sha256": "d82787b6234283fee5127b4366034d4e1d982cd93502d60ab06a3e59ac5b7e45",
+          "source_identity_sha256": "6a08336e83fb3a46f6d39f10e712e65c7efb27416763bd2f128fba2fab08f5ff",
+          "binding_sha256": "4b055782cc53c8da7c45302853576c2cb475e3427cc7660c5af7ad3c188e1db7"
+        },
+        "espn:bel.1:401878900": {
+          "match_id": "espn:bel.1:401878900",
+          "provider": "ESPN",
+          "event_id": "401878900",
+          "league": "bel.1",
+          "home": "KV Mechelen",
+          "away": "Zulte-Waregem",
+          "home_team_id": "7879",
+          "away_team_id": "4691",
+          "kickoff": "2026-12-27T18:15:00+00:00",
+          "bound_at": "2026-12-21T00:17:05.794902+00:00",
+          "source_receipt_id": "401878900",
+          "receipt_sha256": "d82787b6234283fee5127b4366034d4e1d982cd93502d60ab06a3e59ac5b7e45",
+          "source_identity_sha256": "c867259b5bef071ffdcacd3e8aa9ecb1a7c2055160b42d0b7fc30ca3028fb671",
+          "binding_sha256": "9f55cdfa0d4e75d32649d03c378512ea5747077f5f921a2aa5217b6b8f177134"
         }
       }
     },
@@ -2562,6 +2674,258 @@
         "proof_sha256": "10e8c65f43de1e065821046d62e5d810f7a8810d2d0f08737ab7e8b23f7702ea",
         "binding_sha256": "d5af7275afba9a25cf9905086517e04d03308f0ededb9107a2652d3804ec166e",
         "regulation_time": true
+      },
+      "espn:ned.1:401875506": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.1:401875506",
+        "provider": "ESPN",
+        "event_id": "401875506",
+        "league": "ned.1",
+        "home": "NEC Nijmegen",
+        "away": "ADO Den Haag",
+        "kickoff": "2026-12-20T11:15:00+00:00",
+        "verified_at": "2026-12-21T00:17:43.333297+00:00",
+        "score": [
+          3,
+          0
+        ],
+        "home_team_id": "147",
+        "away_team_id": "2726",
+        "proof_sha256": "28608e56b2d951a5bb06aa3fee3adf589c63a1820084c40d98f3a64c5633b324",
+        "binding_sha256": "2bd94574e8947a98c8424ea0c81df33fa157d3c7889f12158d679eda16978cb6",
+        "regulation_time": true
+      },
+      "espn:ned.1:401875504": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.1:401875504",
+        "provider": "ESPN",
+        "event_id": "401875504",
+        "league": "ned.1",
+        "home": "SC Cambuur",
+        "away": "FC Groningen",
+        "kickoff": "2026-12-20T13:30:00+00:00",
+        "verified_at": "2026-12-21T00:17:43.333297+00:00",
+        "score": [
+          1,
+          2
+        ],
+        "home_team_id": "3736",
+        "away_team_id": "145",
+        "proof_sha256": "b09900f4cc7ec317a92267e303b69fa58d3b69ed55a6e236a82c8c4f0a5ab983",
+        "binding_sha256": "d5051ca0b52f82cf1ce0df0852d1cb832be7d245cad425423286eb423fcd9349",
+        "regulation_time": true
+      },
+      "espn:ned.1:401875509": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.1:401875509",
+        "provider": "ESPN",
+        "event_id": "401875509",
+        "league": "ned.1",
+        "home": "Feyenoord Rotterdam",
+        "away": "FC Twente",
+        "kickoff": "2026-12-20T13:30:00+00:00",
+        "verified_at": "2026-12-21T00:17:43.333297+00:00",
+        "score": [
+          1,
+          4
+        ],
+        "home_team_id": "142",
+        "away_team_id": "152",
+        "proof_sha256": "8276ce19e7d7f014a820015a8d113e9ec650cfe3d1087621cc4cc237bbd9e2b4",
+        "binding_sha256": "517239d094d299df5bdba3264ab3dd5c6695e069379648bcdf8dc4642d092bfe",
+        "regulation_time": true
+      },
+      "espn:ger.1:401884697": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ger.1:401884697",
+        "provider": "ESPN",
+        "event_id": "401884697",
+        "league": "ger.1",
+        "home": "SC Freiburg",
+        "away": "VfB Stuttgart",
+        "kickoff": "2026-12-20T14:30:00+00:00",
+        "verified_at": "2026-12-21T00:17:43.333297+00:00",
+        "score": [
+          2,
+          1
+        ],
+        "home_team_id": "126",
+        "away_team_id": "134",
+        "proof_sha256": "0a5ea4e88d953452d5db07c0198ab89692d226c6a9732fe339004264ebc9c932",
+        "binding_sha256": "5e036341bd70746e114cc1dc050c99b806f1ae1ddfd5a2efae5ebbf3448099f5",
+        "regulation_time": true
+      },
+      "espn:sco.1:401878304": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:sco.1:401878304",
+        "provider": "ESPN",
+        "event_id": "401878304",
+        "league": "sco.1",
+        "home": "Rangers",
+        "away": "Heart of Midlothian",
+        "kickoff": "2026-12-20T14:30:00+00:00",
+        "verified_at": "2026-12-21T00:17:43.333297+00:00",
+        "score": [
+          4,
+          1
+        ],
+        "home_team_id": "257",
+        "away_team_id": "262",
+        "proof_sha256": "f09b27ea29d56d59a259feac7ffd1a36b8df8fa3d5a209a0956f46d54d763dbc",
+        "binding_sha256": "3444f8d10096b8f02287e521b41780c158d7811c54dbf7152b7b0f06610e4205",
+        "regulation_time": true
+      },
+      "espn:ned.1:401875507": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.1:401875507",
+        "provider": "ESPN",
+        "event_id": "401875507",
+        "league": "ned.1",
+        "home": "Go Ahead Eagles",
+        "away": "Ajax Amsterdam",
+        "kickoff": "2026-12-20T15:45:00+00:00",
+        "verified_at": "2026-12-21T00:17:43.333297+00:00",
+        "score": [
+          0,
+          0
+        ],
+        "home_team_id": "3706",
+        "away_team_id": "139",
+        "proof_sha256": "b6678860e55d0b50bdf12a7146e61c491fbbef5c7cc0f8ec25cb4f75f7851ce4",
+        "binding_sha256": "1228a3591287c202bd338d965be1a07aa165293dafd57fa9ca0984058488af99",
+        "regulation_time": true
+      },
+      "espn:tur.1:401888215": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:tur.1:401888215",
+        "provider": "ESPN",
+        "event_id": "401888215",
+        "league": "tur.1",
+        "home": "Besiktas",
+        "away": "Caykur Rizespor",
+        "kickoff": "2026-12-20T16:00:00+00:00",
+        "verified_at": "2026-12-21T00:17:43.333297+00:00",
+        "score": [
+          3,
+          0
+        ],
+        "home_team_id": "1895",
+        "away_team_id": "7656",
+        "proof_sha256": "7f7f41cbd82d50ff934ce5baf51172addef81343c343cdaa0a7c841ba873236f",
+        "binding_sha256": "a162057a803f86324e89c92058b5e68d8357596ead538026c7b3c5b4dc372de7",
+        "regulation_time": true
+      },
+      "espn:ger.1:401884694": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ger.1:401884694",
+        "provider": "ESPN",
+        "event_id": "401884694",
+        "league": "ger.1",
+        "home": "Union Berlin",
+        "away": "TSG Hoffenheim",
+        "kickoff": "2026-12-20T16:30:00+00:00",
+        "verified_at": "2026-12-21T00:17:43.333297+00:00",
+        "score": [
+          1,
+          5
+        ],
+        "home_team_id": "598",
+        "away_team_id": "7911",
+        "proof_sha256": "9c85c05555aa08bd8c2ae2948b72dd5699f68455bcd4a195771515a700be7b1c",
+        "binding_sha256": "5ed95b1f7be6df90d538cab0cb2072abeb18449dcb967b4bdce86dc2e3ff5488",
+        "regulation_time": true
+      },
+      "espn:bel.1:401878908": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:bel.1:401878908",
+        "provider": "ESPN",
+        "event_id": "401878908",
+        "league": "bel.1",
+        "home": "Union St.-Gilloise",
+        "away": "Club Brugge",
+        "kickoff": "2026-12-20T17:30:00+00:00",
+        "verified_at": "2026-12-21T00:17:43.333297+00:00",
+        "score": [
+          2,
+          2
+        ],
+        "home_team_id": "5807",
+        "away_team_id": "570",
+        "proof_sha256": "e74ccb8436bb108afd33d42d6a0cf4d522a3707a77127782b1f50a024a3ca65a",
+        "binding_sha256": "6918a7cbe1cf7ee9acedba74c9eedcaf16d489aaf124f0fd9019d4f09b194114",
+        "regulation_time": true
+      },
+      "espn:bel.1:401878907": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:bel.1:401878907",
+        "provider": "ESPN",
+        "event_id": "401878907",
+        "league": "bel.1",
+        "home": "KVC Westerlo",
+        "away": "KAA Gent",
+        "kickoff": "2026-12-20T18:15:00+00:00",
+        "verified_at": "2026-12-21T00:17:43.333297+00:00",
+        "score": [
+          3,
+          2
+        ],
+        "home_team_id": "606",
+        "away_team_id": "3611",
+        "proof_sha256": "c8c955ab5c6cdbc63b2ce95f9b9aecdcf6fffbe8c14cc7f059cb9dfc7b03206d",
+        "binding_sha256": "f416e2a8e9cfe5bc581205544e77305718d24ab6e03d9dfa469ea988834638fd",
+        "regulation_time": true
+      },
+      "espn:ger.1:401884693": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ger.1:401884693",
+        "provider": "ESPN",
+        "event_id": "401884693",
+        "league": "ger.1",
+        "home": "Schalke 04",
+        "away": "Borussia Mönchengladbach",
+        "kickoff": "2026-12-20T18:30:00+00:00",
+        "verified_at": "2026-12-21T00:17:43.333297+00:00",
+        "score": [
+          2,
+          1
+        ],
+        "home_team_id": "133",
+        "away_team_id": "268",
+        "proof_sha256": "8209d250494a143408501fa402f4d8e640945a005578a6c778feb99e649d5409",
+        "binding_sha256": "4994c5919039ada2363d7fd754504dfd8f82eb5aa6616b5778247c2cd456db86",
+        "regulation_time": true
+      },
+      "espn:ned.1:401875505": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ned.1:401875505",
+        "provider": "ESPN",
+        "event_id": "401875505",
+        "league": "ned.1",
+        "home": "PSV Eindhoven",
+        "away": "PEC Zwolle",
+        "kickoff": "2026-12-20T19:00:00+00:00",
+        "verified_at": "2026-12-21T00:17:43.333297+00:00",
+        "score": [
+          1,
+          0
+        ],
+        "home_team_id": "148",
+        "away_team_id": "2565",
+        "proof_sha256": "e0b90d8c71f5aa84e9e80d0986826b5a4720225b8255e035c57fa27292ff27a4",
+        "binding_sha256": "e72c95f576854c8130b75b8494fd6d319134dcda091ac43a2aad00e936710491",
+        "regulation_time": true
       }
     },
     "coupons": {
@@ -3056,6 +3420,60 @@
                 "score": null
               }
             ]
+          },
+          "2026-12-21": {
+            "coupon_id": "BANKO:2026-12-21",
+            "created_at": "2026-12-21T00:17:43.333297+00:00",
+            "period_end": "2026-12-21",
+            "expected_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN",
+              "CHAOS X"
+            ],
+            "target_per_motor": 2,
+            "missing_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN",
+              "CHAOS X"
+            ],
+            "production": false,
+            "publication_blocked": true,
+            "rows": [
+              {
+                "engine": "CHAOS X",
+                "id": "espn:eng.1:401879202",
+                "kickoff": "2026-12-21T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 88.48637417902981,
+                  "2.5": 71.83588737309358,
+                  "3.5": 51.281871412057846,
+                  "4.5": 32.14150215189762,
+                  "5.5": 17.79785497455733,
+                  "6.5": 8.78642925984249
+                },
+                "score": null
+              }
+            ]
           }
         },
         "power": {
@@ -3363,6 +3781,59 @@
                   "4.5": 34.31499271393549,
                   "5.5": 19.979807181950875,
                   "6.5": 10.546713602995293
+                },
+                "score": null
+              }
+            ]
+          },
+          "2026-12-21": {
+            "coupon_id": "POWER:2026-12-21",
+            "created_at": "2026-12-21T00:17:43.333297+00:00",
+            "period_end": "2026-12-21",
+            "expected_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN",
+              "CHAOS X"
+            ],
+            "target_per_motor": 1,
+            "missing_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN"
+            ],
+            "production": false,
+            "publication_blocked": true,
+            "rows": [
+              {
+                "engine": "CHAOS X",
+                "id": "espn:eng.1:401879202",
+                "kickoff": "2026-12-21T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 88.48637417902981,
+                  "2.5": 71.83588737309358,
+                  "3.5": 51.281871412057846,
+                  "4.5": 32.14150215189762,
+                  "5.5": 17.79785497455733,
+                  "6.5": 8.78642925984249
                 },
                 "score": null
               }
@@ -3856,10 +4327,64 @@
                 "score": null
               }
             ]
+          },
+          "2026-12-21": {
+            "coupon_id": "FORYOU:2026-12-21",
+            "created_at": "2026-12-21T00:17:43.333297+00:00",
+            "period_end": "2026-12-23",
+            "expected_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN",
+              "CHAOS X"
+            ],
+            "target_per_motor": 2,
+            "missing_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN",
+              "CHAOS X"
+            ],
+            "production": false,
+            "publication_blocked": true,
+            "rows": [
+              {
+                "engine": "CHAOS X",
+                "id": "espn:eng.1:401879202",
+                "kickoff": "2026-12-21T20:00:00+00:00",
+                "locked_at": "2026-12-18T04:24:38.446308+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 88.48637417902981,
+                  "2.5": 71.83588737309358,
+                  "3.5": 51.281871412057846,
+                  "4.5": 32.14150215189762,
+                  "5.5": 17.79785497455733,
+                  "6.5": 8.78642925984249
+                },
+                "score": null
+              }
+            ]
           }
         }
       }
     }
   },
-  "sha256": "ec5bf208a40fd6600cad3ff97f89326a64da5cfaa65f7e73455c301e71362eb7"
+  "sha256": "e01e839ec87ecaade6a661d512faf82ae2b250c52dc338e0047883318b958de4"
 }
