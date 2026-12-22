@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "review": {
-    "checked_at": "2026-12-22T00:49:01.240696+00:00",
+    "checked_at": "2026-12-22T15:21:11.412313+00:00",
     "production": false,
     "publication_blocked": true,
     "live_verified": false,
@@ -869,6 +869,22 @@
         "publish": false,
         "home_team_id": "132",
         "away_team_id": "137",
+        "kind": "matches"
+      },
+      {
+        "lig": "ind.1",
+        "event_id": "401925379",
+        "ev": "Bengaluru FC",
+        "dep": "Punjab FC",
+        "tarih": "2026-12-22T11:30:00+00:00",
+        "ev_gol": 0,
+        "dep_gol": 0,
+        "kaynaklar": [
+          "ESPN"
+        ],
+        "publish": false,
+        "home_team_id": "18851",
+        "away_team_id": "18894",
         "kind": "matches"
       },
       {
@@ -2872,7 +2888,7 @@
         "kind": "matches"
       }
     ],
-    "sha256": "dcdb8286aeec3de07cc987304b4f6f279957e617345bce21602254ae61bde800"
+    "sha256": "8318443c2e43baa68a2e1334d55757d2e326d3afde46e47c7ba52c01c7a91c32"
   },
   "receipt": {
     "schema": 1,
@@ -46140,6 +46156,17 @@
           ]
         },
         {
+          "lig": "ind.1",
+          "ev": "Bengaluru FC",
+          "dep": "Punjab FC",
+          "tarih": "2026-12-22T11:30:00+00:00",
+          "ev_gol": 0,
+          "dep_gol": 0,
+          "kaynaklar": [
+            "ESPN"
+          ]
+        },
+        {
           "lig": "ita.1",
           "ev": "AC Milan",
           "dep": "Venezia",
@@ -64190,10 +64217,10 @@
         }
       ],
       "team_stage5.json": {
-        "as_of": "2026-12-22T00:49:08.511951+00:00",
+        "as_of": "2026-12-22T15:21:18.419932+00:00",
         "live_verified": false,
         "counts": {
-          "matched": 60,
+          "matched": 62,
           "review": 2
         },
         "leagues": {
@@ -64213,7 +64240,7 @@
             "matched": 12
           },
           "aus.1": {
-            "matched": 4
+            "matched": 5
           },
           "gre.1": {
             "matched": 1
@@ -64222,10 +64249,10 @@
             "matched": 10
           },
           "aus.w.1": {
-            "review": 2,
-            "matched": 1
+            "matched": 2,
+            "review": 2
           },
-          "ind.1": {
+          "crc.1": {
             "matched": 2
           }
         },
@@ -65324,6 +65351,32 @@
             "production_eligible": false
           },
           {
+            "id": "401892112",
+            "league": "aus.1",
+            "kickoff": "2026-12-29T08:00:00+00:00",
+            "home": "Melbourne Victory",
+            "away": "Wellington Phoenix",
+            "status": "matched",
+            "match": {
+              "status": "matched",
+              "home": {
+                "status": "matched",
+                "team": "Melbourne Victory",
+                "reason": "exact_normalized"
+              },
+              "away": {
+                "status": "matched",
+                "team": "Wellington Phoenix",
+                "reason": "exact_normalized"
+              }
+            },
+            "team_ids": {
+              "home": "5edee84bdc9a793cd3e27c3e9eec4a89c0d394901a023d0fbbad0d93204d794c",
+              "away": "2cc838458d81c827f18de163383fe8ecced193fb748799f0cceaac35b1c8e118"
+            },
+            "production_eligible": false
+          },
+          {
             "id": "401892113",
             "league": "aus.1",
             "kickoff": "2026-12-28T08:00:00+00:00",
@@ -65714,6 +65767,32 @@
             "production_eligible": false
           },
           {
+            "id": "401913212",
+            "league": "aus.w.1",
+            "kickoff": "2026-12-29T05:15:00+00:00",
+            "home": "Melbourne Victory ",
+            "away": "Wellington Phoenix",
+            "status": "matched",
+            "match": {
+              "status": "matched",
+              "home": {
+                "status": "matched",
+                "team": "Melbourne Victory ",
+                "reason": "exact_normalized"
+              },
+              "away": {
+                "status": "matched",
+                "team": "Wellington Phoenix",
+                "reason": "exact_normalized"
+              }
+            },
+            "team_ids": {
+              "home": "9cecc1c91e8a2a2fcff433a1e81b18c27e742abba5a8c7009dd83be257dac785",
+              "away": "c2bc1dfd094e51a7c42a05e2c27eb032c3c5dbaf2497eec3ba36888fdd706be0"
+            },
+            "production_eligible": false
+          },
+          {
             "id": "401913213",
             "league": "aus.w.1",
             "kickoff": "2026-12-28T06:00:00+00:00",
@@ -65786,54 +65865,54 @@
             "production_eligible": false
           },
           {
-            "id": "401925378",
-            "league": "ind.1",
-            "kickoff": "2026-12-22T14:00:00+00:00",
-            "home": "FC GOA",
-            "away": "Mohun Bagan Super Giant",
+            "id": "401915248",
+            "league": "crc.1",
+            "kickoff": "2026-12-27T02:00:00+00:00",
+            "home": "Cartaginés",
+            "away": "Alajuelense",
             "status": "matched",
             "match": {
               "status": "matched",
               "home": {
                 "status": "matched",
-                "team": "FC GOA",
+                "team": "Cartaginés",
                 "reason": "exact_normalized"
               },
               "away": {
                 "status": "matched",
-                "team": "Mohun Bagan Super Giant",
+                "team": "Alajuelense",
                 "reason": "exact_normalized"
               }
             },
             "team_ids": {
-              "home": "7ddbec90d0600a397a022cc7ac7b524ba3cc429c3bd260db0e43c1b20194f459",
-              "away": "4bc749ca2f3f349a5cf862ddc901e5556c4c3ddf9c2391c69520cd1c3125d2c2"
+              "home": "34dec74cf336e380a6e1e2e66d5bcbba75d1275ecade059a8966a0008a528f12",
+              "away": "ee2e631458f6490ab7a0bc6769501bce5b25a154f7ecb3062bdbdd05c1fbc975"
             },
             "production_eligible": false
           },
           {
-            "id": "401925379",
-            "league": "ind.1",
-            "kickoff": "2026-12-22T11:30:00+00:00",
-            "home": "Bengaluru FC",
-            "away": "Punjab FC",
+            "id": "401915250",
+            "league": "crc.1",
+            "kickoff": "2026-12-24T02:00:00+00:00",
+            "home": "Alajuelense",
+            "away": "Cartaginés",
             "status": "matched",
             "match": {
               "status": "matched",
               "home": {
                 "status": "matched",
-                "team": "Bengaluru FC",
+                "team": "Alajuelense",
                 "reason": "exact_normalized"
               },
               "away": {
                 "status": "matched",
-                "team": "Punjab FC",
+                "team": "Cartaginés",
                 "reason": "exact_normalized"
               }
             },
             "team_ids": {
-              "home": "03cdc3178a3527701d828218868e833b1cecadf0e0b3da03eec9395d4b1b1079",
-              "away": "f85744e01a761017183ae42dc62db4f87be32cc985816c8e3944c9e4f787bdc0"
+              "home": "ee2e631458f6490ab7a0bc6769501bce5b25a154f7ecb3062bdbdd05c1fbc975",
+              "away": "34dec74cf336e380a6e1e2e66d5bcbba75d1275ecade059a8966a0008a528f12"
             },
             "production_eligible": false
           }
@@ -65870,17 +65949,17 @@
             "excluded_sha256": "32cf3b7e74976261249c7d178274136345c8314f1f83a3b47b1eb08d9818e601",
             "retained_sha256": "2cd950932346412fa34c99ef6b1276ea0176b6a86c6085fee085ed95aa3b556d",
             "scoreboard_sha256": "53d75d51039c23383d197ab0e87188f982d3a76d54c08a612cddbcafe39dc605",
-            "summary_sha256": "d82e022a01e7b496fd7003acff5701a39ba28c0385826431ae71dd47f389bc31",
+            "summary_sha256": "0f1f9a9ae2c58a68bb51ab70ef4679303b464c173e24f4bbaf6dacbed073ec3a",
             "reason": "Exact duplicate with Eastern wall time stored as UTC; independent source time agrees with retained row",
             "isolated_only": true
           },
-          "base_sha256": "8c5449db30649e9f43b472a807a3337ba1f6100548aebcd5aeb621dd1350915b",
-          "effective_sha256": "69837f9bc6bca1079729ee8614e330dd5fba850acc0caa57063200c30897b4da"
+          "base_sha256": "f9a401393d575bb6a0670ac6b9fd098ffb4d3845093ad4010a334a12e3928b48",
+          "effective_sha256": "bf8400c032cee23e16ce9163a694805ecb17db76f0502ae1963d8199d3c220c4"
         },
         "owner_scope190": true
       },
       "dvm_stage3.json": {
-        "as_of": "2026-12-22T00:49:08.511951+00:00",
+        "as_of": "2026-12-22T15:21:18.419932+00:00",
         "eligible_fixture_ids": [
           "401878297",
           "401878298",
@@ -65924,6 +66003,7 @@
           "401880074",
           "401880075",
           "401880076",
+          "401892112",
           "401892113",
           "401892114",
           "401892115",
@@ -65939,16 +66019,17 @@
           "401899477",
           "401899478",
           "401899479",
+          "401913212",
           "401913213",
           "401913214",
           "401913215",
-          "401925378",
-          "401925379"
+          "401915248",
+          "401915250"
         ],
         "live_verified": false
       },
       "league_stage4.json": {
-        "as_of": "2026-12-22T00:49:08.511951+00:00",
+        "as_of": "2026-12-22T15:21:18.419932+00:00",
         "eligible_fixture_ids": [
           "401878297",
           "401878298",
@@ -65992,6 +66073,7 @@
           "401880074",
           "401880075",
           "401880076",
+          "401892112",
           "401892113",
           "401892114",
           "401892115",
@@ -66007,18 +66089,19 @@
           "401899477",
           "401899478",
           "401899479",
+          "401913212",
           "401913213",
           "401913214",
           "401913215",
-          "401925378",
-          "401925379"
+          "401915248",
+          "401915250"
         ],
         "live_verified": false
       }
     },
     "output": {
-      "run_id": "e50c52993d924ebdb70bc9bcdc788b9c",
-      "as_of": "2026-12-22T00:49:08.511951+00:00",
+      "run_id": "4cd06ea4b1a54962bfdb4a4c786b69c0",
+      "as_of": "2026-12-22T15:21:18.419932+00:00",
       "window": 180,
       "production": false,
       "live_verified": false,
@@ -67614,13 +67697,13 @@
         "GOL_KESIF": []
       },
       "counts": {
-        "ZEUS X": 14,
-        "CHAOS X": 58,
-        "MERSIN": 58,
-        "V18 GOL MODELI": 58,
-        "V19": 55,
+        "ZEUS X": 15,
+        "CHAOS X": 57,
+        "MERSIN": 57,
+        "V18 GOL MODELI": 57,
+        "V19": 54,
         "PUSULA X": 22,
-        "MATRIX X": 21,
+        "MATRIX X": 19,
         "ASLAN": 1
       },
       "rows": [
@@ -75590,6 +75673,179 @@
           }
         },
         {
+          "id": "401892112",
+          "fixture": {
+            "lig": "aus.1",
+            "ev": "Melbourne Victory",
+            "dep": "Wellington Phoenix",
+            "tarih": "2026-12-29T08:00:00+00:00"
+          },
+          "predictions": {
+            "ZEUS X": {
+              "probabilities": {
+                "1.5": 68.94821779716996,
+                "2.5": 42.78040595888436,
+                "3.5": 21.929127811427225,
+                "4.5": 9.467946406496619,
+                "5.5": 3.510286030630395,
+                "6.5": 1.1366669757975452
+              },
+              "score": null,
+              "publish": false
+            },
+            "CHAOS X": {
+              "probabilities": {
+                "1.5": 68.43107838000849,
+                "2.5": 42.425977421210916,
+                "3.5": 21.852949165749955,
+                "4.5": 9.547947925573814,
+                "5.5": 3.6118495863625193,
+                "6.5": 1.204643296970624
+              },
+              "score": null,
+              "publish": false
+            },
+            "MERSIN": {
+              "probabilities": {
+                "1.5": 67.60240706688867,
+                "2.5": 49.15258768146349,
+                "3.5": 24.06957568787216,
+                "4.5": 11.766646893303218,
+                "5.5": 3.94593277954335,
+                "6.5": 0.9390596384523386
+              },
+              "score": null,
+              "publish": false
+            },
+            "V18 GOL MODELI": {
+              "probabilities": {
+                "1.5": 72.2,
+                "2.5": 46.8,
+                "3.5": 25.2,
+                "4.5": 11.5,
+                "5.5": 4.5,
+                "6.5": 1.6
+              },
+              "score": null,
+              "publish": false
+            }
+          },
+          "unavailable": {
+            "labs": {
+              "ATLAS X": "Insufficient history"
+            },
+            "legacy": {
+              "V19": "TAKIM_VERISI_YETERSIZ"
+            },
+            "aslan": "COUNTRY_FILTER",
+            "owner_scope190": {
+              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "APOLLO X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY",
+              "MATRIX X": "OUTSIDE_ASSIGNED_COUNTRY"
+            }
+          },
+          "radar": null,
+          "pusula_review": {
+            "decision": {
+              "choice": "RISKLI",
+              "reason": "no_eligible_line",
+              "probabilities": {
+                "1.5": 68.50611489732383,
+                "2.5": 53.437145882707625,
+                "3.5": 24.2841400613682,
+                "4.5": 10.754728052581038,
+                "5.5": 2.948587053677347,
+                "6.5": 0.2534027773349811
+              },
+              "score": null,
+              "production": false,
+              "review_lines": [
+                {
+                  "line": 2.5,
+                  "probability": 0.5343714588270763,
+                  "threshold_met": false,
+                  "score_agrees": true
+                },
+                {
+                  "line": 3.5,
+                  "probability": 0.24284140061368198,
+                  "threshold_met": false,
+                  "score_agrees": false
+                },
+                {
+                  "line": 4.5,
+                  "probability": 0.10754728052581039,
+                  "threshold_met": false,
+                  "score_agrees": false
+                },
+                {
+                  "line": 5.5,
+                  "probability": 0.02948587053677347,
+                  "threshold_met": false,
+                  "score_agrees": false
+                },
+                {
+                  "line": 6.5,
+                  "probability": 0.002534027773349811,
+                  "threshold_met": false,
+                  "score_agrees": false
+                }
+              ],
+              "review_only": true
+            },
+            "opportunities": [],
+            "recovery": {
+              "status": "low_probability_archive",
+              "lines": [
+                {
+                  "line": 2.5,
+                  "probability": 0.5343714588270763,
+                  "alternative_probability": 0.41786780828804043,
+                  "score_conflict": false,
+                  "status": "low_probability_archive"
+                },
+                {
+                  "line": 3.5,
+                  "probability": 0.24284140061368198,
+                  "alternative_probability": 0.2114365373890916,
+                  "score_conflict": true,
+                  "status": "low_probability_archive"
+                },
+                {
+                  "line": 4.5,
+                  "probability": 0.10754728052581039,
+                  "alternative_probability": 0.09002240627931035,
+                  "score_conflict": true,
+                  "status": "low_probability_archive"
+                },
+                {
+                  "line": 5.5,
+                  "probability": 0.02948587053677347,
+                  "alternative_probability": 0.032893886287359016,
+                  "score_conflict": true,
+                  "status": "low_probability_archive"
+                },
+                {
+                  "line": 6.5,
+                  "probability": 0.002534027773349811,
+                  "alternative_probability": 0.010493502255730024,
+                  "score_conflict": true,
+                  "status": "low_probability_archive"
+                }
+              ],
+              "publish": false,
+              "locked": false
+            },
+            "production": false,
+            "publish": false,
+            "locked": false
+          }
+        },
+        {
           "id": "401892113",
           "fixture": {
             "lig": "aus.1",
@@ -78228,6 +78484,45 @@
           }
         },
         {
+          "id": "401913212",
+          "fixture": {
+            "lig": "aus.w.1",
+            "ev": "Melbourne Victory ",
+            "dep": "Wellington Phoenix",
+            "tarih": "2026-12-29T05:15:00+00:00"
+          },
+          "predictions": {},
+          "unavailable": {
+            "labs": {
+              "DATA": "Insufficient history"
+            },
+            "legacy": {
+              "V18 GOL MODELI": "Insufficient history",
+              "V19": "LIG_VERISI_YETERSIZ"
+            },
+            "aslan": "COUNTRY_FILTER"
+          },
+          "radar": null,
+          "pusula_review": {
+            "decision": {
+              "choice": "RISKLI",
+              "reason": "insufficient_data",
+              "production": false,
+              "review_lines": []
+            },
+            "opportunities": [],
+            "recovery": {
+              "status": "missing_data",
+              "lines": [],
+              "publish": false,
+              "locked": false
+            },
+            "production": false,
+            "publish": false,
+            "locked": false
+          }
+        },
+        {
           "id": "401913214",
           "fixture": {
             "lig": "aus.w.1",
@@ -78267,180 +78562,36 @@
           }
         },
         {
-          "id": "401925378",
+          "id": "401915248",
           "fixture": {
-            "lig": "ind.1",
-            "ev": "FC GOA",
-            "dep": "Mohun Bagan Super Giant",
-            "tarih": "2026-12-22T14:00:00+00:00"
+            "lig": "crc.1",
+            "ev": "Cartaginés",
+            "dep": "Alajuelense",
+            "tarih": "2026-12-27T02:00:00+00:00"
           },
-          "predictions": {
-            "CHAOS X": {
-              "probabilities": {
-                "1.5": 80.31544302946433,
-                "2.5": 58.636183276913236,
-                "3.5": 36.8247981184303,
-                "4.5": 20.08491496813736,
-                "5.5": 9.643223778828727,
-                "6.5": 4.132368957190336
-              },
-              "score": null,
-              "publish": false
-            },
-            "MATRIX X": {
-              "probabilities": {
-                "1.5": 75.32639336014148,
-                "2.5": 53.3837740468307,
-                "3.5": 33.68522424602271,
-                "4.5": 17.873370368357744,
-                "5.5": 8.399342979072136,
-                "6.5": 4.732302233090007
-              },
-              "score": null,
-              "publish": false
-            },
-            "MERSIN": {
-              "probabilities": {
-                "1.5": 75.32529068918102,
-                "2.5": 53.383671317456624,
-                "3.5": 33.686766793838316,
-                "4.5": 17.88789336554907,
-                "5.5": 8.47107031272745,
-                "6.5": 4.734374464194016
-              },
-              "score": null,
-              "publish": false
-            },
-            "V18 GOL MODELI": {
-              "probabilities": {
-                "1.5": 84.0,
-                "2.5": 63.9,
-                "3.5": 41.8,
-                "4.5": 23.6,
-                "5.5": 11.6,
-                "6.5": 5.0
-              },
-              "score": null,
-              "publish": false
-            },
-            "V19": {
-              "probabilities": {
-                "1.5": 80.98,
-                "2.5": 59.04,
-                "3.5": 36.65,
-                "4.5": 19.51,
-                "5.5": 9.02,
-                "6.5": 3.67
-              },
-              "score": null,
-              "publish": false
-            }
-          },
+          "predictions": {},
           "unavailable": {
             "labs": {
-              "ATLAS X": "Insufficient history"
+              "DATA": "Insufficient history"
             },
-            "legacy": {},
-            "aslan": "COUNTRY_FILTER",
-            "owner_scope190": {
-              "ZEUS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "APOLLO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY"
-            }
+            "legacy": {
+              "V18 GOL MODELI": "Insufficient history",
+              "V19": "LIG_VERISI_YETERSIZ"
+            },
+            "aslan": "COUNTRY_FILTER"
           },
           "radar": null,
           "pusula_review": {
             "decision": {
               "choice": "RISKLI",
-              "reason": "no_eligible_line",
-              "probabilities": {
-                "1.5": 77.36356412533503,
-                "2.5": 56.92022674439803,
-                "3.5": 36.66942018995809,
-                "4.5": 18.776422494384814,
-                "5.5": 8.297647371186855,
-                "6.5": 5.200779914007966
-              },
-              "score": null,
+              "reason": "insufficient_data",
               "production": false,
-              "review_lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.5692022674439803,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.3666942018995809,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.18776422494384815,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.08297647371186856,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.052007799140079664,
-                  "threshold_met": false,
-                  "score_agrees": false
-                }
-              ],
-              "review_only": true
+              "review_lines": []
             },
             "opportunities": [],
             "recovery": {
-              "status": "low_probability_archive",
-              "lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.5692022674439803,
-                  "alternative_probability": 0.6127411516162159,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.3666942018995809,
-                  "alternative_probability": 0.3896778411298848,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.18776422494384815,
-                  "alternative_probability": 0.21317970075039924,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.08297647371186856,
-                  "alternative_probability": 0.10145682354751477,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.052007799140079664,
-                  "alternative_probability": 0.04252324090629698,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                }
-              ],
+              "status": "missing_data",
+              "lines": [],
               "publish": false,
               "locked": false
             },
@@ -78450,170 +78601,36 @@
           }
         },
         {
-          "id": "401925379",
+          "id": "401915250",
           "fixture": {
-            "lig": "ind.1",
-            "ev": "Bengaluru FC",
-            "dep": "Punjab FC",
-            "tarih": "2026-12-22T11:30:00+00:00"
+            "lig": "crc.1",
+            "ev": "Alajuelense",
+            "dep": "Cartaginés",
+            "tarih": "2026-12-24T02:00:00+00:00"
           },
-          "predictions": {
-            "CHAOS X": {
-              "probabilities": {
-                "1.5": 74.14827860610382,
-                "2.5": 49.93253751582441,
-                "3.5": 28.493839732943737,
-                "4.5": 14.013433666038882,
-                "5.5": 6.053769889322858,
-                "6.5": 2.339979812205876
-              },
-              "score": null,
-              "publish": false
-            },
-            "MATRIX X": {
-              "probabilities": {
-                "1.5": 75.32639336014148,
-                "2.5": 53.3837740468307,
-                "3.5": 33.68522424602271,
-                "4.5": 17.873370368357744,
-                "5.5": 8.399342979072136,
-                "6.5": 4.732302233090007
-              },
-              "score": null,
-              "publish": false
-            },
-            "MERSIN": {
-              "probabilities": {
-                "1.5": 75.32529068918102,
-                "2.5": 53.383671317456624,
-                "3.5": 33.686766793838316,
-                "4.5": 17.88789336554907,
-                "5.5": 8.47107031272745,
-                "6.5": 4.734374464194016
-              },
-              "score": null,
-              "publish": false
-            },
-            "V18 GOL MODELI": {
-              "probabilities": {
-                "1.5": 68.8,
-                "2.5": 42.6,
-                "3.5": 21.8,
-                "4.5": 9.4,
-                "5.5": 3.5,
-                "6.5": 1.1
-              },
-              "score": null,
-              "publish": false
-            }
-          },
+          "predictions": {},
           "unavailable": {
             "labs": {
-              "ATLAS X": "Insufficient history"
+              "DATA": "Insufficient history"
             },
             "legacy": {
-              "V19": "TAKIM_VERISI_YETERSIZ"
+              "V18 GOL MODELI": "Insufficient history",
+              "V19": "LIG_VERISI_YETERSIZ"
             },
-            "aslan": "COUNTRY_FILTER",
-            "owner_scope190": {
-              "ZEUS X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ATHENA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "APOLLO X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "ODIN X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "HADES X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "PUSULA X": "OUTSIDE_ASSIGNED_COUNTRY",
-              "TEMPO X": "OUTSIDE_ASSIGNED_COUNTRY"
-            }
+            "aslan": "COUNTRY_FILTER"
           },
           "radar": null,
           "pusula_review": {
             "decision": {
               "choice": "RISKLI",
-              "reason": "no_eligible_line",
-              "probabilities": {
-                "1.5": 73.9183232106946,
-                "2.5": 51.29784820644821,
-                "3.5": 29.857315979626748,
-                "4.5": 15.037964083994007,
-                "5.5": 6.795170370536455,
-                "6.5": 3.749460124192282
-              },
-              "score": null,
+              "reason": "insufficient_data",
               "production": false,
-              "review_lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.512978482064482,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.2985731597962675,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.15037964083994007,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.06795170370536455,
-                  "threshold_met": false,
-                  "score_agrees": false
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.03749460124192282,
-                  "threshold_met": false,
-                  "score_agrees": false
-                }
-              ],
-              "review_only": true
+              "review_lines": []
             },
             "opportunities": [],
             "recovery": {
-              "status": "low_probability_archive",
-              "lines": [
-                {
-                  "line": 2.5,
-                  "probability": 0.512978482064482,
-                  "alternative_probability": 0.4752159306220706,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 3.5,
-                  "probability": 0.2985731597962675,
-                  "alternative_probability": 0.25851788404285114,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 4.5,
-                  "probability": 0.15037964083994007,
-                  "alternative_probability": 0.11903148344700336,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 5.5,
-                  "probability": 0.06795170370536455,
-                  "alternative_probability": 0.04720266446751141,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                },
-                {
-                  "line": 6.5,
-                  "probability": 0.03749460124192282,
-                  "alternative_probability": 0.016378995075434725,
-                  "score_conflict": true,
-                  "status": "low_probability_archive"
-                }
-              ],
+              "status": "missing_data",
+              "lines": [],
               "publish": false,
               "locked": false
             },
@@ -78711,16 +78728,16 @@
           "production": false,
           "publication_blocked": true,
           "live_verified": false,
-          "checked_at": "2026-12-22T00:49:01.240696+00:00",
-          "window_start": "2026-12-21T12:09:06.357367+00:00",
+          "checked_at": "2026-12-22T15:21:11.412313+00:00",
+          "window_start": "2026-12-22T00:49:01.240696+00:00",
           "league_count": 30,
-          "day_queries": 60,
-          "source_rows": 42,
-          "already_known": 38,
-          "new_daily_results": 4,
-          "review_before": 175,
-          "review_after": 179,
-          "review_sha256": "dcdb8286aeec3de07cc987304b4f6f279957e617345bce21602254ae61bde800",
+          "day_queries": 90,
+          "source_rows": 43,
+          "already_known": 42,
+          "new_daily_results": 1,
+          "review_before": 179,
+          "review_after": 180,
+          "review_sha256": "8318443c2e43baa68a2e1334d55757d2e326d3afde46e47c7ba52c01c7a91c32",
           "seed_sha256": "2eef40ee3ab2cd318794bd622e3df8550bc62fa6aa64b3b9b491013f550e61bc",
           "owner_audit": {
             "countries": 47,
@@ -78780,218 +78797,248 @@
           "scope_version": 192,
           "route_windows": {
             "ita.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "ita.2": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "bel.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "swe.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "ind.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "fra.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "fra.2": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "ned.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "ned.2": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "sco.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "sco.2": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "sco.3": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "aus.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "aus.w.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "bra.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "arg.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "arg.2": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "arg.3": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "crc.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "bol.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "uru.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "eng.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "esp.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "ger.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "tur.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "jpn.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "mex.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "col.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "usa.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             },
             "slv.1": {
-              "start": "2026-12-21T12:09:06.357367+00:00",
+              "start": "2026-12-22T00:49:01.240696+00:00",
               "days": [
                 "2026-12-20",
-                "2026-12-21"
+                "2026-12-21",
+                "2026-12-22"
               ]
             }
           }
         },
-        "effective_history_sha256": "69837f9bc6bca1079729ee8614e330dd5fba850acc0caa57063200c30897b4da",
+        "effective_history_sha256": "bf8400c032cee23e16ce9163a694805ecb17db76f0502ae1963d8199d3c220c4",
         "fixture_identities": {
           "401878297": {
             "league": "sco.1",
@@ -79455,6 +79502,17 @@
             "publish": false,
             "provider": "ESPN"
           },
+          "401892112": {
+            "league": "aus.1",
+            "event_id": "401892112",
+            "home": "Melbourne Victory",
+            "away": "Wellington Phoenix",
+            "home_team_id": "5328",
+            "away_team_id": "8352",
+            "kickoff": "2026-12-29T08:00:00+00:00",
+            "publish": false,
+            "provider": "ESPN"
+          },
           "401892113": {
             "league": "aus.1",
             "event_id": "401892113",
@@ -79620,6 +79678,17 @@
             "publish": false,
             "provider": "ESPN"
           },
+          "401913212": {
+            "league": "aus.w.1",
+            "event_id": "401913212",
+            "home": "Melbourne Victory ",
+            "away": "Wellington Phoenix",
+            "home_team_id": "20284",
+            "away_team_id": "21133",
+            "kickoff": "2026-12-29T05:15:00+00:00",
+            "publish": false,
+            "provider": "ESPN"
+          },
           "401913214": {
             "league": "aus.w.1",
             "event_id": "401913214",
@@ -79631,33 +79700,33 @@
             "publish": false,
             "provider": "ESPN"
           },
-          "401925378": {
-            "league": "ind.1",
-            "event_id": "401925378",
-            "home": "FC GOA",
-            "away": "Mohun Bagan Super Giant",
-            "home_team_id": "18003",
-            "away_team_id": "20774",
-            "kickoff": "2026-12-22T14:00:00+00:00",
+          "401915248": {
+            "league": "crc.1",
+            "event_id": "401915248",
+            "home": "Cartaginés",
+            "away": "Alajuelense",
+            "home_team_id": "7239",
+            "away_team_id": "2057",
+            "kickoff": "2026-12-27T02:00:00+00:00",
             "publish": false,
             "provider": "ESPN"
           },
-          "401925379": {
-            "league": "ind.1",
-            "event_id": "401925379",
-            "home": "Bengaluru FC",
-            "away": "Punjab FC",
-            "home_team_id": "18851",
-            "away_team_id": "18894",
-            "kickoff": "2026-12-22T11:30:00+00:00",
+          "401915250": {
+            "league": "crc.1",
+            "event_id": "401915250",
+            "home": "Alajuelense",
+            "away": "Cartaginés",
+            "home_team_id": "2057",
+            "away_team_id": "7239",
+            "kickoff": "2026-12-24T02:00:00+00:00",
             "publish": false,
             "provider": "ESPN"
           }
         },
-        "fixture_identity_checked_at": "2026-12-22T00:49:08.511951+00:00",
+        "fixture_identity_checked_at": "2026-12-22T15:21:18.419932+00:00",
         "fixture_recheck": {
           "counts": {
-            "unchanged": 62,
+            "unchanged": 64,
             "changed": 0,
             "missing": 0,
             "expired": 0,
@@ -79667,16 +79736,16 @@
           "live_verified": false,
           "publication_blocked": true
         },
-        "history_added": 170,
-        "review_sha256": "dcdb8286aeec3de07cc987304b4f6f279957e617345bce21602254ae61bde800",
-        "history_sha256": "8c5449db30649e9f43b472a807a3337ba1f6100548aebcd5aeb621dd1350915b",
-        "fixture_count": 62,
-        "matched_count": 60,
+        "history_added": 171,
+        "review_sha256": "8318443c2e43baa68a2e1334d55757d2e326d3afde46e47c7ba52c01c7a91c32",
+        "history_sha256": "f9a401393d575bb6a0670ac6b9fd098ffb4d3845093ad4010a334a12e3928b48",
+        "fixture_count": 64,
+        "matched_count": 62,
         "production": false,
         "publication_blocked": true
       }
     },
-    "sha256": "c065b1d0a8b56a42bbf03775cbb3fb2e0f1b466aa0d5e4653d17c59259b77774"
+    "sha256": "73b487f97de356aacc5d9db3e16adee8c27f25c8e949fa6743ef41e3ee54f4a5"
   },
-  "sha256": "e417f674dcf85f64dacc95ab85457717751c251c40b99ee650698339c6b38ccb"
+  "sha256": "1724c5018d27ea12d21123a2ee05700cbaf6f283ea817db98aaacdf7dc2740a1"
 }
