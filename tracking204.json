@@ -2926,6 +2926,27 @@
         "proof_sha256": "e0b90d8c71f5aa84e9e80d0986826b5a4720225b8255e035c57fa27292ff27a4",
         "binding_sha256": "e72c95f576854c8130b75b8494fd6d319134dcda091ac43a2aad00e936710491",
         "regulation_time": true
+      },
+      "espn:eng.1:401879202": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:eng.1:401879202",
+        "provider": "ESPN",
+        "event_id": "401879202",
+        "league": "eng.1",
+        "home": "Chelsea",
+        "away": "Aston Villa",
+        "kickoff": "2026-12-21T20:00:00+00:00",
+        "verified_at": "2026-12-22T00:51:14.170107+00:00",
+        "score": [
+          0,
+          2
+        ],
+        "home_team_id": "363",
+        "away_team_id": "362",
+        "proof_sha256": "19bd32d89196e423b5d6d11dc557169b3db8867cb6a0e86d8bcf717f7f428eeb",
+        "binding_sha256": "99e26924f5c7e699043124a96a03d57517cd0c282f0e104f6bb3d9c1e3f3792f",
+        "regulation_time": true
       }
     },
     "coupons": {
@@ -4386,5 +4407,5 @@
       }
     }
   },
-  "sha256": "e01e839ec87ecaade6a661d512faf82ae2b250c52dc338e0047883318b958de4"
+  "sha256": "5203f628453c1f8b66e84c0f8260ff276dc448912d81c18219cd5432d3accbf8"
 }
