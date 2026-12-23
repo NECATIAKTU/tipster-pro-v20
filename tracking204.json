@@ -1475,6 +1475,22 @@
           "6.5": 6.510315197251773
         },
         "score": null
+      },
+      "CHAOS X|espn:eng.2:401879673": {
+        "engine": "CHAOS X",
+        "id": "espn:eng.2:401879673",
+        "kickoff": "2026-12-29T19:45:00+00:00",
+        "locked_at": "2026-12-23T01:08:38.087232+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.20540789909458,
+          "2.5": 66.11748148385456,
+          "3.5": 44.597132405023146,
+          "4.5": 26.24333847373963,
+          "5.5": 13.606710771031258,
+          "6.5": 6.287317964633636
+        },
+        "score": null
       }
     },
     "bindings": {
@@ -2167,6 +2183,22 @@
           "receipt_sha256": "d82787b6234283fee5127b4366034d4e1d982cd93502d60ab06a3e59ac5b7e45",
           "source_identity_sha256": "c867259b5bef071ffdcacd3e8aa9ecb1a7c2055160b42d0b7fc30ca3028fb671",
           "binding_sha256": "9f55cdfa0d4e75d32649d03c378512ea5747077f5f921a2aa5217b6b8f177134"
+        },
+        "espn:eng.2:401879673": {
+          "match_id": "espn:eng.2:401879673",
+          "provider": "ESPN",
+          "event_id": "401879673",
+          "league": "eng.2",
+          "home": "Middlesbrough",
+          "away": "Bolton Wanderers",
+          "home_team_id": "369",
+          "away_team_id": "358",
+          "kickoff": "2026-12-29T19:45:00+00:00",
+          "bound_at": "2026-12-23T01:08:13.475747+00:00",
+          "source_receipt_id": "401879673",
+          "receipt_sha256": "fb925213def406116566cdc6b152852d512d8b1ff01b28d9433b815cee18a5c0",
+          "source_identity_sha256": "d0e1122ea2d87c9e1159e7593a9bcc384cef5a5da8ed80486b6cf9eb5f316629",
+          "binding_sha256": "c9d538fe38bd6892967e14a3bafb8aa5dd4af5de414225bf5a89e4b2704b5455"
         }
       }
     },
@@ -4407,5 +4439,5 @@
       }
     }
   },
-  "sha256": "5203f628453c1f8b66e84c0f8260ff276dc448912d81c18219cd5432d3accbf8"
+  "sha256": "c7eb9e0b1655baa05d2425ed8e55d99be1786181ebfd0a36e3472543471de917"
 }
