@@ -1491,6 +1491,54 @@
           "6.5": 6.287317964633636
         },
         "score": null
+      },
+      "CHAOS X|espn:eng.1:401879193": {
+        "engine": "CHAOS X",
+        "id": "espn:eng.1:401879193",
+        "kickoff": "2026-12-30T19:30:00+00:00",
+        "locked_at": "2026-12-24T02:07:08.421745+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 86.29627851255293,
+          "2.5": 67.86754120589397,
+          "3.5": 46.4623072767846,
+          "4.5": 27.727429286352724,
+          "5.5": 14.545783357113674,
+          "6.5": 6.778634040129633
+        },
+        "score": null
+      },
+      "ZEUS X|espn:sco.1:401878291": {
+        "engine": "ZEUS X",
+        "id": "espn:sco.1:401878291",
+        "kickoff": "2026-12-30T19:45:00+00:00",
+        "locked_at": "2026-12-24T02:07:08.421745+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 90.37378337952927,
+          "2.5": 75.26024500080275,
+          "3.5": 55.42347923965153,
+          "4.5": 35.89642015516241,
+          "5.5": 20.518669927919724,
+          "6.5": 10.426895865907948
+        },
+        "score": null
+      },
+      "CHAOS X|espn:sco.1:401878291": {
+        "engine": "CHAOS X",
+        "id": "espn:sco.1:401878291",
+        "kickoff": "2026-12-30T19:45:00+00:00",
+        "locked_at": "2026-12-24T02:07:08.421745+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 89.04488904590164,
+          "2.5": 72.81085083401598,
+          "3.5": 52.40959569754675,
+          "4.5": 33.11225034099492,
+          "5.5": 18.459716482382387,
+          "6.5": 9.157617588360429
+        },
+        "score": null
       }
     },
     "bindings": {
@@ -2199,6 +2247,38 @@
           "receipt_sha256": "fb925213def406116566cdc6b152852d512d8b1ff01b28d9433b815cee18a5c0",
           "source_identity_sha256": "d0e1122ea2d87c9e1159e7593a9bcc384cef5a5da8ed80486b6cf9eb5f316629",
           "binding_sha256": "c9d538fe38bd6892967e14a3bafb8aa5dd4af5de414225bf5a89e4b2704b5455"
+        },
+        "espn:eng.1:401879193": {
+          "match_id": "espn:eng.1:401879193",
+          "provider": "ESPN",
+          "event_id": "401879193",
+          "league": "eng.1",
+          "home": "Crystal Palace",
+          "away": "AFC Bournemouth",
+          "home_team_id": "384",
+          "away_team_id": "349",
+          "kickoff": "2026-12-30T19:30:00+00:00",
+          "bound_at": "2026-12-24T02:06:36.545027+00:00",
+          "source_receipt_id": "401879193",
+          "receipt_sha256": "af1d1b0cc3e21f69379fa9c4d52483c72435d477e855f234ef48e1e5d1559b4b",
+          "source_identity_sha256": "ba6241888dd0db2a094dbc24cd52f5c45941a91084ca4832e9629c2cb6b9d63b",
+          "binding_sha256": "428da659c9f40b505c87a6054164df34f13ecdd140d2e58f1aa02071b4159656"
+        },
+        "espn:sco.1:401878291": {
+          "match_id": "espn:sco.1:401878291",
+          "provider": "ESPN",
+          "event_id": "401878291",
+          "league": "sco.1",
+          "home": "St Johnstone",
+          "away": "Heart of Midlothian",
+          "home_team_id": "267",
+          "away_team_id": "262",
+          "kickoff": "2026-12-30T19:45:00+00:00",
+          "bound_at": "2026-12-24T02:06:36.755961+00:00",
+          "source_receipt_id": "401878291",
+          "receipt_sha256": "af1d1b0cc3e21f69379fa9c4d52483c72435d477e855f234ef48e1e5d1559b4b",
+          "source_identity_sha256": "d5e2beed368d3ed6300c7bdfedefc9d4670fdc6b34e816cf1ee9616daca03687",
+          "binding_sha256": "2e69fb111a009b8b52ff5ecb48bac984048e44f82ad901cfba7f851376c733dd"
         }
       }
     },
@@ -4439,5 +4519,5 @@
       }
     }
   },
-  "sha256": "c7eb9e0b1655baa05d2425ed8e55d99be1786181ebfd0a36e3472543471de917"
+  "sha256": "445715a19f61e4237089ce125e5b8ed46e1c4b66795228a7c7c6f098978c22e3"
 }
