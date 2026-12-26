@@ -1539,6 +1539,22 @@
           "6.5": 9.157617588360429
         },
         "score": null
+      },
+      "CHAOS X|espn:ita.1:401875014": {
+        "engine": "CHAOS X",
+        "id": "espn:ita.1:401875014",
+        "kickoff": "2027-01-02T14:00:00+00:00",
+        "locked_at": "2026-12-26T16:46:32.487976+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 86.86226757051539,
+          "2.5": 68.8353870136113,
+          "3.5": 47.56568536334214,
+          "4.5": 28.6708622954082,
+          "5.5": 15.191135150536095,
+          "6.5": 7.146525051335361
+        },
+        "score": null
       }
     },
     "bindings": {
@@ -2279,6 +2295,22 @@
           "receipt_sha256": "af1d1b0cc3e21f69379fa9c4d52483c72435d477e855f234ef48e1e5d1559b4b",
           "source_identity_sha256": "d5e2beed368d3ed6300c7bdfedefc9d4670fdc6b34e816cf1ee9616daca03687",
           "binding_sha256": "2e69fb111a009b8b52ff5ecb48bac984048e44f82ad901cfba7f851376c733dd"
+        },
+        "espn:ita.1:401875014": {
+          "match_id": "espn:ita.1:401875014",
+          "provider": "ESPN",
+          "event_id": "401875014",
+          "league": "ita.1",
+          "home": "Fiorentina",
+          "away": "Lazio",
+          "home_team_id": "109",
+          "away_team_id": "112",
+          "kickoff": "2027-01-02T14:00:00+00:00",
+          "bound_at": "2026-12-26T16:45:51.746884+00:00",
+          "source_receipt_id": "401875014",
+          "receipt_sha256": "d2cf58e798f50019ce33ed83f92da9a518130134e5f1c229a6588915673b7f4a",
+          "source_identity_sha256": "4f7917e524c5dcb9fb47af9b2639437c10c6190a8c1ad95633a877c89d69c808",
+          "binding_sha256": "f23e412da52ff2fcf870bfe2f045f7f2214068bbf406d4d93260705d9b11736a"
         }
       }
     },
@@ -4519,5 +4551,5 @@
       }
     }
   },
-  "sha256": "445715a19f61e4237089ce125e5b8ed46e1c4b66795228a7c7c6f098978c22e3"
+  "sha256": "8dda7f097d9366a25f9c428c43dfc0461c29563f6caac043aa2bf2a084cf63e1"
 }
