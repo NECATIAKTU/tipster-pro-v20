@@ -1555,6 +1555,86 @@
           "6.5": 7.146525051335361
         },
         "score": null
+      },
+      "MERSIN|espn:sco.1:401878291": {
+        "engine": "MERSIN",
+        "id": "espn:sco.1:401878291",
+        "kickoff": "2026-12-30T19:45:00+00:00",
+        "locked_at": "2026-12-26T22:38:45.976131+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 83.84004071320923,
+          "2.5": 65.15308909792338,
+          "3.5": 41.138842155610796,
+          "4.5": 22.790925799236177,
+          "5.5": 10.428480345464235,
+          "6.5": 4.90469858297531
+        },
+        "score": null
+      },
+      "ZEUS X|espn:sco.1:401878288": {
+        "engine": "ZEUS X",
+        "id": "espn:sco.1:401878288",
+        "kickoff": "2027-01-02T15:00:00+00:00",
+        "locked_at": "2026-12-26T22:38:45.976131+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.42575526456098,
+          "2.5": 66.21326823423533,
+          "3.5": 44.376822506854765,
+          "4.5": 25.76274245885557,
+          "5.5": 13.068955920183924,
+          "6.5": 5.855231315213841
+        },
+        "score": null
+      },
+      "CHAOS X|espn:ita.1:401875076": {
+        "engine": "CHAOS X",
+        "id": "espn:ita.1:401875076",
+        "kickoff": "2027-01-02T17:00:00+00:00",
+        "locked_at": "2026-12-26T22:38:45.976131+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 88.39970113947942,
+          "2.5": 71.84032408238198,
+          "3.5": 51.454047213957644,
+          "4.5": 32.42813460975945,
+          "5.5": 18.088486391145675,
+          "6.5": 9.006434349799768
+        },
+        "score": null
+      },
+      "ZEUS X|espn:fra.1:401876360": {
+        "engine": "ZEUS X",
+        "id": "espn:fra.1:401876360",
+        "kickoff": "2027-01-02T20:00:00+00:00",
+        "locked_at": "2026-12-26T22:38:45.976131+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 86.27705709181035,
+          "2.5": 67.68099368291055,
+          "3.5": 46.06389276439571,
+          "4.5": 27.217200247569277,
+          "5.5": 14.072132547225513,
+          "6.5": 6.4318527522274165
+        },
+        "score": null
+      },
+      "CHAOS X|espn:fra.1:401876360": {
+        "engine": "CHAOS X",
+        "id": "espn:fra.1:401876360",
+        "kickoff": "2027-01-02T20:00:00+00:00",
+        "locked_at": "2026-12-26T22:38:45.976131+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 87.28517718214263,
+          "2.5": 69.64518481499132,
+          "3.5": 48.601120303323306,
+          "4.5": 29.66552196397158,
+          "5.5": 15.956940605939879,
+          "6.5": 7.63885576277479
+        },
+        "score": null
       }
     },
     "bindings": {
@@ -2311,6 +2391,54 @@
           "receipt_sha256": "d2cf58e798f50019ce33ed83f92da9a518130134e5f1c229a6588915673b7f4a",
           "source_identity_sha256": "4f7917e524c5dcb9fb47af9b2639437c10c6190a8c1ad95633a877c89d69c808",
           "binding_sha256": "f23e412da52ff2fcf870bfe2f045f7f2214068bbf406d4d93260705d9b11736a"
+        },
+        "espn:sco.1:401878288": {
+          "match_id": "espn:sco.1:401878288",
+          "provider": "ESPN",
+          "event_id": "401878288",
+          "league": "sco.1",
+          "home": "Heart of Midlothian",
+          "away": "Kilmarnock",
+          "home_team_id": "262",
+          "away_team_id": "260",
+          "kickoff": "2027-01-02T15:00:00+00:00",
+          "bound_at": "2026-12-26T22:38:15.780412+00:00",
+          "source_receipt_id": "401878288",
+          "receipt_sha256": "9f908e288b263fe923547bff300f9593de6d5ed00458a12d0768d8f0f3eb4d0a",
+          "source_identity_sha256": "890fb21ad22ea009fcc44fc92b41437f93ef27d3082cab5d040ddb6ced68520f",
+          "binding_sha256": "7196bb64d562407fe77cc81a14f43912a84a09657efad31c01f3ea8c65a0b382"
+        },
+        "espn:ita.1:401875076": {
+          "match_id": "espn:ita.1:401875076",
+          "provider": "ESPN",
+          "event_id": "401875076",
+          "league": "ita.1",
+          "home": "AS Roma",
+          "away": "Frosinone",
+          "home_team_id": "104",
+          "away_team_id": "4057",
+          "kickoff": "2027-01-02T17:00:00+00:00",
+          "bound_at": "2026-12-26T22:38:15.971222+00:00",
+          "source_receipt_id": "401875076",
+          "receipt_sha256": "9f908e288b263fe923547bff300f9593de6d5ed00458a12d0768d8f0f3eb4d0a",
+          "source_identity_sha256": "5b9719819c0d3faf389355d49fef295e87f311a846a6147f8d641f7269766eb6",
+          "binding_sha256": "e79ff1931d34ec497acbdf31324be7a233ab8ff8e8c49a49d0cb0284ab1381ef"
+        },
+        "espn:fra.1:401876360": {
+          "match_id": "espn:fra.1:401876360",
+          "provider": "ESPN",
+          "event_id": "401876360",
+          "league": "fra.1",
+          "home": "Troyes",
+          "away": "Stade Rennais",
+          "home_team_id": "170",
+          "away_team_id": "169",
+          "kickoff": "2027-01-02T20:00:00+00:00",
+          "bound_at": "2026-12-26T22:38:16.217527+00:00",
+          "source_receipt_id": "401876360",
+          "receipt_sha256": "9f908e288b263fe923547bff300f9593de6d5ed00458a12d0768d8f0f3eb4d0a",
+          "source_identity_sha256": "a612a2300c389778dcf39e5c85b6cadaad96593299382aa80df3e185cd3fed20",
+          "binding_sha256": "758da488238fb43c0faaba0081e86e2bb518a2360f1fee47cbb07d087c92e719"
         }
       }
     },
@@ -3090,6 +3218,69 @@
         "away_team_id": "362",
         "proof_sha256": "19bd32d89196e423b5d6d11dc557169b3db8867cb6a0e86d8bcf717f7f428eeb",
         "binding_sha256": "99e26924f5c7e699043124a96a03d57517cd0c282f0e104f6bb3d9c1e3f3792f",
+        "regulation_time": true
+      },
+      "espn:eng.2:401880074": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:eng.2:401880074",
+        "provider": "ESPN",
+        "event_id": "401880074",
+        "league": "eng.2",
+        "home": "Cardiff City",
+        "away": "Millwall",
+        "kickoff": "2026-12-26T15:00:00+00:00",
+        "verified_at": "2026-12-26T22:38:45.976131+00:00",
+        "score": [
+          0,
+          1
+        ],
+        "home_team_id": "347",
+        "away_team_id": "391",
+        "proof_sha256": "0e5092f0da8ec11e8faebc73fe1f3cad2b4068c697c423e54ad6a04b834278ac",
+        "binding_sha256": "9127b70e9a5bce1608c7cf6dcea2bb9aec0de74c083dac6b251194c5e645a04b",
+        "regulation_time": true
+      },
+      "espn:sco.1:401878297": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:sco.1:401878297",
+        "provider": "ESPN",
+        "event_id": "401878297",
+        "league": "sco.1",
+        "home": "St Johnstone",
+        "away": "Aberdeen",
+        "kickoff": "2026-12-26T15:00:00+00:00",
+        "verified_at": "2026-12-26T22:38:45.976131+00:00",
+        "score": [
+          2,
+          3
+        ],
+        "home_team_id": "267",
+        "away_team_id": "263",
+        "proof_sha256": "221f7534820899349ccd8cff120011bd2c990a9a498ffda334f4d0b1c4fa458f",
+        "binding_sha256": "886f5e97aaae5d04ad4159b727293f92c0f44335ade06c612b6954ebe81be27a",
+        "regulation_time": true
+      },
+      "espn:sco.1:401878302": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:sco.1:401878302",
+        "provider": "ESPN",
+        "event_id": "401878302",
+        "league": "sco.1",
+        "home": "Celtic",
+        "away": "Motherwell",
+        "kickoff": "2026-12-26T15:00:00+00:00",
+        "verified_at": "2026-12-26T22:38:45.976131+00:00",
+        "score": [
+          1,
+          1
+        ],
+        "home_team_id": "256",
+        "away_team_id": "266",
+        "proof_sha256": "01983588ebb4d223b2082f169977c2ecbbf084f6a9dac20b685b3577c74dcb03",
+        "binding_sha256": "a70290df22ab62fa1fa439e6115ecbd6baf795dbd0c5471fab3dd2b7ce63bc31",
         "regulation_time": true
       }
     },
@@ -4551,5 +4742,5 @@
       }
     }
   },
-  "sha256": "8dda7f097d9366a25f9c428c43dfc0461c29563f6caac043aa2bf2a084cf63e1"
+  "sha256": "3b0061945ad8432fae6b6942d0039987a44cfc78e884c368abe6dfa9f2a51176"
 }
