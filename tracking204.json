@@ -3973,6 +3973,60 @@
                 "score": null
               }
             ]
+          },
+          "2026-12-29": {
+            "coupon_id": "BANKO:2026-12-29",
+            "created_at": "2026-12-29T11:09:16.265036+00:00",
+            "period_end": "2026-12-29",
+            "expected_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN",
+              "CHAOS X"
+            ],
+            "target_per_motor": 2,
+            "missing_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN",
+              "CHAOS X"
+            ],
+            "production": false,
+            "publication_blocked": true,
+            "rows": [
+              {
+                "engine": "CHAOS X",
+                "id": "espn:eng.2:401879673",
+                "kickoff": "2026-12-29T19:45:00+00:00",
+                "locked_at": "2026-12-23T01:08:38.087232+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 85.20540789909458,
+                  "2.5": 66.11748148385456,
+                  "3.5": 44.597132405023146,
+                  "4.5": 26.24333847373963,
+                  "5.5": 13.606710771031258,
+                  "6.5": 6.287317964633636
+                },
+                "score": null
+              }
+            ]
           }
         },
         "power": {
@@ -4333,6 +4387,59 @@
                   "4.5": 32.14150215189762,
                   "5.5": 17.79785497455733,
                   "6.5": 8.78642925984249
+                },
+                "score": null
+              }
+            ]
+          },
+          "2026-12-29": {
+            "coupon_id": "POWER:2026-12-29",
+            "created_at": "2026-12-29T11:09:16.265036+00:00",
+            "period_end": "2026-12-29",
+            "expected_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN",
+              "CHAOS X"
+            ],
+            "target_per_motor": 1,
+            "missing_engines": [
+              "PUSULA X",
+              "ATLAS X",
+              "TEMPO X",
+              "MATRIX X",
+              "ASLAN",
+              "ZEUS X",
+              "ATHENA X",
+              "APOLLO X",
+              "ODIN X",
+              "HADES X",
+              "MERSIN"
+            ],
+            "production": false,
+            "publication_blocked": true,
+            "rows": [
+              {
+                "engine": "CHAOS X",
+                "id": "espn:eng.2:401879673",
+                "kickoff": "2026-12-29T19:45:00+00:00",
+                "locked_at": "2026-12-23T01:08:38.087232+00:00",
+                "choice": "2.5 UST",
+                "probabilities": {
+                  "1.5": 85.20540789909458,
+                  "2.5": 66.11748148385456,
+                  "3.5": 44.597132405023146,
+                  "4.5": 26.24333847373963,
+                  "5.5": 13.606710771031258,
+                  "6.5": 6.287317964633636
                 },
                 "score": null
               }
@@ -4986,5 +5093,5 @@
       }
     }
   },
-  "sha256": "e8aecd82358c6eedd608bafe227b5cbaf036d03eb2436133d770458e889589fc"
+  "sha256": "bb1ff9f03a398d642928ae5291579801e92f34cc16ee0f14ea3baa06275b8e60"
 }
