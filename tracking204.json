@@ -1683,6 +1683,70 @@
           "6.5": 7.002339928665746
         },
         "score": null
+      },
+      "CHAOS X|espn:ita.1:401875087": {
+        "engine": "CHAOS X",
+        "id": "espn:ita.1:401875087",
+        "kickoff": "2027-01-06T14:00:00+00:00",
+        "locked_at": "2026-12-30T23:48:14.163843+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 86.95760468382447,
+          "2.5": 68.97215743860305,
+          "3.5": 47.68774978535548,
+          "4.5": 28.742486152790825,
+          "5.5": 15.214798460131743,
+          "6.5": 7.143690946724504
+        },
+        "score": null
+      },
+      "CHAOS X|espn:ita.1:401874843": {
+        "engine": "CHAOS X",
+        "id": "espn:ita.1:401874843",
+        "kickoff": "2027-01-06T17:00:00+00:00",
+        "locked_at": "2026-12-30T23:48:14.163843+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 84.9018603087222,
+          "2.5": 65.42935654402145,
+          "3.5": 43.60453522180856,
+          "4.5": 25.202190802934332,
+          "5.5": 12.751835429098904,
+          "6.5": 5.711588383061225
+        },
+        "score": null
+      },
+      "CHAOS X|espn:eng.1:401879175": {
+        "engine": "CHAOS X",
+        "id": "espn:eng.1:401879175",
+        "kickoff": "2027-01-06T19:30:00+00:00",
+        "locked_at": "2026-12-30T23:48:14.163843+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 84.92807268954292,
+          "2.5": 65.54437173652995,
+          "3.5": 43.82123018302793,
+          "4.5": 25.46551744195974,
+          "5.5": 12.98881891131654,
+          "6.5": 5.881172077087178
+        },
+        "score": null
+      },
+      "CHAOS X|espn:ita.1:401874778": {
+        "engine": "CHAOS X",
+        "id": "espn:ita.1:401874778",
+        "kickoff": "2027-01-06T19:45:00+00:00",
+        "locked_at": "2026-12-30T23:48:14.163843+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 89.51323354886581,
+          "2.5": 73.679100102982,
+          "3.5": 53.48450024829786,
+          "4.5": 34.11188546506349,
+          "5.5": 19.20453855326927,
+          "6.5": 9.62075794558832
+        },
+        "score": null
       }
     },
     "bindings": {
@@ -2519,6 +2583,70 @@
           "receipt_sha256": "0197fb931f57c6951b00ff0d38e87eef643bda6daddc1d05dd841f2a1222351e",
           "source_identity_sha256": "1c42024819e19835827f51cd2d1e7716707566d13098ac30c5401a2d5872a22d",
           "binding_sha256": "5f52be0e6037cb4086fa9bdececf85d35867c45216ed6a2732fa9c1a538966e5"
+        },
+        "espn:ita.1:401875087": {
+          "match_id": "espn:ita.1:401875087",
+          "provider": "ESPN",
+          "event_id": "401875087",
+          "league": "ita.1",
+          "home": "Frosinone",
+          "away": "Bologna",
+          "home_team_id": "4057",
+          "away_team_id": "107",
+          "kickoff": "2027-01-06T14:00:00+00:00",
+          "bound_at": "2026-12-30T23:47:40.362787+00:00",
+          "source_receipt_id": "401875087",
+          "receipt_sha256": "d449638eacb6ffa6cf8ace113e69d1d09dba48a965645c052f89b8348c0192c5",
+          "source_identity_sha256": "b2aa68d0948cc500c461d563b948a391340920e02150071e27613d9a96f16289",
+          "binding_sha256": "26ab2dbdec767574393b1b4f19b35cda515f2d7bd872a0ffa9fc1ff5e7f7568b"
+        },
+        "espn:ita.1:401874843": {
+          "match_id": "espn:ita.1:401874843",
+          "provider": "ESPN",
+          "event_id": "401874843",
+          "league": "ita.1",
+          "home": "Atalanta",
+          "away": "Como",
+          "home_team_id": "105",
+          "away_team_id": "2572",
+          "kickoff": "2027-01-06T17:00:00+00:00",
+          "bound_at": "2026-12-30T23:47:40.598432+00:00",
+          "source_receipt_id": "401874843",
+          "receipt_sha256": "d449638eacb6ffa6cf8ace113e69d1d09dba48a965645c052f89b8348c0192c5",
+          "source_identity_sha256": "cf1f286069046c760d5ab779b1690035df239b3c7831e1bc507d6b7935d3c82f",
+          "binding_sha256": "f372b03df9397385f688a13496b41c2ce99f7cb4b775bbcfb751d0ffb526f819"
+        },
+        "espn:eng.1:401879175": {
+          "match_id": "espn:eng.1:401879175",
+          "provider": "ESPN",
+          "event_id": "401879175",
+          "league": "eng.1",
+          "home": "Crystal Palace",
+          "away": "Chelsea",
+          "home_team_id": "384",
+          "away_team_id": "363",
+          "kickoff": "2027-01-06T19:30:00+00:00",
+          "bound_at": "2026-12-30T23:47:40.837807+00:00",
+          "source_receipt_id": "401879175",
+          "receipt_sha256": "d449638eacb6ffa6cf8ace113e69d1d09dba48a965645c052f89b8348c0192c5",
+          "source_identity_sha256": "75730c7b158c9dcff711f4dbb00cc29f55cc8e0bb1d4f6ef1826db3800380d0c",
+          "binding_sha256": "36fbe52db58d4eacf6dce6e72627a6d6fe5b2c4c7bde8e2da493f603476df7f0"
+        },
+        "espn:ita.1:401874778": {
+          "match_id": "espn:ita.1:401874778",
+          "provider": "ESPN",
+          "event_id": "401874778",
+          "league": "ita.1",
+          "home": "Lazio",
+          "away": "Internazionale",
+          "home_team_id": "112",
+          "away_team_id": "110",
+          "kickoff": "2027-01-06T19:45:00+00:00",
+          "bound_at": "2026-12-30T23:47:41.024094+00:00",
+          "source_receipt_id": "401874778",
+          "receipt_sha256": "d449638eacb6ffa6cf8ace113e69d1d09dba48a965645c052f89b8348c0192c5",
+          "source_identity_sha256": "eac2d75d667344cfcd55c2e17d06e009737fa9b8235e57416cd585a864fca562",
+          "binding_sha256": "76ada398b9e3f0dc7b217aa61f5f38c3622227998b2070c23fb8c6352e1d79bd"
         }
       }
     },
@@ -3424,6 +3552,69 @@
         "away_team_id": "4691",
         "proof_sha256": "cbe0813e58678f07895220ed022fef0122c15c78aff26c89c8f6370f2a7d2eee",
         "binding_sha256": "9f55cdfa0d4e75d32649d03c378512ea5747077f5f921a2aa5217b6b8f177134",
+        "regulation_time": true
+      },
+      "espn:eng.2:401879673": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:eng.2:401879673",
+        "provider": "ESPN",
+        "event_id": "401879673",
+        "league": "eng.2",
+        "home": "Middlesbrough",
+        "away": "Bolton Wanderers",
+        "kickoff": "2026-12-29T19:45:00+00:00",
+        "verified_at": "2026-12-30T23:48:14.163843+00:00",
+        "score": [
+          3,
+          2
+        ],
+        "home_team_id": "369",
+        "away_team_id": "358",
+        "proof_sha256": "a6fb8f9bff0553066a563c8dbd50c0764614814d15c8ac7aed7f6a90e3bed78c",
+        "binding_sha256": "c9d538fe38bd6892967e14a3bafb8aa5dd4af5de414225bf5a89e4b2704b5455",
+        "regulation_time": true
+      },
+      "espn:eng.1:401879193": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:eng.1:401879193",
+        "provider": "ESPN",
+        "event_id": "401879193",
+        "league": "eng.1",
+        "home": "Crystal Palace",
+        "away": "AFC Bournemouth",
+        "kickoff": "2026-12-30T19:30:00+00:00",
+        "verified_at": "2026-12-30T23:48:14.163843+00:00",
+        "score": [
+          0,
+          2
+        ],
+        "home_team_id": "384",
+        "away_team_id": "349",
+        "proof_sha256": "4fc5efd9c0ce20a94f983c910b074b08c2446660729113d9887f3dda6599fcb5",
+        "binding_sha256": "428da659c9f40b505c87a6054164df34f13ecdd140d2e58f1aa02071b4159656",
+        "regulation_time": true
+      },
+      "espn:sco.1:401878291": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:sco.1:401878291",
+        "provider": "ESPN",
+        "event_id": "401878291",
+        "league": "sco.1",
+        "home": "St Johnstone",
+        "away": "Heart of Midlothian",
+        "kickoff": "2026-12-30T19:45:00+00:00",
+        "verified_at": "2026-12-30T23:48:14.163843+00:00",
+        "score": [
+          0,
+          0
+        ],
+        "home_team_id": "267",
+        "away_team_id": "262",
+        "proof_sha256": "3a504e2b975fa258d29502be46de75fe9d193e191ff3c55c35f23afe6f8c1e83",
+        "binding_sha256": "2e69fb111a009b8b52ff5ecb48bac984048e44f82ad901cfba7f851376c733dd",
         "regulation_time": true
       }
     },
@@ -5093,5 +5284,5 @@
       }
     }
   },
-  "sha256": "bb1ff9f03a398d642928ae5291579801e92f34cc16ee0f14ea3baa06275b8e60"
+  "sha256": "d7d390f044444e4759ebdedca352ff1dd6d54c8220ffda5e06b8d0593b09c847"
 }
