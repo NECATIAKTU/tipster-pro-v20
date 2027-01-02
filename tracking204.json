@@ -2003,6 +2003,374 @@
           "6.5": 7.523922704243191
         },
         "score": null
+      },
+      "CHAOS X|espn:esp.1:401882744": {
+        "engine": "CHAOS X",
+        "id": "espn:esp.1:401882744",
+        "kickoff": "2027-01-09T13:00:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 88.74427551633293,
+          "2.5": 72.52817835357612,
+          "3.5": 52.390983519288135,
+          "4.5": 33.402205705632205,
+          "5.5": 18.908827934770443,
+          "6.5": 9.58716583459262
+        },
+        "score": null
+      },
+      "ATLAS X|espn:esp.1:401882744": {
+        "engine": "ATLAS X",
+        "id": "espn:esp.1:401882744",
+        "kickoff": "2027-01-09T13:00:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 87.24042700978042,
+          "2.5": 69.38304594248773,
+          "3.5": 48.06876504429671,
+          "4.5": 28.988479622191466,
+          "5.5": 15.324127781172036,
+          "6.5": 7.169353227902208
+        },
+        "score": null
+      },
+      "CHAOS X|espn:ita.1:401874794": {
+        "engine": "CHAOS X",
+        "id": "espn:ita.1:401874794",
+        "kickoff": "2027-01-09T14:00:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 87.5832353435912,
+          "2.5": 70.10462676600363,
+          "3.5": 49.06071005446994,
+          "4.5": 29.996423630844728,
+          "5.5": 16.13491844689975,
+          "6.5": 7.708695727586763
+        },
+        "score": null
+      },
+      "CHAOS X|espn:ger.1:401884683": {
+        "engine": "CHAOS X",
+        "id": "espn:ger.1:401884683",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 90.67599222217196,
+          "2.5": 76.22188701822695,
+          "3.5": 57.1498909181583,
+          "4.5": 38.048398667777604,
+          "5.5": 22.575050220673294,
+          "6.5": 12.022907416541283
+        },
+        "score": null
+      },
+      "TEMPO X|espn:ger.1:401884683": {
+        "engine": "TEMPO X",
+        "id": "espn:ger.1:401884683",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.49007535421065,
+          "2.5": 67.07572894853091,
+          "3.5": 46.21783965449061,
+          "4.5": 28.095223284116678,
+          "5.5": 15.218022698844358,
+          "6.5": 7.42699233320292
+        },
+        "score": null
+      },
+      "MERSIN|espn:ger.1:401884683": {
+        "engine": "MERSIN",
+        "id": "espn:ger.1:401884683",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.57702048682529,
+          "2.5": 70.26460126372221,
+          "3.5": 50.172568764982074,
+          "4.5": 30.17693256914931,
+          "5.5": 15.718657818264466,
+          "6.5": 8.16712947423716
+        },
+        "score": null
+      },
+      "TEMPO X|espn:ger.1:401884685": {
+        "engine": "TEMPO X",
+        "id": "espn:ger.1:401884685",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.49007535421065,
+          "2.5": 67.07572894853091,
+          "3.5": 46.21783965449061,
+          "4.5": 28.095223284116678,
+          "5.5": 15.218022698844358,
+          "6.5": 7.42699233320292
+        },
+        "score": null
+      },
+      "MERSIN|espn:ger.1:401884685": {
+        "engine": "MERSIN",
+        "id": "espn:ger.1:401884685",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 83.8021889465299,
+          "2.5": 67.1497650083363,
+          "3.5": 46.52182116972825,
+          "4.5": 26.96216596150939,
+          "5.5": 13.450019274483502,
+          "6.5": 6.830672398753743
+        },
+        "score": null
+      },
+      "CHAOS X|espn:ger.1:401884688": {
+        "engine": "CHAOS X",
+        "id": "espn:ger.1:401884688",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.09306203416958,
+          "2.5": 66.72949935960571,
+          "3.5": 46.08425221336634,
+          "4.5": 28.172034244314066,
+          "5.5": 15.413439420341103,
+          "6.5": 7.645149157776821
+        },
+        "score": null
+      },
+      "TEMPO X|espn:ger.1:401884688": {
+        "engine": "TEMPO X",
+        "id": "espn:ger.1:401884688",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.49007535421065,
+          "2.5": 67.07572894853091,
+          "3.5": 46.21783965449061,
+          "4.5": 28.095223284116678,
+          "5.5": 15.218022698844358,
+          "6.5": 7.42699233320292
+        },
+        "score": null
+      },
+      "MERSIN|espn:ger.1:401884688": {
+        "engine": "MERSIN",
+        "id": "espn:ger.1:401884688",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 84.36885611857242,
+          "2.5": 68.09634843945642,
+          "3.5": 47.57612426585045,
+          "4.5": 27.843012648150907,
+          "5.5": 14.038852268895855,
+          "6.5": 7.158744770418254
+        },
+        "score": null
+      },
+      "CHAOS X|espn:ger.1:401884689": {
+        "engine": "CHAOS X",
+        "id": "espn:ger.1:401884689",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 87.53683494493909,
+          "2.5": 69.99267069276677,
+          "3.5": 48.889159121557,
+          "4.5": 29.805508183441155,
+          "5.5": 15.968739491727902,
+          "6.5": 7.590121980511403
+        },
+        "score": null
+      },
+      "TEMPO X|espn:ger.1:401884689": {
+        "engine": "TEMPO X",
+        "id": "espn:ger.1:401884689",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.49007535421065,
+          "2.5": 67.07572894853091,
+          "3.5": 46.21783965449061,
+          "4.5": 28.095223284116678,
+          "5.5": 15.218022698844358,
+          "6.5": 7.42699233320292
+        },
+        "score": null
+      },
+      "MERSIN|espn:ger.1:401884689": {
+        "engine": "MERSIN",
+        "id": "espn:ger.1:401884689",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.01488996784316,
+          "2.5": 69.22819695124389,
+          "3.5": 48.89842372677757,
+          "4.5": 29.001876313786727,
+          "5.5": 14.851541634984452,
+          "6.5": 7.633790288560502
+        },
+        "score": null
+      },
+      "CHAOS X|espn:ger.1:401884690": {
+        "engine": "CHAOS X",
+        "id": "espn:ger.1:401884690",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 90.31977299284691,
+          "2.5": 75.23720956315977,
+          "3.5": 55.50092452011193,
+          "4.5": 36.078034687027944,
+          "5.5": 20.744958277611723,
+          "6.5": 10.630727747511402
+        },
+        "score": null
+      },
+      "TEMPO X|espn:ger.1:401884690": {
+        "engine": "TEMPO X",
+        "id": "espn:ger.1:401884690",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.49007535421065,
+          "2.5": 67.07572894853091,
+          "3.5": 46.21783965449061,
+          "4.5": 28.095223284116678,
+          "5.5": 15.218022698844358,
+          "6.5": 7.42699233320292
+        },
+        "score": null
+      },
+      "MERSIN|espn:ger.1:401884690": {
+        "engine": "MERSIN",
+        "id": "espn:ger.1:401884690",
+        "kickoff": "2027-01-09T14:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.97041594185418,
+          "2.5": 71.02222737849533,
+          "3.5": 51.14540569026869,
+          "4.5": 31.113927398509382,
+          "5.5": 16.440720830248626,
+          "6.5": 8.630877970728704
+        },
+        "score": null
+      },
+      "ZEUS X|espn:ned.1:401875501": {
+        "engine": "ZEUS X",
+        "id": "espn:ned.1:401875501",
+        "kickoff": "2027-01-09T15:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 87.45721254219161,
+          "2.5": 69.7723576480597,
+          "3.5": 48.53486033605315,
+          "4.5": 29.4069980446663,
+          "5.5": 15.624767098596667,
+          "6.5": 7.349321967075421
+        },
+        "score": null
+      },
+      "CHAOS X|espn:ned.1:401875501": {
+        "engine": "CHAOS X",
+        "id": "espn:ned.1:401875501",
+        "kickoff": "2027-01-09T15:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 87.58446975816896,
+          "2.5": 70.11326120891329,
+          "3.5": 49.08105172053799,
+          "4.5": 30.026003878631037,
+          "5.5": 16.16623957247636,
+          "6.5": 7.734862825011726
+        },
+        "score": null
+      },
+      "MERSIN|espn:ned.1:401875501": {
+        "engine": "MERSIN",
+        "id": "espn:ned.1:401875501",
+        "kickoff": "2027-01-09T15:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 85.68010910279384,
+          "2.5": 68.77750335672617,
+          "3.5": 50.11031482794029,
+          "4.5": 30.462994024117148,
+          "5.5": 16.461849250282818,
+          "6.5": 9.016144298551364
+        },
+        "score": null
+      },
+      "ZEUS X|espn:ned.2:401875475": {
+        "engine": "ZEUS X",
+        "id": "espn:ned.2:401875475",
+        "kickoff": "2027-01-09T15:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 86.98743637369746,
+          "2.5": 68.93169223332136,
+          "3.5": 47.53193091110916,
+          "4.5": 28.509600077472168,
+          "5.5": 14.982381155876068,
+          "6.5": 6.966116248019458
+        },
+        "score": null
+      },
+      "CHAOS X|espn:ned.2:401875475": {
+        "engine": "CHAOS X",
+        "id": "espn:ned.2:401875475",
+        "kickoff": "2027-01-09T15:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 86.57946886598205,
+          "2.5": 68.34484028552863,
+          "3.5": 46.9936977426325,
+          "4.5": 28.166640649601277,
+          "5.5": 14.832782241953621,
+          "6.5": 6.932676711355798
+        },
+        "score": null
+      },
+      "MERSIN|espn:ned.2:401875475": {
+        "engine": "MERSIN",
+        "id": "espn:ned.2:401875475",
+        "kickoff": "2027-01-09T15:30:00+00:00",
+        "locked_at": "2027-01-02T17:28:09.378047+00:00",
+        "choice": "2.5 UST",
+        "probabilities": {
+          "1.5": 86.61689058229422,
+          "2.5": 68.29263426435926,
+          "3.5": 45.989258126358585,
+          "4.5": 27.984877784993145,
+          "5.5": 14.4579263258828,
+          "6.5": 7.48860219042395
+        },
+        "score": null
       }
     },
     "bindings": {
@@ -3015,6 +3383,150 @@
           "receipt_sha256": "75002058bddff68937076a1a2d06073bd93b958d6f68b6eddaafaad8016e6b9e",
           "source_identity_sha256": "f393db75f69197ba6d8a38058fafb98cd0269c75c27fbeff9448a42dc1f88928",
           "binding_sha256": "1ddc810daab11ee5e4d941bda8a05226603159bdac21e900027df9330d2896d4"
+        },
+        "espn:esp.1:401882744": {
+          "match_id": "espn:esp.1:401882744",
+          "provider": "ESPN",
+          "event_id": "401882744",
+          "league": "esp.1",
+          "home": "Atlético Madrid",
+          "away": "Racing Santander",
+          "home_team_id": "1068",
+          "away_team_id": "87",
+          "kickoff": "2027-01-09T13:00:00+00:00",
+          "bound_at": "2027-01-02T17:27:47.771491+00:00",
+          "source_receipt_id": "401882744",
+          "receipt_sha256": "586046de49b311086b040b6521b2d8628ce5643485808d4b93e806bdbb86ec8e",
+          "source_identity_sha256": "ee19f73949f69a623b96ce754c85b49e9c5969fc0c4b60003e81f5c889680ea4",
+          "binding_sha256": "26abce1055f8485804d1be1dbe43fdd3e3afd7d575c434d9eca87de1732afba6"
+        },
+        "espn:ita.1:401874794": {
+          "match_id": "espn:ita.1:401874794",
+          "provider": "ESPN",
+          "event_id": "401874794",
+          "league": "ita.1",
+          "home": "Monza",
+          "away": "Frosinone",
+          "home_team_id": "4007",
+          "away_team_id": "4057",
+          "kickoff": "2027-01-09T14:00:00+00:00",
+          "bound_at": "2027-01-02T17:27:47.862614+00:00",
+          "source_receipt_id": "401874794",
+          "receipt_sha256": "586046de49b311086b040b6521b2d8628ce5643485808d4b93e806bdbb86ec8e",
+          "source_identity_sha256": "25c2a096299f8ecd707780a2b466444046629b8327750989d3aab6dc5bfe72cb",
+          "binding_sha256": "7c2e65b309364a800dcaa8b485c01015945ae88f7f62c3833be816fc1df5b4b8"
+        },
+        "espn:ger.1:401884683": {
+          "match_id": "espn:ger.1:401884683",
+          "provider": "ESPN",
+          "event_id": "401884683",
+          "league": "ger.1",
+          "home": "SC Paderborn 07",
+          "away": "RB Leipzig",
+          "home_team_id": "3307",
+          "away_team_id": "11420",
+          "kickoff": "2027-01-09T14:30:00+00:00",
+          "bound_at": "2027-01-02T17:27:47.953946+00:00",
+          "source_receipt_id": "401884683",
+          "receipt_sha256": "586046de49b311086b040b6521b2d8628ce5643485808d4b93e806bdbb86ec8e",
+          "source_identity_sha256": "bfaff9d129660c1939776b9e7cb66fcab8e99d0cb50ef61471d3397f9e64d08c",
+          "binding_sha256": "0b025ecc3cc8b96c86d3494d1150cea7b375c2d95752f9dbcf1116d2cf871268"
+        },
+        "espn:ger.1:401884685": {
+          "match_id": "espn:ger.1:401884685",
+          "provider": "ESPN",
+          "event_id": "401884685",
+          "league": "ger.1",
+          "home": "FC Cologne",
+          "away": "SC Freiburg",
+          "home_team_id": "122",
+          "away_team_id": "126",
+          "kickoff": "2027-01-09T14:30:00+00:00",
+          "bound_at": "2027-01-02T17:27:48.078714+00:00",
+          "source_receipt_id": "401884685",
+          "receipt_sha256": "586046de49b311086b040b6521b2d8628ce5643485808d4b93e806bdbb86ec8e",
+          "source_identity_sha256": "815894a1dbcb598f0d3e0b0b8a1db7821109f64ada975ce9778567b883d051b3",
+          "binding_sha256": "512ebd839f624b01bf59c14974cc363095476acdd1990c0dcc3b01e0b0764c03"
+        },
+        "espn:ger.1:401884688": {
+          "match_id": "espn:ger.1:401884688",
+          "provider": "ESPN",
+          "event_id": "401884688",
+          "league": "ger.1",
+          "home": "Eintracht Frankfurt",
+          "away": "Schalke 04",
+          "home_team_id": "125",
+          "away_team_id": "133",
+          "kickoff": "2027-01-09T14:30:00+00:00",
+          "bound_at": "2027-01-02T17:27:48.158784+00:00",
+          "source_receipt_id": "401884688",
+          "receipt_sha256": "586046de49b311086b040b6521b2d8628ce5643485808d4b93e806bdbb86ec8e",
+          "source_identity_sha256": "dfdef01a79a95e96a3f7ea1bf2bc91073605a5c391e26408b3f90955893d820c",
+          "binding_sha256": "cf31edfa9fde24427e4d0d991737a8d18a85be0f5b1e49efc777d658d529d1a4"
+        },
+        "espn:ger.1:401884689": {
+          "match_id": "espn:ger.1:401884689",
+          "provider": "ESPN",
+          "event_id": "401884689",
+          "league": "ger.1",
+          "home": "TSG Hoffenheim",
+          "away": "SV Elversberg",
+          "home_team_id": "7911",
+          "away_team_id": "10388",
+          "kickoff": "2027-01-09T14:30:00+00:00",
+          "bound_at": "2027-01-02T17:27:48.257805+00:00",
+          "source_receipt_id": "401884689",
+          "receipt_sha256": "586046de49b311086b040b6521b2d8628ce5643485808d4b93e806bdbb86ec8e",
+          "source_identity_sha256": "1b6828069d0b119b508acc3016e482cd2dc5727952fc34b47edaccfdacbe3c72",
+          "binding_sha256": "a96333ad8b4541b3e1c83063df101757fc42d12fce95b7e9c42ce8ee402ee260"
+        },
+        "espn:ger.1:401884690": {
+          "match_id": "espn:ger.1:401884690",
+          "provider": "ESPN",
+          "event_id": "401884690",
+          "league": "ger.1",
+          "home": "VfB Stuttgart",
+          "away": "FC Augsburg",
+          "home_team_id": "134",
+          "away_team_id": "3841",
+          "kickoff": "2027-01-09T14:30:00+00:00",
+          "bound_at": "2027-01-02T17:27:48.351033+00:00",
+          "source_receipt_id": "401884690",
+          "receipt_sha256": "586046de49b311086b040b6521b2d8628ce5643485808d4b93e806bdbb86ec8e",
+          "source_identity_sha256": "eb1a4d20ece3d3a569435be6b9beac298051fe2a5f9d6b955cf94ba2a3b022c6",
+          "binding_sha256": "7514faa6def27792d6df724d73c0880de3729fa8c2a98c903949f40a385a2445"
+        },
+        "espn:ned.1:401875501": {
+          "match_id": "espn:ned.1:401875501",
+          "provider": "ESPN",
+          "event_id": "401875501",
+          "league": "ned.1",
+          "home": "Sparta Rotterdam",
+          "away": "Excelsior",
+          "home_team_id": "151",
+          "away_team_id": "2566",
+          "kickoff": "2027-01-09T15:30:00+00:00",
+          "bound_at": "2027-01-02T17:27:48.444948+00:00",
+          "source_receipt_id": "401875501",
+          "receipt_sha256": "586046de49b311086b040b6521b2d8628ce5643485808d4b93e806bdbb86ec8e",
+          "source_identity_sha256": "769cdb94321f26201e3ef695d449366b39307cf2f4fbec9e615be8a6876a7677",
+          "binding_sha256": "9d1ed0bd4b6efc74ea279e3c53eb3ad4efeecff7bcf682894a26e71300c71063"
+        },
+        "espn:ned.2:401875475": {
+          "match_id": "espn:ned.2:401875475",
+          "provider": "ESPN",
+          "event_id": "401875475",
+          "league": "ned.2",
+          "home": "FC Emmen",
+          "away": "RKC Waalwijk",
+          "home_team_id": "3707",
+          "away_team_id": "155",
+          "kickoff": "2027-01-09T15:30:00+00:00",
+          "bound_at": "2027-01-02T17:27:48.513574+00:00",
+          "source_receipt_id": "401875475",
+          "receipt_sha256": "586046de49b311086b040b6521b2d8628ce5643485808d4b93e806bdbb86ec8e",
+          "source_identity_sha256": "41c8c43ffafcfeae72e8ab8c4602d32371a841139173c70824d8bc09d8e4ebb1",
+          "binding_sha256": "bfdb8af77361b89616c09d05a34938795cb4f707ad1aaaf65f707891810a7197"
         }
       }
     },
@@ -3983,6 +4495,48 @@
         "away_team_id": "262",
         "proof_sha256": "3a504e2b975fa258d29502be46de75fe9d193e191ff3c55c35f23afe6f8c1e83",
         "binding_sha256": "2e69fb111a009b8b52ff5ecb48bac984048e44f82ad901cfba7f851376c733dd",
+        "regulation_time": true
+      },
+      "espn:ita.1:401875014": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:ita.1:401875014",
+        "provider": "ESPN",
+        "event_id": "401875014",
+        "league": "ita.1",
+        "home": "Fiorentina",
+        "away": "Lazio",
+        "kickoff": "2027-01-02T14:00:00+00:00",
+        "verified_at": "2027-01-02T17:28:09.378047+00:00",
+        "score": [
+          5,
+          2
+        ],
+        "home_team_id": "109",
+        "away_team_id": "112",
+        "proof_sha256": "6500f70a14d5f2a975415dd7ab00c44667c9fda28929f81b0ea81dd278f443af",
+        "binding_sha256": "f23e412da52ff2fcf870bfe2f045f7f2214068bbf406d4d93260705d9b11736a",
+        "regulation_time": true
+      },
+      "espn:sco.1:401878288": {
+        "verification_version": 184,
+        "status": "FINISHED",
+        "match_id": "espn:sco.1:401878288",
+        "provider": "ESPN",
+        "event_id": "401878288",
+        "league": "sco.1",
+        "home": "Heart of Midlothian",
+        "away": "Kilmarnock",
+        "kickoff": "2027-01-02T15:00:00+00:00",
+        "verified_at": "2027-01-02T17:28:09.378047+00:00",
+        "score": [
+          1,
+          2
+        ],
+        "home_team_id": "262",
+        "away_team_id": "260",
+        "proof_sha256": "cb4f04b6c23c3f8a6bfeb513fd89a10b134a67b342e2534126918d628a7932ba",
+        "binding_sha256": "7196bb64d562407fe77cc81a14f43912a84a09657efad31c01f3ea8c65a0b382",
         "regulation_time": true
       }
     },
@@ -5920,5 +6474,5 @@
       }
     }
   },
-  "sha256": "d796fadad6c6f44cb9911776bfdb53d23d394153c2dab06d18692fdfc6a8907b"
+  "sha256": "162d93add49eb92c0e19950b462be5efd8397e4a9472fd2a8d6fea1388948f9c"
 }
