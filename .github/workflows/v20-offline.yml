@@ -2843,22 +2843,10 @@ jobs:
         with:
           name: v20-pages-verified-data
           path: ${{ runner.temp }}/v20-pages-verified-data
-      - name: Install only fresh browser-facing reports from successful test job
-        run: |
-          for name in audit.json replay.json offline_motor_outputs_180.json e2e186_report.json owner_review187_report.json fixture_binding185_report.json; do
-            [[ -f "$RUNNER_TEMP/v20-pages-verified-data/$name" && ! -L "$RUNNER_TEMP/v20-pages-verified-data/$name" ]]
-            cp -- "$RUNNER_TEMP/v20-pages-verified-data/$name" "v20_data/$name"
-          done
       - uses: actions/download-artifact@v4
         with:
           name: v20-tracking-projections
           path: ${{ runner.temp }}/v20-tracking-projections
-      - name: Install validated prediction and result projections
-        run: |
-          for name in locks.json result_fixture_bindings184.json verified_results170.json daily_coupons183.json; do
-            [[ -f "$RUNNER_TEMP/v20-tracking-projections/$name" && ! -L "$RUNNER_TEMP/v20-tracking-projections/$name" ]]
-            cp -- "$RUNNER_TEMP/v20-tracking-projections/$name" "v20_data/$name"
-          done
       - name: Apply prediction-only presentation update
         run: |
           python - <<'V20_UI_233'
@@ -5144,6 +5132,63 @@ jobs:
           V20_REPAIR_245
           python -m unittest -v test_v20_data245 test_v20_repair244
           python -m compileall -q .
+      - name: Install checked V268 research overlay and rehearse locally
+        run: |
+          python - <<'V20_REPAIR_268'
+          PACKED_SHA='57f99ae8ff86e1d4414b1929f69093d2a9665582db72b1d3296af02ee781de45'
+          BUNDLE_SHA='269e0cc433f58892d44a874b2d88342e0949b14af1cb46a1679f143b852686d7'
+          EXPECTED=['CAL264_GELECEK_KILIT.json', 'test_v20_bridge266.py', 'test_v20_calibration262.py', 'test_v20_calibration264.py', 'test_v20_dvm246.py', 'test_v20_dvm247.py', 'test_v20_dvm248.py', 'test_v20_dvm249.py', 'test_v20_dvm250.py', 'test_v20_dvm251.py', 'test_v20_flow259_runtime.py', 'test_v20_flow260.py', 'test_v20_flow261_main.py', 'test_v20_goal253.py', 'test_v20_identity261.py', 'test_v20_lab257.py', 'test_v20_lab258.py', 'test_v20_ledger265.py', 'test_v20_market256.py', 'test_v20_results268.py', 'test_v20_risk252.py', 'test_v20_risk255.py', 'test_v20_shadow267.py', 'test_v20_strength263.py', 'test_v20_xg254.py', 'v20_ana206.py', 'v20_basari215.py', 'v20_bridge266.py', 'v20_calibration262.py', 'v20_calibration264.py', 'v20_demo265.py', 'v20_dvm246.py', 'v20_dvm247.py', 'v20_dvm248.py', 'v20_dvm249.py', 'v20_dvm250.py', 'v20_dvm251.py', 'v20_flow259.py', 'v20_flow260.py', 'v20_goal253.py', 'v20_haftalik207.py', 'v20_identity261.py', 'v20_kartal212.py', 'v20_lab257.py', 'v20_lab258.py', 'v20_ledger265.py', 'v20_ledger267.py', 'v20_market256.py', 'v20_openliga245.py', 'v20_quota261.py', 'v20_rehearsal267.py', 'v20_replay266.py', 'v20_results268.py', 'v20_risk252.py', 'v20_risk255.py', 'v20_shadow256.py', 'v20_shadow267.py', 'v20_strength263.py', 'v20_xg254.py', 'v20_xg263.py']
+          from pathlib import Path
+          import base64, gzip, hashlib, json, re
+          sha=lambda x:hashlib.sha256(x).hexdigest()
+          def need(ok,msg):
+              if not ok:raise RuntimeError(msg)
+          payload=Path("v20_overlay268.json.gz")
+          need(payload.is_file() and not payload.is_symlink(),"missing/unsafe overlay payload")
+          packed=payload.read_bytes()
+          need(sha(packed)==PACKED_SHA,"V268 compressed payload integrity")
+          raw=gzip.decompress(packed)
+          need(sha(raw)==BUNDLE_SHA,'V268 overlay integrity')
+          bundle=json.loads(raw)
+          need(set(bundle)==set(EXPECTED),'V268 unexpected file list')
+          writes={};states=set()
+          for name,item in bundle.items():
+              need(re.fullmatch(r'[A-Za-z0-9_]+\.(py|json)',name) is not None,'unsafe overlay route')
+              p=Path(name)
+              need(not p.is_symlink() and (not p.exists() or p.is_file()),'unsafe source path '+name)
+              current=sha(p.read_bytes()) if p.is_file() else None
+              need(current in (item['old'],item['new']),'unexpected V245 source '+name)
+              states.add('new' if current==item['new'] else 'old')
+              content=item['text'].encode('utf-8')
+              need(sha(content)==item['new'],'V268 source integrity '+name)
+              if name.endswith('.py'):compile(content,name,'exec')
+              writes[p]=content
+          need(len(states)==1,'mixed overlay state; use a fresh checkout')
+          if states=={'old'}:
+              for p,content in writes.items():p.write_bytes(content)
+          for p,content in writes.items():need(sha(p.read_bytes())==sha(content),'V268 post-write mismatch')
+          print('V268 checked overlay:',len(writes),'files; no production promotion')
+          V20_REPAIR_268
+          python -m unittest -q test_v20_dvm246 test_v20_dvm247 test_v20_dvm248 test_v20_dvm249 test_v20_dvm250 test_v20_dvm251 test_v20_risk252 test_v20_goal253 test_v20_xg254 test_v20_risk255 test_v20_market256 test_v20_lab257 test_v20_lab258 test_v20_flow259_runtime test_v20_flow260 test_v20_identity261 test_v20_calibration262 test_v20_strength263 test_v20_calibration264 test_v20_ledger265 test_v20_bridge266 test_v20_shadow267 test_v20_results268 test_v20_owner_bank_feed test_v20_global_data_hub test_v20_data245 test_v20_repair244 test_v20_mersin216 test_v20_olympus217 test_v20_performans219 test_v20_banko218
+      - name: Apply V275 history hardening and full regression audit
+        run: |
+          python v20_apply_repair274.py
+          python -m unittest discover -q
+          python v20_security.py
+          V20_COMPACT_UI=1 node --test test_v20_*.js
+          node v20_panel_contract_check.js
+      - name: Install only fresh browser-facing reports from successful test job
+        run: |
+          for name in audit.json replay.json offline_motor_outputs_180.json e2e186_report.json owner_review187_report.json fixture_binding185_report.json; do
+            [[ -f "$RUNNER_TEMP/v20-pages-verified-data/$name" && ! -L "$RUNNER_TEMP/v20-pages-verified-data/$name" ]]
+            cp -- "$RUNNER_TEMP/v20-pages-verified-data/$name" "v20_data/$name"
+          done
+      - name: Install validated prediction and result projections
+        run: |
+          for name in locks.json result_fixture_bindings184.json verified_results170.json daily_coupons183.json; do
+            [[ -f "$RUNNER_TEMP/v20-tracking-projections/$name" && ! -L "$RUNNER_TEMP/v20-tracking-projections/$name" ]]
+            cp -- "$RUNNER_TEMP/v20-tracking-projections/$name" "v20_data/$name"
+          done
       - name: Recompute and stage only browser-facing files
         run: |
           python v20_pages195.py --state "$RUNNER_TEMP/v20-pages-state/current_state.json" --feed "$RUNNER_TEMP/v20-pages-feed/current_panel193.json" --output "$RUNNER_TEMP/v20-pages-site"
@@ -5154,7 +5199,7 @@ jobs:
           gh auth setup-git
           git config user.name 'V20 archive state'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          python v20_ana206.py --state "$RUNNER_TEMP/v20-pages-state/current_state.json" --site "$RUNNER_TEMP/v20-pages-site" --persist-top
+          python v20_ana206.py --state "$RUNNER_TEMP/v20-pages-state/current_state.json" --site "$RUNNER_TEMP/v20-pages-site" --persist-top --repair-history
       - name: Check actual Chromium phone viewports before deployment
         run: |
           npm install --prefix "$RUNNER_TEMP/v20-browser" --no-package-lock --no-audit --no-fund playwright@1.62.1
