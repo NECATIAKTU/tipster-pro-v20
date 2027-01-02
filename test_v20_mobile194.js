@@ -1,6 +1,8 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
 const M=require('./v20_match181'),C=require('./v20_current_panel193');
+const compact=process.env.V20_COMPACT_UI==='1';
+const emptyMessage=compact?/Maç bulunamadı/:/eşleşen araştırma çıktısı yok/;
 class Element {
  constructor(tag='div'){this.tagName=tag;this.children=[];this.value='';this.hidden=false;this.disabled=false;this.textContent='';this.attributes={};}
  append(...nodes){this.children.push(...nodes);}
@@ -55,14 +57,15 @@ function harness(html,js,search='',load=async()=>feed(),more={}){
 async function tick(){await new Promise(r=>setImmediate(r))}
 test('mobile error path clears results and displays source failure, no ReferenceError',async()=>{
  const {ids}=harness('v20_motor_mobile169.html','v20_motor_mobile169.js','?motor=PUSULA%20X',async()=>{throw Error('Güncel veri hazır değil')});
- await tick();assert.match(ids.status.text,/Güncel veri hazır değil/);assert.match(ids.rows.text,/eşleşen araştırma çıktısı yok/);assert.equal(ids.next.disabled,true)
+ await tick();assert.match(ids.status.text,compact?/Veriler yüklenemedi/:/Güncel veri hazır değil/);assert.match(ids.rows.text,emptyMessage);assert.equal(ids.rows.children.length,1);assert.equal(ids.next.disabled,true);assert.equal(ids.prev.disabled,true)
 });
 test('motor page searches, changes motor and constructs exact match links',async()=>{
  const {ids}=harness('v20_motor_mobile169.html','v20_motor_mobile169.js','?motor=PUSULA%20X');
- await tick();assert.match(ids.rows.text,/Test Home – Test Away/);assert.match(ids.status.text,/35\/37/);
+ await tick();assert.match(ids.rows.text,/Test Home – Test Away/);assert.match(ids.status.text,compact?/Maçlar · /:/35\/37/);
+ assert.match(C.coverageLabel(feed()),/35\/37/);
  const link=ids.rows.children[0].children[2].href;
- assert.equal(new URL(link,'https://local.invalid').searchParams.get('id'),'194001');
- ids.search.value='no match';ids.search.oninput();assert.match(ids.rows.text,/eşleşen araştırma çıktısı yok/);
+ const params=new URL(link,'https://local.invalid').searchParams;assert.equal(params.get('id'),'194001');assert.equal(params.get('source'),'current');assert.equal(params.get('kickoff'),kickoff);
+ ids.search.value='no match';ids.search.oninput();assert.match(ids.rows.text,emptyMessage);assert.equal(ids.next.disabled,true);
  ids.search.value='';ids.motor.value='OLYMPUS LAB';ids.motor.onchange();assert.equal(ids.percentLink.hidden,true);
  ids.motor.value='MERSIN';ids.motor.onchange();assert.match(ids.rows.text,/Test Home – Test Away/);assert.equal(ids.percentLink.hidden,false)
 });
@@ -76,7 +79,9 @@ test('home and prematch display fresh research, not live picks',async()=>{
 await tick();
 
 assert.match(h.ids.currentStatus.text,/1 yaklaşan maç/);
-assert.match(h.ids.currentStatus.text,/Canlı yayın kapalı/);
+assert.match(h.ids.currentStatus.text,compact?/Güncelleme:/:/Canlı yayın kapalı/);
+assert.equal(feed().production,false);assert.equal(feed().publication_blocked,true);assert.equal(feed().live_verified,false);
+assert.ok(feed().rows.every(r=>Object.values(r.predictions).every(p=>p.publish===false)));
 
 const links=h.links.map(a=>new URL(a.href,'https://local.invalid/'));
 
@@ -94,7 +99,9 @@ for(const [group,n] of [
     ).length,n
   );
 }
- const l=harness('v20_live180.html','v20_prematch193.js');await l.result;assert.match(l.ids.prematchRows.text,/Test Home – Test Away/);assert.match(l.ids.prematchStatus.text,/Resmî tahmin değil/);
+ const l=harness('v20_live180.html','v20_prematch193.js');await l.result;assert.match(l.ids.prematchRows.text,/Test Home – Test Away/);assert.match(l.ids.prematchStatus.text,compact?/Maç öncesi/:/Resmî tahmin değil/);
+ const prematchLink=l.ids.prematchRows.children[0].children[2].href;
+ const pm=new URL(prematchLink,'https://local.invalid').searchParams;assert.equal(pm.get('source'),'current');assert.equal(pm.get('id'),'194001');
 });
 test('one match groups both actual current model outputs, without archive research',async()=>{
  const search='?source=current&id=194001&kickoff='+encodeURIComponent(kickoff);

@@ -1,0 +1,2031 @@
+{
+  "eligible": 145,
+  "held_unregistered": [],
+  "league_days": 31,
+  "queue": [
+    {
+      "league": "eng.1",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-02",
+      "targets": [
+        {
+          "key": [
+            "eng.1",
+            "2026-12-02",
+            "coventry city fc",
+            "ipswich town fc"
+          ],
+          "cache_ref": "eng 1|2026-12-02|coventry city fc|ipswich town fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-02T20:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-02",
+            "tottenham hotspur fc",
+            "fulham fc"
+          ],
+          "cache_ref": "eng 1|2026-12-02|tottenham hotspur fc|fulham fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-02T20:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.1",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-05",
+      "targets": [
+        {
+          "key": [
+            "eng.1",
+            "2026-12-05",
+            "everton fc",
+            "fulham fc"
+          ],
+          "cache_ref": "eng 1|2026-12-05|everton fc|fulham fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-05",
+            "manchester united fc",
+            "coventry city fc"
+          ],
+          "cache_ref": "eng 1|2026-12-05|manchester united fc|coventry city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-05",
+            "newcastle united fc",
+            "sunderland afc"
+          ],
+          "cache_ref": "eng 1|2026-12-05|newcastle united fc|sunderland afc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-05",
+            "tottenham hotspur fc",
+            "arsenal fc"
+          ],
+          "cache_ref": "eng 1|2026-12-05|tottenham hotspur fc|arsenal fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T15:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.1",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-12",
+      "targets": [
+        {
+          "key": [
+            "eng.1",
+            "2026-12-12",
+            "arsenal fc",
+            "afc bournemouth"
+          ],
+          "cache_ref": "eng 1|2026-12-12|arsenal fc|afc bournemouth",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-12",
+            "brighton & hove albion fc",
+            "everton fc"
+          ],
+          "cache_ref": "eng 1|2026-12-12|brighton hove albion fc|everton fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-12",
+            "coventry city fc",
+            "aston villa fc"
+          ],
+          "cache_ref": "eng 1|2026-12-12|coventry city fc|aston villa fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-12",
+            "crystal palace fc",
+            "manchester united fc"
+          ],
+          "cache_ref": "eng 1|2026-12-12|crystal palace fc|manchester united fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-12",
+            "hull city afc",
+            "tottenham hotspur fc"
+          ],
+          "cache_ref": "eng 1|2026-12-12|hull city afc|tottenham hotspur fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-12",
+            "sunderland afc",
+            "nottingham forest fc"
+          ],
+          "cache_ref": "eng 1|2026-12-12|sunderland afc|nottingham forest fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.1",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-19",
+      "targets": [
+        {
+          "key": [
+            "eng.1",
+            "2026-12-19",
+            "afc bournemouth",
+            "coventry city fc"
+          ],
+          "cache_ref": "eng 1|2026-12-19|afc bournemouth|coventry city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-19",
+            "arsenal fc",
+            "manchester united fc"
+          ],
+          "cache_ref": "eng 1|2026-12-19|arsenal fc|manchester united fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-19",
+            "brentford fc",
+            "newcastle united fc"
+          ],
+          "cache_ref": "eng 1|2026-12-19|brentford fc|newcastle united fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-19",
+            "brighton & hove albion fc",
+            "ipswich town fc"
+          ],
+          "cache_ref": "eng 1|2026-12-19|brighton hove albion fc|ipswich town fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-19",
+            "chelsea fc",
+            "aston villa fc"
+          ],
+          "cache_ref": "eng 1|2026-12-19|chelsea fc|aston villa fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-19",
+            "leeds united fc",
+            "fulham fc"
+          ],
+          "cache_ref": "eng 1|2026-12-19|leeds united fc|fulham fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-19",
+            "liverpool fc",
+            "tottenham hotspur fc"
+          ],
+          "cache_ref": "eng 1|2026-12-19|liverpool fc|tottenham hotspur fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-19",
+            "manchester city fc",
+            "hull city afc"
+          ],
+          "cache_ref": "eng 1|2026-12-19|manchester city fc|hull city afc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-19",
+            "nottingham forest fc",
+            "everton fc"
+          ],
+          "cache_ref": "eng 1|2026-12-19|nottingham forest fc|everton fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-19",
+            "sunderland afc",
+            "crystal palace fc"
+          ],
+          "cache_ref": "eng 1|2026-12-19|sunderland afc|crystal palace fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.1",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-26",
+      "targets": [
+        {
+          "key": [
+            "eng.1",
+            "2026-12-26",
+            "aston villa fc",
+            "leeds united fc"
+          ],
+          "cache_ref": "eng 1|2026-12-26|aston villa fc|leeds united fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-26",
+            "everton fc",
+            "sunderland afc"
+          ],
+          "cache_ref": "eng 1|2026-12-26|everton fc|sunderland afc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-26",
+            "fulham fc",
+            "brighton & hove albion fc"
+          ],
+          "cache_ref": "eng 1|2026-12-26|fulham fc|brighton hove albion fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-26",
+            "hull city afc",
+            "liverpool fc"
+          ],
+          "cache_ref": "eng 1|2026-12-26|hull city afc|liverpool fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T17:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-26",
+            "ipswich town fc",
+            "brentford fc"
+          ],
+          "cache_ref": "eng 1|2026-12-26|ipswich town fc|brentford fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-26",
+            "newcastle united fc",
+            "manchester city fc"
+          ],
+          "cache_ref": "eng 1|2026-12-26|newcastle united fc|manchester city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T20:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-26",
+            "tottenham hotspur fc",
+            "afc bournemouth"
+          ],
+          "cache_ref": "eng 1|2026-12-26|tottenham hotspur fc|afc bournemouth",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.1",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-27",
+      "targets": [
+        {
+          "key": [
+            "eng.1",
+            "2026-12-27",
+            "coventry city fc",
+            "chelsea fc"
+          ],
+          "cache_ref": "eng 1|2026-12-27|coventry city fc|chelsea fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-27T14:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-27",
+            "crystal palace fc",
+            "arsenal fc"
+          ],
+          "cache_ref": "eng 1|2026-12-27|crystal palace fc|arsenal fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-27T19:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-27",
+            "manchester united fc",
+            "nottingham forest fc"
+          ],
+          "cache_ref": "eng 1|2026-12-27|manchester united fc|nottingham forest fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-27T16:30:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.1",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-29",
+      "targets": [
+        {
+          "key": [
+            "eng.1",
+            "2026-12-29",
+            "everton fc",
+            "manchester city fc"
+          ],
+          "cache_ref": "eng 1|2026-12-29|everton fc|manchester city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T20:15:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-29",
+            "hull city afc",
+            "leeds united fc"
+          ],
+          "cache_ref": "eng 1|2026-12-29|hull city afc|leeds united fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T19:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-29",
+            "tottenham hotspur fc",
+            "brighton & hove albion fc"
+          ],
+          "cache_ref": "eng 1|2026-12-29|tottenham hotspur fc|brighton hove albion fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T19:30:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.1",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-30",
+      "targets": [
+        {
+          "key": [
+            "eng.1",
+            "2026-12-30",
+            "aston villa fc",
+            "liverpool fc"
+          ],
+          "cache_ref": "eng 1|2026-12-30|aston villa fc|liverpool fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-30T20:15:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-30",
+            "coventry city fc",
+            "brentford fc"
+          ],
+          "cache_ref": "eng 1|2026-12-30|coventry city fc|brentford fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-30T19:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-30",
+            "crystal palace fc",
+            "afc bournemouth"
+          ],
+          "cache_ref": "eng 1|2026-12-30|crystal palace fc|afc bournemouth",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-30T19:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-30",
+            "fulham fc",
+            "arsenal fc"
+          ],
+          "cache_ref": "eng 1|2026-12-30|fulham fc|arsenal fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-30T19:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-30",
+            "ipswich town fc",
+            "chelsea fc"
+          ],
+          "cache_ref": "eng 1|2026-12-30|ipswich town fc|chelsea fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-30T20:15:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-30",
+            "manchester united fc",
+            "sunderland afc"
+          ],
+          "cache_ref": "eng 1|2026-12-30|manchester united fc|sunderland afc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-30T19:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.1",
+            "2026-12-30",
+            "newcastle united fc",
+            "nottingham forest fc"
+          ],
+          "cache_ref": "eng 1|2026-12-30|newcastle united fc|nottingham forest fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-30T19:30:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.2",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-04",
+      "targets": [
+        {
+          "key": [
+            "eng.2",
+            "2026-12-04",
+            "sheffield united fc",
+            "west ham united fc"
+          ],
+          "cache_ref": "eng 2|2026-12-04|sheffield united fc|west ham united fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-04T20:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.2",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-05",
+      "targets": [
+        {
+          "key": [
+            "eng.2",
+            "2026-12-05",
+            "bolton wanderers fc",
+            "blackburn rovers fc"
+          ],
+          "cache_ref": "eng 2|2026-12-05|bolton wanderers fc|blackburn rovers fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-05",
+            "bristol city fc",
+            "swansea city afc"
+          ],
+          "cache_ref": "eng 2|2026-12-05|bristol city fc|swansea city afc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-05",
+            "cardiff city fc",
+            "lincoln city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-05|cardiff city fc|lincoln city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-05",
+            "charlton athletic fc",
+            "birmingham city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-05|charlton athletic fc|birmingham city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-05",
+            "middlesbrough fc",
+            "derby county fc"
+          ],
+          "cache_ref": "eng 2|2026-12-05|middlesbrough fc|derby county fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-05",
+            "norwich city fc",
+            "wrexham afc"
+          ],
+          "cache_ref": "eng 2|2026-12-05|norwich city fc|wrexham afc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-05",
+            "portsmouth fc",
+            "west bromwich albion fc"
+          ],
+          "cache_ref": "eng 2|2026-12-05|portsmouth fc|west bromwich albion fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-05",
+            "stoke city fc",
+            "queens park rangers fc"
+          ],
+          "cache_ref": "eng 2|2026-12-05|stoke city fc|queens park rangers fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-05",
+            "watford fc",
+            "millwall fc"
+          ],
+          "cache_ref": "eng 2|2026-12-05|watford fc|millwall fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-05",
+            "wolverhampton wanderers fc",
+            "southampton fc"
+          ],
+          "cache_ref": "eng 2|2026-12-05|wolverhampton wanderers fc|southampton fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-05T15:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.2",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-06",
+      "targets": [
+        {
+          "key": [
+            "eng.2",
+            "2026-12-06",
+            "burnley fc",
+            "preston north end fc"
+          ],
+          "cache_ref": "eng 2|2026-12-06|burnley fc|preston north end fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-06T12:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.2",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-08",
+      "targets": [
+        {
+          "key": [
+            "eng.2",
+            "2026-12-08",
+            "birmingham city fc",
+            "watford fc"
+          ],
+          "cache_ref": "eng 2|2026-12-08|birmingham city fc|watford fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-08T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-08",
+            "blackburn rovers fc",
+            "norwich city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-08|blackburn rovers fc|norwich city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-08T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-08",
+            "millwall fc",
+            "sheffield united fc"
+          ],
+          "cache_ref": "eng 2|2026-12-08|millwall fc|sheffield united fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-08T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-08",
+            "queens park rangers fc",
+            "wolverhampton wanderers fc"
+          ],
+          "cache_ref": "eng 2|2026-12-08|queens park rangers fc|wolverhampton wanderers fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-08T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-08",
+            "swansea city afc",
+            "bolton wanderers fc"
+          ],
+          "cache_ref": "eng 2|2026-12-08|swansea city afc|bolton wanderers fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-08T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-08",
+            "west bromwich albion fc",
+            "cardiff city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-08|west bromwich albion fc|cardiff city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-08T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-08",
+            "west ham united fc",
+            "middlesbrough fc"
+          ],
+          "cache_ref": "eng 2|2026-12-08|west ham united fc|middlesbrough fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-08T20:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-08",
+            "wrexham afc",
+            "charlton athletic fc"
+          ],
+          "cache_ref": "eng 2|2026-12-08|wrexham afc|charlton athletic fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-08T19:45:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.2",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-09",
+      "targets": [
+        {
+          "key": [
+            "eng.2",
+            "2026-12-09",
+            "derby county fc",
+            "bristol city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-09|derby county fc|bristol city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-09T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-09",
+            "lincoln city fc",
+            "stoke city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-09|lincoln city fc|stoke city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-09T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-09",
+            "preston north end fc",
+            "portsmouth fc"
+          ],
+          "cache_ref": "eng 2|2026-12-09|preston north end fc|portsmouth fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-09T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-09",
+            "southampton fc",
+            "burnley fc"
+          ],
+          "cache_ref": "eng 2|2026-12-09|southampton fc|burnley fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-09T20:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.2",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-11",
+      "targets": [
+        {
+          "key": [
+            "eng.2",
+            "2026-12-11",
+            "bolton wanderers fc",
+            "wrexham afc"
+          ],
+          "cache_ref": "eng 2|2026-12-11|bolton wanderers fc|wrexham afc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-11T20:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.2",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-12",
+      "targets": [
+        {
+          "key": [
+            "eng.2",
+            "2026-12-12",
+            "blackburn rovers fc",
+            "derby county fc"
+          ],
+          "cache_ref": "eng 2|2026-12-12|blackburn rovers fc|derby county fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-12",
+            "cardiff city fc",
+            "southampton fc"
+          ],
+          "cache_ref": "eng 2|2026-12-12|cardiff city fc|southampton fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-12",
+            "charlton athletic fc",
+            "swansea city afc"
+          ],
+          "cache_ref": "eng 2|2026-12-12|charlton athletic fc|swansea city afc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-12",
+            "lincoln city fc",
+            "norwich city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-12|lincoln city fc|norwich city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-12",
+            "portsmouth fc",
+            "birmingham city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-12|portsmouth fc|birmingham city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-12",
+            "preston north end fc",
+            "middlesbrough fc"
+          ],
+          "cache_ref": "eng 2|2026-12-12|preston north end fc|middlesbrough fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-12",
+            "queens park rangers fc",
+            "watford fc"
+          ],
+          "cache_ref": "eng 2|2026-12-12|queens park rangers fc|watford fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-12",
+            "sheffield united fc",
+            "burnley fc"
+          ],
+          "cache_ref": "eng 2|2026-12-12|sheffield united fc|burnley fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-12",
+            "stoke city fc",
+            "west bromwich albion fc"
+          ],
+          "cache_ref": "eng 2|2026-12-12|stoke city fc|west bromwich albion fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-12",
+            "west ham united fc",
+            "bristol city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-12|west ham united fc|bristol city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-12",
+            "wolverhampton wanderers fc",
+            "millwall fc"
+          ],
+          "cache_ref": "eng 2|2026-12-12|wolverhampton wanderers fc|millwall fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-12T15:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.2",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-18",
+      "targets": [
+        {
+          "key": [
+            "eng.2",
+            "2026-12-18",
+            "west bromwich albion fc",
+            "sheffield united fc"
+          ],
+          "cache_ref": "eng 2|2026-12-18|west bromwich albion fc|sheffield united fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-18T20:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.2",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-19",
+      "targets": [
+        {
+          "key": [
+            "eng.2",
+            "2026-12-19",
+            "birmingham city fc",
+            "west ham united fc"
+          ],
+          "cache_ref": "eng 2|2026-12-19|birmingham city fc|west ham united fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-19",
+            "bristol city fc",
+            "cardiff city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-19|bristol city fc|cardiff city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-19",
+            "burnley fc",
+            "stoke city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-19|burnley fc|stoke city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-19",
+            "derby county fc",
+            "lincoln city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-19|derby county fc|lincoln city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-19",
+            "middlesbrough fc",
+            "portsmouth fc"
+          ],
+          "cache_ref": "eng 2|2026-12-19|middlesbrough fc|portsmouth fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-19",
+            "millwall fc",
+            "charlton athletic fc"
+          ],
+          "cache_ref": "eng 2|2026-12-19|millwall fc|charlton athletic fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-19",
+            "norwich city fc",
+            "wolverhampton wanderers fc"
+          ],
+          "cache_ref": "eng 2|2026-12-19|norwich city fc|wolverhampton wanderers fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-19",
+            "southampton fc",
+            "blackburn rovers fc"
+          ],
+          "cache_ref": "eng 2|2026-12-19|southampton fc|blackburn rovers fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-19",
+            "swansea city afc",
+            "preston north end fc"
+          ],
+          "cache_ref": "eng 2|2026-12-19|swansea city afc|preston north end fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-19",
+            "watford fc",
+            "bolton wanderers fc"
+          ],
+          "cache_ref": "eng 2|2026-12-19|watford fc|bolton wanderers fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-19",
+            "wrexham afc",
+            "queens park rangers fc"
+          ],
+          "cache_ref": "eng 2|2026-12-19|wrexham afc|queens park rangers fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-19T15:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.2",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-26",
+      "targets": [
+        {
+          "key": [
+            "eng.2",
+            "2026-12-26",
+            "blackburn rovers fc",
+            "birmingham city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-26|blackburn rovers fc|birmingham city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-26",
+            "bolton wanderers fc",
+            "burnley fc"
+          ],
+          "cache_ref": "eng 2|2026-12-26|bolton wanderers fc|burnley fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-26",
+            "cardiff city fc",
+            "millwall fc"
+          ],
+          "cache_ref": "eng 2|2026-12-26|cardiff city fc|millwall fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-26",
+            "charlton athletic fc",
+            "southampton fc"
+          ],
+          "cache_ref": "eng 2|2026-12-26|charlton athletic fc|southampton fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-26",
+            "lincoln city fc",
+            "west bromwich albion fc"
+          ],
+          "cache_ref": "eng 2|2026-12-26|lincoln city fc|west bromwich albion fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-26",
+            "portsmouth fc",
+            "watford fc"
+          ],
+          "cache_ref": "eng 2|2026-12-26|portsmouth fc|watford fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-26",
+            "preston north end fc",
+            "derby county fc"
+          ],
+          "cache_ref": "eng 2|2026-12-26|preston north end fc|derby county fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-26",
+            "queens park rangers fc",
+            "bristol city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-26|queens park rangers fc|bristol city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-26",
+            "sheffield united fc",
+            "middlesbrough fc"
+          ],
+          "cache_ref": "eng 2|2026-12-26|sheffield united fc|middlesbrough fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-26",
+            "stoke city fc",
+            "wrexham afc"
+          ],
+          "cache_ref": "eng 2|2026-12-26|stoke city fc|wrexham afc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-26",
+            "west ham united fc",
+            "norwich city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-26|west ham united fc|norwich city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-26",
+            "wolverhampton wanderers fc",
+            "swansea city afc"
+          ],
+          "cache_ref": "eng 2|2026-12-26|wolverhampton wanderers fc|swansea city afc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-26T15:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "eng.2",
+      "owner": "PUSULA X",
+      "provider_day": "2026-12-29",
+      "targets": [
+        {
+          "key": [
+            "eng.2",
+            "2026-12-29",
+            "birmingham city fc",
+            "cardiff city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-29|birmingham city fc|cardiff city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-29",
+            "bristol city fc",
+            "stoke city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-29|bristol city fc|stoke city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-29",
+            "burnley fc",
+            "lincoln city fc"
+          ],
+          "cache_ref": "eng 2|2026-12-29|burnley fc|lincoln city fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-29",
+            "derby county fc",
+            "sheffield united fc"
+          ],
+          "cache_ref": "eng 2|2026-12-29|derby county fc|sheffield united fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-29",
+            "middlesbrough fc",
+            "bolton wanderers fc"
+          ],
+          "cache_ref": "eng 2|2026-12-29|middlesbrough fc|bolton wanderers fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-29",
+            "millwall fc",
+            "portsmouth fc"
+          ],
+          "cache_ref": "eng 2|2026-12-29|millwall fc|portsmouth fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-29",
+            "norwich city fc",
+            "charlton athletic fc"
+          ],
+          "cache_ref": "eng 2|2026-12-29|norwich city fc|charlton athletic fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-29",
+            "southampton fc",
+            "west ham united fc"
+          ],
+          "cache_ref": "eng 2|2026-12-29|southampton fc|west ham united fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T20:15:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-29",
+            "swansea city afc",
+            "queens park rangers fc"
+          ],
+          "cache_ref": "eng 2|2026-12-29|swansea city afc|queens park rangers fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-29",
+            "watford fc",
+            "wolverhampton wanderers fc"
+          ],
+          "cache_ref": "eng 2|2026-12-29|watford fc|wolverhampton wanderers fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-29",
+            "west bromwich albion fc",
+            "preston north end fc"
+          ],
+          "cache_ref": "eng 2|2026-12-29|west bromwich albion fc|preston north end fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T19:45:00+00:00"
+        },
+        {
+          "key": [
+            "eng.2",
+            "2026-12-29",
+            "wrexham afc",
+            "blackburn rovers fc"
+          ],
+          "cache_ref": "eng 2|2026-12-29|wrexham afc|blackburn rovers fc",
+          "source": "OpenFootball",
+          "source_id": null,
+          "timestamp_claim": "2026-12-29T18:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "ger.1",
+      "owner": "TEMPO X",
+      "provider_day": "2026-12-11",
+      "targets": [
+        {
+          "key": [
+            "ger.1",
+            "2026-12-11",
+            "hamburger sv",
+            "fc schalke 04"
+          ],
+          "cache_ref": "ger 1|2026-12-11|hamburger sv|fc schalke 04",
+          "source": "OpenLigaDB",
+          "source_id": "83269",
+          "timestamp_claim": "2026-12-11T19:30:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "ger.1",
+      "owner": "TEMPO X",
+      "provider_day": "2026-12-13",
+      "targets": [
+        {
+          "key": [
+            "ger.1",
+            "2026-12-13",
+            "sv werder bremen",
+            "bayer 04 leverkusen"
+          ],
+          "cache_ref": "ger 1|2026-12-13|sv werder bremen|bayer 04 leverkusen",
+          "source": "OpenLigaDB",
+          "source_id": "83271",
+          "timestamp_claim": "2026-12-13T18:30:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "ger.1",
+      "owner": "TEMPO X",
+      "provider_day": "2026-12-18",
+      "targets": [
+        {
+          "key": [
+            "ger.1",
+            "2026-12-18",
+            "fc bayern münchen",
+            "sv werder bremen"
+          ],
+          "cache_ref": "ger 1|2026-12-18|fc bayern munchen|sv werder bremen",
+          "source": "OpenLigaDB",
+          "source_id": "83273",
+          "timestamp_claim": "2026-12-18T19:30:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "ger.1",
+      "owner": "TEMPO X",
+      "provider_day": "2026-12-19",
+      "targets": [
+        {
+          "key": [
+            "ger.1",
+            "2026-12-19",
+            "1. fsv mainz 05",
+            "1. fc köln"
+          ],
+          "cache_ref": "ger 1|2026-12-19|1 fsv mainz 05|1 fc koln",
+          "source": "OpenLigaDB",
+          "source_id": "83278",
+          "timestamp_claim": "2026-12-19T14:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.1",
+            "2026-12-19",
+            "bayer 04 leverkusen",
+            "eintracht frankfurt"
+          ],
+          "cache_ref": "ger 1|2026-12-19|bayer 04 leverkusen|eintracht frankfurt",
+          "source": "OpenLigaDB",
+          "source_id": "83275",
+          "timestamp_claim": "2026-12-19T14:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.1",
+            "2026-12-19",
+            "fc augsburg",
+            "sc paderborn 07"
+          ],
+          "cache_ref": "ger 1|2026-12-19|fc augsburg|sc paderborn 07",
+          "source": "OpenLigaDB",
+          "source_id": "83277",
+          "timestamp_claim": "2026-12-19T14:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.1",
+            "2026-12-19",
+            "rb leipzig",
+            "borussia dortmund"
+          ],
+          "cache_ref": "ger 1|2026-12-19|rb leipzig|borussia dortmund",
+          "source": "OpenLigaDB",
+          "source_id": "83274",
+          "timestamp_claim": "2026-12-19T17:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.1",
+            "2026-12-19",
+            "sv 07 elversberg",
+            "hamburger sv"
+          ],
+          "cache_ref": "ger 1|2026-12-19|sv 07 elversberg|hamburger sv",
+          "source": "OpenLigaDB",
+          "source_id": "83281",
+          "timestamp_claim": "2026-12-19T14:30:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "ger.1",
+      "owner": "TEMPO X",
+      "provider_day": "2026-12-20",
+      "targets": [
+        {
+          "key": [
+            "ger.1",
+            "2026-12-20",
+            "union berlin",
+            "tsg hoffenheim"
+          ],
+          "cache_ref": "ger 1|2026-12-20|1 fc union berlin|tsg hoffenheim",
+          "source": "OpenLigaDB",
+          "source_id": "83279",
+          "timestamp_claim": "2026-12-20T16:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.1",
+            "2026-12-20",
+            "fc schalke 04",
+            "borussia mönchengladbach"
+          ],
+          "cache_ref": "ger 1|2026-12-20|fc schalke 04|borussia monchengladbach",
+          "source": "OpenLigaDB",
+          "source_id": "83280",
+          "timestamp_claim": "2026-12-20T18:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.1",
+            "2026-12-20",
+            "sc freiburg",
+            "vfb stuttgart"
+          ],
+          "cache_ref": "ger 1|2026-12-20|sc freiburg|vfb stuttgart",
+          "source": "OpenLigaDB",
+          "source_id": "83276",
+          "timestamp_claim": "2026-12-20T14:30:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "ger.2",
+      "owner": "TEMPO X",
+      "provider_day": "2026-12-11",
+      "targets": [
+        {
+          "key": [
+            "ger.2",
+            "2026-12-11",
+            "dsc arminia bielefeld",
+            "1. fc kaiserslautern"
+          ],
+          "cache_ref": "ger 2|2026-12-11|dsc arminia bielefeld|1 fc kaiserslautern",
+          "source": "OpenLigaDB",
+          "source_id": "83747",
+          "timestamp_claim": "2026-12-11T17:30:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "ger.2",
+      "owner": "TEMPO X",
+      "provider_day": "2026-12-18",
+      "targets": [
+        {
+          "key": [
+            "ger.2",
+            "2026-12-18",
+            "1. fc nürnberg",
+            "vfl osnabrück"
+          ],
+          "cache_ref": "ger 2|2026-12-18|1 fc nurnberg|vfl osnabruck",
+          "source": "OpenLigaDB",
+          "source_id": "83760",
+          "timestamp_claim": "2026-12-18T17:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.2",
+            "2026-12-18",
+            "energie cottbus",
+            "holstein kiel"
+          ],
+          "cache_ref": "ger 2|2026-12-18|energie cottbus|holstein kiel",
+          "source": "OpenLigaDB",
+          "source_id": "83766",
+          "timestamp_claim": "2026-12-18T17:30:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "ger.2",
+      "owner": "TEMPO X",
+      "provider_day": "2026-12-19",
+      "targets": [
+        {
+          "key": [
+            "ger.2",
+            "2026-12-19",
+            "fc st. pauli",
+            "hertha bsc"
+          ],
+          "cache_ref": "ger 2|2026-12-19|fc st pauli|hertha bsc",
+          "source": "OpenLigaDB",
+          "source_id": "83753",
+          "timestamp_claim": "2026-12-19T12:00:00+00:00"
+        },
+        {
+          "key": [
+            "ger.2",
+            "2026-12-19",
+            "karlsruher sc",
+            "dynamo dresden"
+          ],
+          "cache_ref": "ger 2|2026-12-19|karlsruher sc|dynamo dresden",
+          "source": "OpenLigaDB",
+          "source_id": "83765",
+          "timestamp_claim": "2026-12-19T12:00:00+00:00"
+        },
+        {
+          "key": [
+            "ger.2",
+            "2026-12-19",
+            "vfl bochum",
+            "1. fc magdeburg"
+          ],
+          "cache_ref": "ger 2|2026-12-19|vfl bochum|1 fc magdeburg",
+          "source": "OpenLigaDB",
+          "source_id": "83762",
+          "timestamp_claim": "2026-12-19T19:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.2",
+            "2026-12-19",
+            "vfl wolfsburg",
+            "dsc arminia bielefeld"
+          ],
+          "cache_ref": "ger 2|2026-12-19|vfl wolfsburg|dsc arminia bielefeld",
+          "source": "OpenLigaDB",
+          "source_id": "83752",
+          "timestamp_claim": "2026-12-19T12:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "ger.2",
+      "owner": "TEMPO X",
+      "provider_day": "2026-12-20",
+      "targets": [
+        {
+          "key": [
+            "ger.2",
+            "2026-12-20",
+            "1. fc heidenheim 1846",
+            "eintracht braunschweig"
+          ],
+          "cache_ref": "ger 2|2026-12-20|1 fc heidenheim 1846|eintracht braunschweig",
+          "source": "OpenLigaDB",
+          "source_id": "83755",
+          "timestamp_claim": "2026-12-20T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.2",
+            "2026-12-20",
+            "hannover 96",
+            "1. fc kaiserslautern"
+          ],
+          "cache_ref": "ger 2|2026-12-20|hannover 96|1 fc kaiserslautern",
+          "source": "OpenLigaDB",
+          "source_id": "83756",
+          "timestamp_claim": "2026-12-20T12:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.2",
+            "2026-12-20",
+            "sv darmstadt 98",
+            "spvgg greuther fürth"
+          ],
+          "cache_ref": "ger 2|2026-12-20|sv darmstadt 98|spvgg greuther furth",
+          "source": "OpenLigaDB",
+          "source_id": "83757",
+          "timestamp_claim": "2026-12-20T12:30:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "ger.3",
+      "owner": "TEMPO X",
+      "provider_day": "2026-12-18",
+      "targets": [
+        {
+          "key": [
+            "ger.3",
+            "2026-12-18",
+            "viktoria köln",
+            "sv waldhof mannheim"
+          ],
+          "cache_ref": "ger 3|2026-12-18|viktoria koln|sv waldhof mannheim",
+          "source": "OpenLigaDB",
+          "source_id": "84920",
+          "timestamp_claim": "2026-12-18T18:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "ger.3",
+      "owner": "TEMPO X",
+      "provider_day": "2026-12-19",
+      "targets": [
+        {
+          "key": [
+            "ger.3",
+            "2026-12-19",
+            "hansa rostock",
+            "preussen münster"
+          ],
+          "cache_ref": "ger 3|2026-12-19|hansa rostock|preussen munster",
+          "source": "OpenLigaDB",
+          "source_id": "84918",
+          "timestamp_claim": "2026-12-19T13:00:00+00:00"
+        },
+        {
+          "key": [
+            "ger.3",
+            "2026-12-19",
+            "jahn regensburg",
+            "fortuna köln"
+          ],
+          "cache_ref": "ger 3|2026-12-19|jahn regensburg|fortuna koln",
+          "source": "OpenLigaDB",
+          "source_id": "84921",
+          "timestamp_claim": "2026-12-19T13:00:00+00:00"
+        },
+        {
+          "key": [
+            "ger.3",
+            "2026-12-19",
+            "msv duisburg",
+            "alemannia aachen"
+          ],
+          "cache_ref": "ger 3|2026-12-19|msv duisburg|alemannia aachen",
+          "source": "OpenLigaDB",
+          "source_id": "84917",
+          "timestamp_claim": "2026-12-19T13:00:00+00:00"
+        },
+        {
+          "key": [
+            "ger.3",
+            "2026-12-19",
+            "sv meppen",
+            "fc ingolstadt 04"
+          ],
+          "cache_ref": "ger 3|2026-12-19|sv meppen|fc ingolstadt 04",
+          "source": "OpenLigaDB",
+          "source_id": "84923",
+          "timestamp_claim": "2026-12-19T15:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.3",
+            "2026-12-19",
+            "tsg 1899 hoffenheim ii",
+            "sv wehen wiesbaden"
+          ],
+          "cache_ref": "ger 3|2026-12-19|tsg 1899 hoffenheim ii|sv wehen wiesbaden",
+          "source": "OpenLigaDB",
+          "source_id": "84915",
+          "timestamp_claim": "2026-12-19T13:00:00+00:00"
+        },
+        {
+          "key": [
+            "ger.3",
+            "2026-12-19",
+            "würzburger kickers",
+            "sg sonnenhof grossaspach"
+          ],
+          "cache_ref": "ger 3|2026-12-19|wurzburger kickers|sg sonnenhof grossaspach",
+          "source": "OpenLigaDB",
+          "source_id": "84924",
+          "timestamp_claim": "2026-12-19T13:00:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    },
+    {
+      "league": "ger.3",
+      "owner": "TEMPO X",
+      "provider_day": "2026-12-20",
+      "targets": [
+        {
+          "key": [
+            "ger.3",
+            "2026-12-20",
+            "fortuna düsseldorf",
+            "rot-weiss essen"
+          ],
+          "cache_ref": "ger 3|2026-12-20|fortuna dusseldorf|rot weiss essen",
+          "source": "OpenLigaDB",
+          "source_id": "84916",
+          "timestamp_claim": "2026-12-20T18:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.3",
+            "2026-12-20",
+            "sc verl",
+            "tsv havelse"
+          ],
+          "cache_ref": "ger 3|2026-12-20|sc verl|tsv havelse",
+          "source": "OpenLigaDB",
+          "source_id": "84919",
+          "timestamp_claim": "2026-12-20T15:30:00+00:00"
+        },
+        {
+          "key": [
+            "ger.3",
+            "2026-12-20",
+            "vfb stuttgart ii",
+            "1. fc saarbrücken"
+          ],
+          "cache_ref": "ger 3|2026-12-20|vfb stuttgart ii|1 fc saarbrucken",
+          "source": "OpenLigaDB",
+          "source_id": "84922",
+          "timestamp_claim": "2026-12-20T12:30:00+00:00"
+        }
+      ],
+      "route": "ESPN existing review registry; exact scoreboard + event summary required",
+      "production": false
+    }
+  ],
+  "execution": "offline plan only",
+  "max_requests_per_future_run": 60,
+  "max_days_per_future_run": 31,
+  "max_candidates_per_future_run": 30,
+  "limitation": "Provider-day is derived from cached timestamp claim, not verified event time. Match exact identity, regulation final, compare existing history and quarantine before review; no automatic import."
+}

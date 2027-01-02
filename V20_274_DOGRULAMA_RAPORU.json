@@ -1,0 +1,155 @@
+{
+  "python_tests_initial": {
+    "total": 1891,
+    "passed": 1891
+  },
+  "python_tests_final": {
+    "total": 2233,
+    "passed": 2233
+  },
+  "node_tests": {
+    "total": 33,
+    "passed": 33
+  },
+  "mersin_lab_tests": 8,
+  "v19_tests": 13,
+  "installer_cases": {
+    "clean_repeat": true,
+    "corrupt_payload": true,
+    "wrong_source": true,
+    "mixed": true,
+    "new_collision": true
+  },
+  "historical_replay_targets": 3581,
+  "shared_full_vectors": 2077,
+  "full_vectors_lost": 16,
+  "full_vectors_gained": 0,
+  "local_history_duplicate_reduction": 97,
+  "original_files": 1486,
+  "modified_original_root_files": [
+    ".github/workflows/v20-offline.yml",
+    "v20_global_data_hub.py"
+  ],
+  "olympus_files_preserved": 327,
+  "live_provider_calls": 0,
+  "new_live_results": 0,
+  "actual_github_run": false,
+  "offline_acceptance": {
+    "run_id": "936a7f1a40dc4a93ae3784f47517e360",
+    "status": "PASSED_OFFLINE",
+    "production": false,
+    "started": "2027-01-02T16:39:38.103053+00:00",
+    "steps": [
+      {
+        "step": "v20_kabul.py",
+        "outputs": {
+          "audit.json": "b7a31e0449d2194688f4cc4875245845fcc7666735c21bbc54253435d3d3ad76",
+          "history.json": "8cf82667c3b025caecad2b9b4a1c9065b704c75db654d6faea1dee6db0b997b0",
+          "quarantine.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "date_only_reference.json": "7b1181cbf705c67a03e67342e62f54624b3ab97f8ac76a5086f0cc3982292c88",
+          "time_variants_stage6.json": "c1efb80f79c81fbca90af5b82a8c9bbc07f4f6b1aae495ea59a03e8c3c7ae550"
+        }
+      },
+      {
+        "step": "v20_dvm_audit.py",
+        "outputs": {
+          "dvm_stage3.json": "d0365cd4e0e19756f0eb47c8fea61ea8906f7a472cab9062063fee87c8910ed1"
+        }
+      },
+      {
+        "step": "v20_league_registry.py",
+        "outputs": {
+          "league_stage4.json": "2d5c3460306c1135031358c3d781ff1142a8fb57d3681cef510bb3f01e4be595"
+        }
+      },
+      {
+        "step": "v20_team_registry.py",
+        "outputs": {
+          "team_stage5.json": "8b0a9d77e656e35eda6d11e39f7a04677b617aaf533b8d07aac6d1578341bfc0"
+        }
+      },
+      {
+        "step": "v20_replay.py",
+        "outputs": {
+          "replay.json": "aff0fbf48398e9e60e827fbfed83ee0b0ffeb82b591eb495df5d1ded43aab380"
+        }
+      },
+      {
+        "step": "v20_source_audit.py",
+        "outputs": {
+          "source_stage6.json": "c356ccf9a039a8b72a230f4b20d8178de1861a11e320ea6712347cfce740f90e"
+        }
+      },
+      {
+        "step": "v20_date_reference.py",
+        "outputs": {
+          "date_reference_stage6.json": "44d0ecdcd9d916be550ce75afaed1709c5b7d5b32cb82e70b72243e93dfe142a"
+        }
+      },
+      {
+        "step": "v20_reference_gate.py",
+        "outputs": {
+          "reference_gate_stage6.json": "9d877a40377fff5a07ac359b0005495430b992f40c44be9d5e7705d229dd44f1"
+        }
+      },
+      {
+        "step": "v20_event_review.py",
+        "outputs": {
+          "event_review_stage6.json": "ab43713a9e32dd971a33bb2fa7011dd83d010a40d76579b01d0343656854ed98"
+        }
+      },
+      {
+        "step": "v20_motor_inputs.py",
+        "outputs": {
+          "motor_inputs_stage6.json": "b45087990f87942a8976e31bad81cdcc44a2a2ab20a342952e928f2aaa7527c4"
+        }
+      },
+      {
+        "step": "v20_motor_execution.py",
+        "outputs": {
+          "motor_execution_stage6.json": "66df9e79ef4623f7c28ef38af0129c6adcf90276f298c8fec1d10bc9d2426d73"
+        }
+      },
+      {
+        "step": "v20_aslan.py",
+        "outputs": {
+          "aslan_stage6.json": "8906167a32e0203fe21ef13e879e8a04c6102957efba5c4a5f45b44f1254ded9"
+        }
+      },
+      {
+        "step": "v20_aslan_validation.py",
+        "outputs": {
+          "aslan_validation.json": "6f447d854955a6de33171ac41d0d60b502621f4a491075c5dd5162387bd129ae"
+        }
+      },
+      {
+        "step": "v20_legacy_adapter.py",
+        "outputs": {
+          "legacy_adapter_stage6.json": "85bfca72fc9d1e907f4ceb845e48af431854b7e48b5acae25d449ce9b791e810"
+        }
+      },
+      {
+        "step": "v20_special_adapter.py",
+        "outputs": {
+          "special_adapter_stage6.json": "955a972a61701a5ead667ec9cf6cac8d6527dc3a3a26a6b530f986af05c51911"
+        }
+      },
+      {
+        "step": "v20_joint_motor_gate.py",
+        "outputs": {
+          "joint_motor_stage6.json": "93fdf8b6e4a022cd6332b6c421cebb903326afa5a8fef44d300ac7dc4f580ba6"
+        }
+      }
+    ],
+    "finished": "2027-01-02T16:42:52.097354+00:00"
+  },
+  "offline_transaction": "VERIFIED",
+  "offline_snapshot_export_reader": "VERIFIED",
+  "offline_snapshot_execution_additional": "NOT_CONFIRMED_AT_PACKAGING",
+  "new_research_coefficients_enabled": false,
+  "panel_offline_contract": [
+    "top",
+    "package",
+    "power"
+  ]
+}

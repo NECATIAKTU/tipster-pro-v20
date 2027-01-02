@@ -1,0 +1,73 @@
+{
+  "targets": 3581,
+  "start": "2026-09-15T00:00:00+00:00",
+  "end": "2026-12-14T00:00:00+00:00",
+  "quality": {
+    "input": 5280,
+    "output": 5183,
+    "held_or_duplicates": {
+      "strict_source_duplicate_removed": 97
+    }
+  },
+  "results": {
+    "ANA": {
+      "raw": {
+        "n": 2093,
+        "brier25": 0.2525619385876732,
+        "brier_all": 0.15381382947060837,
+        "logloss25": 0.7013922951901955
+      },
+      "repaired": {
+        "n": 2077,
+        "brier25": 0.2523124856084256,
+        "brier_all": 0.15351874426762158,
+        "logloss25": 0.7008066487556067
+      },
+      "common_raw": {
+        "n": 2077,
+        "brier25": 0.25264261359378914,
+        "brier_all": 0.15370735167860697,
+        "logloss25": 0.701536391350332
+      },
+      "common_repaired": {
+        "n": 2077,
+        "brier25": 0.2523124856084256,
+        "brier_all": 0.15351874426762158,
+        "logloss25": 0.7008066487556067
+      },
+      "lost": 16,
+      "gained": 0
+    },
+    "KARTAL": {
+      "raw": {
+        "n": 2093,
+        "brier25": 0.24576152316770186,
+        "brier_all": 0.14986530624621755,
+        "logloss25": 0.6854046427522386
+      },
+      "repaired": {
+        "n": 2077,
+        "brier25": 0.2456536040250361,
+        "brier_all": 0.1496848576143476,
+        "logloss25": 0.6851604795446959
+      },
+      "common_raw": {
+        "n": 2077,
+        "brier25": 0.2458831626239769,
+        "brier_all": 0.14980718262397688,
+        "logloss25": 0.685652882974871
+      },
+      "common_repaired": {
+        "n": 2077,
+        "brier25": 0.2456536040250361,
+        "brier_all": 0.1496848576143476,
+        "logloss25": 0.6851604795446959
+      },
+      "lost": 16,
+      "gained": 0
+    }
+  },
+  "production": false,
+  "source_calls": 0,
+  "limitation": "Reused historical retrospective; no new external outcome evidence."
+}

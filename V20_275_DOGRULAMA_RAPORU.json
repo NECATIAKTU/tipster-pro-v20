@@ -1,0 +1,284 @@
+{
+  "release": 275,
+  "tested_local": {
+    "python_version": "3.12.16",
+    "node_version": "24.24.0",
+    "python_initial": {
+      "passed": 1891,
+      "total": 1891
+    },
+    "python_final": {
+      "passed": 2238,
+      "total": 2238
+    },
+    "intermediate_workflow_steps": [
+      {
+        "passed": 7,
+        "total": 7
+      },
+      {
+        "passed": 15,
+        "total": 15
+      },
+      {
+        "passed": 270,
+        "total": 270
+      }
+    ],
+    "javascript_initial": {
+      "passed": 33,
+      "total": 33
+    },
+    "javascript_compact": {
+      "passed": 33,
+      "total": 33
+    },
+    "history_repair_tests": {
+      "passed": 19,
+      "total": 19
+    },
+    "mersin_lab_tests": 8,
+    "v19_tests": 13,
+    "installer_cases": {
+      "fresh_and_repeat": true,
+      "corrupt_payload": true,
+      "wrong_source": true,
+      "mixed": true,
+      "new_collision": true,
+      "symlink_target": true,
+      "directory_target": true
+    },
+    "yaml_workflows": 11,
+    "shell_run_blocks": 68,
+    "artifact_copy_cases": {
+      "verified_reports": 6,
+      "archive_projections": 4,
+      "missing_rejected": true,
+      "symlink_rejected": true
+    }
+  },
+  "original_repo": {
+    "files": 1486,
+    "changed_root_original_files": [
+      ".github/workflows/v20-offline.yml",
+      "v20_global_data_hub.py",
+      "test_v20_mobile194.js"
+    ],
+    "olympus_lab_files_unchanged": 327,
+    "raw_history_and_archive_files_unchanged": true
+  },
+  "history": {
+    "packaged_input": 5280,
+    "private_view_output": 5183,
+    "strict_local_source_duplicate_reduction": 97,
+    "raw_unchanged": true,
+    "live_requests": 0,
+    "new_real_results": 0,
+    "historical_model_replay_report": "V20_274_GECMIS_TEST_RAPORU.json",
+    "historical_targets": 3581,
+    "common_full_vectors": 2077,
+    "lost_full_vectors": 16,
+    "new_coefficients_enabled": false
+  },
+  "prior_274_offline_acceptance": {
+    "steps": 16,
+    "status": "PASSED_OFFLINE",
+    "snapshot_gate": {
+      "run_id": "936a7f1a40dc4a93ae3784f47517e360",
+      "checked_at": "2027-01-02T16:44:15.761871+00:00",
+      "fixture_count": 735,
+      "eligible_fixture_count": 735,
+      "unmatched_fixture_count": 0,
+      "motor_counts": {
+        "TEMPO X": 725,
+        "ZEUS X": 475,
+        "ATHENA X": 475,
+        "APOLLO X": 475,
+        "ODIN X": 475,
+        "HADES X": 475,
+        "CHAOS X": 475,
+        "PUSULA X": 475,
+        "MATRIX X": 475,
+        "MERSIN": 475,
+        "V18 GOL MODELI": 475,
+        "ATLAS X": 324,
+        "V19": 435
+      },
+      "production": false,
+      "publication_blocked": true,
+      "status": "BLOCKED",
+      "reasons": [
+        "OFFLINE_SNAPSHOT_NOT_AUTHORIZED",
+        "LIVE_PRODUCTION_NOT_IMPLEMENTED",
+        "STALE_FIXTURE_SOURCE",
+        "FIXTURES_NOT_LIVE_VERIFIED",
+        "PROVIDERS_NOT_LIVE_VERIFIED"
+      ],
+      "snapshot_sha256": "91c5846621888e7f5b429fb48bf1af8e3a48cd7b53ff4b73d76b1b6e3b4fdbd5",
+      "output_sha256": "31e55edeb9f52d8e91fca8f2329d7e786717139219effbdb4d49f5562a4fdc04"
+    }
+  },
+  "current_275_offline_acceptance": {
+    "run_id": "fdc6a0807f8c485f89c3b004309195f9",
+    "status": "PASSED_OFFLINE",
+    "production": false,
+    "started": "2027-01-02T16:50:59.886736+00:00",
+    "steps": [
+      {
+        "step": "v20_kabul.py",
+        "outputs": {
+          "audit.json": "d1ecf4e6c10b4c639ddff678227453319ac9fbeb35ad84026f7f41dea5ea3501",
+          "history.json": "8cf82667c3b025caecad2b9b4a1c9065b704c75db654d6faea1dee6db0b997b0",
+          "quarantine.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "date_only_reference.json": "7b1181cbf705c67a03e67342e62f54624b3ab97f8ac76a5086f0cc3982292c88",
+          "time_variants_stage6.json": "c1efb80f79c81fbca90af5b82a8c9bbc07f4f6b1aae495ea59a03e8c3c7ae550"
+        }
+      },
+      {
+        "step": "v20_dvm_audit.py",
+        "outputs": {
+          "dvm_stage3.json": "c681956e6b2e85468a8e26e23fe407781cdf90f27146a5bdcebab123ef32ed5e"
+        }
+      },
+      {
+        "step": "v20_league_registry.py",
+        "outputs": {
+          "league_stage4.json": "c4a2e473ef7bbe3b54648294215f8b467f7b2273fad3a9a4f5ab2b067f9cf9de"
+        }
+      },
+      {
+        "step": "v20_team_registry.py",
+        "outputs": {
+          "team_stage5.json": "8d030adf4b897bfef02a86299adae0aa23fd79c48b44b939924b98a146232bae"
+        }
+      },
+      {
+        "step": "v20_replay.py",
+        "outputs": {
+          "replay.json": "aff0fbf48398e9e60e827fbfed83ee0b0ffeb82b591eb495df5d1ded43aab380"
+        }
+      },
+      {
+        "step": "v20_source_audit.py",
+        "outputs": {
+          "source_stage6.json": "abec1eb30dfe975c25881a38fe834bd4a69421f9cf05b3fa060cc43776ad6681"
+        }
+      },
+      {
+        "step": "v20_date_reference.py",
+        "outputs": {
+          "date_reference_stage6.json": "0bc09bbe1d4999298c23745f610273d92bc473b83b2ff1ffa5ab87c03331d4fe"
+        }
+      },
+      {
+        "step": "v20_reference_gate.py",
+        "outputs": {
+          "reference_gate_stage6.json": "af139c72d796c5ebe96f0f9946206871faee9a2519e18d5a043c923e23e7173b"
+        }
+      },
+      {
+        "step": "v20_event_review.py",
+        "outputs": {
+          "event_review_stage6.json": "81cd2390beedc670cc64a0525a0722a9d3e43a70fc184bee5bcba2ca5157d60e"
+        }
+      },
+      {
+        "step": "v20_motor_inputs.py",
+        "outputs": {
+          "motor_inputs_stage6.json": "ab736e42ce8532b232d08419ae443a9af54e5f42ba050ede21a84e727b52b4c5"
+        }
+      },
+      {
+        "step": "v20_motor_execution.py",
+        "outputs": {
+          "motor_execution_stage6.json": "56985a52a8d27de16889dfcf13808cf566e0d28da7b1ba9446348e46cf63874f"
+        }
+      },
+      {
+        "step": "v20_aslan.py",
+        "outputs": {
+          "aslan_stage6.json": "1b2454d77d693b02f7326f0787d7d1e6ead11976b60de079824bd7e9813003a2"
+        }
+      },
+      {
+        "step": "v20_aslan_validation.py",
+        "outputs": {
+          "aslan_validation.json": "6f447d854955a6de33171ac41d0d60b502621f4a491075c5dd5162387bd129ae"
+        }
+      },
+      {
+        "step": "v20_legacy_adapter.py",
+        "outputs": {
+          "legacy_adapter_stage6.json": "7cb1eb6848c12d81fcb5a278d2f208d671c72fef0320249947e399055f2dbd82"
+        }
+      },
+      {
+        "step": "v20_special_adapter.py",
+        "outputs": {
+          "special_adapter_stage6.json": "580269942dc197d86d381aea7bc34dc3c7c67cae54c4465a8c41ff5acf432589"
+        }
+      },
+      {
+        "step": "v20_joint_motor_gate.py",
+        "outputs": {
+          "joint_motor_stage6.json": "98c27927d5d2c059a2c91dce98ea1b4ec3ef82f1f2bdf1e19df90f248e575e5e"
+        }
+      }
+    ],
+    "finished": "2027-01-02T16:54:17.721751+00:00"
+  },
+  "current_275_snapshot_gate": {
+    "run_id": "fdc6a0807f8c485f89c3b004309195f9",
+    "checked_at": "2027-01-02T16:55:59.411670+00:00",
+    "fixture_count": 735,
+    "eligible_fixture_count": 735,
+    "unmatched_fixture_count": 0,
+    "motor_counts": {
+      "TEMPO X": 725,
+      "ZEUS X": 475,
+      "ATHENA X": 475,
+      "APOLLO X": 475,
+      "ODIN X": 475,
+      "HADES X": 475,
+      "CHAOS X": 475,
+      "PUSULA X": 475,
+      "MATRIX X": 475,
+      "MERSIN": 475,
+      "V18 GOL MODELI": 475,
+      "ATLAS X": 324,
+      "V19": 435
+    },
+    "production": false,
+    "publication_blocked": true,
+    "status": "BLOCKED",
+    "reasons": [
+      "OFFLINE_SNAPSHOT_NOT_AUTHORIZED",
+      "LIVE_PRODUCTION_NOT_IMPLEMENTED",
+      "STALE_FIXTURE_SOURCE",
+      "FIXTURES_NOT_LIVE_VERIFIED",
+      "PROVIDERS_NOT_LIVE_VERIFIED"
+    ],
+    "snapshot_sha256": "3155d6806e0fb58a1ee4f979725e51757fa87759645dc3861b9a6e27747d40a6",
+    "output_sha256": "3d2a0d16f68c29e323e257a63181daa93e186461824fbc4b2e18dedb91b8f2b9"
+  },
+  "current_275_snapshot_gate_status": "VERIFIED_DIAGNOSTIC_PUBLICATION_BLOCK",
+  "limitations": {
+    "actual_github_actions": false,
+    "actual_live_data": false,
+    "actual_browser": false,
+    "browser_reason": "Chromium executable unavailable",
+    "exact_dependency_installation": false,
+    "actual_pages_deployment": false,
+    "prediction_accuracy_guarantee": false
+  },
+  "dependencies_release_reference": [
+    "https://pypi.org/project/openplay/0.1.0/",
+    "https://pypi.org/project/pyarrow/26.0.1/",
+    "https://github.com/microsoft/playwright/releases/tag/v1.62.1"
+  ],
+  "notes": [
+    "The offline diagnostic release gate is expected to block unverified snapshot publication. It is separate from the read-only real GitHub workflow.",
+    "V274 names intentionally preserved for compatibility.",
+    "Snapshot acceptance uses packaged historical data, not current live fixture results."
+  ]
+}

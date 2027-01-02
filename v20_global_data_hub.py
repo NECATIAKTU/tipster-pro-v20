@@ -17,7 +17,12 @@ def merge(base, candidates, cutoff):
         except (KeyError,TypeError,ValueError,AttributeError): rejected+=1; continue
         k=(l,str(d),h,a)
         if k in rows and (rows[k]['home_goals'],rows[k]['away_goals'])!=(x,y): conflicts.add(k)
-        rows[k]=dict(league=l,match_date=str(d),home=h,away=a,home_goals=x,away_goals=y,research_only=True)
+        claims=set(rows.get(k,{}).get('sources',[]))
+        labels=r.get('sources',[])
+        if isinstance(labels,(list,tuple)):claims.update(x for x in labels if isinstance(x,str) and x)
+        if isinstance(r.get('source'),str) and r['source']:claims.add(r['source'])
+        rows[k]=dict(league=l,match_date=str(d),home=h,away=a,home_goals=x,away_goals=y,
+                     sources=sorted(claims),precision='date',research_only=True)
     return [v for k,v in sorted(rows.items()) if k not in conflicts],dict(rejected=rejected,conflicts=len(conflicts))
 
 def build(cutoff, online=False):
